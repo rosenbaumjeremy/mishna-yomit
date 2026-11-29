@@ -1,4 +1,9 @@
 {
+ "date": "2026-11-29",
+ "hebrew_date": {
+  "hebrew": "י״ט בְּכִסְלֵו תשפ״ז",
+  "english": "19 Kislev 5787"
+ },
  "masechet": "terumot",
  "perek": 10,
  "ref": "Mishnah Terumot 10",
@@ -51,5 +56,983 @@
    "he": "בֵּיצָה שֶׁנִּתְבַּשְּׁלָה בִּתְבָלִין אֲסוּרִין, אֲפִלּוּ חֶלְמוֹן שֶׁלָּהּ אָסוּר, מִפְּנֵי שֶׁהוּא בוֹלֵעַ. מֵי שְׁלָקוֹת וּמֵי כְבָשִׁים שֶׁל תְּרוּמָה, אֲסוּרִים לְזָרִים: \n",
    "en": "If an egg is boiled with forbidden spices even its yolk is forbidden, because it absorbs. The water in which terumah has been stewed or pickled is forbidden to non-priests."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 An onion put into lentils is permitted if whole, and if cut up it is forbidden only when it gives taste; in any other dish, whole or cut, the test is giving taste, and Rabbi Judah permits it in tzachanah, since the onion only removes the unpleasant odor.\nMishnayot 2–4 A chopped apple put into dough that it leavened makes the dough forbidden, while barley that fell into water and made it stink leaves the water permitted. Bread put warm over a barrel of terumah wine is forbidden according to Rabbi Meir, permitted according to Rabbi Judah, and Rabbi Yose permits wheat but forbids barley because barley absorbs. Bread baked in an oven heated with terumah cumin is permitted, since there is only the smell of cumin and not its taste.\nMishnayot 5–6 When fenugreek falls into a vat of wine, in terumah and second tithe only the seed counts toward giving taste, but in the seventh year, mixed seeds of the vineyard and dedicated produce, seed and stalk both count. Bunches of fenugreek of mixed seeds are burned; those of untithed produce are beaten, the seed is estimated and terumah is separated from it, but if he already separated, he must give the stalk with the seed.\nMishnayot 7–9 Crushed olives of hullin pickled with crushed olives of terumah, or crushed with whole, or in the liquid of terumah, are forbidden, but whole olives of hullin with crushed olives of terumah are permitted. Unclean fish pickled with clean ones in a jug of two seahs makes the brine forbidden at the measure of ten zuz, and Rabbi Judah and Rabbi Yose give other measures, while the brine of unclean locusts does not disqualify, and Rabbi Zadok testified that it is clean.\nMishnayot 10–12 Things pickled together are permitted except with allium, which forbids vegetables and other allium of hullin, though allium of hullin with a vegetable of terumah is permitted. Rabbi Yose forbids things stewed with beets, Rabbi Shimon forbids irrigated cabbage with rain-fed cabbage because it absorbs, Rabbi Judah permits all that cook together except with meat, and Rabbi Yohanan ben Nuri says liver forbids but is not forbidden. An egg cooked with forbidden spices is forbidden even in its yolk, and the water of stewed or pickled terumah is forbidden to non-priests.",
+  "topics": [
+   {
+    "term": "Notein ta'am: imparting taste",
+    "explanation": "When a forbidden thing is mixed in a dish, the test is whether it gives taste to the other. The mishnah applies it to onion and lentils, and to every other dish. A priest, who may eat both, tastes the dish: if the taste of the terumah is there, all is forbidden to non-priests.",
+    "mishnah": 1,
+    "anchors": [
+     "בנותן טעם"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Terumot 10:1:2",
+     "quote": "אי אית בהו טעמא דתרומה הכל אסור לזרים"
+    }
+   },
+   {
+    "term": "Tzachanah (small pickled fish)",
+    "explanation": "Tzachanah is the small fish pickled in brine in which Rabbi Judah permits terumah onion, since the onion is placed there only to remove their odor, not to add taste.",
+    "mishnah": 1,
+    "anchors": [
+     "בצחנה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Terumot 10:1:4",
+     "quote": "דגים קטנים הכבושות בציר"
+    }
+   },
+   {
+    "term": "Taste that spoils (notein ta'am lifgam)",
+    "explanation": "The barley of terumah that fell into water makes it smell bad, yet the water is permitted: a taste that spoils does not forbid. This is what lets the mishnah permit the water.",
+    "mishnah": 2,
+    "anchors": [
+     "אף על פי שהבאישו"
+    ],
+    "source": {
+     "name": "Hon Ashir",
+     "ref": "Hon Ashir on Mishnah Terumot 10:2:2",
+     "quote": "היא הנותנת היתר למים האלו להיותה טעם לפגם"
+    }
+   },
+   {
+    "term": "Smell is nothing (reiach lav milta)",
+    "explanation": "The mishnah permits the bread baked in an oven heated with cumin because there is only the smell of cumin and not its taste. A smell without substance does not forbid.",
+    "mishnah": 4,
+    "anchors": [
+     "אלא ריח כמון"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 10:4:1",
+     "quote": "והעיקר אצלנו ריחא לאו מלתא היא וזה נוהג בכל אסורים שבתורה"
+    }
+   },
+   {
+    "term": "Stalk and seed (etz and zera)",
+    "explanation": "For terumah and second tithe only the seed counts toward giving taste in the wine, not the stalk, since the stalk does not have the holiness of terumah. For seventh-year produce, mixed seeds and dedicated produce, the stalk is forbidden too.",
+    "mishnah": 5,
+    "anchors": [
+     "אבל לא בעץ"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Terumot 10:5:2",
+     "quote": "אבל שביעית וכלאים והקדש אף העץ אסור"
+    }
+   },
+   {
+    "term": "Crushed olives (petzu'im)",
+    "explanation": "Petzu'im are olives that were crushed or squashed. Such olives absorb from the terumah olives pickled with them, which is why crushed olives of hullin pickled with terumah are forbidden, while whole ones are permitted.",
+    "mishnah": 7,
+    "anchors": [
+     "פצועי חולין עם פצועי תרומה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 10:7:1",
+     "quote": "פצועי הם הזיתים הכתושים או המעוכים"
+    }
+   },
+   {
+    "term": "Chasit: sharp vegetables",
+    "explanation": "Chasit is the sharp group of vegetables: garlic, leek, onion and the like. Because of their sharpness they give taste to anything pickled with them, so in pickling they forbid what ordinary vegetables do not.",
+    "mishnah": 10,
+    "anchors": [
+     "אלא עם החסית"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Terumot 10:10:2",
+     "quote": "שום ולוף ובצל וכרתי קרוים חסית"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Where does Bartenura's condition come from?",
+    "pasuk": {
+     "text": "בצל שנתנו בתוך עדשים אם שלם מותר",
+     "ref": "Mishnah Terumot 10:1",
+     "label": "Mishnah Terumot 10:1"
+    },
+    "question": "Bartenura limits the leniency for a whole onion to the case where the onion was put into the lentils after they were cooked and its water had come out. Where does he get this, when the Yerushalmi, the source of the mishnah's explanation, says it only of the lentils?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Terumot 10:1:1-3",
+      "era": "acharon",
+      "quote": "ונפלאתי מאד מאין יצא לו זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam states the same condition: the whole onion must be put in after the cooking, or after its liquid has come out, so that it neither gives off nor takes in anything.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 10:1:1",
+        "quote": "ובתנאי שיתן הבצל השלם בעדשים אחר בשולו או שיצאו ממנו מימיו"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir brings the Yerushalmi: the mishnah speaks when the lentils have given off their liquid, because lentils bind the onion so that it does not absorb.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Terumot 10:1:1",
+        "quote": "מתניתין בשהוציאו עדשים מימיהן שעדשים צופדות אותו שלא יבלע"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim holds that there is a scribal error in Bartenura and the words should read of the lentils: after their cooking, their liquid came out.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Terumot 10:1:1-3",
+        "quote": "ט\"ס יש כאן. וצ\"ל לשון הרע\"ב אחר בישולן ויצאו מהן מימיהן ר\"ל של עדשים"
+       }
+      ]
+     }
+    ],
+    "why": "It decides what exactly makes a whole onion safe: the onion's own state, or the lentils having given off their liquid.",
+    "mishnah": 1,
+    "anchors": [
+     "בצל שנתנו בתוך עדשים אם שלם מותר"
+    ]
+   },
+   {
+    "title": "What is \"all the other dish\"?",
+    "pasuk": {
+     "text": "ושאר כל התבשיל בין שלם בין מחותך בנותן טעם",
+     "ref": "Mishnah Terumot 10:1",
+     "label": "Mishnah Terumot 10:1"
+    },
+    "question": "Bartenura says \"the rest of the dish\" means garlic and leek, and the like. But the plain reading seems to be: every dish other than lentils. Which is it?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Terumot 10:1:2",
+      "era": "acharon",
+      "quote": "ועוד לישנא דמתניתין נמי דקתני תבשיל מוכיח הכי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the rest of the dish is garlic and kaflot, and the like.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 10:1:3",
+        "quote": "כגון שום וקפלוט וכיוצא בהן"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir: the plain meaning is every dish except lentils, in which an onion was put, whole or cut.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Terumot 10:1:2",
+        "quote": "ושאר כל התבשיל חוץ מעדשים שנתן בתוכם בצל בין שלם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what the mishnah teaches: the difference between an onion and other seasonings, or between lentils and other dishes.",
+    "mishnah": 1,
+    "anchors": [
+     "ושאר כל התבשיל בין שלם בין מחותך בנותן טעם"
+    ]
+   },
+   {
+    "title": "Rabbi Judah's reason and the Yerushalmi",
+    "pasuk": {
+     "text": "רבי יהודה מתיר בצחנה שאינו אלא ליטל את הזהמא",
+     "ref": "Mishnah Terumot 10:1",
+     "label": "Mishnah Terumot 10:1"
+    },
+    "question": "Rabbi Judah permits the onion in tzachanah because it is there only to remove the unpleasant odor, not to give taste. How does this fit the Yerushalmi's way of explaining the mishnah?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Terumot 10:1:4",
+      "era": "rishon",
+      "quote": "שאין הבצל שם ליתן טעם אלא להעביר הזוהמא ואין מתיישב לפי שיטת הירושלמי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the onion is put in only to remove the odor of the fish, not to give taste, and the halakhah is not like Rabbi Judah.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 10:1:4",
+        "quote": "אלא להעביר זהמת הדגים ולא כדי לתן בו טעם"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh brings the Yerushalmi: Rabbi Judah agrees about the onion of hekdesh and of idolatry, for we are concerned for its taste. He does not dispute that the onion gives taste, but is lenient for terumah.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 10:1:2",
+        "quote": "ומודה ר\"י בבצל של הקדש ושל ע\"ז דחוששין לטעמן דלא פליג בנתינת טעם של הבצל אלא דמיקל גבי תרומה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Rabbi Judah disagrees about the rule of imparting taste itself, or only about this case.",
+    "mishnah": 1,
+    "anchors": [
+     "רבי יהודה מתיר בצחנה שאינו אלא ליטל את הזהמא"
+    ]
+   },
+   {
+    "title": "Apple leavening: is it leavening?",
+    "pasuk": {
+     "text": "תפוח שרסקו ונתנו לתוך עיסה וחמצה הרי זו אסורה",
+     "ref": "Mishnah Terumot 10:2",
+     "label": "Mishnah Terumot 10:2"
+    },
+    "question": "The Yerushalmi has Rabbi Yose permit dough that an apple leavened, because this leavening is not a clear one. Rash MiShantz finds this astonishing: Rabbi Meir and Rabbi Judah forbid such leavening even on Pesach. So why is the dough forbidden here?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Terumot 10:2:1",
+      "era": "rishon",
+      "quote": "ותימה הוא אי לענין פסח היה מתיר רבי יוסי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: it is concluded in Menachot that complete leavening it is not, since these are fruit juices, but it is a hardened leavening, and that is enough.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Terumot 10:2:1",
+        "quote": "דחמץ גמור לא הוי דמי פירות הן. אבל נוקשה הוי"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: the mishnah forbids even though it is not complete leavening, for it is a hardened leavening; the Yerushalmi has Rabbi Yose permit only when it leavens by the apple's body and not by its juice.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 10:2:1",
+        "quote": "דאע\"ג דלא הוי חמץ גמור חמץ נוקשא מיהא הוי"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir: only when the apple was crushed is the dough forbidden, since it was leavened by its juice; if the juice was squeezed out and the leavening was by the body alone, it is permitted to all.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Terumot 10:2:1",
+        "quote": "ודווקא ריסקו הרי היא אסורה דאמרינן במימיו נתחמץ"
+       }
+      ]
+     }
+    ],
+    "why": "It defines what kind of leavening counts: a fruit's juice gives only unclear leavening, yet it still forbids.",
+    "mishnah": 2,
+    "anchors": [
+     "תפוח שרסקו ונתנו לתוך עיסה וחמצה הרי זו אסורה"
+    ]
+   },
+   {
+    "title": "Heating with terumah: why not a proof?",
+    "pasuk": {
+     "text": "תנור שהסיקו בכמון של תרומה ואפה בו הפת מותרת",
+     "ref": "Mishnah Terumot 10:4",
+     "label": "Mishnah Terumot 10:4"
+    },
+    "question": "The mishnah permits the bread because only the smell of the cumin reached it. And if the issue is that the oven was heated with terumah, terumah is not forbidden for use. Then why did the Gemara in Pesachim not bring this mishnah as a proof that terumah may be used?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Terumot 10:4:1",
+      "era": "acharon",
+      "quote": "לכאורה קשה מדוע לא הביא הש\"ס מזה לראיה בפסחים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: smell is nothing, and if the question is that the oven was heated with terumah, its prohibition is not a prohibition of benefit.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 10:4:1",
+        "quote": "ואי משום דהוסק התנור בתרומה אין איסורה איסור הנאה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh brings the Ran: this mishnah is a conclusive proof that the rule of fuel adding to the bread applies only to things forbidden for benefit.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 10:4:2",
+        "quote": "ראי' מכרחת היא ממתני' לומר דלא שייך לומר יש שבח עצים בפת"
+       }
+      ]
+     },
+     {
+      "text": "The Rashash himself: see the Tosafot in Avodah Zarah, that from here too there is no proof, except according to the one who says that the fuel's gain does enter the bread.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Terumot 10:4:1",
+        "quote": "דגם מכאן לא יהיה ראיה אלא למ\"ד יש שבח עצים בפת"
+       }
+      ]
+     }
+    ],
+    "why": "It asks what is learned from this mishnah about benefit from terumah, and about the rule that a burning fuel gives taste to the bread.",
+    "mishnah": 4,
+    "anchors": [
+     "תנור שהסיקו בכמון של תרומה ואפה בו הפת מותרת"
+    ]
+   },
+   {
+    "title": "How much cancels the brine of unclean fish?",
+    "pasuk": {
+     "text": "דג טמא צירו אסור",
+     "ref": "Mishnah Terumot 10:8",
+     "label": "Mishnah Terumot 10:8"
+    },
+    "question": "Bartenura rules that the brine is nullified when there is more than a thousand of the clean fish to one of the unclean. Lechem Shamayim is astonished at this ruling, for the brine is only rabbinic. How is the measure of ten zuz in two seahs to be understood?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Terumot 10:8:4-14",
+      "era": "acharon",
+      "quote": "מה מאד נפלאתי על פסקו זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the halakhah is that brine is nullified in more than a thousand, and if there is more than a thousand of clean fish to one of the unclean, all is permitted.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 10:8:4",
+        "quote": "והלכתא דציר בטל ביותר מאלף"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam rules the same: a part in a thousand is forbidden, and if the unclean fish is a part in more than a thousand of the clean, the brine is permitted.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 10:8:2",
+        "quote": "וההלכה חלק באלף אסור ואם הוא חלק מדג טמא ביותר מאלף מדג טהור אז יהיה צירו מותר"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz: the mishnah is not about forbidden taste but about an unclean fish that was mixed with clean ones, where all become forbidden because a creature is not nullified except by this measure.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Terumot 10:8:2",
+        "quote": "בדג טמא שנתערב עם דגים טהורים דמיתסרי כולהו משום דבריה לא בטלה אלא כשיעור זה"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: we must follow the Rash, that the measure of nine hundred and sixty is for nullifying a creature, and the mishnah has three parts.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Terumot 10:8:4-14",
+        "quote": "ועל כרחנו אנו צריכין לפירושו של הר\"ש ז\"ל במשנתנו דשיעור תתק\"ס לענין ביטול בריה איתני"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the measure in the mishnah is about taste in the brine or about the fish itself, and so what actually becomes forbidden.",
+    "mishnah": 8,
+    "anchors": [
+     "דג טמא צירו אסור"
+    ]
+   },
+   {
+    "title": "Does pickling forbid? A contradiction",
+    "pasuk": {
+     "text": "כל הנכבשים זה עם זה מותרים אלא עם החסית",
+     "ref": "Mishnah Terumot 10:10",
+     "label": "Mishnah Terumot 10:10"
+    },
+    "question": "The mishnah permits things pickled together, except with allium. But elsewhere, in Sheviit, the mishnah implies that pickling does forbid. Tosafot Yom Tov is astonished, and leaves the mishnahs standing in difficulty. How are they reconciled?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Terumot 10:10:1",
+      "era": "acharon",
+      "quote": "ותמיהא לי דבסוף פ\"ז דשביעית תנן ורד חדש שכבשו בשמן ישן"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Terumot 10:10:1",
+      "era": "acharon",
+      "quote": "והקשה דבשביעית בתרי דוכתי אשמעינן דכבוש אוסר"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Terumot 10:10:1",
+      "era": "acharon",
+      "quote": "בתי\"ט ד\"ה כל הנכבשים. קיימי בקושיא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam: allium, garlic and onions, are different because of their sharpness, and so their taste rules over everything pickled with them.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 10:10:1",
+        "quote": "חסיות השומים והבצלים ומיניהם וזה לחריפותם וחדודם ומפני כך שולט טעמם בכל מה שמכבשין עמהם"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: because of their sharpness they give taste to everything pickled with them, and so they forbid.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 10:10:2",
+        "quote": "דאגב חורפיהו יהבי טעמא בכל מידי דנכבשין עמהן"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: the mishnah distinguishes between strong and sharp things, which pickling forbids, and other things, which it does not. So the old rose in Sheviit is like the allium here.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Terumot 10:10:1-13",
+        "quote": "אלא על כרחך שני לן בין דברים חזקים וחריפים דאסרא בהו כבישה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides how strong pickling is as cooking: whether it forbids only with sharp things, or in general.",
+    "mishnah": 10,
+    "anchors": [
+     "כל הנכבשים זה עם זה מותרים אלא עם החסית"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Lechem Shamayim",
+   "Rambam",
+   "Hon Ashir",
+   "Bartenura",
+   "Rash MiShantz",
+   "Melekhet Shelomoh",
+   "Tosafot Yom Tov",
+   "Rashash",
+   "Tosafot Rabbi Akiva Eiger"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א בצל שנתנו בתוך עדשים, אם שלם מותר, ואם חתכו אסור רק כשהוא נותן טעם; ובשאר כל התבשיל, שלם או מחותך, המבחן הוא נתינת טעם, ורבי יהודה מתיר בצחנה, שהבצל אינו אלא ליטול את הזוהמא.\nמשניות ב-ד תפוח שרסקו ונתנו לתוך עיסה וחימצה אוסר את העיסה, ושעורים שנפלו למים והבאישו אותם מותרים. פת חמה שנתנה על פי חבית של יין תרומה, רבי מאיר אוסר, רבי יהודה מתיר, ורבי יוסי מתיר בחיטים ואוסר בשעורים מפני שהשעורים שואבות. פת שנאפתה בתנור שהוסק בכמון של תרומה מותרת, שאין בה טעם כמון אלא ריח כמון.\nמשניות ה-ו תלתן שנפלה לבור של יין, בתרומה ובמעשר שני רק הזרע נחשב לנתינת טעם, ובשביעית, בכלאי הכרם ובהקדש גם הזרע וגם העץ. חבילי תלתן של כלאי הכרם ידלקו; של טבל כותש ומחשב כמה זרע יש בהם ומפריש מן הזרע, ואם כבר הפריש נותן את העץ עם הזרע.\nמשניות ז-ט פצועי חולין שכבשן עם פצועי תרומה, או עם שלמי תרומה, או במי תרומה, אסורים, אבל שלמי חולין עם פצועי תרומה מותרים. דג טמא שכבשו עם דג טהור בגרב של סאתים אוסר את הציר במשקל עשרה זוז, ורבי יהודה ורבי יוסי נותנים שיעורים אחרים, וציר חגבים טמאים אינו פוסל, והעיד רבי צדוק שהוא טהור.\nמשניות י-יב נכבשים זה עם זה מותרים אלא עם החסית, שאוסרת ירק וחסית של חולין, אבל חסית של חולין עם ירק של תרומה מותר. רבי יוסי אוסר נשלקים עם התרדים, רבי שמעון אוסר כרוב של שקיא עם כרוב של בעל מפני שהוא בולע, רבי יהודה מתיר כל המתבשלים זה עם זה חוץ מעם הבשר, ורבי יוחנן בן נורי אומר שהכבד אוסרת ואינה נאסרת. ביצה שנתבשלה בתבלין אסורין אסורה אפילו חלמון שלה, ומי שלקות ומי כבשים של תרומה אסורים לזרים.",
+  "topics": [
+   {
+    "term": "נותן טעם",
+    "explanation": "כשדבר אסור מעורב בתבשיל, המבחן הוא אם הוא נותן בו טעם. המשנה מיישמת זאת בבצל ובעדשים ובכל תבשיל אחר. כהן, שמותר לו לאכול את שניהם, טועם את התבשיל: אם יש בו טעם התרומה, הכל אסור לזרים.",
+    "mishnah": 1,
+    "anchors": [
+     "בנותן טעם"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Terumot 10:1:2",
+     "quote": "אי אית בהו טעמא דתרומה הכל אסור לזרים"
+    }
+   },
+   {
+    "term": "צחנה",
+    "explanation": "צחנה היא דגים קטנים כבושים בציר, ובה רבי יהודה מתיר בצל תרומה, כי הבצל נתון שם רק להעביר את זוהמתם ולא להוסיף טעם.",
+    "mishnah": 1,
+    "anchors": [
+     "בצחנה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Terumot 10:1:4",
+     "quote": "דגים קטנים הכבושות בציר"
+    }
+   },
+   {
+    "term": "נותן טעם לפגם",
+    "explanation": "שעורי התרומה שנפלו למים הבאישו אותם, ובכל זאת המים מותרים: טעם שפוגם אינו אוסר. זה מה שמתיר את המים במשנה.",
+    "mishnah": 2,
+    "anchors": [
+     "אף על פי שהבאישו"
+    ],
+    "source": {
+     "name": "הון עשיר",
+     "ref": "Hon Ashir on Mishnah Terumot 10:2:2",
+     "quote": "היא הנותנת היתר למים האלו להיותה טעם לפגם"
+    }
+   },
+   {
+    "term": "ריחא לאו מילתא",
+    "explanation": "המשנה מתירה את הפת שנאפתה בתנור שהוסק בכמון כי יש בה רק ריח כמון ולא טעמו. ריח בלי ממשות אינו אוסר.",
+    "mishnah": 4,
+    "anchors": [
+     "אלא ריח כמון"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 10:4:1",
+     "quote": "והעיקר אצלנו ריחא לאו מלתא היא וזה נוהג בכל אסורים שבתורה"
+    }
+   },
+   {
+    "term": "עץ וזרע",
+    "explanation": "בתרומה ובמעשר שני רק הזרע נחשב לנתינת טעם ביין ולא העץ, כי העץ אינו קדוש בתרומה. בשביעית, בכלאי הכרם ובהקדש גם העץ אסור.",
+    "mishnah": 5,
+    "anchors": [
+     "אבל לא בעץ"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Terumot 10:5:2",
+     "quote": "אבל שביעית וכלאים והקדש אף העץ אסור"
+    }
+   },
+   {
+    "term": "פצועים",
+    "explanation": "פצועים הם זיתים שנכתשו או נמעכו. זיתים כאלה בולעים מזיתי התרומה שנכבשו עמהם, ולכן פצועי חולין עם תרומה אסורים ושלמים מותרים.",
+    "mishnah": 7,
+    "anchors": [
+     "פצועי חולין עם פצועי תרומה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 10:7:1",
+     "quote": "פצועי הם הזיתים הכתושים או המעוכים"
+    }
+   },
+   {
+    "term": "חסית",
+    "explanation": "חסית היא קבוצת הירקות החריפים: שום, לוף, בצל, כרתי וכדומה. מחמת חריפותם הם נותנים טעם בכל מה שנכבש עמהם, ולכן בכבישה הם אוסרים מה שירקות רגילים אינם אוסרים.",
+    "mishnah": 10,
+    "anchors": [
+     "אלא עם החסית"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Terumot 10:10:2",
+     "quote": "שום ולוף ובצל וכרתי קרוים חסית"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מהיכן תנאי הברטנורא?",
+    "pasuk": {
+     "text": "בצל שנתנו בתוך עדשים אם שלם מותר",
+     "ref": "Mishnah Terumot 10:1",
+     "label": "משנה תרומות י, 1"
+    },
+    "question": "הברטנורא מגביל את ההיתר של בצל שלם למקרה שנתנו בעדשים אחר בישולן ויצאו ממנו מימיו. מניין לו זאת, והרי בירושלמי, שממנו לומדים את פירוש המשנה, נאמר הדבר רק על העדשים?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Terumot 10:1:1-3",
+      "era": "acharon",
+      "quote": "ונפלאתי מאד מאין יצא לו זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם כותב אותו תנאי: צריך לתת את הבצל השלם אחר הבישול או אחר שיצאו ממנו מימיו, כדי שלא יפלוט ולא יבלע.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 10:1:1",
+        "quote": "ובתנאי שיתן הבצל השלם בעדשים אחר בשולו או שיצאו ממנו מימיו"
+       }
+      ]
+     },
+     {
+      "text": "ההון עשיר מביא את הירושלמי: המשנה מדברת כשהעדשים הוציאו את מימיהן, שהעדשים צופדות את הבצל שלא יבלע.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Terumot 10:1:1",
+        "quote": "מתניתין בשהוציאו עדשים מימיהן שעדשים צופדות אותו שלא יבלע"
+       }
+      ]
+     },
+     {
+      "text": "הלחם שמים סובר שיש כאן טעות סופר בברטנורא, וצריך לומר על העדשים: אחר בישולן יצא מהן מימיהן.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Terumot 10:1:1-3",
+        "quote": "ט\"ס יש כאן. וצ\"ל לשון הרע\"ב אחר בישולן ויצאו מהן מימיהן ר\"ל של עדשים"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מה בדיוק מתיר את הבצל השלם: מצבו של הבצל עצמו, או שהעדשים הוציאו את מימיהן.",
+    "mishnah": 1,
+    "anchors": [
+     "בצל שנתנו בתוך עדשים אם שלם מותר"
+    ]
+   },
+   {
+    "title": "מהו \"שאר כל התבשיל\"?",
+    "pasuk": {
+     "text": "ושאר כל התבשיל בין שלם בין מחותך בנותן טעם",
+     "ref": "Mishnah Terumot 10:1",
+     "label": "משנה תרומות י, 1"
+    },
+    "question": "הברטנורא מפרש \"ושאר כל התבשיל\" שום וקפלוט וכיוצא בהם. אך פשט המשנה נראה שהכוונה לכל תבשיל חוץ מעדשים. מה הנכון?",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Terumot 10:1:2",
+      "era": "acharon",
+      "quote": "ועוד לישנא דמתניתין נמי דקתני תבשיל מוכיח הכי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: שאר התבשיל הוא שום וקפלוט וכיוצא בהם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 10:1:3",
+        "quote": "כגון שום וקפלוט וכיוצא בהן"
+       }
+      ]
+     },
+     {
+      "text": "ההון עשיר: פשט המשנה הוא כל תבשיל חוץ מעדשים שנתן בתוכם בצל, בין שלם בין מחותך.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Terumot 10:1:2",
+        "quote": "ושאר כל התבשיל חוץ מעדשים שנתן בתוכם בצל בין שלם"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר קובע מה המשנה מלמדת: חילוק בין בצל לשאר תבלינים, או בין עדשים לשאר תבשילים.",
+    "mishnah": 1,
+    "anchors": [
+     "ושאר כל התבשיל בין שלם בין מחותך בנותן טעם"
+    ]
+   },
+   {
+    "title": "טעמו של רבי יהודה והירושלמי",
+    "pasuk": {
+     "text": "רבי יהודה מתיר בצחנה שאינו אלא ליטל את הזהמא",
+     "ref": "Mishnah Terumot 10:1",
+     "label": "משנה תרומות י, 1"
+    },
+    "question": "רבי יהודה מתיר את הבצל בצחנה כי הוא נתון שם רק להעביר את הזוהמא ולא ליתן טעם. איך זה מתיישב עם דרך הירושלמי בפירוש המשנה?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Terumot 10:1:4",
+      "era": "rishon",
+      "quote": "שאין הבצל שם ליתן טעם אלא להעביר הזוהמא ואין מתיישב לפי שיטת הירושלמי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: הבצל נתון רק להעביר זוהמת הדגים ולא ליתן טעם, ואין הלכה כרבי יהודה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 10:1:4",
+        "quote": "אלא להעביר זהמת הדגים ולא כדי לתן בו טעם"
+       }
+      ]
+     },
+     {
+      "text": "המלאכת שלמה מביא את הירושלמי: רבי יהודה מודה בבצל של הקדש ושל עבודה זרה שחוששים לטעמן. הוא אינו חולק בנתינת הטעם של הבצל, אלא מקל בתרומה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 10:1:2",
+        "quote": "ומודה ר\"י בבצל של הקדש ושל ע\"ז דחוששין לטעמן דלא פליג בנתינת טעם של הבצל אלא דמיקל גבי תרומה"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר מראה אם רבי יהודה חולק על עצם דין נותן טעם, או רק על המקרה הזה.",
+    "mishnah": 1,
+    "anchors": [
+     "רבי יהודה מתיר בצחנה שאינו אלא ליטל את הזהמא"
+    ]
+   },
+   {
+    "title": "חימוץ תפוח: האם הוא חימוץ?",
+    "pasuk": {
+     "text": "תפוח שרסקו ונתנו לתוך עיסה וחמצה הרי זו אסורה",
+     "ref": "Mishnah Terumot 10:2",
+     "label": "משנה תרומות י, 2"
+    },
+    "question": "בירושלמי רבי יוסי מתיר עיסה שהתפוח חימץ אותה, כי אין חימוצו חימוץ ברור. הרש משנץ מתמיה: הרי רבי מאיר ורבי יהודה אוסרים חימוץ כזה אפילו בפסח. אם כן, מדוע העיסה אסורה כאן?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Terumot 10:2:1",
+      "era": "rishon",
+      "quote": "ותימה הוא אי לענין פסח היה מתיר רבי יוסי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב: מסיקים במנחות שחמץ גמור אינו, שהם מי פירות, אבל חמץ נוקשה הוא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Terumot 10:2:1",
+        "quote": "דחמץ גמור לא הוי דמי פירות הן. אבל נוקשה הוי"
+       }
+      ]
+     },
+     {
+      "text": "המלאכת שלמה: המשנה אוסרת אף שאינו חמץ גמור, כי חמץ נוקשה הוא; ובירושלמי רבי יוסי מתיר רק כשמחמץ בגופו ולא במימיו.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 10:2:1",
+        "quote": "דאע\"ג דלא הוי חמץ גמור חמץ נוקשא מיהא הוי"
+       }
+      ]
+     },
+     {
+      "text": "ההון עשיר: רק כשריסקו העיסה אסורה, שנתחמצה במימיו; ואם סחטו את מימיו ונתחמצה בגוף בלבד, לכולי עלמא מותר.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Terumot 10:2:1",
+        "quote": "ודווקא ריסקו הרי היא אסורה דאמרינן במימיו נתחמץ"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר מגדיר איזה חימוץ נחשב: מי פירות נותנים חימוץ שאינו ברור, ובכל זאת הוא אוסר.",
+    "mishnah": 2,
+    "anchors": [
+     "תפוח שרסקו ונתנו לתוך עיסה וחמצה הרי זו אסורה"
+    ]
+   },
+   {
+    "title": "הסקה בתרומה: למה אין ראיה?",
+    "pasuk": {
+     "text": "תנור שהסיקו בכמון של תרומה ואפה בו הפת מותרת",
+     "ref": "Mishnah Terumot 10:4",
+     "label": "משנה תרומות י, 4"
+    },
+    "question": "המשנה מתירה את הפת כי הגיע אליה רק ריח הכמון. ואם הבעיה שהתנור הוסק בתרומה, הרי איסור תרומה אינו איסור הנאה. אם כן, מדוע לא הביא הש\"ס בפסחים משנה זו כראיה שתרומה מותרת בהנאה?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Terumot 10:4:1",
+      "era": "acharon",
+      "quote": "לכאורה קשה מדוע לא הביא הש\"ס מזה לראיה בפסחים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: ריח אינו דבר, ואם משום שהוסק התנור בתרומה, אין איסורה איסור הנאה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 10:4:1",
+        "quote": "ואי משום דהוסק התנור בתרומה אין איסורה איסור הנאה"
+       }
+      ]
+     },
+     {
+      "text": "המלאכת שלמה מביא את הר\"ן: משנה זו ראיה מכרחת שהכלל ש\"יש שבח עצים בפת\" שייך רק באיסורי הנאה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 10:4:2",
+        "quote": "ראי' מכרחת היא ממתני' לומר דלא שייך לומר יש שבח עצים בפת"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש עצמו: עיין בתוספות בעבודה זרה, שגם מכאן אין ראיה אלא למאן דאמר יש שבח עצים בפת.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Terumot 10:4:1",
+        "quote": "דגם מכאן לא יהיה ראיה אלא למ\"ד יש שבח עצים בפת"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר שואל מה לומדים ממשנה זו על הנאה מתרומה, ועל הכלל ש\"יש שבח עצים בפת\".",
+    "mishnah": 4,
+    "anchors": [
+     "תנור שהסיקו בכמון של תרומה ואפה בו הפת מותרת"
+    ]
+   },
+   {
+    "title": "כמה מבטל את צירו של דג טמא?",
+    "pasuk": {
+     "text": "דג טמא צירו אסור",
+     "ref": "Mishnah Terumot 10:8",
+     "label": "משנה תרומות י, 8"
+    },
+    "question": "הברטנורא פוסק שהציר בטל ביותר מאלף מן הדג הטהור לאחד מן הטמא. הלחם שמים תמה על פסק זה, שהרי הציר אסור רק מדרבנן. איך מבינים את שיעור עשרה זוז בסאתים?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Terumot 10:8:4-14",
+      "era": "acharon",
+      "quote": "מה מאד נפלאתי על פסקו זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: ההלכה שציר בטל ביותר מאלף, ואם יש יותר מאלף מדג טהור ואחד מדג טמא הכל מותר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 10:8:4",
+        "quote": "והלכתא דציר בטל ביותר מאלף"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם פוסק כן: חלק באלף אסור, ואם הוא חלק מדג טמא ביותר מאלף מדג טהור הציר מותר.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 10:8:2",
+        "quote": "וההלכה חלק באלף אסור ואם הוא חלק מדג טמא ביותר מאלף מדג טהור אז יהיה צירו מותר"
+       }
+      ]
+     },
+     {
+      "text": "הרש משנץ: המשנה אינה עוסקת באיסור נתינת טעם אלא בדג טמא שנתערב עם דגים טהורים, שכולם נאסרים כי בריה אינה בטלה אלא בשיעור זה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Terumot 10:8:2",
+        "quote": "בדג טמא שנתערב עם דגים טהורים דמיתסרי כולהו משום דבריה לא בטלה אלא כשיעור זה"
+       }
+      ]
+     },
+     {
+      "text": "הלחם שמים: צריכים אנו לפירוש הר\"ש שהשיעור של תתק\"ס הוא לביטול בריה, והמשנה היא בשלושה חלקים.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Terumot 10:8:4-14",
+        "quote": "ועל כרחנו אנו צריכין לפירושו של הר\"ש ז\"ל במשנתנו דשיעור תתק\"ס לענין ביטול בריה איתני"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר קובע אם השיעור שבמשנה הוא על הטעם שבציר או על הדג עצמו, ומה בעצם נאסר.",
+    "mishnah": 8,
+    "anchors": [
+     "דג טמא צירו אסור"
+    ]
+   },
+   {
+    "title": "האם כבישה אוסרת? סתירה",
+    "pasuk": {
+     "text": "כל הנכבשים זה עם זה מותרים אלא עם החסית",
+     "ref": "Mishnah Terumot 10:10",
+     "label": "משנה תרומות י, 10"
+    },
+    "question": "המשנה מתירה נכבשים זה עם זה חוץ מהחסית. אך במקום אחר, בשביעית, המשנה משמעה שכבישה כן אוסרת. התוספות יום טוב תמה ומניח את המשניות בקושיא. איך מיישבים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Terumot 10:10:1",
+      "era": "acharon",
+      "quote": "ותמיהא לי דבסוף פ\"ז דשביעית תנן ורד חדש שכבשו בשמן ישן"
+     },
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Terumot 10:10:1",
+      "era": "acharon",
+      "quote": "והקשה דבשביעית בתרי דוכתי אשמעינן דכבוש אוסר"
+     },
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Terumot 10:10:1",
+      "era": "acharon",
+      "quote": "בתי\"ט ד\"ה כל הנכבשים. קיימי בקושיא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: החסית, שומים ובצלים, שונה בגלל חריפותה וחדותה, ולכן טעמה שולט בכל מה שכובשים עמה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 10:10:1",
+        "quote": "חסיות השומים והבצלים ומיניהם וזה לחריפותם וחדודם ומפני כך שולט טעמם בכל מה שמכבשין עמהם"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: מפני חריפותם הם נותנים טעם בכל מה שנכבש עמהם, ולכן אוסרים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 10:10:2",
+        "quote": "דאגב חורפיהו יהבי טעמא בכל מידי דנכבשין עמהן"
+       }
+      ]
+     },
+     {
+      "text": "הלחם שמים: המשנה מחלקת בין דברים חזקים וחריפים שכבישה אוסרת בהם לשאר דברים. כך ורד ישן בשביעית דומה לחסית כאן.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Terumot 10:10:1-13",
+        "quote": "אלא על כרחך שני לן בין דברים חזקים וחריפים דאסרא בהו כבישה"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר קובע עד כמה כבישה היא כבישול: האם אוסרת רק בדברים חריפים או בכלל.",
+    "mishnah": 10,
+    "anchors": [
+     "כל הנכבשים זה עם זה מותרים אלא עם החסית"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "לחם שמים",
+   "רמב\"ם",
+   "הון עשיר",
+   "ברטנורא",
+   "רש משנץ",
+   "מלאכת שלמה",
+   "תוספות יום טוב",
+   "רש\"ש",
+   "תוספות רבי עקיבא איגר"
+  ]
+ }
 }
