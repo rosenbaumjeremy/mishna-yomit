@@ -1,4 +1,9 @@
 {
+ "date": "2026-11-30",
+ "hebrew_date": {
+  "hebrew": "כ׳ בְּכִסְלֵו תשפ״ז",
+  "english": "20 Kislev 5787"
+ },
  "masechet": "terumot",
  "perek": 11,
  "ref": "Mishnah Terumot 11",
@@ -43,5 +48,1159 @@
    "he": "מַדְלִיקִין שֶׁמֶן שְׂרֵפָה בְּבָתֵּי כְנֵסִיּוֹת, וּבְבָתֵּי מִדְרָשׁוֹת, וּבַמְּבוֹאוֹת הָאֲפֵלִין, וְעַל גַּבֵּי הַחוֹלִין בִּרְשׁוּת כֹּהֵן. בַּת יִשְׂרָאֵל שֶׁנִּשֵּׂאת לְכֹהֵן, וְהִיא לְמוּדָה אֵצֶל אָבִיהָ, אָבִיהָ מַדְלִיק בִּרְשׁוּתָהּ. מַדְלִיקִין בְּבֵית הַמִּשְׁתֶּה, אֲבָל לֹא בְבֵית הָאֵבֶל, דִּבְרֵי רַבִּי יְהוּדָה. וְרַבִּי יוֹסֵי אוֹמֵר, בְּבֵית הָאֵבֶל, אֲבָל לֹא בְבֵית הַמִּשְׁתֶּה. רַבִּי מֵאִיר אוֹסֵר כָּאן וְכָאן. רַבִּי שִׁמְעוֹן מַתִּיר כָּאן וְכָאן: \n",
    "en": "One may burn terumah oil that has to be burnt in synagogues, houses of study, dark alleys, and for sick people with permission of the priest. If the daughter of an Israelite married to a priest regularly goes to her father's house, her father may burn [such oil] with her permission. One may also burn [such oil] in a house of celebration but not in a house of mourning, the words of Rabbi Judah. Rabbi Yose says: in the house of mourning, but not in a house of celebration. Rabbi Meir forbids it in both places. But Rabbi Shimon permits it in both places."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 One may not put terumah dried figs into fish brine since it spoils them, but may put in terumah wine; one may not perfume terumah oil, but may make wine with honey and pepper; and one may not cook terumah wine because it reduces it, though Rabbi Yehudah permits it because it improves it.\nMishnah 2 If a non-kohen drank date honey, apple wine or vinegar of winter grapes of terumah, Rabbi Eliezer makes him pay the value and a fifth and holds these susceptible to tumah as liquids, while Rabbi Yehoshua exempts him and says only seven liquids count.\nMishnayot 3–4 One may not turn dates into honey or apples into wine, whether terumah or second tithe, and only the juice of olives and grapes brings orlah lashes, bikkurim, tumah as liquid and the altar; stems of figs, dried figs, klisim and carobs of terumah are forbidden to non-kohanim.\nMishnah 5 Seeds and bones of kodashim are forbidden when he gathers them and permitted when he throws them away; coarse bran is permitted, the fine bran of new wheat forbidden and of old wheat permitted, and one who sifts a little flour must not destroy the rest.\nMishnayot 6–8 One who clears a store-chamber of terumah wheat or spills a jar of oil need not gather every grain or drop, and may deal with it as with chullin; after pouring from jar to jar and three drops drip, he may add chullin, but if he tipped and drained it, it is terumah, and terumat maaser of demai must be taken to the kohen if it is an eighth of an eighth of a log.\nMishnayot 9–10 Terumah vetches may be fed to animals, but only to a cow that is the kohen's; oil that must be burnt may be lit in synagogues, houses of study and dark alleys, and with the kohen's permission on chullin, and Rabbi Yehudah, Rabbi Yose, Rabbi Meir and Rabbi Shimon disagree about a house of celebration and a house of mourning.",
+  "topics": [
+   {
+    "term": "Muries (fish brine)",
+    "explanation": "Muries is a salty sauce of fish, used to flavor food. The mishnah allows putting terumah wine into it but not terumah dried figs, which are squeezed and thrown away.",
+    "mishnah": 1,
+    "anchors": [
+     "לתוך המורייס"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Terumot 11:1:3",
+     "quote": "מורייס ציר דגים מלוחים"
+    }
+   },
+   {
+    "term": "The seven liquids (shiv'ah mashkin)",
+    "explanation": "The Sages counted seven liquids that become tamei and make seeds receptive to tumah; other fruit juices are tahor. Rabbi Eliezer extends this to juices like date honey.",
+    "mishnah": 2,
+    "anchors": [
+     "שבעה משקין טמאים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Terumot 11:2:6",
+     "quote": "וְשִׁבְעָה מַשְׁקִין שֶׁמָּנוּ חֲכָמִים הֵם מַיִם, טַל, יַיִן, שֶׁמֶן, דְּבַשׁ דְּבוֹרִים, חָלָב, דָּם"
+    }
+   },
+   {
+    "term": "Keren and chomesh",
+    "explanation": "A non-kohen who eats terumah by mistake repays its value plus a fifth. Rabbi Eliezer applies this to fruit juices of terumah; Rabbi Yehoshua exempts them from the fifth.",
+    "mishnah": 2,
+    "anchors": [
+     "מחיב קרן וחמש"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 11:2:2",
+     "quote": "ור\"א מחייב קרן וחומש לאוכלו בשגגה"
+    }
+   },
+   {
+    "term": "Orlah lashes",
+    "explanation": "Fruit of the first three years is orlah. The mishnah says forty lashes apply to juice only when it comes from olives and grapes.",
+    "mishnah": 3,
+    "anchors": [
+     "אין סופגין ארבעים משום ערלה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 11:3:2",
+     "quote": "אינו חייב מלקות מן התורה אלא אם הוא משקה הענבים או הזיתים"
+    }
+   },
+   {
+    "term": "Murseyan and suvin (coarse and fine bran)",
+    "explanation": "Murseyan is the coarse husk and is permitted to non-kohanim; the suvin of new wheat are forbidden because flour is still mixed in them, while those of old wheat are permitted.",
+    "mishnah": 5,
+    "anchors": [
+     "המורסן מותר",
+     "סובין של חדשות אסורות"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Terumot 11:5:5",
+     "quote": "לְפִי שֶׁהַחֲדָשׁוֹת הֵן לַחוֹת וְאֵינָם נִטְחָנִים הֵיטֵב, וְנִשְׁאַר קֶמַח הַרְבֵּה מְעֹרָב בַּסֻּבִּין"
+    }
+   },
+   {
+    "term": "Destroying terumah (me'abed terumah)",
+    "explanation": "One may not throw away terumah that is fit to eat. One who sifts a little fine flour from a seah must keep the rest in a safe place.",
+    "mishnah": 5,
+    "anchors": [
+     "לא יאבד את השאר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 11:5:4",
+     "quote": "שלא ישליך השאר לפי שהוא ראוי לאכילה ואסור לאבד התרומה"
+    }
+   },
+   {
+    "term": "Shamah parah (taking a cow by appraisal)",
+    "explanation": "One party takes a cow at an appraised value and tends it, and the profit above the appraisal is divided. After this the cow belongs to the one who took it, which decides whether it may eat terumah.",
+    "mishnah": 9,
+    "anchors": [
+     "שם פרה מכהן"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 11:9:2",
+     "quote": "ר\"ל שיקנה אותה הישראלי מן הכהן בדמים ידועים"
+    }
+   },
+   {
+    "term": "Shemen sreifah (oil that must be burnt)",
+    "explanation": "Terumah oil that became tamei is forbidden to eat, and its law is that it be burnt, so it is called oil for burning.",
+    "mishnah": 10,
+    "anchors": [
+     "שמן שרפה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Terumot 11:10:1",
+     "quote": "הוא שמן תרומה שנטמא לפי שהוא אסור באכילה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Cooking terumah wine: does it spoil or improve it?",
+    "pasuk": {
+     "text": "אֵין מְבַשְּׁלִין יַיִן שֶׁל תְּרוּמָה, מִפְּנֵי שֶׁהוּא מַמְעִיטוֹ. רַבִּי יְהוּדָה מַתִּיר, מִפְּנֵי שֶׁהוּא מַשְׁבִּיחוֹ",
+     "ref": "Mishnah Terumot 11:1",
+     "label": "Mishnah Terumot 11:1"
+    },
+    "question": "Rabbi Yehudah here permits cooking terumah wine because cooking improves it. But at the end of perek 2 the mishnah says one may not separate terumah from cooked wine for uncooked wine, because that takes from the worse for the better. How can Rabbi Yehudah hold both?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Terumot 11:1:6",
+      "quote": "ומה דקשה דר' יהודה אדר' יהודה",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Terumot 11:1:1",
+      "quote": "ולא קשיא אדסוף פרק ב דאין תורמין מן המבושל על שאינו מבושל משום דהוה מן הרע על היפה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, citing the Yerushalmi: the two mishnayot speak of different people. Here the wine is already in the kohen's hands, so cooking keeps it for him; there it is the owners, who must separate from the better.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Terumot 11:1:1",
+        "quote": "דמשני בירושלמי תמן תנינן בבעלים והכא בכהן. דלכהן התירו לבשל שמשביחו דמתקיים לו"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: the case in perek 2 is poor wine that is only good once cooked, so cooking is its repair and even Rabbi Yehudah agrees it is worse than good uncooked wine.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Terumot 11:1:1-5",
+        "quote": "ביין גרוע שאינו טוב לשתותו חי. ובישולו זהו תיקונו"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Rashba: the attribution is switched (muchlefet ha-shitah) - what we learn here is the view of the Sages, and Rabbi Yehudah is the one who permits because it improves it.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:1:6",
+        "quote": "והא דתנן בפ' בתרא ר\"י מתיר מפני שמשביחו מוחלפת השיטה היא והכי תנינן אין מבשלין יין של תרומה דברי ר' יהודה וחכמים מתירין מפני שמשביחו"
+       }
+      ]
+     }
+    ],
+    "why": "Shows how the mefarshim test one tanna's position against another mishnah.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין מְבַשְּׁלִין יַיִן שֶׁל תְּרוּמָה, מִפְּנֵי שֶׁהוּא מַמְעִיטוֹ. רַבִּי יְהוּדָה מַתִּיר, מִפְּנֵי שֶׁהוּא מַשְׁבִּיחוֹ"
+    ]
+   },
+   {
+    "title": "Why count dew and water as two of the seven liquids?",
+    "pasuk": {
+     "text": "לֹא מָנוּ חֲכָמִים שִׁבְעָה מַשְׁקִים כְּמוֹנֵי פְטָמִים, אֶלָּא אָמְרוּ, שִׁבְעָה מַשְׁקִין טְמֵאִים",
+     "ref": "Mishnah Terumot 11:2",
+     "label": "Mishnah Terumot 11:2"
+    },
+    "question": "Rabbi Yehoshua says the Sages did not count the seven liquids loosely like spice-sellers. If the seven are only principal types that include everything similar, why does the count list dew and water separately, since they are alike?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Terumot 11:2:1",
+      "quote": "שאם היה כן מאי שנא טל ומים מכולהו דדמו לאהדדי וקחשיב להו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Yerushalmi, quoted by the Rash: if someone says there are eight liquids, tell him dew and rain are one kind, and the Sages counted them as two.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:2:2",
+        "quote": "אם יאמר לך אדם ח' משקין הן אמור לו הרי טל ומטר מין אחד הוי [ומנו אותן חכמים שנים"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir: since the Sages counted dew and water as two even though they are alike, these seven are exact and no more; Bartenura likewise says only these make seeds receptive and nothing may be added.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Terumot 11:2:1",
+        "quote": "אלא ודאי מדקחשבו להו לתרתי אע\"ג דדמו לאהדדי כנראה מהמנין, אלו היו משקין אחרים נמי דדמו לאחריני הוה מוסיף על מניינא והוה קחשיב להו, מדלא עשו כן ש\"מ שאלו השבעה הם דווקא ותו לא"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:2:6",
+        "quote": "שֶׁאֵלּוּ בִּלְבָד טְמֵאִים וּמְטַמְּאִים וּמַכְשִׁירִים הַזְּרָעִים לְקַבֵּל טֻמְאָה, וְאֵין לְהוֹסִיף עֲלֵיהֶם"
+       }
+      ]
+     }
+    ],
+    "why": "Decides whether other fruit juices can make food susceptible to tumah.",
+    "mishnah": 2,
+    "anchors": [
+     "לֹא מָנוּ חֲכָמִים שִׁבְעָה מַשְׁקִים כְּמוֹנֵי פְטָמִים, אֶלָּא אָמְרוּ, שִׁבְעָה מַשְׁקִין טְמֵאִים"
+    ]
+   },
+   {
+    "title": "Why are orlah lashes and bikkurim limited to olives and grapes?",
+    "pasuk": {
+     "text": "אֵין סוֹפְגִין אַרְבָּעִים מִשּׁוּם עָרְלָה, אֶלָּא עַל הַיּוֹצֵא מִן הַזֵּיתִים וּמִן הָעֲנָבִים. וְאֵין מְבִיאִין בִּכּוּרִים מַשְׁקִין",
+     "ref": "Mishnah Terumot 11:3",
+     "label": "Mishnah Terumot 11:3"
+    },
+    "question": "The mishnah limits orlah lashes, bikkurim of liquids and other laws to the juice of olives and grapes. The Rash asks how this fits another sugya: there one blesses 'shehakol' on date honey, which suggests the juice of other fruit is merely sweat. Why, then, is the mishnah's rule set out as it is?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:3:3",
+      "quote": "ועוד קשה טפי דאמר בפר' כיצד מברכין (ברכות דף לח.) דמברכין על דבש תמרים שהכל",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the Torah says explicitly of these two, 'all the best of the oil and of the wine'; and for bikkurim, 'you bring fruit, not liquid', learning bikkurim from terumah.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:3:2",
+        "quote": "דִּבְפֵרוּשׁ אָמְרָה תּוֹרָה בָּהֶם (במדבר יח) כָּל חֵלֶב יִצְהָר וְכָל חֵלֶב תִּירוֹש"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:3:4",
+        "quote": "פְּרִי אַתָּה מֵבִיא וְאִי אַתָּה מֵבִיא מַשְׁקֶה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: this mishnah follows Rabbi Yehoshua, who says 'derive from it and leave it in its place' - the liquids of terumah are only wine and oil, and bikkurim and orlah are learned from it.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:3:3",
+        "quote": "ר' יהושע סבר דון מינה ואוקי באתרה"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: the bikkurim clause is the view of Rabbi Yehudah, and the halakhah does not follow Rabbi Yehudah.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 11:3:2",
+        "quote": "ומה שאמרו כי הבכורים מביאין אותו יין ושמן הוא לדעת רבי יהודה"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 11:3:2",
+        "quote": "ואין הלכה כרבי יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "Explains why the mishnah's list of olives and grapes keeps appearing in the halakhot of fruit.",
+    "mishnah": 3,
+    "anchors": [
+     "אֵין סוֹפְגִין אַרְבָּעִים מִשּׁוּם עָרְלָה, אֶלָּא עַל הַיּוֹצֵא מִן הַזֵּיתִים וּמִן הָעֲנָבִים. וְאֵין מְבִיאִין בִּכּוּרִים מַשְׁקִין"
+    ]
+   },
+   {
+    "title": "Bones of kodashim: how can they ever be permitted?",
+    "pasuk": {
+     "text": "וְכֵן עַצְמוֹת הַקָּדָשִׁים, בִּזְמַן שֶׁהוּא מְכַנְּסָן, אֲסוּרִין, וְאִם הִשְׁלִיכָן, מֻתָּרִין",
+     "ref": "Mishnah Terumot 11:5",
+     "label": "Mishnah Terumot 11:5"
+    },
+    "question": "The mishnah rules that the bones of kodashim are forbidden if he gathers them and permitted if he throws them away. Before the blood is thrown everything is forbidden, and the notar prohibition seems to apply to bones too. What case is the mishnah speaking of, and how can thrown bones be permitted?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:5:1",
+      "quote": "תימה במאי עסקינן אי לפני זריקה כולהו אסירי ואפילו מעילה איכא בקדשי קדשים דאין כאן שעת היתר לכהנים",
+      "era": "rishon"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Terumot 11:5:1",
+      "quote": "דאי לא תימא הכי איך הם מותרים בהשלכתם",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rash himself answers: the case is of kodashim that are subject to tevel like terumah, with bones that are somewhat edible, and the prohibition is because of notar.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:5:1",
+        "quote": "וי\"ל דהכא איירי בקדשים הטובלין דומיא דתרומה ובעצמות דחזי קצת לאכילה ומשום נותר"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the mishnah speaks only of bones that are somewhat fit to eat, such as the ends of the wings and the cartilage.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:5:3",
+        "quote": "בַּעֲצָמוֹת הָרְאוּיִין קְצָת לַאֲכִילָה מַיְרֵי, כְּגוֹן רָאשֵׁי כְנָפַיִם וְהַסְּחוּסִין"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing Rabbenu Tam: it is after the blood was thrown, and the bones of kodashim that are eaten, like terumah, still have meat on them.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:5:2",
+        "quote": "ובעצמות קדשים הנאכלין מיירי דומיא דתרומה ויש עליהן עדיין בשר"
+       }
+      ]
+     }
+    ],
+    "why": "Marks the limit between food that is still terumah and refuse that is not.",
+    "mishnah": 5,
+    "anchors": [
+     "וְכֵן עַצְמוֹת הַקָּדָשִׁים, בִּזְמַן שֶׁהוּא מְכַנְּסָן, אֲסוּרִין, וְאִם הִשְׁלִיכָן, מֻתָּרִין"
+    ]
+   },
+   {
+    "title": "A tipped jar: terumah here, the seller's there?",
+    "pasuk": {
+     "text": "הִרְכִּינָהּ וּמִצָּהּ, הֲרֵי זוֹ תְרוּמָה",
+     "ref": "Mishnah Terumot 11:8",
+     "label": "Mishnah Terumot 11:8"
+    },
+    "question": "If he tipped the jar and drained it, the mishnah says what drains is terumah. But in the sugya of one who sells a ship, a jar tipped and drained belongs to the seller. How are the two reconciled?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Terumot 11:8:2",
+      "quote": "מאי דקשה אמתני' מההיא דהרכינה ומיצת הרי היא של מוכר דתנן בפ' המוכר את הספינה",
+      "era": "acharon"
+     },
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:8:2",
+      "quote": "בפרק המוכר את הספינה תנן הרכינה ומיצה הרי היא של מוכר והתניא הרכינה ומיצה הרי היא תרומה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rash: the two are different, for despair of the owners touched the seller's case.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:8:2",
+        "quote": "ושני משום יאוש בעלים נגעו בה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: the seller's case is because the buyer despairs of waiting for it to drain; for terumah despair does not apply, so it is terumah and forbidden to non-kohanim.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:8:2",
+        "quote": "טעמא דהוי התם של מוכר מפני שמתייאש הלוקח ממנו שטורח לו להמתין עד שיתמצה אבל הכא גבי תרומה דלא שייך יאוש תנן דהוי תרומה ואסורה לזרים"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: even if the kohen knew and forgave it, it is still terumah, for a kohen cannot by forgiveness turn terumah into chullin.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Terumot 11:8:1-3",
+        "quote": "דאע\"ג דהא נמי קידע ומחיל. אפ\"ה תרומה הויא. דכהן במחילתו אינו יכול להוציא תרומה לחולין"
+       }
+      ]
+     }
+    ],
+    "why": "Sets the borders between small remnants that are batel and those that remain terumah.",
+    "mishnah": 8,
+    "anchors": [
+     "הִרְכִּינָהּ וּמִצָּהּ, הֲרֵי זוֹ תְרוּמָה"
+    ]
+   },
+   {
+    "title": "Feeding terumah vetches to a rented cow: is it theft?",
+    "pasuk": {
+     "text": "יִשְׂרָאֵל שֶׁשָּׂכַר פָּרָה מִכֹּהֵן, מַאֲכִילָהּ כַּרְשִׁינֵי תְרוּמָה",
+     "ref": "Mishnah Terumot 11:9",
+     "label": "Mishnah Terumot 11:9"
+    },
+    "question": "An Israelite who rents a cow from a kohen may feed it terumah vetches, even where its food is his responsibility. Since he owes its feed, there is a monetary question: why is he not taking from the kohen's terumah?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Terumot 11:9:1",
+      "quote": "ותימה דכיון דמזונותיה על השוכר דררא דממונא איכא ואמאי מאכילה תרומה שהיא ממונו של כהן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: there is no theft here, for had he wished he could give the terumah to the cow's owner, and we are witnesses that the owner is pleased that it be fed generously.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:9:3",
+        "quote": "וְאֵין כָּאן מִשּׁוּם גָּזֵל, שֶׁאִם הָיָה רוֹצֶה הָיָה נוֹתֵן הַתְּרוּמָה לְבַעַל הַפָּרָה, וַאֲנַן סַהֲדֵי דְנִיחָא לֵיה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing Rashi: he is not a thief, because terumah is money with no claimant, since one may give it to any kohen.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:9:1",
+        "quote": "אינו גזלן אם האכילה תרומה לפי שתרומה ממון שאין לו תובעין היא"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Rash of Sens: the mishnah speaks of the laws of terumah, not of questions of money.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:9:1",
+        "quote": "דמתני' בדיני תרומה הוא דקא מיירי בדררא דממונא לא קא מיירי"
+       }
+      ]
+     }
+    ],
+    "why": "Shows how terumah law meets monetary law.",
+    "mishnah": 9,
+    "anchors": [
+     "יִשְׂרָאֵל שֶׁשָּׂכַר פָּרָה מִכֹּהֵן, מַאֲכִילָהּ כַּרְשִׁינֵי תְרוּמָה"
+    ]
+   },
+   {
+    "title": "Burning oil in synagogues: does 'with the kohen's permission' apply to them?",
+    "pasuk": {
+     "text": "מַדְלִיקִין שֶׁמֶן שְׂרֵפָה בְּבָתֵּי כְנֵסִיּוֹת, וּבְבָתֵּי מִדְרָשׁוֹת, וּבַמְּבוֹאוֹת הָאֲפֵלִין, וְעַל גַּבֵּי הַחוֹלִין בִּרְשׁוּת כֹּהֵן",
+     "ref": "Mishnah Terumot 11:10",
+     "label": "Mishnah Terumot 11:10"
+    },
+    "question": "Does the phrase 'with the kohen's permission' apply only to the last case, the lamps on chullin, or also to synagogues, houses of study and dark alleys?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Terumot 11:10:1",
+      "quote": "הרי דס\"ל דברשות כהן קאי גם ארישא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, citing the Yerushalmi: the phrase applies only to the chullin; the first three cases are permitted even without a kohen's permission. The Rash says the same, and Melekhet Shelomoh adds that those three are a mitzvah of the many.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Terumot 11:10:2",
+        "quote": "מפרש בירושל' דלא קאי ברשות כהן אלא אחולין הא קמייתא אפי' שלא ברשות כהן"
+       },
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:10:2",
+        "quote": "כל הני בלא כהן מותר"
+       },
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:10:2",
+        "quote": "כיון דתלתא קמייתא מצוה דרבים"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: 'with the kohen's permission' means when a kohen is there, for a lamp for one is a lamp for a hundred.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:10:2",
+        "quote": "הַיְנוּ כְּשֶׁיֵּשׁ שָׁם כֹּהֵן, דְּנֵר לְאֶחָד נֵר לְמֵאָה"
+       }
+      ]
+     }
+    ],
+    "why": "Decides when oil that must be burnt may be used.",
+    "mishnah": 10,
+    "anchors": [
+     "מַדְלִיקִין שֶׁמֶן שְׂרֵפָה בְּבָתֵּי כְנֵסִיּוֹת, וּבְבָתֵּי מִדְרָשׁוֹת, וּבַמְּבוֹאוֹת הָאֲפֵלִין, וְעַל גַּבֵּי הַחוֹלִין בִּרְשׁוּת כֹּהֵן"
+    ]
+   },
+   {
+    "title": "A house of celebration versus a house of mourning: what is each reasoning?",
+    "pasuk": {
+     "text": "מַדְלִיקִין בְּבֵית הַמִּשְׁתֶּה, אֲבָל לֹא בְבֵית הָאֵבֶל, דִּבְרֵי רַבִּי יְהוּדָה. וְרַבִּי יוֹסֵי אוֹמֵר, בְּבֵית הָאֵבֶל, אֲבָל לֹא בְבֵית הַמִּשְׁתֶּה",
+     "ref": "Mishnah Terumot 11:10",
+     "label": "Mishnah Terumot 11:10"
+    },
+    "question": "Rabbi Yehudah permits burning in a house of celebration and forbids it in a house of mourning, and Rabbi Yose says the opposite. What is the reasoning of each?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:10:4",
+      "quote": "מה טעם דר' יהודה בבית המשתה על ידי דמניהון נקיים לא מתעסקין ביה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: in a house of celebration they stand in clean clothes and do not move the lamps, lest they stain; in a house of mourning, where the garments are soiled, we worry that they will move the lamp from where the kohen is.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:10:4",
+        "quote": "מִתּוֹךְ שֶׁעוֹמְדִים בִּבְגָדִים נְקִיִּים אֵין רְגִילִין לְטַלְטֵל נֵרוֹת שֶׁל שֶׁמֶן מִמְּקוֹמָן, שֶׁמָּא יְטַנְּפוּ אֶת בִּגְדֵיהֶם"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Terumot 11:10:5",
+        "quote": "אֲבָל בְּבֵית הַמִּשְׁתֶּה שֶׁהֵן שְׂמֵחִים וּמִתּוֹךְ שִׂמְחָתָן רְגִילִים לְהִתְעַסֵּק וּלְטַלְטֵל הַנֵּרוֹת"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: Rabbi Yehudah permits in a house of celebration because their vessels are clean; Rabbi Yose says that in mourning they do not occupy themselves with food or anything else.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 11:10:2",
+        "quote": "להדליקו בבית המשתה לפי שכליהם נקיים"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Terumot 11:10:3",
+        "quote": "מפני כי באבילותם אינם מתעסקין במאכל ולא בזולתו"
+       }
+      ]
+     }
+    ],
+    "why": "Shows how one prohibition can be limited by two opposite fears.",
+    "mishnah": 10,
+    "anchors": [
+     "מַדְלִיקִין בְּבֵית הַמִּשְׁתֶּה, אֲבָל לֹא בְבֵית הָאֵבֶל, דִּבְרֵי רַבִּי יְהוּדָה. וְרַבִּי יוֹסֵי אוֹמֵר, בְּבֵית הָאֵבֶל, אֲבָל לֹא בְבֵית הַמִּשְׁתֶּה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Melekhet Shelomoh",
+   "Tosafot Yom Tov",
+   "Lechem Shamayim",
+   "Hon Ashir",
+   "Rash MiShantz",
+   "Bartenura",
+   "Rambam",
+   "Tosafot Rabbi Akiva Eiger"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א אין נותנים דבילה וגרוגרות של תרומה למורייס כי הוא מאבדן, אך נותנים יין; אין מפטמים את השמן אך עושים יינומלין; ואין מבשלים יין תרומה כי הוא ממעיטו, ורבי יהודה מתיר כי הוא משביחו.\nמשנה ב אם זר שתה דבש תמרים, יין תפוחים או חומץ סתוניות של תרומה, רבי אליעזר מחייבו קרן וחומש ומטמא משום משקה, ורבי יהושע פוטר ואומר שרק שבעה משקים נחשבים.\nמשניות ג-ד אין עושים תמרים דבש ותפוחים יין בתרומה ובמעשר שני, ורק היוצא מזיתים וענבים מביא לערלה, לביכורים, לטומאת משקה ולמזבח; עוקצי תאנים, גרוגרות, כליסין וחרובין של תרומה אסורים לזרים.\nמשנה ה גרעיני תרומה ועצמות הקדשים אסורים כשהוא מכנסן ומותרים אם השליכן; המורסן מותר, סובין של חדשות אסורים ושל ישנות מותרים, והמסלת מעט סלת לא יאבד את השאר.\nמשניות ו-ח המפנה מגורה של חיטי תרומה או חבית שמן שנשפכה אינו חייב ללקט הכל, והוא נוהג בהם כבחולין; המערה מכד לכד ונוטף שלוש טיפות נותן לתוכה חולין, אך הרכינה ומיצה היא תרומה, ותרומת מעשר של דמאי מוליכה לכהן באחד משמונה לשמינית.\nמשניות ט-י כרשיני תרומה מאכילים לבהמה, אך רק לפרה שהיא של הכהן; שמן שרפה מדליקים בבתי כנסיות, בבתי מדרשות ובמבואות אפלים, וברשות כהן על גבי חולין, ורבי יהודה, רבי יוסי, רבי מאיר ורבי שמעון חולקים בבית המשתה ובבית האבל.",
+  "topics": [
+   {
+    "term": "מורייס (ציר דגים)",
+    "explanation": "מורייס הוא רוטב מלוח של דגים המשמש לתיבול. המשנה מתירה לתת בו יין תרומה אך לא גרוגרות של תרומה שסוחטים וזורקים.",
+    "mishnah": 1,
+    "anchors": [
+     "לתוך המורייס"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Terumot 11:1:3",
+     "quote": "מורייס ציר דגים מלוחים"
+    }
+   },
+   {
+    "term": "שבעת המשקים",
+    "explanation": "חכמים מנו שבעה משקים שנטמאים ומכשירים זרעים לטומאה, ושאר משקי פירות טהורים. רבי אליעזר מרחיב זאת גם למשקים כדבש תמרים.",
+    "mishnah": 2,
+    "anchors": [
+     "שבעה משקין טמאים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Terumot 11:2:6",
+     "quote": "וְשִׁבְעָה מַשְׁקִין שֶׁמָּנוּ חֲכָמִים הֵם מַיִם, טַל, יַיִן, שֶׁמֶן, דְּבַשׁ דְּבוֹרִים, חָלָב, דָּם"
+    }
+   },
+   {
+    "term": "קרן וחומש",
+    "explanation": "זר שאכל תרומה בשוגג משלם את הקרן ועוד חומש. רבי אליעזר מחייב כך גם במשקי פירות של תרומה, ורבי יהושע פוטר מהחומש.",
+    "mishnah": 2,
+    "anchors": [
+     "מחיב קרן וחמש"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 11:2:2",
+     "quote": "ור\"א מחייב קרן וחומש לאוכלו בשגגה"
+    }
+   },
+   {
+    "term": "מלקות ערלה",
+    "explanation": "פירות שלוש השנים הראשונות הם ערלה. לדברי המשנה לוקים רק על משקה היוצא מזיתים וענבים.",
+    "mishnah": 3,
+    "anchors": [
+     "אין סופגין ארבעים משום ערלה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 11:3:2",
+     "quote": "אינו חייב מלקות מן התורה אלא אם הוא משקה הענבים או הזיתים"
+    }
+   },
+   {
+    "term": "מורסן וסובין",
+    "explanation": "מורסן הוא הקליפה הגסה ומותר לזרים; סובין של חיטים חדשות אסורים כי קמח מעורב בהם, ושל ישנות מותרים.",
+    "mishnah": 5,
+    "anchors": [
+     "המורסן מותר",
+     "סובין של חדשות אסורות"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Terumot 11:5:5",
+     "quote": "לְפִי שֶׁהַחֲדָשׁוֹת הֵן לַחוֹת וְאֵינָם נִטְחָנִים הֵיטֵב, וְנִשְׁאַר קֶמַח הַרְבֵּה מְעֹרָב בַּסֻּבִּין"
+    }
+   },
+   {
+    "term": "מאבד תרומה",
+    "explanation": "אסור להשליך תרומה הראויה לאכילה. המסלת מעט סלת מסאה חייב להניח את השאר במקום מוצנע.",
+    "mishnah": 5,
+    "anchors": [
+     "לא יאבד את השאר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 11:5:4",
+     "quote": "שלא ישליך השאר לפי שהוא ראוי לאכילה ואסור לאבד התרומה"
+    }
+   },
+   {
+    "term": "שם פרה",
+    "explanation": "צד אחד לוקח פרה בשומא ומטפל בה, והרווח על השומא מתחלק. מכאן הפרה שייכת ללוקח, וזה קובע אם מותר להאכילה תרומה.",
+    "mishnah": 9,
+    "anchors": [
+     "שם פרה מכהן"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 11:9:2",
+     "quote": "ר\"ל שיקנה אותה הישראלי מן הכהן בדמים ידועים"
+    }
+   },
+   {
+    "term": "שמן שרפה",
+    "explanation": "שמן תרומה שנטמא אסור באכילה ודינו להישרף, ולכן נקרא שמן שרפה.",
+    "mishnah": 10,
+    "anchors": [
+     "שמן שרפה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Terumot 11:10:1",
+     "quote": "הוא שמן תרומה שנטמא לפי שהוא אסור באכילה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "בישול יין תרומה: ממעיטו או משביחו?",
+    "pasuk": {
+     "text": "אֵין מְבַשְּׁלִין יַיִן שֶׁל תְּרוּמָה, מִפְּנֵי שֶׁהוּא מַמְעִיטוֹ. רַבִּי יְהוּדָה מַתִּיר, מִפְּנֵי שֶׁהוּא מַשְׁבִּיחוֹ",
+     "ref": "Mishnah Terumot 11:1",
+     "label": "משנה תרומות יא, א"
+    },
+    "question": "רבי יהודה מתיר כאן לבשל יין תרומה מפני שהבישול משביחו. אולם בסוף פרק ב שנינו שאין תורמין מן המבושל על שאינו מבושל, משום שהוא מן הרע על היפה. כיצד אפשר ששניהם דברי רבי יהודה?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Terumot 11:1:6",
+      "quote": "ומה דקשה דר' יהודה אדר' יהודה",
+      "era": "acharon"
+     },
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Terumot 11:1:1",
+      "quote": "ולא קשיא אדסוף פרק ב דאין תורמין מן המבושל על שאינו מבושל משום דהוה מן הרע על היפה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב, בשם הירושלמי: שתי המשניות עוסקות באנשים שונים. כאן היין כבר ביד הכהן ובישולו מקיימו לו, ושם מדובר בבעלים שחייבים לתרום מן היפה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Terumot 11:1:1",
+        "quote": "דמשני בירושלמי תמן תנינן בבעלים והכא בכהן. דלכהן התירו לבשל שמשביחו דמתקיים לו"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: המשנה בפרק ב עוסקת ביין גרוע שאינו טוב לשתותו חי ובישולו הוא תיקונו, ולכן גם רבי יהודה מודה שהוא גרוע מיין טוב שלא בושל.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Terumot 11:1:1-5",
+        "quote": "ביין גרוע שאינו טוב לשתותו חי. ובישולו זהו תיקונו"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם הרשב\"א: השיטה מוחלפת, ובמשנתנו שנינו שהחכמים הם המתירים מפני שמשביחו.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:1:6",
+        "quote": "והא דתנן בפ' בתרא ר\"י מתיר מפני שמשביחו מוחלפת השיטה היא והכי תנינן אין מבשלין יין של תרומה דברי ר' יהודה וחכמים מתירין מפני שמשביחו"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים בודקים שיטת תנא מול משנה אחרת.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין מְבַשְּׁלִין יַיִן שֶׁל תְּרוּמָה, מִפְּנֵי שֶׁהוּא מַמְעִיטוֹ. רַבִּי יְהוּדָה מַתִּיר, מִפְּנֵי שֶׁהוּא מַשְׁבִּיחוֹ"
+    ]
+   },
+   {
+    "title": "מדוע מנו טל ומים כשנים משבעת המשקים?",
+    "pasuk": {
+     "text": "לֹא מָנוּ חֲכָמִים שִׁבְעָה מַשְׁקִים כְּמוֹנֵי פְטָמִים, אֶלָּא אָמְרוּ, שִׁבְעָה מַשְׁקִין טְמֵאִים",
+     "ref": "Mishnah Terumot 11:2",
+     "label": "משנה תרומות יא, ב"
+    },
+    "question": "רבי יהושע אומר שחכמים לא מנו שבעה משקים כמוני פטמים. אם שבעת המשקים הם רק אבות הכוללים את הדומים להם, מדוע מנו טל ומים בנפרד, והלא הם דומים זה לזה?",
+    "asked_by": [
+     {
+      "name": "חון עשיר",
+      "ref": "Hon Ashir on Mishnah Terumot 11:2:1",
+      "quote": "שאם היה כן מאי שנא טל ומים מכולהו דדמו לאהדדי וקחשיב להו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הירושלמי, כפי שמובא ברש משנץ: אם יאמר לך אדם שמונה משקין הם, אמור לו שטל ומטר מין אחד הם, והחכמים מנו אותם שנים.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:2:2",
+        "quote": "אם יאמר לך אדם ח' משקין הן אמור לו הרי טל ומטר מין אחד הוי [ומנו אותן חכמים שנים"
+       }
+      ]
+     },
+     {
+      "text": "חון עשיר: מכיוון שמנו טל ומים לשניים אף שהם דומים, מכאן שאלה השבעה דווקא ולא יותר. וכן הברטנורא: רק אלה מכשירים ואין להוסיף עליהם.",
+      "sources": [
+       {
+        "name": "חון עשיר",
+        "ref": "Hon Ashir on Mishnah Terumot 11:2:1",
+        "quote": "אלא ודאי מדקחשבו להו לתרתי אע\"ג דדמו לאהדדי כנראה מהמנין, אלו היו משקין אחרים נמי דדמו לאחריני הוה מוסיף על מניינא והוה קחשיב להו, מדלא עשו כן ש\"מ שאלו השבעה הם דווקא ותו לא"
+       },
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:2:6",
+        "quote": "שֶׁאֵלּוּ בִּלְבָד טְמֵאִים וּמְטַמְּאִים וּמַכְשִׁירִים הַזְּרָעִים לְקַבֵּל טֻמְאָה, וְאֵין לְהוֹסִיף עֲלֵיהֶם"
+       }
+      ]
+     }
+    ],
+    "why": "קובע אם משקי פירות אחרים מכשירים לטומאה.",
+    "mishnah": 2,
+    "anchors": [
+     "לֹא מָנוּ חֲכָמִים שִׁבְעָה מַשְׁקִים כְּמוֹנֵי פְטָמִים, אֶלָּא אָמְרוּ, שִׁבְעָה מַשְׁקִין טְמֵאִים"
+    ]
+   },
+   {
+    "title": "מדוע מלקות ערלה וביכורים נאמרו רק בזיתים ובענבים?",
+    "pasuk": {
+     "text": "אֵין סוֹפְגִין אַרְבָּעִים מִשּׁוּם עָרְלָה, אֶלָּא עַל הַיּוֹצֵא מִן הַזֵּיתִים וּמִן הָעֲנָבִים. וְאֵין מְבִיאִין בִּכּוּרִים מַשְׁקִין",
+     "ref": "Mishnah Terumot 11:3",
+     "label": "משנה תרומות יא, ג"
+    },
+    "question": "המשנה מגבילה מלקות ערלה, ביכורים ממשקים ודינים נוספים ליוצא מן הזיתים והענבים. הרש משנץ מקשה כיצד הדבר מתיישב עם סוגיה אחרת, שבה מברכים 'שהכל' על דבש תמרים. מה אפוא יסוד הדין במשנה?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:3:3",
+      "quote": "ועוד קשה טפי דאמר בפר' כיצד מברכין (ברכות דף לח.) דמברכין על דבש תמרים שהכל",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: התורה אמרה במפורש על שניהם \"כל חלב יצהר וכל חלב תירוש\", ובביכורים למדים מתרומה ש\"פרי אתה מביא ואי אתה מביא משקה\".",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:3:2",
+        "quote": "דִּבְפֵרוּשׁ אָמְרָה תּוֹרָה בָּהֶם (במדבר יח) כָּל חֵלֶב יִצְהָר וְכָל חֵלֶב תִּירוֹש"
+       },
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:3:4",
+        "quote": "פְּרִי אַתָּה מֵבִיא וְאִי אַתָּה מֵבִיא מַשְׁקֶה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: המשנה כרבי יהושע שסבר \"דון מינה ואוקי באתרה\", ומשקה תרומה הוא רק תירוש ויצהר, ומשם נלמדים ביכורים וערלה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:3:3",
+        "quote": "ר' יהושע סבר דון מינה ואוקי באתרה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: מה שנאמר בביכורים הוא לדעת רבי יהודה, ואין הלכה כרבי יהודה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 11:3:2",
+        "quote": "ומה שאמרו כי הבכורים מביאין אותו יין ושמן הוא לדעת רבי יהודה"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 11:3:2",
+        "quote": "ואין הלכה כרבי יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "מסביר מדוע זיתים וענבים בלבד מופיעים בהלכות הפירות.",
+    "mishnah": 3,
+    "anchors": [
+     "אֵין סוֹפְגִין אַרְבָּעִים מִשּׁוּם עָרְלָה, אֶלָּא עַל הַיּוֹצֵא מִן הַזֵּיתִים וּמִן הָעֲנָבִים. וְאֵין מְבִיאִין בִּכּוּרִים מַשְׁקִין"
+    ]
+   },
+   {
+    "title": "עצמות הקדשים: כיצד הן מותרות?",
+    "pasuk": {
+     "text": "וְכֵן עַצְמוֹת הַקָּדָשִׁים, בִּזְמַן שֶׁהוּא מְכַנְּסָן, אֲסוּרִין, וְאִם הִשְׁלִיכָן, מֻתָּרִין",
+     "ref": "Mishnah Terumot 11:5",
+     "label": "משנה תרומות יא, ה"
+    },
+    "question": "המשנה פוסקת שעצמות הקדשים אסורות כשהוא מכנסן ומותרות אם השליכן. לפני זריקת הדם הכל אסור, ונראה שגם איסור נותר חל בעצמות. באיזה מקרה מדובר, וכיצד העצמות מותרות כשהשליכן?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:5:1",
+      "quote": "תימה במאי עסקינן אי לפני זריקה כולהו אסירי ואפילו מעילה איכא בקדשי קדשים דאין כאן שעת היתר לכהנים",
+      "era": "rishon"
+     },
+     {
+      "name": "חון עשיר",
+      "ref": "Hon Ashir on Mishnah Terumot 11:5:1",
+      "quote": "דאי לא תימא הכי איך הם מותרים בהשלכתם",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש משנץ עצמו משיב: מדובר בקדשים הטובלין דומיא דתרומה, ובעצמות הראויות מעט לאכילה, והאיסור משום נותר.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:5:1",
+        "quote": "וי\"ל דהכא איירי בקדשים הטובלין דומיא דתרומה ובעצמות דחזי קצת לאכילה ומשום נותר"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: המשנה עוסקת בעצמות הראויות מעט לאכילה, כגון ראשי כנפים והסחוסים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:5:3",
+        "quote": "בַּעֲצָמוֹת הָרְאוּיִין קְצָת לַאֲכִילָה מַיְרֵי, כְּגוֹן רָאשֵׁי כְנָפַיִם וְהַסְּחוּסִין"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם רבנו תם: מדובר לאחר זריקת הדם, ובעצמות קדשים הנאכלין דומיא דתרומה שעדיין יש עליהן בשר.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:5:2",
+        "quote": "ובעצמות קדשים הנאכלין מיירי דומיא דתרומה ויש עליהן עדיין בשר"
+       }
+      ]
+     }
+    ],
+    "why": "מסמן את הגבול בין אוכל שעדיין תרומה ובין פסולת.",
+    "mishnah": 5,
+    "anchors": [
+     "וְכֵן עַצְמוֹת הַקָּדָשִׁים, בִּזְמַן שֶׁהוּא מְכַנְּסָן, אֲסוּרִין, וְאִם הִשְׁלִיכָן, מֻתָּרִין"
+    ]
+   },
+   {
+    "title": "חבית שהוטתה: תרומה כאן ושל מוכר שם?",
+    "pasuk": {
+     "text": "הִרְכִּינָהּ וּמִצָּהּ, הֲרֵי זוֹ תְרוּמָה",
+     "ref": "Mishnah Terumot 11:8",
+     "label": "משנה תרומות יא, ח"
+    },
+    "question": "אם הרכין את החבית ומיצה, שנינו שהנמצה תרומה. אך בפרק המוכר את הספינה שנינו שהרכינה ומיצה היא של המוכר. כיצד מתיישבים הדברים?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Terumot 11:8:2",
+      "quote": "מאי דקשה אמתני' מההיא דהרכינה ומיצת הרי היא של מוכר דתנן בפ' המוכר את הספינה",
+      "era": "acharon"
+     },
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:8:2",
+      "quote": "בפרק המוכר את הספינה תנן הרכינה ומיצה הרי היא של מוכר והתניא הרכינה ומיצה הרי היא תרומה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש משנץ: ההבדל הוא שבמוכר נגע יאוש בעלים.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:8:2",
+        "quote": "ושני משום יאוש בעלים נגעו בה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: במוכר הלוקח מתייאש מלהמתין עד שיתמצה, ואילו בתרומה לא שייך יאוש ולכן היא תרומה ואסורה לזרים.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:8:2",
+        "quote": "טעמא דהוי התם של מוכר מפני שמתייאש הלוקח ממנו שטורח לו להמתין עד שיתמצה אבל הכא גבי תרומה דלא שייך יאוש תנן דהוי תרומה ואסורה לזרים"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: אפילו אם הכהן ידע ומחל, היא עדיין תרומה, שכן כהן במחילתו אינו יכול להוציא תרומה לחולין.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Terumot 11:8:1-3",
+        "quote": "דאע\"ג דהא נמי קידע ומחיל. אפ\"ה תרומה הויא. דכהן במחילתו אינו יכול להוציא תרומה לחולין"
+       }
+      ]
+     }
+    ],
+    "why": "קובע את הגבול בין שיירים שבטלים ובין אלה שנשארים תרומה.",
+    "mishnah": 8,
+    "anchors": [
+     "הִרְכִּינָהּ וּמִצָּהּ, הֲרֵי זוֹ תְרוּמָה"
+    ]
+   },
+   {
+    "title": "האכלת כרשינים של תרומה לפרה ששכר: האם זה גזל?",
+    "pasuk": {
+     "text": "יִשְׂרָאֵל שֶׁשָּׂכַר פָּרָה מִכֹּהֵן, מַאֲכִילָהּ כַּרְשִׁינֵי תְרוּמָה",
+     "ref": "Mishnah Terumot 11:9",
+     "label": "משנה תרומות יא, ט"
+    },
+    "question": "ישראל ששכר פרה מכהן מאכילה כרשיני תרומה, אף כשמזונותיה עליו. כיון שהמזונות עליו יש כאן עניין ממוני: מדוע אין בכך משום נטילת תרומתו של הכהן?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Terumot 11:9:1",
+      "quote": "ותימה דכיון דמזונותיה על השוכר דררא דממונא איכא ואמאי מאכילה תרומה שהיא ממונו של כהן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: אין כאן משום גזל, שאם רצה היה נותן את התרומה לבעל הפרה, ואנן סהדי שניחא לו שיאכילנה ברווח.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:9:3",
+        "quote": "וְאֵין כָּאן מִשּׁוּם גָּזֵל, שֶׁאִם הָיָה רוֹצֶה הָיָה נוֹתֵן הַתְּרוּמָה לְבַעַל הַפָּרָה, וַאֲנַן סַהֲדֵי דְנִיחָא לֵיה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם רש\"י: אינו גזלן, לפי שתרומה היא ממון שאין לו תובעין, שהרי נותנה לכל כהן שירצה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:9:1",
+        "quote": "אינו גזלן אם האכילה תרומה לפי שתרומה ממון שאין לו תובעין היא"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם רבנו שמשון משנץ: המשנה עוסקת בדיני תרומה ולא בעניין ממוני.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:9:1",
+        "quote": "דמתני' בדיני תרומה הוא דקא מיירי בדררא דממונא לא קא מיירי"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד דיני תרומה נפגשים עם דיני ממונות.",
+    "mishnah": 9,
+    "anchors": [
+     "יִשְׂרָאֵל שֶׁשָּׂכַר פָּרָה מִכֹּהֵן, מַאֲכִילָהּ כַּרְשִׁינֵי תְרוּמָה"
+    ]
+   },
+   {
+    "title": "הדלקה בבתי כנסיות: האם 'ברשות כהן' חל גם עליהן?",
+    "pasuk": {
+     "text": "מַדְלִיקִין שֶׁמֶן שְׂרֵפָה בְּבָתֵּי כְנֵסִיּוֹת, וּבְבָתֵּי מִדְרָשׁוֹת, וּבַמְּבוֹאוֹת הָאֲפֵלִין, וְעַל גַּבֵּי הַחוֹלִין בִּרְשׁוּת כֹּהֵן",
+     "ref": "Mishnah Terumot 11:10",
+     "label": "משנה תרומות יא, י"
+    },
+    "question": "האם הביטוי 'ברשות כהן' חל רק על המקרה האחרון, ההדלקה על גבי חולין, או גם על בתי כנסיות, בתי מדרשות ומבואות אפלים?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Terumot 11:10:1",
+      "quote": "הרי דס\"ל דברשות כהן קאי גם ארישא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב, בשם הירושלמי: \"ברשות כהן\" נאמר רק על החולין, והראשונים מותרים אף שלא ברשות כהן. כך גם הרש משנץ, ומלאכת שלמה מוסיף שאלה מצווה של רבים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Terumot 11:10:2",
+        "quote": "מפרש בירושל' דלא קאי ברשות כהן אלא אחולין הא קמייתא אפי' שלא ברשות כהן"
+       },
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Terumot 11:10:2",
+        "quote": "כל הני בלא כהן מותר"
+       },
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Terumot 11:10:2",
+        "quote": "כיון דתלתא קמייתא מצוה דרבים"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: \"ברשות כהן\" היינו כשיש שם כהן, שנר לאחד נר למאה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:10:2",
+        "quote": "הַיְנוּ כְּשֶׁיֵּשׁ שָׁם כֹּהֵן, דְּנֵר לְאֶחָד נֵר לְמֵאָה"
+       }
+      ]
+     }
+    ],
+    "why": "קובע מתי מותר להשתמש בשמן שרפה.",
+    "mishnah": 10,
+    "anchors": [
+     "מַדְלִיקִין שֶׁמֶן שְׂרֵפָה בְּבָתֵּי כְנֵסִיּוֹת, וּבְבָתֵּי מִדְרָשׁוֹת, וּבַמְּבוֹאוֹת הָאֲפֵלִין, וְעַל גַּבֵּי הַחוֹלִין בִּרְשׁוּת כֹּהֵן"
+    ]
+   },
+   {
+    "title": "בית המשתה ובית האבל: מה טעם כל אחד?",
+    "pasuk": {
+     "text": "מַדְלִיקִין בְּבֵית הַמִּשְׁתֶּה, אֲבָל לֹא בְבֵית הָאֵבֶל, דִּבְרֵי רַבִּי יְהוּדָה. וְרַבִּי יוֹסֵי אוֹמֵר, בְּבֵית הָאֵבֶל, אֲבָל לֹא בְבֵית הַמִּשְׁתֶּה",
+     "ref": "Mishnah Terumot 11:10",
+     "label": "משנה תרומות יא, י"
+    },
+    "question": "רבי יהודה מתיר הדלקה בבית המשתה ואוסר בבית האבל, ורבי יוסי להפך. מה טעם כל אחד?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Terumot 11:10:4",
+      "quote": "מה טעם דר' יהודה בבית המשתה על ידי דמניהון נקיים לא מתעסקין ביה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: בבית המשתה הם בבגדים נקיים ואינם מטלטלים נרות פן יטנפו, ואילו בבית האבל, שלובשים בגדים צואים, חוששים שמא יטלטלו.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:10:4",
+        "quote": "מִתּוֹךְ שֶׁעוֹמְדִים בִּבְגָדִים נְקִיִּים אֵין רְגִילִין לְטַלְטֵל נֵרוֹת שֶׁל שֶׁמֶן מִמְּקוֹמָן, שֶׁמָּא יְטַנְּפוּ אֶת בִּגְדֵיהֶם"
+       },
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Terumot 11:10:5",
+        "quote": "אֲבָל בְּבֵית הַמִּשְׁתֶּה שֶׁהֵן שְׂמֵחִים וּמִתּוֹךְ שִׂמְחָתָן רְגִילִים לְהִתְעַסֵּק וּלְטַלְטֵל הַנֵּרוֹת"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: רבי יהודה מתיר בבית המשתה מפני שכליהם נקיים, ורבי יוסי אומר שבאבלם אינם מתעסקים במאכל ולא בזולתו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 11:10:2",
+        "quote": "להדליקו בבית המשתה לפי שכליהם נקיים"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Terumot 11:10:3",
+        "quote": "מפני כי באבילותם אינם מתעסקין במאכל ולא בזולתו"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד שני חששים הפוכים מגבילים איסור אחד.",
+    "mishnah": 10,
+    "anchors": [
+     "מַדְלִיקִין בְּבֵית הַמִּשְׁתֶּה, אֲבָל לֹא בְבֵית הָאֵבֶל, דִּבְרֵי רַבִּי יְהוּדָה. וְרַבִּי יוֹסֵי אוֹמֵר, בְּבֵית הָאֵבֶל, אֲבָל לֹא בְבֵית הַמִּשְׁתֶּה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "מלאכת שלמה",
+   "תוספות יום טוב",
+   "לחם שמים",
+   "חון עשיר",
+   "רש משנץ",
+   "ברטנורא",
+   "רמב\"ם",
+   "תוספות רבי עקיבא איגר"
+  ]
+ }
 }
