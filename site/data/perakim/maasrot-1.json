@@ -1,4 +1,9 @@
 {
+ "date": "2026-12-01",
+ "hebrew_date": {
+  "hebrew": "כ״א בכסלו תשפ״ז",
+  "english": "21 Kislev 5787"
+ },
  "masechet": "maasrot",
  "perek": 1,
  "ref": "Mishnah Maasrot 1",
@@ -35,5 +40,933 @@
    "he": "הָעִגּוּל, מִשֶּׁיַּחֲלִיקֶנּוּ. מַחֲלִיקִים בִּתְאֵנִים וּבַעֲנָבִים שֶׁל טֶבֶל. רַבִּי יְהוּדָה אוֹסֵר. הַמַּחֲלִיק בַּעֲנָבִים, לֹא הֻכְשָׁר. רַבִּי יְהוּדָה אוֹמֵר, הֻכְשָׁר. הַגְּרוֹגָרוֹת, מִשֶּׁיָּדוּשׁ. וּמְגוּרָה מִשֶּׁיְּעַגֵּל. הָיָה דָשׁ בֶּחָבִית וּמְעַגֵּל בַּמְּגוּרָה, נִשְׁבְּרָה הֶחָבִית וְנִפְתְּחָה הַמְּגוּרָה, לֹא יֹאכַל מֵהֶם עֲרָאי. רַבִּי יוֹסֵי מַתִּיר: \n",
    "en": "A cake of pressed figs [is liable for tithes] from the moment it has been smoothed out [with fruit juice]. They may smooth them out with [the juice of] untithed figs or grapes. Rabbi Judah forbids this. If one smoothed with grapes, it is not susceptible to uncleanness. Rabbi Judah says it is susceptible. Dried figs [are liable to tithe] after they have been pressed [into a jar]. And [figs] stored in a bin [are liable to tithe] after they have been pressed. If one was pressing [the figs] into a jar, or pressing them in a storage bin, and the jar was broken or the storage bin opened, he may not make a chance meal of them. Rabbi Yose permits this."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 gives the two general rules: produce is obligated in maaser if it is food, guarded and grown from the land, and what is edible from the start is obligated whether small or large, while what becomes food only later is obligated once it becomes food.\nMishnah 2 lists the stage when each fruit becomes obligated, for example figs when they begin to ripen and pomegranates when they soften.\nMishnah 3 continues with more fruits and a similar list, such as carobs, pears and fenugreek, with grain and olives when they reach a third of their growth.\nMishnah 4 names vegetables and fruits obligated even when small, and bitter and sweet almonds.\nMishnah 5 defines the 'granary' for maaser of vegetables, and when one may still eat casually.\nMishnayot 6–8 define the end of processing for grain, legumes, wine, oil, dried figs and other produce, and the leftovers one may still eat from.",
+  "topics": [
+   {
+    "term": "The three tests for a food to be tithable",
+    "explanation": "The mishnah opens with a general rule: produce is obligated in maaser only if it is food, is guarded (it has an owner), and grows from the land. Ownerless produce, and things like truffles and mushrooms that are not sown, fall outside it.",
+    "mishnah": 1,
+    "anchors": [
+     "כל שהוא אוכל",
+     "ונשמר",
+     "וגדוליו מן הארץ"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 1:1:3",
+     "quote": "למדנו שאין חייב במעשר אלא היוצא מן השדה וראוי לאכילה ונשמר"
+    }
+   },
+   {
+    "term": "\"Beginning food and end food\" (produce eaten from the start)",
+    "explanation": "Vegetables are edible as soon as they sprout and the owner only leaves them to grow bigger, so they are obligated whether small or large. Tree fruit is not edible at first, so it becomes obligated only when it becomes real fruit.",
+    "mishnah": 1,
+    "anchors": [
+     "וסופו אוכל"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 1:1:4",
+     "quote": "ותחלתו אוכל וסופו אוכל. הם מיני ירקות לפי שהם ראויות לאכילה תכף מצמיחתן"
+    }
+   },
+   {
+    "term": "Onat hamaasrot – the stage when fruit becomes obligated",
+    "explanation": "Each fruit has its own sign of ripeness (figs when they begin to ripen, pomegranates when they soften, dates when they swell, and so on). From that point it is fixed for tithing and eating it casually is no longer allowed without separating.",
+    "mishnah": 2,
+    "anchors": [
+     "הַתְּאֵנִים, מִשֶּׁיַּבְחִילוּ"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 1:2:1",
+     "quote": "אמר התאנים משיבחילו פי' משיתחילו להתבשל"
+    }
+   },
+   {
+    "term": "Eating casually (arai) versus a fixed meal (keva)",
+    "explanation": "Produce that has reached its stage is first forbidden only as a fixed meal; casual snacking is still permitted until the produce reaches its 'granary' (the end of its processing, described in mishnah 5). Only then is even a casual bite forbidden before separating maaser.",
+    "mishnah": 2,
+    "anchors": [
+     "מֵאֵימָתַי הַפֵּרוֹת חַיָּבוֹת בַּמַּעַשְׂרוֹת"
+    ],
+    "source": {
+     "name": "Yachin",
+     "ref": "Yachin on Mishnah Maasrot 1:10:1",
+     "quote": "פירות שאין תחלתן אוכל מאימתי אסור לאכלן קבע"
+    }
+   },
+   {
+    "term": "Goren lemaasrot – the end of processing",
+    "explanation": "Each crop has its own act that finishes it and fixes it for maaser, such as removing the hairy covering of cucumbers or squash, or piling up or binding vegetables. The mishnah lists these acts crop by crop.",
+    "mishnah": 5,
+    "anchors": [
+     "אֵיזֶהוּ גָּרְנָן לַמַּעֲשְׂרוֹת",
+     "מִשֶּׁיְּפַקְסוּ"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Maasrot 1:5:2",
+     "quote": "משינטל פקס שלהן שיער הצומח בהן כעין נוצה"
+    }
+   },
+   {
+    "term": "Fire fixes the obligation (esh kovaat)",
+    "explanation": "Putting oil into a pot that is still boiling counts as cooking and fixes the produce for maaser, so eating from it casually becomes forbidden. Pouring into a thin cake or a second vessel does not count as cooking.",
+    "mishnah": 7,
+    "anchors": [
+     "לַקְּדֵרָה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 1:7:10",
+     "quote": "דְּכָל זְמַן שֶׁהַיָּד סוֹלֶדֶת בָּהֶן חָשׁוּב כִּמְבַשֵּׁל וְקָבַע לַמַּעֲשֵׂר"
+    }
+   },
+   {
+    "term": "Hukhshar – a liquid that makes food able to become impure",
+    "explanation": "In mishnah 8 a dispute turns on whether the juice of grapes that is only used to smooth a cake of dried figs counts as a liquid that prepares food for impurity. The Tanna Kamma says it does not, so the cake is not made susceptible.",
+    "mishnah": 8,
+    "anchors": [
+     "לֹא הֻכְשָׁר"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 1:8:5",
+     "quote": "לֹא הֻכְשָׁר. הָעִגּוּל לְקַבֵּל טֻמְאָה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Is the rule of the mishnah from the Torah?",
+    "pasuk": {
+     "text": "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 1:1",
+     "label": "Mishnah Maasrot 1:1"
+    },
+    "question": "Bartenura derives the conditions of 'food, guarded, grown from the land' from the verse about maaser. If so, all of these laws are Torah law. But is tithing of fruit and vegetables really from the Torah?",
+    "asked_by": [
+     {
+      "name": "Yesh Seder LaMishnah",
+      "ref": "Yesh Seder LaMishnah on Mishnah Maasrot 1:1:1",
+      "era": "acharon",
+      "quote": "פשטן דברי הר\"ב נראה זה שכתב ילפינן מקרא וכו' א\"כ כל הני דתנן במשנה דין דאורייתא הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz: from the Torah only grain, wine and oil are obligated; the rest is rabbinic with a scriptural hint.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 1:1:3",
+        "quote": "דמדאורייתא לא מחייבי אלא דגן תירוש ויצהר"
+       }
+      ]
+     },
+     {
+      "text": "Yachin: some say this is rabbinic, and from the Torah only grain, wine and oil are obligated.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Maasrot 1:5:1",
+        "quote": "וי\"א דהיינו מדרבנן. אבל מדאוריי' אינו חייב בתרומות ובמעשרות רק דגן תירוש ויצהר"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh brings the opposing view: everything that is food, guarded and grown from the land is obligated from the Torah.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 1:1:3",
+        "quote": "דכל אוכל ונשמר וגדולו מן הארץ ומכניסו לקיום דמדאורייתא חייב במעשר ובתרומה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the whole chapter is Torah law or a rabbinic institution.",
+    "mishnah": 1,
+    "anchors": [
+     "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "Why did Bartenura bring this verse?",
+    "pasuk": {
+     "text": "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 1:1",
+     "label": "Mishnah Maasrot 1:1"
+    },
+    "question": "In other places Bartenura and Tosafot Yom Tov learn 'guarded' from 'the Levite shall come', but here he cites 'your seed'. Why did he change the proof?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Maasrot 1:1:1",
+      "era": "acharon",
+      "quote": "והתי\"ט הרגיש שבמקומות אחרות הביא לזה ראיה מובא הלוי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir: this one verse contains all the laws of maaser mentioned in the mishnah, while 'the Levite shall come' teaches only hefker.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maasrot 1:1:1",
+        "quote": "על כי בפסוק זה נכללו כל דיני המעשר דנזכרו הכא, משא\"כ בפסוק ובא הלוי דאין אנו לומדים משם כי אם דין ההפקר"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz cites the Yerushalmi, which derives hefker from 'the Levite shall come'.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 1:1:3",
+        "quote": "והפקר מדכתיב (שם) ובא הלוי כי אין לו חלק ונחלה עמך"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what Bartenura took each verse to teach.",
+    "mishnah": 1,
+    "anchors": [
+     "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "Maaser season versus the year of maaser",
+    "pasuk": {
+     "text": "מֵאֵימָתַי הַפֵּרוֹת חַיָּבוֹת בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 1:2",
+     "label": "Mishnah Maasrot 1:2"
+    },
+    "question": "For the year of maaser fruit follows its budding, while here fruit becomes obligated when it ripens. How can the Rambam tie the year of maaser to the season of obligation?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:2:1",
+      "era": "acharon",
+      "quote": "ואיך תולה הרמב\"ם שנת המעשר בעונת המעשרות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbi Akiva Eiger himself distinguishes: obligation depends on completing the work, but for the year of maaser we follow the budding.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:2:1",
+        "quote": "אבל לענין שנת המעשר אזלינן בתר חנטה"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam in his commentary says fruit is obligated only once it becomes fruit.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 1:2:1",
+        "quote": "שפירות האילן אינן חייבות במעשר עד שיעשו פרי"
+       }
+      ]
+     }
+    ],
+    "why": "It tests how the Rambam relates two different dating systems.",
+    "mishnah": 2,
+    "anchors": [
+     "מֵאֵימָתַי הַפֵּרוֹת חַיָּבוֹת בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "Why 'when it sprouts' only for fenugreek?",
+    "pasuk": {
+     "text": "התלתן משתצמח התבואה והזיתים",
+     "ref": "Mishnah Maasrot 1:3",
+     "label": "Mishnah Maasrot 1:3"
+    },
+    "question": "Every produce is exempt until it can be sown. Why does the mishnah state a sowing-based sign only for fenugreek?",
+    "asked_by": [
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Maasrot 1:32:1",
+      "era": "acharon",
+      "quote": "תמוה מ\"ש דנקט כה\"ג רק גבי תלתן. הרי כל המינין פטורים ממעשרות עד שראויין לזריעה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Yachin: fenugreek has a sign, since if put in water most seeds sink, and its seeds are not all alike so each must be checked.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Maasrot 1:32:1",
+        "quote": "ונ\"ל דלהכי נקט בירושלמי שבתלתן יש סי' כשנותנו למים נשקע' רוב הגרעין"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam explains 'when it sprouts' as: so ripe that it would sprout if sown.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 1:3:4",
+        "quote": "כדי שתזרע ותצמח ענינו שיהיה זה התלתן כ\"כ קשה ומבושל שיהי' צומח כשיזרעו אותו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that sowing-readiness is a general criterion, not special to one fruit.",
+    "mishnah": 3,
+    "anchors": [
+     "התלתן משתצמח התבואה והזיתים"
+    ]
+   },
+   {
+    "title": "Bitter almonds exempt, but from when?",
+    "pasuk": {
+     "text": "הַחַיָּב בַּשְּׁקֵדִים הַמָּרִים פָּטוּר בַּמְּתוּקִים",
+     "ref": "Mishnah Maasrot 1:4",
+     "label": "Mishnah Maasrot 1:4"
+    },
+    "question": "The mishnah says one who is obligated for bitter almonds is exempt for sweet ones. Lechem Shamayim asks: does this contradict the mishnah in Sheviit that fruit is obligated at its season of maaser?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 1:4:1",
+      "era": "acharon",
+      "quote": "החייב בשקדים המרים פטור במתוקים קשיא לי הא תנן פ\"ד דשביעית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim: perhaps the Tanna Kamma holds as he does about almonds, since Rabbi Yehudah argues only about walnuts.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 1:4:1",
+        "quote": "ואפשר דת\"ק הכי ס\"ל בשקדים. דלא פליג ר\"י אלא אאגוזים"
+       }
+      ]
+     },
+     {
+      "text": "Yachin: bitter almonds are fit to eat only when small, so in either state they are exempt.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Maasrot 1:9:1",
+        "quote": "כשקדים המרים דרק בתחלתן חזו לאכילה"
+       }
+      ]
+     }
+    ],
+    "why": "It tests the mishnah against a parallel mishnah in Sheviit.",
+    "mishnah": 4,
+    "anchors": [
+     "הַחַיָּב בַּשְּׁקֵדִים הַמָּרִים פָּטוּר בַּמְּתוּקִים"
+    ]
+   },
+   {
+    "title": "Taking from the leftovers after threshing",
+    "pasuk": {
+     "text": "אַף עַל פִּי שֶׁמֵּרַח נוֹטֵל מִן הַקֻּטָּעִים וּמִן הַצְּדָדִים",
+     "ref": "Mishnah Maasrot 1:6",
+     "label": "Mishnah Maasrot 1:6"
+    },
+    "question": "If the work of the grain is finished, why may one eat casually from the leftovers? Elsewhere one who separates terumah with intent on the leftovers is valid, which implies they are finished.",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Maasrot 1:6:8",
+      "era": "acharon",
+      "quote": "ותימא דבפ' ה' משנה ד' תנן שהתורם בלבו על הקוטעין ועל הצדדין ועל מה שבתוך התבן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir: since terumah fixes produce for maaser, giving the thought to separate shows he no longer wants to sort them, so they are fixed.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maasrot 1:6:8",
+        "quote": "ואפשר לומר דהואיל והתרומה קובעת למעשרות (לקמן פ\"ב מ\"ד) מדנתן דעתו לתרום ועדיין לא בירר"
+       }
+      ]
+     }
+    ],
+    "why": "It reconciles two mishnayot about when the grain is finished.",
+    "mishnah": 6,
+    "anchors": [
+     "אַף עַל פִּי שֶׁמֵּרַח נוֹטֵל מִן הַקֻּטָּעִים וּמִן הַצְּדָדִים"
+    ]
+   },
+   {
+    "title": "Does the Rambam contradict himself about fire?",
+    "pasuk": {
+     "text": "אֲבָל לֹא יִתֵּן לַקְּדֵרָה וְלַלְּפָס כְּשֶׁהֵן רוֹתְחִין",
+     "ref": "Mishnah Maasrot 1:7",
+     "label": "Mishnah Maasrot 1:7"
+    },
+    "question": "The Rambam's commentary says cooking fixes maaser, but in his Mishneh Torah he writes that fire fixes only where the work was finished. So why does the mishnah forbid even where the work is not finished?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 1:7:2-4",
+      "era": "acharon",
+      "quote": "הא מילתא קשי' לי טובא דהא בהדיא כתב בחבורו ריש פ\"ג. דאין האש קובעת אלא בדבר שנגמרה מלאכתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz: cooking is the end of the work, as if it had gone down to the vat.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 1:7:7",
+        "quote": "דכיון שמתבשל שם חשוב כגמר מלאכה כאילו ירד לעוקה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: as long as the hand recoils from it, it counts as cooking and fixes maaser.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 1:7:10",
+        "quote": "דְּכָל זְמַן שֶׁהַיָּד סוֹלֶדֶת בָּהֶן חָשׁוּב כִּמְבַשֵּׁל וְקָבַע לַמַּעֲשֵׂר"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the logic by which fire fixes maaser.",
+    "mishnah": 7,
+    "anchors": [
+     "אֲבָל לֹא יִתֵּן לַקְּדֵרָה וְלַלְּפָס כְּשֶׁהֵן רוֹתְחִין"
+    ]
+   },
+   {
+    "title": "Is the grape juice a liquid at all?",
+    "pasuk": {
+     "text": "הַמַּחֲלִיק בַּעֲנָבִים לֹא הֻכְשָׁר",
+     "ref": "Mishnah Maasrot 1:8",
+     "label": "Mishnah Maasrot 1:8"
+    },
+    "question": "Bartenura says the cake was not made susceptible because the juice does not count. But by the accepted halakhah, liquid going into food counts as food, so why would this juice not count?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:8:1",
+      "era": "acharon",
+      "quote": "וקשה לי דהרי זה רק לאוקימתא דשבת (דף קמ\"ה ע\"א) גבי חולב לקדירה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbi Akiva Eiger suggests Rash and Bartenura follow the Tosafot in the name of Rabbeinu Chananel.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:8:1",
+        "quote": "ואפשר דר\"ש והרע\"ב ס\"ל כתוס' שם בשם ר\"ח"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura says the Tanna Kamma and Rabbi Yehudah dispute whether liquid used for smoothing counts as a liquid.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 1:8:5",
+        "quote": "וּבְמַשְׁקֶה הָעוֹמֵד לְצַחְצֵחַ פְּלִיגֵי"
+       }
+      ]
+     }
+    ],
+    "why": "It exposes the underlying dispute about liquid that goes into food.",
+    "mishnah": 8,
+    "anchors": [
+     "הַמַּחֲלִיק בַּעֲנָבִים לֹא הֻכְשָׁר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Yesh Seder LaMishnah",
+   "Rash MiShantz",
+   "Yachin",
+   "Melekhet Shelomoh",
+   "Hon Ashir",
+   "Tosafot Rabbi Akiva Eiger",
+   "Rambam",
+   "Lechem Shamayim",
+   "Bartenura"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מביאה שני כללים: פרי חייב במעשרות אם הוא אוכל, נשמר וגדוליו מן הארץ, ומה שתחילתו אוכל חייב קטן וגדול, ומה שנעשה אוכל רק בסוף חייב משנעשה אוכל.\nמשנה ב מונה את שלב החיוב של כל פרי, כגון תאנים משיבחילו ורימונים משיימסו.\nמשנה ג ממשיכה ברשימה דומה, כגון חרובין, אגסים ותלתן, והתבואה והזיתים משיכניסו שליש.\nמשנה ד מונה ירקות ופירות החייבים אף קטנים, ושקדים מרים ומתוקים.\nמשנה ה מגדירה את הגורן למעשרות בירקות ומתי עדיין מותר באכילת עראי.\nמשניות ו-ח מגדירות את סוף העיבוד בתבואה, קטניות, יין, שמן, גרוגרות ועוד, ואת השאריות שמותר לאכול מהן.",
+  "topics": [
+   {
+    "term": "שלושת התנאים לחיוב במעשרות",
+    "explanation": "המשנה פותחת בכלל: פרי חייב במעשרות רק אם הוא אוכל, נשמר (יש לו בעלים) וגידוליו מן הארץ. הפקר, וכן כמהין ופטריות שאינם נזרעים, אינם בכלל.",
+    "mishnah": 1,
+    "anchors": [
+     "כל שהוא אוכל",
+     "ונשמר",
+     "וגדוליו מן הארץ"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 1:1:3",
+     "quote": "למדנו שאין חייב במעשר אלא היוצא מן השדה וראוי לאכילה ונשמר"
+    }
+   },
+   {
+    "term": "\"תחילתו אוכל וסופו אוכל\"",
+    "explanation": "ירקות ראויים לאכילה מיד בצמיחתם, ובעליהם מניחים אותם רק כדי שיגדלו, ולכן חייבים קטנים וגדולים. פירות האילן אינם ראויים בתחילה, ולכן חייבים רק משעה שנעשו פרי.",
+    "mishnah": 1,
+    "anchors": [
+     "וסופו אוכל"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 1:1:4",
+     "quote": "ותחלתו אוכל וסופו אוכל. הם מיני ירקות לפי שהם ראויות לאכילה תכף מצמיחתן"
+    }
+   },
+   {
+    "term": "עונת המעשרות",
+    "explanation": "לכל פרי סימן משלו להבשלה (תאנים כשמתחילות להתבשל, רימונים כשמתרככים, תמרים כשמתנפחים וכן הלאה). משלב זה הפרי חייב במעשרות.",
+    "mishnah": 2,
+    "anchors": [
+     "הַתְּאֵנִים, מִשֶּׁיַּבְחִילוּ"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 1:2:1",
+     "quote": "אמר התאנים משיבחילו פי' משיתחילו להתבשל"
+    }
+   },
+   {
+    "term": "אכילת עראי ואכילת קבע",
+    "explanation": "פרי שהגיע לעונתו נאסר תחילה באכילת קבע, ואכילת עראי מותרת עד שיגיע ל'גורן' שלו (סוף עיבודו, משנה ה). רק אז אסורה גם אכילת עראי לפני הפרשת מעשר.",
+    "mishnah": 2,
+    "anchors": [
+     "מֵאֵימָתַי הַפֵּרוֹת חַיָּבוֹת בַּמַּעַשְׂרוֹת"
+    ],
+    "source": {
+     "name": "תפארת ישראל (יכין)",
+     "ref": "Yachin on Mishnah Maasrot 1:10:1",
+     "quote": "פירות שאין תחלתן אוכל מאימתי אסור לאכלן קבע"
+    }
+   },
+   {
+    "term": "גורן למעשרות",
+    "explanation": "לכל תוצרת יש מעשה משלה המסיים את עיבודה וקובע אותה למעשר, כגון הסרת הפקס מקישואין ודלועין, או העמדת ערימה או אגידה בירקות. המשנה מונה זאת מין אחר מין.",
+    "mishnah": 5,
+    "anchors": [
+     "אֵיזֶהוּ גָּרְנָן לַמַּעֲשְׂרוֹת",
+     "מִשֶּׁיְּפַקְסוּ"
+    ],
+    "source": {
+     "name": "ר\"ש משנץ",
+     "ref": "Rash MiShantz on Mishnah Maasrot 1:5:2",
+     "quote": "משינטל פקס שלהן שיער הצומח בהן כעין נוצה"
+    }
+   },
+   {
+    "term": "אש קובעת למעשר",
+    "explanation": "מי שנותן שמן לקדרה או לאלפס כשהם רותחים נחשב כמבשל וקובע למעשר, ואסור לאכול ממנו עראי. אך נתינה לחמיטה או לכלי שני אינה נחשבת בישול.",
+    "mishnah": 7,
+    "anchors": [
+     "לַקְּדֵרָה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 1:7:10",
+     "quote": "דְּכָל זְמַן שֶׁהַיָּד סוֹלֶדֶת בָּהֶן חָשׁוּב כִּמְבַשֵּׁל וְקָבַע לַמַּעֲשֵׂר"
+    }
+   },
+   {
+    "term": "הכשר לטומאה",
+    "explanation": "במשנה ח נחלקים אם משקה ענבים שמחליקים בו עיגול דבלה נחשב משקה המכשיר לקבל טומאה. התנא קמא סובר שלא, ולכן העיגול לא הוכשר.",
+    "mishnah": 8,
+    "anchors": [
+     "לֹא הֻכְשָׁר"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 1:8:5",
+     "quote": "לֹא הֻכְשָׁר. הָעִגּוּל לְקַבֵּל טֻמְאָה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "האם כללי המשנה מן התורה?",
+    "pasuk": {
+     "text": "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 1:1",
+     "label": "משנה מעשרות א, א"
+    },
+    "question": "הברטנורא לומד את התנאים 'אוכל, נשמר, גדוליו מן הארץ' מן הפסוק במעשר. אם כן כל הדינים האלה מן התורה. אך האם מעשר פירות וירקות הוא באמת מן התורה?",
+    "asked_by": [
+     {
+      "name": "יש סדר למשנה",
+      "ref": "Yesh Seder LaMishnah on Mishnah Maasrot 1:1:1",
+      "era": "acharon",
+      "quote": "פשטן דברי הר\"ב נראה זה שכתב ילפינן מקרא וכו' א\"כ כל הני דתנן במשנה דין דאורייתא הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ר\"ש משנץ: מן התורה חייבים רק דגן תירוש ויצהר, והשאר מדרבנן עם אסמכתא.",
+      "sources": [
+       {
+        "name": "ר\"ש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 1:1:3",
+        "quote": "דמדאורייתא לא מחייבי אלא דגן תירוש ויצהר"
+       }
+      ]
+     },
+     {
+      "text": "יכין: יש אומרים שהוא מדרבנן, ומן התורה רק דגן תירוש ויצהר.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Maasrot 1:5:1",
+        "quote": "וי\"א דהיינו מדרבנן. אבל מדאוריי' אינו חייב בתרומות ובמעשרות רק דגן תירוש ויצהר"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא את הדעה ההפוכה: כל אוכל ונשמר וגדוליו מן הארץ חייב מן התורה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 1:1:3",
+        "quote": "דכל אוכל ונשמר וגדולו מן הארץ ומכניסו לקיום דמדאורייתא חייב במעשר ובתרומה"
+       }
+      ]
+     }
+    ],
+    "why": "מכריע אם כל הפרק הוא דין תורה או תקנת חכמים.",
+    "mishnah": 1,
+    "anchors": [
+     "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "מדוע הביא הרע\"ב פסוק זה?",
+    "pasuk": {
+     "text": "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 1:1",
+     "label": "משנה מעשרות א, א"
+    },
+    "question": "במקומות אחרים לומדים 'נשמר' מ'ובא הלוי', אך כאן הביא הרע\"ב 'זרעך'. מדוע שינה את הראיה?",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Maasrot 1:1:1",
+      "era": "acharon",
+      "quote": "והתי\"ט הרגיש שבמקומות אחרות הביא לזה ראיה מובא הלוי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר: בפסוק זה נכללו כל דיני המעשר שבמשנה, ואילו 'ובא הלוי' מלמד רק על הפקר.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maasrot 1:1:1",
+        "quote": "על כי בפסוק זה נכללו כל דיני המעשר דנזכרו הכא, משא\"כ בפסוק ובא הלוי דאין אנו לומדים משם כי אם דין ההפקר"
+       }
+      ]
+     },
+     {
+      "text": "ר\"ש משנץ מביא את הירושלמי הלומד הפקר מ'ובא הלוי'.",
+      "sources": [
+       {
+        "name": "ר\"ש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 1:1:3",
+        "quote": "והפקר מדכתיב (שם) ובא הלוי כי אין לו חלק ונחלה עמך"
+       }
+      ]
+     }
+    ],
+    "why": "מראה מה למד הרע\"ב מכל פסוק.",
+    "mishnah": 1,
+    "anchors": [
+     "כָּל שֶׁהוּא אֹכֶל, וְנִשְׁמָר, וְגִדּוּלָיו מִן הָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "עונת המעשרות מול שנת המעשר",
+    "pasuk": {
+     "text": "מֵאֵימָתַי הַפֵּרוֹת חַיָּבוֹת בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 1:2",
+     "label": "משנה מעשרות א, ב"
+    },
+    "question": "לענין שנת המעשר הולכים אחר החנטה, ואילו כאן הפרי חייב משהבשיל. איך תולה הרמב\"ם את שנת המעשר בעונת המעשרות?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:2:1",
+      "era": "acharon",
+      "quote": "ואיך תולה הרמב\"ם שנת המעשר בעונת המעשרות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי עקיבא איגר עצמו מבחין: החיוב תלוי בגמר מלאכה, אך לשנת המעשר הולכים אחר החנטה.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:2:1",
+        "quote": "אבל לענין שנת המעשר אזלינן בתר חנטה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם בפירושו: פירות האילן חייבים רק משנעשו פרי.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 1:2:1",
+        "quote": "שפירות האילן אינן חייבות במעשר עד שיעשו פרי"
+       }
+      ]
+     }
+    ],
+    "why": "בוחן כיצד הרמב\"ם מחבר שתי שיטות תאריך שונות.",
+    "mishnah": 2,
+    "anchors": [
+     "מֵאֵימָתַי הַפֵּרוֹת חַיָּבוֹת בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "מדוע 'משתצמח' רק בתלתן?",
+    "pasuk": {
+     "text": "התלתן משתצמח התבואה והזיתים",
+     "ref": "Mishnah Maasrot 1:3",
+     "label": "משנה מעשרות א, ג"
+    },
+    "question": "כל תוצרת פטורה עד שראויה לזריעה. מדוע המשנה מציינת סימן של זריעה רק בתלתן?",
+    "asked_by": [
+     {
+      "name": "תפארת ישראל (יכין)",
+      "ref": "Yachin on Mishnah Maasrot 1:32:1",
+      "era": "acharon",
+      "quote": "תמוה מ\"ש דנקט כה\"ג רק גבי תלתן. הרי כל המינין פטורים ממעשרות עד שראויין לזריעה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "יכין: בתלתן יש סימן, כשנותנים למים רוב הגרעין שוקע, ואין כל הגרעינין שווים ולכן צריך לבדוק כל אחד.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Maasrot 1:32:1",
+        "quote": "ונ\"ל דלהכי נקט בירושלמי שבתלתן יש סי' כשנותנו למים נשקע' רוב הגרעין"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם מפרש 'משתצמח': שיהיה בשל עד שיצמח אם יזרעו אותו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 1:3:4",
+        "quote": "כדי שתזרע ותצמח ענינו שיהיה זה התלתן כ\"כ קשה ומבושל שיהי' צומח כשיזרעו אותו"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שהכשירות לזריעה היא קריטריון כללי.",
+    "mishnah": 3,
+    "anchors": [
+     "התלתן משתצמח התבואה והזיתים"
+    ]
+   },
+   {
+    "title": "שקדים מרים ומתוקים – ומתי?",
+    "pasuk": {
+     "text": "הַחַיָּב בַּשְּׁקֵדִים הַמָּרִים פָּטוּר בַּמְּתוּקִים",
+     "ref": "Mishnah Maasrot 1:4",
+     "label": "משנה מעשרות א, ד"
+    },
+    "question": "המשנה אומרת שהחייב בשקדים מרים פטור במתוקים. לחם שמים שואל: האין זה סותר את משנת שביעית שפירות חייבים בעונת המעשרות?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 1:4:1",
+      "era": "acharon",
+      "quote": "החייב בשקדים המרים פטור במתוקים קשיא לי הא תנן פ\"ד דשביעית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים: אפשר שהתנא קמא סובר כך בשקדים, כי רבי יהודה חולק רק על האגוזים.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 1:4:1",
+        "quote": "ואפשר דת\"ק הכי ס\"ל בשקדים. דלא פליג ר\"י אלא אאגוזים"
+       }
+      ]
+     },
+     {
+      "text": "יכין: שקדים מרים ראויים לאכילה רק בקטנותם, ובכל מצב פטורים.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Maasrot 1:9:1",
+        "quote": "כשקדים המרים דרק בתחלתן חזו לאכילה"
+       }
+      ]
+     }
+    ],
+    "why": "בוחן את המשנה מול משנה מקבילה בשביעית.",
+    "mishnah": 4,
+    "anchors": [
+     "הַחַיָּב בַּשְּׁקֵדִים הַמָּרִים פָּטוּר בַּמְּתוּקִים"
+    ]
+   },
+   {
+    "title": "נטילה מן הקטעים אחרי מירוח",
+    "pasuk": {
+     "text": "אַף עַל פִּי שֶׁמֵּרַח נוֹטֵל מִן הַקֻּטָּעִים וּמִן הַצְּדָדִים",
+     "ref": "Mishnah Maasrot 1:6",
+     "label": "משנה מעשרות א, ו"
+    },
+    "question": "אם מלאכת התבואה נגמרה, מדוע מותר לאכול עראי מן הקטעים? במקום אחר התורם בלבו על הקטעים תרומתו תרומה, משמע שגמורים.",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Maasrot 1:6:8",
+      "era": "acharon",
+      "quote": "ותימא דבפ' ה' משנה ד' תנן שהתורם בלבו על הקוטעין ועל הצדדין ועל מה שבתוך התבן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר: כיון שהתרומה קובעת למעשרות, מתוך שנתן דעתו לתרום ולא בירר, אינו רוצה לבררם עוד ונקבעו.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maasrot 1:6:8",
+        "quote": "ואפשר לומר דהואיל והתרומה קובעת למעשרות (לקמן פ\"ב מ\"ד) מדנתן דעתו לתרום ועדיין לא בירר"
+       }
+      ]
+     }
+    ],
+    "why": "מיישב שתי משניות על מועד גמר התבואה.",
+    "mishnah": 6,
+    "anchors": [
+     "אַף עַל פִּי שֶׁמֵּרַח נוֹטֵל מִן הַקֻּטָּעִים וּמִן הַצְּדָדִים"
+    ]
+   },
+   {
+    "title": "האם הרמב\"ם סותר עצמו בדין אש?",
+    "pasuk": {
+     "text": "אֲבָל לֹא יִתֵּן לַקְּדֵרָה וְלַלְּפָס כְּשֶׁהֵן רוֹתְחִין",
+     "ref": "Mishnah Maasrot 1:7",
+     "label": "משנה מעשרות א, ז"
+    },
+    "question": "פירוש הרמב\"ם קובע שבישול קובע למעשר, אך בחיבורו כתב שהאש קובעת רק בדבר שנגמרה מלאכתו. אם כן מדוע המשנה אוסרת גם כשלא נגמרה מלאכתו?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 1:7:2-4",
+      "era": "acharon",
+      "quote": "הא מילתא קשי' לי טובא דהא בהדיא כתב בחבורו ריש פ\"ג. דאין האש קובעת אלא בדבר שנגמרה מלאכתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ר\"ש משנץ: מתבשל נחשב כגמר מלאכה כאילו ירד לעוקה.",
+      "sources": [
+       {
+        "name": "ר\"ש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 1:7:7",
+        "quote": "דכיון שמתבשל שם חשוב כגמר מלאכה כאילו ירד לעוקה"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: כל זמן שהיד סולדת בו חשוב כמבשל וקובע למעשר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 1:7:10",
+        "quote": "דְּכָל זְמַן שֶׁהַיָּד סוֹלֶדֶת בָּהֶן חָשׁוּב כִּמְבַשֵּׁל וְקָבַע לַמַּעֲשֵׂר"
+       }
+      ]
+     }
+    ],
+    "why": "מראה את הטעם שבגללו האש קובעת למעשר.",
+    "mishnah": 7,
+    "anchors": [
+     "אֲבָל לֹא יִתֵּן לַקְּדֵרָה וְלַלְּפָס כְּשֶׁהֵן רוֹתְחִין"
+    ]
+   },
+   {
+    "title": "האם משקה ענבים נחשב משקה?",
+    "pasuk": {
+     "text": "הַמַּחֲלִיק בַּעֲנָבִים לֹא הֻכְשָׁר",
+     "ref": "Mishnah Maasrot 1:8",
+     "label": "משנה מעשרות א, ח"
+    },
+    "question": "הרע\"ב אומר שלא הוכשר כי המשקה לא חשוב. אך להלכה משקה הבא לאוכל כאוכל דמי, אם כן למה לא יחשב?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:8:1",
+      "era": "acharon",
+      "quote": "וקשה לי דהרי זה רק לאוקימתא דשבת (דף קמ\"ה ע\"א) גבי חולב לקדירה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי עקיבא איגר מציע שהר\"ש והרע\"ב סוברים כתוספות בשם ר\"ח.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 1:8:1",
+        "quote": "ואפשר דר\"ש והרע\"ב ס\"ל כתוס' שם בשם ר\"ח"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: תנא קמא ורבי יהודה חלוקים אם משקה העומד לצחצח חשוב משקה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 1:8:5",
+        "quote": "וּבְמַשְׁקֶה הָעוֹמֵד לְצַחְצֵחַ פְּלִיגֵי"
+       }
+      ]
+     }
+    ],
+    "why": "חושף את המחלוקת העומדת ביסוד הדין.",
+    "mishnah": 8,
+    "anchors": [
+     "הַמַּחֲלִיק בַּעֲנָבִים לֹא הֻכְשָׁר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "יש סדר למשנה",
+   "ר\"ש משנץ",
+   "תפארת ישראל (יכין)",
+   "מלאכת שלמה",
+   "הון עשיר",
+   "תוספות רבי עקיבא איגר",
+   "רמב\"ם",
+   "לחם שמים",
+   "ברטנורא"
+  ]
+ }
 }
