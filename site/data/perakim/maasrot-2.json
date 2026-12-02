@@ -1,4 +1,9 @@
 {
+ "date": "2026-12-02",
+ "hebrew_date": {
+  "hebrew": "כ״ב בכסלו תשפ״ז",
+  "english": "22 Kislev 5787"
+ },
  "masechet": "maasrot",
  "perek": 2,
  "ref": "Mishnah Maasrot 2",
@@ -35,5 +40,835 @@
    "he": "הָיָה עוֹשֶׂה בִלְבָסִים, לֹא יֹאכַל בִּבְנוֹת שֶׁבַע. בִּבְנוֹת שֶׁבַע, לֹא יֹאכַל בִּלְבָסִים. אֲבָל מוֹנֵעַ הוּא אֶת עַצְמוֹ עַד שֶׁמַּגִּיעַ לִמְקוֹם הַיָּפוֹת וְאוֹכֵל. הַמַּחֲלִיף עִם חֲבֵרוֹ, זֶה לֶאֱכֹל וְזֶה לֶאֱכֹל, זֶה לִקְצוֹת וְזֶה לִקְצוֹת, זֶה לֶאֱכֹל וְזֶה לִקְצוֹת, חַיָּב. רַבִּי יְהוּדָה אוֹמֵר, הַמַּחֲלִיף לֶאֱכֹל, חַיָּב, וְלִקְצוֹת, פָּטוּר: \n",
    "en": "If a man is working [as a hired worker] among cooking figs, he may not eat of white figs, and if among white figs, he may not eat of cooking figs, but he may restrain himself until he reaches the place where there are the better figs, and then he may eat. If a man exchanges with his friend either [figs] for eating for [figs] for eating, or [figs] to be dried for figs [to be dried], of figs [for eating] for figs [to be dried], then he is liable to give tithes. Rabbi Judah says: one who exchanges [figs] for [other figs for eating] is liable, but [if for figs] for drying he is exempt."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 A man walking in the market says \"Take figs for yourselves\": they may eat casually and are exempt, but if they bring them into their houses they must tithe as certain; if he said \"bring them into your houses\" they may not eat casually and must tithe as demai.\nMishnah 2 People sitting at a gate or a shop who are told \"take figs\" may eat, but the owner of the gate or shop is liable; Rabbi Yehudah exempts him until he turns or changes his seat.\nMishnah 3 One bringing produce up from the Galilee to Judea may eat until he reaches his destination, and Rabbi Meir says until the place of Shabbat rest; peddlers may eat until the place they lodge, and Rabbi Yehudah says the first house.\nMishnah 4 Rabbi Eliezer forbids eating produce whose terumah was taken before its work was finished, the sages permit it except for a basket of figs, and Rabbi Shimon permits even that.\nMishnayot 5-6 Buying figs for an issar: Rabbi Meir requires tithing, Rabbi Yehudah exempts one by one but obligates if he gathered two; buying a fruit one will pick is exempt, but fruit bought attached to the ground is eaten in the usual way.\nMishnayot 7-8 A hired worker may eat and is exempt as long as he eats by Torah law, but his son is liable; and exchanges of figs are liable, though Rabbi Yehudah exempts exchanges for drying.",
+  "topics": [
+   {
+    "term": "Gift versus sale (matanah and mikach)",
+    "explanation": "Produce becomes obligated in tithes (is 'fixed', kavua) when it is sold, but not when it is merely given as a gift. So a seller who announces 'take figs' as a free gift does not fix the figs for tithing, and the recipients may eat from them casually.",
+    "mishnah": 1,
+    "anchors": [
+     "אוֹכְלִין וּפְטוּרִין"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 2:1:2",
+     "quote": "מתנה אינה קובעת"
+    }
+   },
+   {
+    "term": "Chance eating (achilat arai) and 'seeing the face of the house'",
+    "explanation": "Eating casually, not as a set meal, is permitted before produce is fixed for tithing. Once the produce has entered the house ('seen the face of the house'), it is fixed and even a chance bite is forbidden until tithes are separated.",
+    "mishnah": 1,
+    "anchors": [
+     "עֲרַאי"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 2:1:1",
+     "quote": "נאמר שהם ראו פני הבית ולפיכך לא יאכל מהם עראי"
+    }
+   },
+   {
+    "term": "Demai (doubtfully tithed produce)",
+    "explanation": "Demai is produce bought from an am ha'aretz, which may or may not have been tithed. It is tithed out of doubt: the terumat ma'aser goes to the Kohen, and the separator keeps the first tithe and the poor tithe for himself.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵינָם מְתַקְּנִים אֶלָּא דְמָאי"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 2:1:4",
+     "quote": "ונותן תרומת מעשר לכהן ומעשר ראשון ועני נוטל לעצמו"
+    }
+   },
+   {
+    "term": "A courtyard or place where a person is not ashamed to eat",
+    "explanation": "What fixes produce for tithing is the owner's own place of sitting. A person's own shop or gate is such a place, and Rabbi Yehudah says it fixes only where the owner would not be embarrassed to eat; the Rambam says the halakhah does not follow him.",
+    "mishnah": 2,
+    "anchors": [
+     "וּבַעַל הַשַּׁעַר וּבַעַל הַחֲנוּת חַיָּבִין"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 2:2:1",
+     "quote": "מקום ישיבתו נקבעים במעשרות מחמתו ואין הלכה כר' יהודה"
+    }
+   },
+   {
+    "term": "Place of Shabbat rest (mekom hashvitah)",
+    "explanation": "A traveler carrying produce may eat casually from it until he reaches his destination. Rabbi Meir sets the endpoint earlier, at the place where he intends to rest on Shabbat, since arriving there fixes the produce for tithing.",
+    "mishnah": 3,
+    "anchors": [
+     "עַד שֶׁהוּא מַגִּיעַ לִמְקוֹם הַשְּׁבִיתָה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 2:3:3",
+     "quote": "למקום שהוא רוצה לנוח שם בשבת"
+    }
+   },
+   {
+    "term": "Completion of work (gemar melakhah)",
+    "explanation": "Each fruit has its own point at which its processing is considered complete, and only then does tithing apply fully. Rabbi Eliezer treats terumah taken before that point as fixing the produce; the sages disagree.",
+    "mishnah": 4,
+    "anchors": [
+     "עַד שֶׁלֹּא נִגְמְרָה מְלַאכְתָּן"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 2:4:1",
+     "quote": "שלא הגיע גרנן למעשר"
+    }
+   },
+   {
+    "term": "Gathering two together (tzeref)",
+    "explanation": "Taking one fruit at a time is like eating from the field; taking two at once counts as gathering, which resembles the threshing-floor and fixes the produce. This is why gathering two makes one liable.",
+    "mishnah": 5,
+    "anchors": [
+     "וְאִם צֵרַף, חַיָּב"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 2:5:2",
+     "quote": "שלקח בעל הגנה שתים כאחת"
+    }
+   },
+   {
+    "term": "A worker's right to eat from what he harvests",
+    "explanation": "By Torah law (Devarim 23:25), a worker may eat from the produce he is working on, and so he is exempt from tithing it. A worker working on detached produce still unfinished is exempt too, since he eats at the time of work.",
+    "mishnah": 7,
+    "anchors": [
+     "הָאוֹכֵל מִן הַתּוֹרָה, פָּטוּר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 2:7:1",
+     "quote": "פטור מן המעשרות לפי שהוא תלוש ולא נגמרה מלאכתו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why exempt when it might already be fixed?",
+    "pasuk": {
+     "text": "אוֹכְלִין וּפְטוּרִין. לְפִיכָךְ אִם הִכְנִיסוּ לְבָתֵּיהֶם",
+     "ref": "Mishnah Maasrot 2:1",
+     "label": "Mishnah Maasrot 2:1"
+    },
+    "question": "Bartenura explains that the figs are exempt because we say 'perhaps they did not see the face of the house.' Lechem Shamayim asks: if this is only a doubt, a doubt about a Torah-level obligation should lead to tithing as demai, and why, if they brought it home, do we then require full tithing rather than demai?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:1:5-6",
+      "quote": "וקשיא לי דאף למאי דתרגימנא לעיל אליביה",
+      "era": "acharon"
+     },
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:1:5-6",
+      "quote": "ואמאי כיון דמספקא מילתא. אימר ראו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the giver is understood to give a gift, and a gift does not fix produce for tithing.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 2:1:2",
+        "quote": "מתנה יהיב להו ומתנה אינה קובעת"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: the announcer gives only for eating casually, like a gift, and it does not fix produce for tithing the way a sale does.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 2:1:1",
+        "quote": "והוא כנותן מתנה ואין המתנה קובעת למעשר כמו המכר"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether the mishnah rules by presumption or by doubt, which affects what must be tithed.",
+    "mishnah": 1,
+    "anchors": [
+     "אוֹכְלִין וּפְטוּרִין. לְפִיכָךְ אִם הִכְנִיסוּ לְבָתֵּיהֶם"
+    ]
+   },
+   {
+    "title": "Is the shop owner's produce 'in the street'?",
+    "pasuk": {
+     "text": "וּבַעַל הַשַּׁעַר וּבַעַל הַחֲנוּת חַיָּבִין",
+     "ref": "Mishnah Maasrot 2:2",
+     "label": "Mishnah Maasrot 2:2"
+    },
+    "question": "The mishnah says the owner of the gate or shop is liable. Tosafot Yom Tov says we must explain that the produce was lying in the street, for if it were in the gate or shop it would already be fixed. Lechem Shamayim asks further: if the owner is an am ha'aretz, why would he obey us and tithe?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:2:1",
+      "quote": "וצריכין לומר שהפירות מונחים בשוק",
+      "era": "acharon"
+     },
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:2:5-6",
+      "quote": "וקשה הכא דבעל השער ע\"ה הוא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: a person's own house fixes produce for him, but not for others.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 2:2:2",
+        "quote": "דביתו של אדם טובל לו אבל לא לאחרים"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, citing the Rambam: those sitting in the gate or shop are like people told 'bring it into your houses,' since the gate and shop are their own place.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:2:1",
+        "quote": "שנמצא כאומר לאלו טלו והכניסו לבתיכם שהרי הם כבתיהם"
+       }
+      ]
+     }
+    ],
+    "why": "It tells us who is liable for the tithes when the seller gives the produce away.",
+    "mishnah": 2,
+    "anchors": [
+     "וּבַעַל הַשַּׁעַר וּבַעַל הַחֲנוּת חַיָּבִין"
+    ]
+   },
+   {
+    "title": "Which way does he turn back?",
+    "pasuk": {
+     "text": "הַמַּעֲלֶה פֵרוֹת מִן הַגָּלִיל לִיהוּדָה, אוֹ עוֹלֶה לִירוּשָׁלַיִם, אוֹכֵל מֵהֶם עַד שֶׁהוּא מַגִּיעַ לְמָקוֹם שֶׁהוּא הוֹלֵךְ",
+     "ref": "Mishnah Maasrot 2:3",
+     "label": "Mishnah Maasrot 2:3"
+    },
+    "question": "The mishnah says 'and so in Judea.' The Rashash finds it seemingly astonishing: if one who has not yet reached Judea turns back, he is still standing in the Galilee, so what does 'until he reaches the Galilee' mean?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maasrot 2:3:1",
+      "quote": "לכאורה תמוה כיון דלא הגיע ליהודה א\"כ עדיין עומד בגליל",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: if before reaching Judea he changed his mind and returns the produce to the Galilee, he eats casually on the way until he reaches the Galilee.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 2:3:2",
+        "quote": "אם קודם שהגיע ליהודה נמלך להחזירן לגליל"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh cites another reading: the mishnah means one who returns from Jerusalem home and takes produce from Jerusalem with him.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 2:3:3",
+        "quote": "אלא פירושו שחוזר מירושלים לביתו ולוקח מירושלים עמו פירות להוליך לביתו"
+       }
+      ]
+     }
+    ],
+    "why": "It determines where the casual-eating permission ends on the return trip.",
+    "mishnah": 3,
+    "anchors": [
+     "הַמַּעֲלֶה פֵרוֹת מִן הַגָּלִיל לִיהוּדָה, אוֹ עוֹלֶה לִירוּשָׁלַיִם, אוֹכֵל מֵהֶם עַד שֶׁהוּא מַגִּיעַ לְמָקוֹם שֶׁהוּא הוֹלֵךְ"
+    ]
+   },
+   {
+    "title": "What makes gathering two figs a liability?",
+    "pasuk": {
+     "text": "וְאִם צֵרַף, חַיָּב",
+     "ref": "Mishnah Maasrot 2:5",
+     "label": "Mishnah Maasrot 2:5"
+    },
+    "question": "Rabbi Yehudah says that eating one at a time is exempt, but gathering is liable. The Melekhet Shelomoh, citing Rabbi Yosef, finds this requires further study, since Rabbi Yehudah might permit taking one in the right hand and one in the left.",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maasrot 2:5:1",
+      "quote": "שר' יהודה סובר בכל אלה שמותר ליקח א' בימינו ואחת בשמאלו וכו' וצ\"ע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: 'tzeref' means the owner of the garden took two at once and gave them, and then he is liable.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 2:5:2",
+        "quote": "שלקח בעל הגנה שתים כאחת ונתן לו חייב"
+       }
+      ]
+     },
+     {
+      "text": "Ikar Tosafot Yom Tov, citing Rashi: there is no threshing-floor without gathering, and gathering is no less than two.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 2:5:1",
+        "quote": "אין גורן בלא קבוץ ואין קבוץ פחות משתים"
+       }
+      ]
+     },
+     {
+      "text": "Rashash: if he joined two together it is like the end of work, which is called the threshing-floor.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Maasrot 2:5:1",
+        "quote": "ואם צרף שנים הוה כג\"מ דאיקרי גורן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why the number two, not a single fruit, is the measure of a threshing-floor.",
+    "mishnah": 5,
+    "anchors": [
+     "וְאִם צֵרַף, חַיָּב"
+    ]
+   },
+   {
+    "title": "'My son in lieu of my wage': whose wage?",
+    "pasuk": {
+     "text": "אוֹ שֶׁיֹּאכַל בְּנִי בִּשְׂכָרִי",
+     "ref": "Mishnah Maasrot 2:7",
+     "label": "Mishnah Maasrot 2:7"
+    },
+    "question": "Rashi explains 'in my wage' as the wage that was fixed for me, while the Tosafot explain it as 'in my place.' Lechem Shamayim asks why Rashi must say so: even a full purchase fixes only produce whose work is done, and this is for drying, whose work is not yet finished, so why is the son liable?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:7:5-7",
+      "quote": "קשיא ליה הלא אפי' מקח גמור אינו קובע אלא בדבר שנגמרה מלאכתו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: Rashi explains it as the wage I fixed, and the Tosafot explain 'in my place', liable even for what the father would have eaten.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:7:2",
+        "quote": "פי' רש\"י בבבא מציעא ד' צב בשכר שקצצת לי. והתוס' מפרשים בשכרי היינו תחתי"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: his son's eating is a purchase and it fixes produce.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 2:7:3",
+        "quote": "אכילת בנו הוי מקח וקובע"
+       }
+      ]
+     }
+    ],
+    "why": "It distinguishes a worker's own right under the Torah from rights he gives to others.",
+    "mishnah": 7,
+    "anchors": [
+     "אוֹ שֶׁיֹּאכַל בְּנִי בִּשְׂכָרִי"
+    ]
+   },
+   {
+    "title": "Why is exchanging for drying exempt?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר, הַמַּחֲלִיף לֶאֱכֹל, חַיָּב, וְלִקְצוֹת, פָּטוּר",
+     "ref": "Mishnah Maasrot 2:8",
+     "label": "Mishnah Maasrot 2:8"
+    },
+    "question": "Rabbi Yehudah exempts exchanging figs for drying, while the sages obligate. Lechem Shamayim asks why the first tanna obligates in every case, and the Tosafot Yom Tov limits the exemption to eating one by one.",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:8:1-7",
+      "quote": "וטעמא דת\"ק דמחייב בלקצות בכל גוונא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: a purchase does not fix produce whose work is not yet finished, and the halakhah follows Rabbi Yehudah.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 2:8:8",
+        "quote": "דאין מקח קובע בדבר שלא נגמרה מלאכתו"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: even for Rabbi Yehudah the exemption applies only when eating one by one, not joining two.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:8:2",
+        "quote": "דאף לר' יהודה ע\"כ לא פטר בלקצות. אלא כשאוכל אחת אחת"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: the first tanna holds that a buyer 'has his eyes on his purchase.'",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 2:8:1-7",
+        "quote": "דס\"ל דלוקח עיניו במקחו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how far the principle that a sale only fixes finished produce extends.",
+    "mishnah": 8,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר, הַמַּחֲלִיף לֶאֱכֹל, חַיָּב, וְלִקְצוֹת, פָּטוּר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Lechem Shamayim",
+   "Bartenura",
+   "Rambam",
+   "Tosafot Yom Tov",
+   "Rashash",
+   "Melekhet Shelomoh",
+   "Ikar Tosafot Yom Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א האומר בשוק \"טלו לכם תאנים\" אוכלים ופטורים, אך אם הכניסו לבתיהם מתקנים ודאי; ואם אמר \"הכניסו לבתיכם\" אינם אוכלים עראי ומתקנים דמאי.\nמשנה ב היושבים בשער או בחנות שנאמר להם \"טלו תאנים\" אוכלים, אך בעל השער והחנות חייבים; רבי יהודה פוטר עד שיחזיר פניו או ישנה מקומו.\nמשנה ג המעלה פירות מהגליל ליהודה אוכל עד שמגיע למקומו, ורבי מאיר אומר עד מקום השביתה; הרוכלים עד מקום הלינה, ורבי יהודה אומר הבית הראשון.\nמשנה ד רבי אליעזר אוסר פירות שנתרמו לפני גמר מלאכתן, וחכמים מתירים חוץ מכלכלת תאנים, ורבי שמעון מתיר גם אותה.\nמשניות ה-ו הלוקח תאנים באיסר: רבי מאיר מחייב מעשר, ורבי יהודה פוטר אחת אחת וחייב אם צירף; ולוקח פרי שיבחר ממנו אוכל, אך מה שקנה במחובר לקרקע אוכל כדרכו.\nמשניות ז-ח הפועל אוכל ופטור כל עוד הוא אוכל מן התורה, אך בנו חייב; והמחליפים חייבים, ורבי יהודה פוטר בהחלפה לקצות.",
+  "topics": [
+   {
+    "term": "מתנה ומקח",
+    "explanation": "פירות נקבעים למעשר כשהם נמכרים, אבל לא כשהם ניתנים במתנה בלבד. לכן מי שמכריז 'טלו לכם תאנים' כמתנה אינו קובע את התאנים למעשר, והנוטלים רשאים לאכול מהן אכילת עראי.",
+    "mishnah": 1,
+    "anchors": [
+     "אוֹכְלִין וּפְטוּרִין"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 2:1:2",
+     "quote": "מתנה אינה קובעת"
+    }
+   },
+   {
+    "term": "אכילת עראי ו'ראו פני הבית'",
+    "explanation": "אכילת עראי מותרת לפני שהפירות נקבעו למעשר. משהכניסום לבית ('ראו פני הבית') הם נקבעים, ואף אכילת עראי אסורה עד שיופרשו המעשרות.",
+    "mishnah": 1,
+    "anchors": [
+     "עֲרַאי"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 2:1:1",
+     "quote": "נאמר שהם ראו פני הבית ולפיכך לא יאכל מהם עראי"
+    }
+   },
+   {
+    "term": "דמאי",
+    "explanation": "דמאי הוא פרי שנלקח מעם הארץ וספק אם עושר. מפרישים ממנו מספק: תרומת מעשר לכהן, ומעשר ראשון ומעשר עני נשארים אצל המפריש.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵינָם מְתַקְּנִים אֶלָּא דְמָאי"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 2:1:4",
+     "quote": "ונותן תרומת מעשר לכהן ומעשר ראשון ועני נוטל לעצמו"
+    }
+   },
+   {
+    "term": "חצר שאין אדם בוש לאכול בה",
+    "explanation": "מה שקובע פירות למעשר הוא מקום ישיבתו של בעל הבית. חנותו ושערו של אדם הם מקום כזה; רבי יהודה אומר שהם קובעים רק במקום שאין האדם בוש לאכול בו, והרמב\"ם פוסק שאין הלכה כמותו.",
+    "mishnah": 2,
+    "anchors": [
+     "וּבַעַל הַשַּׁעַר וּבַעַל הַחֲנוּת חַיָּבִין"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 2:2:1",
+     "quote": "מקום ישיבתו נקבעים במעשרות מחמתו ואין הלכה כר' יהודה"
+    }
+   },
+   {
+    "term": "מקום השביתה",
+    "explanation": "הנושא פירות בדרך רשאי לאכול מהם עראי עד שיגיע ליעדו. רבי מאיר מקדים את הנקודה למקום שבו הוא רוצה לנוח בשבת, שכן הגעה לשם קובעת את הפירות למעשר.",
+    "mishnah": 3,
+    "anchors": [
+     "עַד שֶׁהוּא מַגִּיעַ לִמְקוֹם הַשְּׁבִיתָה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 2:3:3",
+     "quote": "למקום שהוא רוצה לנוח שם בשבת"
+    }
+   },
+   {
+    "term": "גמר מלאכה",
+    "explanation": "לכל פרי יש שלב שבו עיבודו נחשב גמור, ורק אז חל חיוב המעשר במלואו. רבי אליעזר סובר שתרומה שהופרשה לפני כן קובעת את הפירות; חכמים חולקים.",
+    "mishnah": 4,
+    "anchors": [
+     "עַד שֶׁלֹּא נִגְמְרָה מְלַאכְתָּן"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 2:4:1",
+     "quote": "שלא הגיע גרנן למעשר"
+    }
+   },
+   {
+    "term": "צירוף שתים",
+    "explanation": "לקיחת פרי אחד אחד דומה לאכילה בשדה; לקיחת שניים יחד נחשבת כקיבוץ, הדומה לגורן, וקובעת את הפירות. לכן מי שצירף שניים חייב.",
+    "mishnah": 5,
+    "anchors": [
+     "וְאִם צֵרַף, חַיָּב"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 2:5:2",
+     "quote": "שלקח בעל הגנה שתים כאחת"
+    }
+   },
+   {
+    "term": "זכות הפועל לאכול",
+    "explanation": "מן התורה (דברים כג, כה) הפועל אוכל מן הפירות שהוא עובד בהם ופטור ממעשר. גם הפועל בפירות תלושים שלא נגמרה מלאכתם פטור, כי הוא אוכל בשעת המלאכה.",
+    "mishnah": 7,
+    "anchors": [
+     "הָאוֹכֵל מִן הַתּוֹרָה, פָּטוּר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 2:7:1",
+     "quote": "פטור מן המעשרות לפי שהוא תלוש ולא נגמרה מלאכתו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה פטורים אם אולי כבר נקבעו?",
+    "pasuk": {
+     "text": "אוֹכְלִין וּפְטוּרִין. לְפִיכָךְ אִם הִכְנִיסוּ לְבָתֵּיהֶם",
+     "ref": "Mishnah Maasrot 2:1",
+     "label": "משנה מעשרות ב, א"
+    },
+    "question": "הברטנורא מסביר שהתאנים פטורות משום שאומרים 'שמא לא ראו פני הבית'. הלחם שמים שואל: אם זה ספק בלבד, ספק בחיוב מן התורה היה צריך להצריך הפרשת דמאי, ומדוע כשהכניסו לבתיהם נדרשים להפריש כודאי?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:1:5-6",
+      "quote": "וקשיא לי דאף למאי דתרגימנא לעיל אליביה",
+      "era": "acharon"
+     },
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:1:5-6",
+      "quote": "ואמאי כיון דמספקא מילתא. אימר ראו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: הנותן נחשב כנותן מתנה, ומתנה אינה קובעת למעשר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 2:1:2",
+        "quote": "מתנה יהיב להו ומתנה אינה קובעת"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: המכריז נותן רק לאכילת עראי, כמתנה, והיא אינה קובעת למעשר כמו המכר.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 2:1:1",
+        "quote": "והוא כנותן מתנה ואין המתנה קובעת למעשר כמו המכר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה אם המשנה הולכת לפי חזקה או לפי ספק, ומכאן מה צריך לעשר.",
+    "mishnah": 1,
+    "anchors": [
+     "אוֹכְלִין וּפְטוּרִין. לְפִיכָךְ אִם הִכְנִיסוּ לְבָתֵּיהֶם"
+    ]
+   },
+   {
+    "title": "האם פירות בעל החנות מונחים בשוק?",
+    "pasuk": {
+     "text": "וּבַעַל הַשַּׁעַר וּבַעַל הַחֲנוּת חַיָּבִין",
+     "ref": "Mishnah Maasrot 2:2",
+     "label": "משנה מעשרות ב, ב"
+    },
+    "question": "המשנה אומרת שבעל השער או החנות חייב. התוספות יום טוב אומר שצריך לפרש שהפירות מונחים בשוק, שכן אילו היו בשער או בחנות כבר היו נקבעים. הלחם שמים שואל עוד: אם בעל החנות עם הארץ, למה יציית לנו ויעשר?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:2:1",
+      "quote": "וצריכין לומר שהפירות מונחים בשוק",
+      "era": "acharon"
+     },
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:2:5-6",
+      "quote": "וקשה הכא דבעל השער ע\"ה הוא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: ביתו של אדם קובע לו, אבל לא לאחרים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 2:2:2",
+        "quote": "דביתו של אדם טובל לו אבל לא לאחרים"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב, בשם הרמב\"ם: היושבים בשער או בחנות הם כמי שנאמר להם 'הכניסו לבתיכם', שהרי השער והחנות הם מקומם.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:2:1",
+        "quote": "שנמצא כאומר לאלו טלו והכניסו לבתיכם שהרי הם כבתיהם"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מי חייב במעשרות כשהמוכר מחלק את הפירות.",
+    "mishnah": 2,
+    "anchors": [
+     "וּבַעַל הַשַּׁעַר וּבַעַל הַחֲנוּת חַיָּבִין"
+    ]
+   },
+   {
+    "title": "לאיזה כיוון חוזר?",
+    "pasuk": {
+     "text": "הַמַּעֲלֶה פֵרוֹת מִן הַגָּלִיל לִיהוּדָה, אוֹ עוֹלֶה לִירוּשָׁלַיִם, אוֹכֵל מֵהֶם עַד שֶׁהוּא מַגִּיעַ לְמָקוֹם שֶׁהוּא הוֹלֵךְ",
+     "ref": "Mishnah Maasrot 2:3",
+     "label": "משנה מעשרות ב, ג"
+    },
+    "question": "המשנה אומרת 'וכן ביהודה'. הרש\"ש כותב שלכאורה תמוה: אם טרם הגיע ליהודה וחזר, הוא עדיין עומד בגליל, ומה פירוש 'עד שיגיע לגליל'?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maasrot 2:3:1",
+      "quote": "לכאורה תמוה כיון דלא הגיע ליהודה א\"כ עדיין עומד בגליל",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: אם קודם שהגיע ליהודה נמלך להחזירן לגליל, אוכל מהן עראי בדרך עד שיגיע לגליל.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 2:3:2",
+        "quote": "אם קודם שהגיע ליהודה נמלך להחזירן לגליל"
+       }
+      ]
+     },
+     {
+      "text": "המלאכת שלמה מביא פירוש אחר: המשנה מדברת במי שחוזר מירושלים לביתו ולוקח עמו פירות מירושלים.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 2:3:3",
+        "quote": "אלא פירושו שחוזר מירושלים לביתו ולוקח מירושלים עמו פירות להוליך לביתו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע היכן מסתיימת ההיתר לאכול עראי בדרך חזרה.",
+    "mishnah": 3,
+    "anchors": [
+     "הַמַּעֲלֶה פֵרוֹת מִן הַגָּלִיל לִיהוּדָה, אוֹ עוֹלֶה לִירוּשָׁלַיִם, אוֹכֵל מֵהֶם עַד שֶׁהוּא מַגִּיעַ לְמָקוֹם שֶׁהוּא הוֹלֵךְ"
+    ]
+   },
+   {
+    "title": "מדוע צירוף שתים מחייב?",
+    "pasuk": {
+     "text": "וְאִם צֵרַף, חַיָּב",
+     "ref": "Mishnah Maasrot 2:5",
+     "label": "משנה מעשרות ב, ה"
+    },
+    "question": "רבי יהודה אומר שאוכל אחת אחת פטור, ואם צירף חייב. המלאכת שלמה, בשם רבי יוסף, כותב שצריך עיון, שכן רבי יהודה עשוי להתיר ליקח אחת בימין ואחת בשמאל.",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maasrot 2:5:1",
+      "quote": "שר' יהודה סובר בכל אלה שמותר ליקח א' בימינו ואחת בשמאלו וכו' וצ\"ע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: 'צרף' פירושו שבעל הגינה לקח שתים כאחת ונתן לו, וחייב.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 2:5:2",
+        "quote": "שלקח בעל הגנה שתים כאחת ונתן לו חייב"
+       }
+      ]
+     },
+     {
+      "text": "עיקר תוספות יום טוב, בשם רש\"י: אין גורן בלא קיבוץ, ואין קיבוץ פחות משתים.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 2:5:1",
+        "quote": "אין גורן בלא קבוץ ואין קבוץ פחות משתים"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש: אם צירף שניים הרי זה כגמר מלאכה שנקרא גורן.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Maasrot 2:5:1",
+        "quote": "ואם צרף שנים הוה כג\"מ דאיקרי גורן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מדוע המספר שתים, ולא פרי בודד, הוא קנה המידה לגורן.",
+    "mishnah": 5,
+    "anchors": [
+     "וְאִם צֵרַף, חַיָּב"
+    ]
+   },
+   {
+    "title": "'בני בשכרי': איזה שכר?",
+    "pasuk": {
+     "text": "אוֹ שֶׁיֹּאכַל בְּנִי בִּשְׂכָרִי",
+     "ref": "Mishnah Maasrot 2:7",
+     "label": "משנה מעשרות ב, ז"
+    },
+    "question": "רש\"י מפרש 'בשכרי' כשכר שקצצת לי, ואילו התוספות מפרשים 'תחתי'. הלחם שמים שואל: אפילו מקח גמור קובע רק בדבר שנגמרה מלאכתו, והכא לקצות, שלא נגמרה מלאכתן, ולמה חייב?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:7:5-7",
+      "quote": "קשיא ליה הלא אפי' מקח גמור אינו קובע אלא בדבר שנגמרה מלאכתו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב: רש\"י מפרש בשכר שקצצת לי, והתוספות מפרשים 'תחתי', וחייב אפילו על מה שהיה אוכל האב.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:7:2",
+        "quote": "פי' רש\"י בבבא מציעא ד' צב בשכר שקצצת לי. והתוס' מפרשים בשכרי היינו תחתי"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: אכילת בנו היא מקח וקובעת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 2:7:3",
+        "quote": "אכילת בנו הוי מקח וקובע"
+       }
+      ]
+     }
+    ],
+    "why": "זה מבחין בין זכותו של הפועל מן התורה לבין זכויות שהוא נותן לאחרים.",
+    "mishnah": 7,
+    "anchors": [
+     "אוֹ שֶׁיֹּאכַל בְּנִי בִּשְׂכָרִי"
+    ]
+   },
+   {
+    "title": "מדוע החלפה לקצות פטורה?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר, הַמַּחֲלִיף לֶאֱכֹל, חַיָּב, וְלִקְצוֹת, פָּטוּר",
+     "ref": "Mishnah Maasrot 2:8",
+     "label": "משנה מעשרות ב, ח"
+    },
+    "question": "רבי יהודה פוטר בהחלפה לקצות, וחכמים מחייבים. הלחם שמים שואל מה טעם התנא הראשון המחייב בכל גוונא, והתוספות יום טוב מצמצם את הפטור לאוכל אחת אחת.",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 2:8:1-7",
+      "quote": "וטעמא דת\"ק דמחייב בלקצות בכל גוונא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: מקח אינו קובע בדבר שלא נגמרה מלאכתו, והלכה כרבי יהודה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 2:8:8",
+        "quote": "דאין מקח קובע בדבר שלא נגמרה מלאכתו"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב: גם לרבי יהודה הפטור רק כשאוכל אחת אחת ולא כשצירף שתים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 2:8:2",
+        "quote": "דאף לר' יהודה ע\"כ לא פטר בלקצות. אלא כשאוכל אחת אחת"
+       }
+      ]
+     },
+     {
+      "text": "הלחם שמים: התנא הראשון סובר ש'לוקח עיניו במקחו'.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 2:8:1-7",
+        "quote": "דס\"ל דלוקח עיניו במקחו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה עד כמה העיקרון שמקח קובע רק בגמר מלאכה משתרע.",
+    "mishnah": 8,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר, הַמַּחֲלִיף לֶאֱכֹל, חַיָּב, וְלִקְצוֹת, פָּטוּר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "לחם שמים",
+   "ברטנורא",
+   "רמב\"ם",
+   "תוספות יום טוב",
+   "רש\"ש",
+   "מלאכת שלמה",
+   "עיקר תוספות יום טוב"
+  ]
+ }
 }
