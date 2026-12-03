@@ -1,47 +1,970 @@
 {
+ "date": "2026-12-03",
+ "hebrew_date": {
+  "hebrew": "כ״ג בְּכִסְלֵו תשפ״ז",
+  "english": "23 Kislev 5787"
+ },
  "masechet": "maasrot",
  "perek": 3,
  "ref": "Mishnah Maasrot 3",
  "mishnayot": [
   {
-   "he": "הַמַּעֲבִיר תְּאֵנִים בַּחֲצֵרוֹ לִקְצוֹת, בָּנָיו וּבְנֵי בֵיתוֹ אוֹכְלִין וּפְטוּרִין. הַפּוֹעֲלִים שֶׁעִמּוֹ, בִּזְמַן שֶׁאֵין לָהֶם עָלָיו מְזוֹנוֹת, אוֹכְלִין וּפְטוּרִין. אֲבָל אִם יֶשׁ לָהֶם עָלָיו מְזוֹנוֹת, הֲרֵי אֵלּוּ לֹא יֹאכֵלוּ: \n",
+   "he": "הַמַּעֲבִיר תְּאֵנִים בַּחֲצֵרוֹ לִקְצוֹת, בָּנָיו וּבְנֵי בֵיתוֹ אוֹכְלִים וּפְטוּרִין. הַפּוֹעֲלִים שֶׁעִמּוֹ, בִּזְמַן שֶׁאֵין לָהֶם עָלָיו מְזוֹנוֹת — אוֹכְלִין וּפְטוּרִין; אֲבָל אִם יֵשׁ לָהֶם עָלָיו מְזוֹנוֹת, הֲרֵי אֵלּוּ לֹא יֹאכְלוּ.",
    "en": "One who was taking figs through his courtyard to be dried, his children and the other members of his household may eat [of them] and they are exempt [from tithes]. The workers [who work] with him may eat and be exempt so long as he is not obliged to provide for them. If however, he is obligated to provide for them they may not eat."
   },
   {
-   "he": "הַמּוֹצִיא פּוֹעֲלָיו לַשָּׂדֶה, בִּזְמַן שֶׁאֵין לָהֶם עָלָיו מְזוֹנוֹת, אוֹכְלִין וּפְטוּרִין. וְאִם יֶשׁ לָהֶם עָלָיו מְזוֹנוֹת, אוֹכְלִין אַחַת אַחַת מִן הַתְּאֵנָה, אֲבָל לֹא מִן הַסַּל וְלֹא מִן הַקֻּפָּה וְלֹא מִן הַמֻּקְצֶה: \n",
+   "he": "הַמּוֹצִיא פּוֹעֲלָיו לַשָּׂדֶה, בִּזְמַן שֶׁאֵין לָהֶם עָלָיו מְזוֹנוֹת — אוֹכְלִין וּפְטוּרִין; וְאִם יֵשׁ לָהֶם עָלָיו מְזוֹנוֹת — אוֹכְלִין אַחַת אַחַת מִן הַתְּאֵנָה, אֲבָל לֹא מִן הַסַּל, וְלֹא מִן הַקֻּפָּה, וְלֹא מִן הַמֻּקְצֶה.",
    "en": "One who brought his workers into the field, when he is not obligated to provide for them, they may eat and be exempt from tithes. If, however, he is obligated to provide for them they may eat of the figs one at a time, but not from the basket, nor from the large basket, nor from the storage yard."
   },
   {
-   "he": "הַשּׂוֹכֵר אֶת הַפּוֹעֵל לַעֲשׂוֹת בְּזֵיתִים, אָמַר לוֹ עַל מְנָת לֶאֱכֹל זֵיתִים, אוֹכֵל אֶחָד אֶחָד וּפָטוּר. וְאִם צֵרַף, חַיָּב. לְנַכֵּשׁ בִּבְצָלִים, אָמַר לוֹ עַל מְנָת לֶאֱכֹל יָרָק, מְקַרְטֵם עָלֶה עָלֶה וְאוֹכֵל. וְאִם צֵרַף, חַיָּב: \n",
+   "he": "הַשּׂוֹכֵר אֶת הַפּוֹעֵל לַעֲשׂוֹת בַּזֵּיתִים, אָמַר לוֹ: עַל מְנָת לֶאֱכוֹל זֵיתִים — אוֹכֵל אֶחָד אֶחָד, פָּטוּר; וְאִם צֵרַף, חַיָּב. לְנַכֵּשׁ בַּבְּצָלִים, אָמַר לוֹ: עַל מְנָת לֶאֱכוֹל יָרָק — מְקַרְטֵם עָלֶה עָלֶה וְאוֹכֵל; וְאִם צֵרַף, חַיָּב.",
    "en": "One who hired a worker to work with olives and he said to him, “On condition that I may eat the olives,” he may eat of them one at a time and be exempt [from tithes]. If, however, he gathered several together he is liable [for tithes]. [If he had been hired] to weed out onions, and he said to him, “On condition that I may eat the vegetables,” he may pluck leaf by leaf, and eat [without tithing]. If, however, he gathered several together, he is liable [for tithes]."
   },
   {
-   "he": "מָצָא קְצִיצוֹת בַּדֶּרֶךְ, אֲפִלּוּ בְצַד שְׂדֵה קְצִיצוֹת, וְכֵן תְּאֵנָה שֶׁהִיא נוֹטָה עַל דֶּרֶךְ, וּמָצָא תַחְתֶּיהָ תְּאֵנִים, מֻתָּרוֹת מִשּׁוּם גָּזֵל וּפְטוּרוֹת מִן הַמַּעֲשְׂרוֹת. וּבְזֵיתִים וּבְחָרוּבִים, חַיָּבִים. מָצָא גְרוֹגָרוֹת, אִם דָּרְסוּ רוֹב בְּנֵי אָדָם, חַיָּב, וְאִם לָאו, פָּטוּר. מָצָא פִלְחֵי דְבֵלָה, חַיָּב, שֶׁיָּדוּעַ שֶׁהֵן מִדָּבָר גָּמוּר. וְהֶחָרוּבִין, עַד שֶׁלֹּא כְנָסָן לְרֹאשׁ הַגַּג, מוֹרִיד מֵהֶם לִבְהֵמָה, פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר: \n",
+   "he": "מָצָא קְצִיצוֹת בַּדֶּרֶךְ, אֲפִלּוּ בְּצַד שְׂדֵה קְצִיצוֹת, וְכֵן תְּאֵנָה שֶׁהִיא נוֹטָה עַל הַדֶּרֶךְ, וּמָצָא תַּחְתֶּיהָ תְּאֵנִים — מֻתָּרוֹת מִשּׁוּם גָּזֵל, וּפְטוּרוֹת מִן הַמַּעַשְׂרוֹת; וּבַזֵּיתִים וּבֶחָרוּבִים, חַיָּבִים. מָצָא גְּרוֹגְרוֹת, אִם דָּרְסוּ רֹב בְּנֵי אָדָם, חַיָּב; וְאִם לָאו, פָּטוּר. מָצָא פִּלְחֵי דְבֵלָה — חַיָּב, שֶׁיָּדוּעַ, שֶׁהֵן מִדָּבָר גָּמוּר. וְהֶחָרוּבִין, עַד שֶׁלֹּא כִּנְּסָן לְרֹאשׁ הַגַּג, מוֹרִיד מֵהֶם לַבְּהֵמָה, פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר.",
    "en": "If one found cut figs on the road, or even beside a field [where cut figs] have been spread [to dry], and similarly, if a fig tree overhangs the road, and he found figs beneath it, they are allowed [with regard to the laws] of robbery, and they are exempt from tithe. But if they were olives and carobs, they are liable. If one found dried figs, then if the majority of people had already trodden [their figs], he must tithe [them], but if not he is exempt. If one found slices of fig-cake he is liable [to tithe] since it is obvious they come from something whose processing had been fully completed. With carobs, if they had not yet been on the top of the roof, he may take some down for his animals and be exempt [from tithe] since he returns that which is left over."
   },
   {
-   "he": "אֵיזוֹ הִיא חָצֵר שֶׁהִיא חַיֶּבֶת בַּמַּעֲשְׂרוֹת, רַבִּי יִשְׁמָעֵאל אוֹמֵר, חָצֵר הַצּוֹרִית, שֶׁהַכֵּלִים נִשְׁמָרִים בְּתוֹכָהּ. רַבִּי עֲקִיבָא אוֹמֵר, כָּל שֶׁאֶחָד פּוֹתֵחַ וְאֶחָד נוֹעֵל, פְּטוּרָה. רַבִּי נְחֶמְיָה אוֹמֵר, כָּל שֶׁאֵין אָדָם בּוֹשׁ מִלֶּאֱכֹל בְּתוֹכָהּ, חַיֶּבֶת. רַבִּי יוֹסֵי אוֹמֵר, כָּל שֶׁנִּכְנָס לָהּ וְאֵין אוֹמֵר מָה אַתָּה מְבַקֵּשׁ, פְּטוּרָה. רַבִּי יְהוּדָה אוֹמֵר, שְׁנֵי חֲצֵרוֹת זוֹ לִפְנִים מִזּוֹ, הַפְּנִימִית חַיֶּבֶת, וְהַחִיצוֹנָה פְּטוּרָה: \n",
+   "he": "אֵיזוֹהִי חָצֵר שֶׁהִיא חַיֶּבֶת בַּמַּעַשְׂרוֹת? רַבִּי יִשְׁמָעֵאל אוֹמֵר: חָצֵר הַצּוֹרִית, שֶׁהַכֵּלִים נִשְׁמָרִים בְּתוֹכָהּ. רַבִּי עֲקִיבָא אוֹמֵר: כָּל שֶׁאֶחָד פּוֹתֵחַ וְאֶחָד נוֹעֵל — פְּטוּרָה. רַבִּי נְחֶמְיָה אוֹמֵר: כָּל שֶׁאֵין אָדָם בּוֹשׁ מִלֶּאֱכוֹל בְּתוֹכָהּ — חַיֶּבֶת. רַבִּי יוֹסֵי אוֹמֵר: כָּל שֶׁנִּכְנָס לָהּ וְאֵין אוֹמֵר לוֹ: מָה אַתָּה מְבַקֵּשׁ? — פְּטוּרָה. רַבִּי יְהוּדָה אוֹמֵר: שְׁתֵּי חֲצֵרוֹת זוֹ לִפְנִים מִזּוֹ — הַפְּנִימִית חַיֶּבֶת, וְהַחִיצוֹנָה פְּטוּרָה.",
    "en": "Which courtyard is it which makes [the produce] liable to tithe? Rabbi Ishmael says: the Tyrian yard for the vessels are protected therein. Rabbi Akiva says: any courtyard which one person may open and another may shut is exempt. Rabbi Nehemiah says: any courtyard in which a man is not ashamed to eat is liable. Rabbi Yose says: any courtyard into which a person may enter and no one says to him, “what are you looking for” is exempt. Rabbi Judah says: if there are two courtyards one within the other, the inner one makes liable and the outer one is exempt."
   },
   {
-   "he": "הַגַּגּוֹת פְּטוּרִין, אַף עַל פִּי שֶׁהֵם שֶׁל חָצֵר הַחַיָּבֶת. בֵּית שַׁעַר, אַכְסַדְרָה וּמִרְפֶּסֶת, הֲרֵי אֵלּוּ כֶּחָצֵר, אִם חַיֶּבֶת, חַיָּבִין, וְאִם פְּטוּרָה, פְּטוּרִים: \n",
+   "he": "הַגַּגּוֹת פְּטוּרִין, אַף עַל פִּי שֶׁהֵם שֶׁל חָצֵר הַחַיֶּבֶת. בֵּית שַׁעַר, אַכְסַדְרָה, וּמַרְפֶּסֶת — הֲרֵי אֵלּוּ כֶּחָצֵר: אִם חַיֶּבֶת, חַיָּבִין; וְאִם פְּטוּרָה, פְּטוּרִים.",
    "en": "Roofs do not render [produce] liable, even though they belong to a courtyard which renders it liable. A gate house, portico, or balcony, are like the courtyard [to which it belongs]; if [the courtyard] makes the [produce] liable [for tithes] so do they, and if it does not, they do not."
   },
   {
-   "he": "הַצְּרִיפִין וְהַבֻּרְגָּנִין וְהָאֶלְקָטִיּוֹת, פְּטוּרִין. סֻכַּת גִּנּוֹסַר, אַף עַל פִּי שֶׁיֶּשׁ בּוֹ רֵחַיִם וְתַרְנְגוֹלִים, פְּטוּרָה. סֻכַּת הַיּוֹצְרִים, הַפְּנִימִית חַיֶּבֶת, וְהַחִיצוֹנָה פְּטוּרָה. רַבִּי יוֹסֵי אוֹמֵר, כָּל שֶׁאֵינָהּ דִּירַת הַחַמָּה וְדִירַת הַגְּשָׁמִים, פְּטוּרָה. סֻכַּת הֶחָג בֶּחָג, רַבִּי יְהוּדָה מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין: \n",
+   "he": "הַצְּרִיפִין וְהַבֻּרְגָּנִין וְהָאַלְקָטִיּוֹת, פְּטוּרִין. סֻכַּת גִּנּוֹסָר, אַף עַל פִּי שֶׁיֶּשׁ בָּהּ רֵחַיִם וְתַרְנְגוֹלִים — פְּטוּרָה. סֻכַּת הַיּוֹצְרִים — הַפְּנִימִית חַיֶּבֶת, וְהַחִיצוֹנָה פְּטוּרָה. רַבִּי יוֹסֵי אוֹמֵר: כָּל שֶׁאֵינָהּ דִּירַת הַחַמָּה וְדִירַת הַגְּשָׁמִים, פְּטוּרָה. סֻכַּת הֶחָג בֶּחָג — רַבִּי יְהוּדָה מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין.",
    "en": "Cone-shaped huts, watchtowers, and sheds in the field do not render [produce] liable. A sukkah-hut like those used in Ginnosar, even though it contains millstones and poultry, does not render [produce] liable. As for the potter’s sukkah-hut, the inner part renders [produce] liable and the outer part does not. Rabbi Yose says: anything which is not both a sunny season and rainy season dwelling does not render [produce] liable [to tithes]. A sukkah used on the Festival [of Sukkot]: Rabbi Judah says: this renders [produce] liable [for tithes] But the sages exempt."
   },
   {
-   "he": "תְּאֵנָה שֶׁהִיא עוֹמֶדֶת בֶּחָצֵר, אוֹכֵל אַחַת אַחַת וּפָטוּר. וְאִם צֵרַף, חַיָּב. רַבִּי שִׁמְעוֹן אוֹמֵר, אַחַת בִּימִינוֹ וְאַחַת בִּשְׂמֹאלוֹ וְאַחַת בְּפִיו. עָלָה לְרֹאשָׁהּ, מְמַלֵּא חֵיקוֹ וְאוֹכֵל: \n",
+   "he": "תְּאֵנָה שֶׁהִיא עוֹמֶדֶת בֶּחָצֵר, אוֹכֵל אַחַת אַחַת, וּפָטוּר; וְאִם צֵרַף — חַיָּב. רַבִּי שִׁמְעוֹן אוֹמֵר: אַחַת בִּימִינוֹ, וְאַחַת בִּשְׂמֹאלוֹ, וְאַחַת בְּפִיו. עָלָה לְרֹאשָׁהּ — מְמַלֵּא חֵיקוֹ, וְאוֹכֵל.",
    "en": "A fig tree which stands in a courtyard: one may eat the figs from it one at a time and be exempt [from tithes], but if he gathered some together he is liable. Rabbi Shimon says: if he has [one in his right hand and one in his left hand and one in his mouth, he is exempt. If he ascended to the top [of it], he may fill his bosom and eat."
   },
   {
-   "he": "גֶּפֶן שֶׁהִיא נְטוּעָה בֶחָצֵר, נוֹטֵל אֶת כָּל הָאֶשְׁכּוֹל. וְכֵן בְּרִמּוֹן, וְכֵן בַּאֲבַטִּיחַ, דִּבְרֵי רַבִּי טַרְפוֹן. רַבִּי עֲקִיבָא אוֹמֵר, מְגַרְגֵּר בָּאֶשְׁכּוֹלוֹת, וּפוֹרֵט בָּרִמּוֹן, וְסוֹפֵת בָּאֲבַטִּיחַ. כֻּסְבָּר שֶׁהִיא זְרוּעָה בֶחָצֵר, מְקַרְטֵם עָלֶה עָלֶה וְאוֹכֵל. וְאִם צֵרַף, חַיָּב. הַסֵּאָה וְהָאֵזוֹב וְהַקּוֹרָנִית שֶׁבֶּחָצֵר, אִם הָיוּ נִשְׁמָרִים, חַיָּבִין: \n",
+   "he": "גֶּפֶן שֶׁהִיא נְטוּעָה בֶּחָצֵר — נוֹטֵל אֶת כָּל הָאֶשְׁכּוֹל; וְכֵן בָּרִמּוֹן, וְכֵן בָּאֲבַטִּיחַ; דִּבְרֵי רַבִּי טַרְפוֹן. רַבִּי עֲקִיבָא אוֹמֵר: מְגַרְגֵּר בָּאֶשְׁכּוֹל, וּפוֹרֵט בָּרִמּוֹן, וְסוֹפֵת בָּאֲבַטִּיחַ. כֻּסְבָּר שֶׁהִיא זְרוּעָה בֶּחָצֵר — מְקַרְטֵם עָלֶה עָלֶה, וְאוֹכֵל; וְאִם צֵרַף — חַיָּב. הַסִּיאָה וְהָאֵזוֹב וְהַקֻּרְנִית שֶׁבֶּחָצֵר — אִם הָיוּ נִשְׁמָרִים, חַיָּבִין.",
    "en": "A vine which was planted in a courtyard: one may take a whole cluster [and eat it without tithing]. Similarly with a pomegranate, or a melon, the words of Rabbi Tarfon. Rabbi Akiva says: he can pick single berries from the cluster, or split the pomegranate into slices, or cut slices of melon [and eat without tithing]. Coriander which was sown in a courtyard: one may pluck leaf by leaf and eat [without tithing], but if he ate them together he is liable [for tithes]. Savory and hyssop, and thyme which are in the courtyard, if they are kept watch over, they are liable for tithe."
   },
   {
-   "he": "תְּאֵנָה שֶׁהִיא עוֹמֶדֶת בֶּחָצֵר וְנוֹטָה לַגִּנָּה, אוֹכֵל כְּדַרְכּוֹ וּפָטוּר. עוֹמֶדֶת בַּגִּנָּה וְנוֹטָה לֶחָצֵר, אוֹכֵל אַחַת אַחַת, פָּטוּר. וְאִם צֵרַף, חַיָּב. עוֹמֶדֶת בָּאָרֶץ וְנוֹטָה לְחוּצָה לָאָרֶץ, בְּחוּצָה לָאָרֶץ וְנוֹטָה לָאָרֶץ, הַכֹּל הוֹלֵךְ אַחַר הָעִקָּר. וּבְבָתֵּי עָרֵי חוֹמָה, הַכֹּל הוֹלֵךְ אַחַר הָעִקָּר. וּבְעָרֵי מִקְלָט, הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף. וּבִירוּשָׁלַיִם, הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף: \n",
+   "he": "תְּאֵנָה שֶׁהִיא עוֹמֶדֶת בֶּחָצֵר וְנוֹטָה לַגִּנָּה, אוֹכֵל כְּדַרְכּוֹ, פָּטוּר. עוֹמֶדֶת בַּגִּנָּה וְנוֹטָה לֶחָצֵר, אוֹכֵל אַחַת אַחַת, פָּטוּר; וְאִם צֵרַף — חַיָּב. עוֹמֶדֶת בָּאָרֶץ וְנוֹטָה לְחוּצָה לָאָרֶץ, בְּחוּצָה לָאָרֶץ וְנוֹטָה לָאָרֶץ — הַכֹּל הוֹלֵךְ אַחַר הָעִקָּר. וּבְבָתֵּי עָרֵי חוֹמָה הַכֹּל הוֹלֵךְ אַחַר הָעִקָּר. וּבְעָרֵי מִקְלָט הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף. וּבִירוּשָׁלַיִם הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף.",
    "en": "A fig tree which stands in a courtyard, and hangs over into a garden: one may eat in his customary fashion and be exempt [from tithes]. If it stands in the garden and hangs over into the courtyard, one may eat [the figs] one at a time and be exempt, but if he gathers them together, he is liable [for tithes]. If it stands in the land [of Israel] and hangs over [into the territory] outside the land, or if it stands outside the land, and hangs over into the land, [in all these cases the law is] decided according to the position of the root. And as regards houses in walled cities, everything is decided according to the position of the root. But as regards cities of refuge, everything is decided [also] according to the location of the branches. And in what concerns Jerusalem, everything is decided by the location of the branches."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 A man who carries figs through his courtyard to be dried: his household may eat and are exempt, as are workers who are not owed food, but workers who are owed food may not. Mishnah 2 Workers brought into the field who are owed food eat one fig at a time, but not from the basket or the storehouse. Mishnah 3 A worker hired for olives or onions on condition that he eat may eat one at a time or leaf by leaf, but if he gathers them together he is liable. Mishnah 4 The mishnah rules on figs, olives, carobs and dried figs found on the road, and on carobs taken down for animals. Mishnayot 5–7 These list which courtyards, roofs and huts make produce liable, with the opinions of Rabbi Ishmael, Rabbi Akiva, Rabbi Nehemiah, Rabbi Yose and Rabbi Judah. Mishnayot 8–10 A fig tree in a courtyard, a vine and a pomegranate follow their own rules for eating, and for a tree whose branches cross a boundary the mishnah decides by the root or by the branches.",
+  "topics": [
+   {
+    "term": "Chatzer kovaat – the courtyard that fixes tithes",
+    "explanation": "Produce becomes obligated in tithes once it is fully processed and brought into a house or into a qualifying courtyard. Mishnah 5 gives five opinions on which courtyard counts: one that is guarded, one that cannot be opened and shut by different people, one where a person is not embarrassed to eat, and so on. The mishnah goes on to rule on roofs, a gatehouse, a portico and a balcony, which follow the courtyard they belong to.",
+    "mishnah": 5,
+    "anchors": [
+     "איזוהי חצר שהיא חיבת במעשרות"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 3:5:1",
+     "quote": "כמו שהבית קובעת למעשר כך החצר קובעת למעשר"
+    }
+   },
+   {
+    "term": "Gemar melakhah – completed processing",
+    "explanation": "Tithes apply only to produce whose processing is finished. Figs carried to be made into dried figs are still unfinished, so the courtyard does not yet fix them for tithes and the household may eat from them. Once a worker has a fixed claim to food from the owner, the transaction counts as a sale and the produce is treated as finished.",
+    "mishnah": 1,
+    "anchors": [
+     "לקצות"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 3:1:2",
+     "quote": "דְּחָצֵר אֵינָהּ קוֹבַעַת בְּדָבָר שֶׁלֹּא נִגְמְרָה מְלַאכְתּוֹ"
+    }
+   },
+   {
+    "term": "Mezonot – workers whose food is owed",
+    "explanation": "When an employer is obligated to feed the workers as part of their pay, their eating is not a free gift but part of a transaction. For that reason the mishnah says they may not eat from the figs untithed, while workers who have no such claim may eat and are exempt.",
+    "mishnah": 1,
+    "anchors": [
+     "אבל אם יש להם עליו מזונות"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 3:1:3",
+     "quote": "שֶׁקָּצַץ לָהֶן, דְּאֵינָן אוֹכְלִין מִן הַתּוֹרָה"
+    }
+   },
+   {
+    "term": "Tzeruf – gathering produce together",
+    "explanation": "A worker may eat from the crop he works on one piece at a time, but if he gathers several pieces together before eating them, he has made a fixed meal of them and is liable to tithe. The mishnah applies this to olives, to onion leaves, to figs and to coriander.",
+    "mishnah": 3,
+    "anchors": [
+     "ואם צרף"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 3:3:2",
+     "quote": "שְׁנַיִם בְּיַחַד חַיָּב דַּהֲוֵי קְבַע"
+    }
+   },
+   {
+    "term": "Ketzitzot – figs found on the road",
+    "explanation": "Figs left out to dry are called ketzitzot, and the mishnah deals with figs, olives and carobs found on a road: whether they are permitted as lost-and-abandoned property and whether they are tithable. Figs that get dirty and change appearance cannot be traced to a tree, so the owner despairs of them; olives and carobs look the same wherever they fall, so the owner does not.",
+    "mishnah": 4,
+    "anchors": [
+     "מצא קציצות בדרך"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 3:4:1",
+     "quote": "גרגרים תלושים מאי זה אילן שיהיו"
+    }
+   },
+   {
+    "term": "Dirat keva – a dwelling that fixes tithes",
+    "explanation": "A hut or booth fixes produce for tithes only if it is a real dwelling. Huts of the Ginnosar type, watchtowers and sheds are exempt even if they hold millstones or fowl. Rabbi Judah, who treats a sukkah as a permanent dwelling, makes it liable, while the Sages exempt it.",
+    "mishnah": 7,
+    "anchors": [
+     "סכת גנוסר",
+     "סכת החג בחג"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 3:7:8",
+     "quote": "דְּסָבַר סֻכָּה דִּירַת קֶבַע בָּעִינַן"
+    }
+   },
+   {
+    "term": "Ikar and nof – the root or the branches",
+    "explanation": "When a tree stands in one place and its branches hang over another, the mishnah asks which location determines the law. For tithes, houses in walled cities and the land of Israel the root decides, while for cities of refuge and Jerusalem the branches decide as well.",
+    "mishnah": 10,
+    "anchors": [
+     "הכל הולך אחר העקר"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 3:10:4",
+     "quote": "דְּשָׁדִינַן נוֹפוֹ בָּתַר עִקָּרוֹ"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "A wife's maintenance versus workers' maintenance",
+    "pasuk": {
+     "text": "בָּנָיו וּבְנֵי בֵיתוֹ אוֹכְלִים וּפְטוּרִין",
+     "ref": "Mishnah Maasrot 3:1",
+     "label": "Mishnah Maasrot 3:1"
+    },
+    "question": "Workers who are owed food by the owner may not eat the figs untithed, yet his household, whose food he also owes, may eat and be exempt. What is the difference?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 3:1:1",
+      "era": "acharon",
+      "quote": "בירושלמי פריך ואין להם עליו מזונות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "A wife's food is owed only under a rabbinic condition, and that condition was not meant to turn her eating into a purchase for tithes.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 3:1:1",
+        "quote": "הואיל ואכילתה אינה אלא מתנאי בית דין"
+       }
+      ]
+     },
+     {
+      "text": "A worker eats by Torah law only the very kind he works on, whereas a wife may be given any food, so giving her figs is like exchanging them for what he owes.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Maasrot 3:1:2",
+        "quote": "דבשלמא פועל אוכל מה\"ת אותו המין שהוא עושה דוקא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows when a household member's eating counts as a sale and when as a free gift.",
+    "mishnah": 1,
+    "anchors": [
+     "בָּנָיו וּבְנֵי בֵיתוֹ אוֹכְלִים וּפְטוּרִין"
+    ]
+   },
+   {
+    "title": "Why are workers who are owed food forbidden?",
+    "pasuk": {
+     "text": "אֲבָל אִם יֵשׁ לָהֶם עָלָיו מְזוֹנוֹת",
+     "ref": "Mishnah Maasrot 3:1",
+     "label": "Mishnah Maasrot 3:1"
+    },
+    "question": "A worker who is not owed food eats by Torah law from unfinished produce, so why are workers who are owed food forbidden to eat?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Maasrot 3:1:3",
+      "era": "rishon",
+      "quote": "וק' דבסוף המביא (ד' לה.) מסקינן דאין מקח קובע אלא בדבר שנגמרה מלאכתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "One owed a fixed amount of food is like a buyer, and a buyer treats what he buys as finished since his eyes are on his purchase.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 3:1:4",
+        "quote": "לְגַבֵּי לוֹקֵחַ חֲשִׁיבֵי כְּנִגְמְרָה מְלַאכְתָּן"
+       },
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:1:3",
+        "quote": "לגבי לוקח חשוב כנגמרה מלאכתו משום דעיניו במקחו"
+       }
+      ]
+     },
+     {
+      "text": "It is not fitting for him to collect what is owed him from untithed produce.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 3:1:2",
+        "quote": "לפי שאין ראוי שיפרע חובו מן הטבל"
+       }
+      ]
+     }
+    ],
+    "why": "It draws the line between a worker's Torah right to eat and a contractual claim.",
+    "mishnah": 1,
+    "anchors": [
+     "אֲבָל אִם יֵשׁ לָהֶם עָלָיו מְזוֹנוֹת"
+    ]
+   },
+   {
+    "title": "Carobs fed to animals: because he returns the rest",
+    "pasuk": {
+     "text": "מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר",
+     "ref": "Mishnah Maasrot 3:4",
+     "label": "Mishnah Maasrot 3:4"
+    },
+    "question": "The mishnah gives as its reason that he returns the leftover. Yet feeding an animal is permitted even as a fixed meal before processing is complete, so why is the reason needed?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maasrot 3:4:2",
+      "era": "acharon",
+      "quote": "וק\"ל דהא לבהמה שרי אפי' קבע קודם שנ\"מ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "That he returns the leftover proves that this is only casual eating, not fixed eating.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 3:4:3",
+        "quote": "והוא ראיה שעראי מאכיל"
+       }
+      ]
+     },
+     {
+      "text": "Wherever the leftover goes back, the produce has not become fixed for tithes.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 3:4:8",
+        "quote": "וְכָל הֵיכָא דְּמוֹתָרוֹ חוֹזֵר לֹא טָבֵיל"
+       },
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:4:10",
+        "quote": "כל היכא דמותרו חוזר לא נטבל"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies what counts as casual eating before produce is fixed.",
+    "mishnah": 4,
+    "anchors": [
+     "מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר"
+    ]
+   },
+   {
+    "title": "Found figs: exempt, or tithe as demai?",
+    "pasuk": {
+     "text": "וּפְטוּרוֹת מִן הַמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 3:4",
+     "label": "Mishnah Maasrot 3:4"
+    },
+    "question": "The mishnah exempts figs found beneath a tree that overhangs the road. Are they exempt entirely, like ownerless property, or must one still tithe them as doubtful produce?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maasrot 3:4:1",
+      "era": "acharon",
+      "quote": "ותמוה דהתם טעמא קאמר מפני שהתורם בלבו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "They are exempt, like ownerless property.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 3:4:2",
+        "quote": "פְטוּרוֹת מִן הַמַּעֲשֵׂר. כְּדִין הֶפְקֵר"
+       }
+      ]
+     },
+     {
+      "text": "One should still tithe them as demai, since it is doubtful whether they fell from this tree.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 3:4:2",
+        "quote": "אבל יעשר דמאי בלבד כמו שבארנו"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam holds it is a doubt and not certain that they fell from this fig tree, and the owner's despair does not exempt produce whose processing was already complete.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 3:4:1-2",
+        "quote": "משום דס\"ל דספיקא הוי ולא ודאי הוא דמתאנה זו נפל"
+       }
+      ]
+     }
+    ],
+    "why": "It shows two readings of the same exemption: ownerless produce or doubtful produce.",
+    "mishnah": 4,
+    "anchors": [
+     "וּפְטוּרוֹת מִן הַמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "What did Rabbi Judah add to Rabbi Akiva?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר",
+     "ref": "Mishnah Maasrot 3:5",
+     "label": "Mishnah Maasrot 3:5"
+    },
+    "question": "Rabbi Judah says the inner of two courtyards makes produce liable and the outer one does not. What does he add to Rabbi Akiva, who exempts a courtyard that cannot be guarded?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:3",
+      "era": "acharon",
+      "quote": "מה בא ר' יהודה להוסיף על דברי ר' עקיבא"
+     },
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+      "era": "rishon",
+      "quote": "מה בא רבי יהודה להוסיף על דברי רבי עקיבא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Yerushalmi answers that he adds nothing at all.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:3",
+        "quote": "רבו א\"ל ולא כלום"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Judah is not commenting on the previous opinion but states a separate ruling.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:3",
+        "quote": "ר' יהודה לא קאי אלעיל ולא פליג אלעיל אלא מילתא באפי נפשה קאמר"
+       }
+      ]
+     },
+     {
+      "text": "The outer courtyard is exempt because the inner one has a path across it and it cannot be locked.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+        "quote": "לפי שהפנימית יש לה דרך על החיצונה ואין החיצונה יכולה לנעול"
+       }
+      ]
+     }
+    ],
+    "why": "It asks whether Rabbi Judah's rule is a new criterion or the same as Rabbi Akiva's.",
+    "mishnah": 5,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר"
+    ]
+   },
+   {
+    "title": "Does a courtyard fix tithes at all?",
+    "pasuk": {
+     "text": "אֵיזוֹהִי חָצֵר שֶׁהִיא חַיֶּבֶת בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 3:5",
+     "label": "Mishnah Maasrot 3:5"
+    },
+    "question": "Rabbi Yannai held that untithed produce becomes liable only when it sees the face of the house. How then can a courtyard make produce liable, as the mishnah says?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+      "era": "rishon",
+      "quote": "ויש לתמוה דאמרינן בהשוכר את הפועלים (פח.) אמר רבי ינאי אין הטבל מתחייב במעשר עד שיראה פני הבית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "According to Rabbenu Tam, Rabbi Yannai speaks of the law of the Torah, but agrees that a courtyard fixes tithes by rabbinic law.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+        "quote": "ומפרש רבינו תם דר' ינאי מדאורייתא קאמר אבל מודי דמדרבנן חצר קובעת"
+       },
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:1",
+        "quote": "מודה הוא דחצר קובעת מדרבנן"
+       }
+      ]
+     },
+     {
+      "text": "A courtyard fixes produce for tithes just as a house does.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 3:5:1",
+        "quote": "כמו שהבית קובעת למעשר כך החצר קובעת למעשר"
+       }
+      ]
+     }
+    ],
+    "why": "It goes to the root of why a courtyard is treated like a house.",
+    "mishnah": 5,
+    "anchors": [
+     "אֵיזוֹהִי חָצֵר שֶׁהִיא חַיֶּבֶת בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "Jerusalem: which comes first, root or branches?",
+    "pasuk": {
+     "text": "הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף",
+     "ref": "Mishnah Maasrot 3:10",
+     "label": "Mishnah Maasrot 3:10"
+    },
+    "question": "Rashi explains that second tithe produce under branches that hang outside Jerusalem must be redeemed before it enters. What is the source for this reading?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 3:10:1",
+      "era": "acharon",
+      "quote": "מהיכן הכרי' רש\"י כן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Tosafot Yom Tov explains that one cannot bring it under the root to eat it there unless it was redeemed before then.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 3:10:4",
+        "quote": "דלא מצי להביאו לעיקרו לאכלו שם"
+       }
+      ]
+     },
+     {
+      "text": "The Boaz suggests Rashi meant that once it has entered Jerusalem it may not be brought back there to eat unless redeemed first, and this does not create two conflicting stringencies.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Maasrot 3:2",
+        "quote": "ר\"ל דכוונת רש\"י דבאם כבר נכנס המעשר לירושלים ממש אסור להחזירו לשם ולאכלו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the later mefarshim argue over a point of Rashi in Makkot.",
+    "mishnah": 10,
+    "anchors": [
+     "הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Rashash",
+   "Rash MiShantz",
+   "Bartenura",
+   "Rambam",
+   "Lechem Shamayim",
+   "Melekhet Shelomoh",
+   "Tosafot Rabbi Akiva Eiger",
+   "Boaz"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א המעביר תאנים בחצרו לקצות: בני ביתו אוכלים ופטורים, וכן פועלים שאין להם עליו מזונות, אבל פועלים שיש להם עליו מזונות לא יאכלו. משנה ב המוציא פועלים לשדה ויש להם מזונות אוכלים אחת אחת, ולא מן הסל ולא מן הקופה. משנה ג השוכר פועל בזיתים ובבצלים על מנת לאכול אוכל אחד אחד או עלה עלה, ואם צרף חייב. משנה ד הדין במצא קציצות, תאנים, זיתים, חרובים וגרוגרות בדרך, ובחרובים שמוריד מהם לבהמה. משניות ה-ז מנויות החצרות, הגגות והסוכות שמחייבות במעשרות, לפי רבי ישמעאל, רבי עקיבא, רבי נחמיה, רבי יוסי ורבי יהודה. משניות ח-י תאנה, גפן ורימון בחצר, ואילן שנופו עובר לגבול, שבו הולכים אחר העיקר או אחר הנוף.",
+  "topics": [
+   {
+    "term": "חצר קובעת – החצר שמחייבת במעשרות",
+    "explanation": "פירות מתחייבים במעשרות כשנגמרה מלאכתם והם נכנסו לבית או לחצר שיש לה דין חצר. משנה ה מביאה כמה דעות איזו חצר נחשבת: חצר שנשמרת, חצר שאי אפשר שאחד יפתח ואחר ינעל בה, חצר שאין אדם בוש לאכול בתוכה, ועוד. בהמשך הפרק נקבע גם דין הגגות, בית שער, אכסדרה ומרפסת, שהולכים אחר החצר שלהם.",
+    "mishnah": 5,
+    "anchors": [
+     "איזוהי חצר שהיא חיבת במעשרות"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 3:5:1",
+     "quote": "כמו שהבית קובעת למעשר כך החצר קובעת למעשר"
+    }
+   },
+   {
+    "term": "גמר מלאכה",
+    "explanation": "מעשרות חלים רק על פירות שנגמרה מלאכתם. תאנים שמעבירים אותן כדי לעשות מהן קציעות עדיין לא נגמרה מלאכתן, ולכן החצר אינה קובעת אותן והמשפחה רשאית לאכול מהן. כשיש לפועל זכות קבועה למזונות על בעל הבית, הדבר נחשב כמקח והפירות נחשבים כאילו נגמרה מלאכתם.",
+    "mishnah": 1,
+    "anchors": [
+     "לקצות"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 3:1:2",
+     "quote": "דְּחָצֵר אֵינָהּ קוֹבַעַת בְּדָבָר שֶׁלֹּא נִגְמְרָה מְלַאכְתּוֹ"
+    }
+   },
+   {
+    "term": "מזונות – פועלים שהמזונות חובה עליו",
+    "explanation": "כשבעל הבית מחויב במזונות הפועלים כחלק משכרם, אכילתם אינה מתנה אלא חלק ממקח. משום כך המשנה אומרת שאינם אוכלים מהתאנים בלי מעשר, ואילו פועלים שאין להם מזונות על בעל הבית אוכלים ופטורים.",
+    "mishnah": 1,
+    "anchors": [
+     "אבל אם יש להם עליו מזונות"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 3:1:3",
+     "quote": "שֶׁקָּצַץ לָהֶן, דְּאֵינָן אוֹכְלִין מִן הַתּוֹרָה"
+    }
+   },
+   {
+    "term": "צירוף",
+    "explanation": "פועל רשאי לאכול מהיבול שהוא עובד בו אחד אחד, אבל אם צירף כמה יחד הרי עשה מהם קביעות והוא חייב במעשר. המשנה אומרת זאת בזיתים, בעלי בצלים, בתאנים ובכוסבר.",
+    "mishnah": 3,
+    "anchors": [
+     "ואם צרף"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 3:3:2",
+     "quote": "שְׁנַיִם בְּיַחַד חַיָּב דַּהֲוֵי קְבַע"
+    }
+   },
+   {
+    "term": "קציצות – פירות שנמצאו בדרך",
+    "explanation": "תאנים שנשטחו ליבוש נקראות קציצות, והמשנה דנה בתאנים, זיתים וחרובים שנמצאו בדרך: האם הם מותרים משום גזל והאם חייבים במעשר. תאנים מתלכלכות ומשתנות בצורתן ואי אפשר לדעת מאיזה אילן נפלו, ולכן הבעלים מתייאשים מהן; זיתים וחרובים נראים אותו דבר בכל מקום ולכן הבעלים אינם מתייאשים.",
+    "mishnah": 4,
+    "anchors": [
+     "מצא קציצות בדרך"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 3:4:1",
+     "quote": "גרגרים תלושים מאי זה אילן שיהיו"
+    }
+   },
+   {
+    "term": "דירת קבע",
+    "explanation": "סוכה או צריף קובעים פירות למעשר רק אם הם דירה של ממש. סוכת גנוסר, בורגנין וצריפים פטורים גם אם יש בהם ריחים ותרנגולים. רבי יהודה, שרואה בסוכה דירת קבע, מחייב, וחכמים פוטרים.",
+    "mishnah": 7,
+    "anchors": [
+     "סכת גנוסר",
+     "סכת החג בחג"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 3:7:8",
+     "quote": "דְּסָבַר סֻכָּה דִּירַת קֶבַע בָּעִינַן"
+    }
+   },
+   {
+    "term": "עיקר ונוף",
+    "explanation": "כשאילן עומד במקום אחד וענפיו נוטים למקום אחר, המשנה שואלת איזה מקום קובע. לענין מעשרות, בתי ערי חומה וארץ ישראל הולכים אחר העיקר, ואילו בערי מקלט ובירושלים הולכים אחר הנוף.",
+    "mishnah": 10,
+    "anchors": [
+     "הכל הולך אחר העקר"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 3:10:4",
+     "quote": "דְּשָׁדִינַן נוֹפוֹ בָּתַר עִקָּרוֹ"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מזונות האשה לעומת מזונות הפועלים",
+    "pasuk": {
+     "text": "בָּנָיו וּבְנֵי בֵיתוֹ אוֹכְלִים וּפְטוּרִין",
+     "ref": "Mishnah Maasrot 3:1",
+     "label": "משנה מעשרות ג, 1"
+    },
+    "question": "פועלים שבעל הבית חייב במזונותם אינם אוכלים בלי מעשר, ובני ביתו שהוא חייב גם במזונותיהם אוכלים ופטורים. מה ההבדל?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 3:1:1",
+      "era": "acharon",
+      "quote": "בירושלמי פריך ואין להם עליו מזונות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מזונות האשה חובה רק מתנאי בית דין, ובית דין לא התכוונו שאכילתה תיחשב כמקח לענין מעשרות.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 3:1:1",
+        "quote": "הואיל ואכילתה אינה אלא מתנאי בית דין"
+       }
+      ]
+     },
+     {
+      "text": "פועל אוכל מן התורה רק מאותו המין שהוא עובד בו, ואילו לאשה אפשר לתת כל מזון, ולכן כשנותן לה תאנים הוא כמחליף אותן בחובו.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Maasrot 3:1:2",
+        "quote": "דבשלמא פועל אוכל מה\"ת אותו המין שהוא עושה דוקא"
+       }
+      ]
+     }
+    ],
+    "why": "מראה מתי אכילת בני הבית נחשבת מקח ומתי מתנה.",
+    "mishnah": 1,
+    "anchors": [
+     "בָּנָיו וּבְנֵי בֵיתוֹ אוֹכְלִים וּפְטוּרִין"
+    ]
+   },
+   {
+    "title": "למה פועלים שיש להם מזונות אסורים?",
+    "pasuk": {
+     "text": "אֲבָל אִם יֵשׁ לָהֶם עָלָיו מְזוֹנוֹת",
+     "ref": "Mishnah Maasrot 3:1",
+     "label": "משנה מעשרות ג, 1"
+    },
+    "question": "פועל שאין לו מזונות אוכל מן התורה מפירות שלא נגמרה מלאכתם, אז למה פועלים שיש להם מזונות אסורים?",
+    "asked_by": [
+     {
+      "name": "רש משאנץ",
+      "ref": "Rash MiShantz on Mishnah Maasrot 3:1:3",
+      "era": "rishon",
+      "quote": "וק' דבסוף המביא (ד' לה.) מסקינן דאין מקח קובע אלא בדבר שנגמרה מלאכתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מי שיש לו מזונות קצובים הוא כלוקח, והלוקח רואה את מה שקנה כגמור משום שעיניו במקחו.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 3:1:4",
+        "quote": "לְגַבֵּי לוֹקֵחַ חֲשִׁיבֵי כְּנִגְמְרָה מְלַאכְתָּן"
+       },
+       {
+        "name": "רש משאנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:1:3",
+        "quote": "לגבי לוקח חשוב כנגמרה מלאכתו משום דעיניו במקחו"
+       }
+      ]
+     },
+     {
+      "text": "אין ראוי שיגבה את חובו מן הטבל.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 3:1:2",
+        "quote": "לפי שאין ראוי שיפרע חובו מן הטבל"
+       }
+      ]
+     }
+    ],
+    "why": "מסמן את הגבול בין זכות אכילה מן התורה לבין תביעה חוזית.",
+    "mishnah": 1,
+    "anchors": [
+     "אֲבָל אִם יֵשׁ לָהֶם עָלָיו מְזוֹנוֹת"
+    ]
+   },
+   {
+    "title": "חרובים לבהמה: מפני שהוא מחזיר את המותר",
+    "pasuk": {
+     "text": "מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר",
+     "ref": "Mishnah Maasrot 3:4",
+     "label": "משנה מעשרות ג, 4"
+    },
+    "question": "המשנה נותנת טעם שהוא מחזיר את המותר. אבל להאכיל בהמה מותר אפילו בקביעות לפני שנגמרה המלאכה, אז למה צריך הטעם?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maasrot 3:4:2",
+      "era": "acharon",
+      "quote": "וק\"ל דהא לבהמה שרי אפי' קבע קודם שנ\"מ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מה שהוא מחזיר את המותר מוכיח שזו אכילת עראי ולא קבע.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 3:4:3",
+        "quote": "והוא ראיה שעראי מאכיל"
+       }
+      ]
+     },
+     {
+      "text": "כל מקום שהמותר חוזר אליו, הפירות לא נתחייבו במעשר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 3:4:8",
+        "quote": "וְכָל הֵיכָא דְּמוֹתָרוֹ חוֹזֵר לֹא טָבֵיל"
+       },
+       {
+        "name": "רש משאנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:4:10",
+        "quote": "כל היכא דמותרו חוזר לא נטבל"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר מה נחשב אכילת עראי לפני שהפירות נקבעו.",
+    "mishnah": 4,
+    "anchors": [
+     "מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר"
+    ]
+   },
+   {
+    "title": "תאנים שנמצאו: פטורות או מעשרות כדמאי?",
+    "pasuk": {
+     "text": "וּפְטוּרוֹת מִן הַמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 3:4",
+     "label": "משנה מעשרות ג, 4"
+    },
+    "question": "המשנה פוטרת תאנים שנמצאו תחת תאנה הנוטה על הדרך. האם הן פטורות לגמרי כהפקר, או שצריך עדיין לעשר אותן כספק?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maasrot 3:4:1",
+      "era": "acharon",
+      "quote": "ותמוה דהתם טעמא קאמר מפני שהתורם בלבו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הן פטורות כדין הפקר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 3:4:2",
+        "quote": "פְטוּרוֹת מִן הַמַּעֲשֵׂר. כְּדִין הֶפְקֵר"
+       }
+      ]
+     },
+     {
+      "text": "צריך עדיין לעשר אותן כדמאי, כי ספק אם נפלו מתאנה זו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 3:4:2",
+        "quote": "אבל יעשר דמאי בלבד כמו שבארנו"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם סובר שזה ספק ולא ודאי שנפלו מתאנה זו, וייאוש הבעלים אינו פוטר פירות שכבר נגמרה מלאכתם.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 3:4:1-2",
+        "quote": "משום דס\"ל דספיקא הוי ולא ודאי הוא דמתאנה זו נפל"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שתי דרכים להבין את הפטור: הפקר או ספק.",
+    "mishnah": 4,
+    "anchors": [
+     "וּפְטוּרוֹת מִן הַמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "מה הוסיף רבי יהודה על רבי עקיבא?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר",
+     "ref": "Mishnah Maasrot 3:5",
+     "label": "משנה מעשרות ג, 5"
+    },
+    "question": "רבי יהודה אומר שהחצר הפנימית מחייבת והחיצונה פטורה. מה הוא מוסיף על רבי עקיבא, שפוטר חצר שאינה נשמרת?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:3",
+      "era": "acharon",
+      "quote": "מה בא ר' יהודה להוסיף על דברי ר' עקיבא"
+     },
+     {
+      "name": "רש משאנץ",
+      "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+      "era": "rishon",
+      "quote": "מה בא רבי יהודה להוסיף על דברי רבי עקיבא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הירושלמי עונה שאינו מוסיף כלום.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:3",
+        "quote": "רבו א\"ל ולא כלום"
+       }
+      ]
+     },
+     {
+      "text": "רבי יהודה אינו מתייחס לדברים הקודמים אלא אומר דין בפני עצמו.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:3",
+        "quote": "ר' יהודה לא קאי אלעיל ולא פליג אלעיל אלא מילתא באפי נפשה קאמר"
+       }
+      ]
+     },
+     {
+      "text": "החצר החיצונה פטורה כי לפנימית יש דרך עליה והיא אינה יכולה לנעול.",
+      "sources": [
+       {
+        "name": "רש משאנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+        "quote": "לפי שהפנימית יש לה דרך על החיצונה ואין החיצונה יכולה לנעול"
+       }
+      ]
+     }
+    ],
+    "why": "שואל אם דינו של רבי יהודה הוא סימן חדש או כדברי רבי עקיבא.",
+    "mishnah": 5,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר"
+    ]
+   },
+   {
+    "title": "האם חצר קובעת למעשר בכלל?",
+    "pasuk": {
+     "text": "אֵיזוֹהִי חָצֵר שֶׁהִיא חַיֶּבֶת בַּמַּעַשְׂרוֹת",
+     "ref": "Mishnah Maasrot 3:5",
+     "label": "משנה מעשרות ג, 5"
+    },
+    "question": "רבי ינאי סבר שהטבל מתחייב רק כשרואה פני הבית. איך אפשר אם כן שחצר תחייב במעשרות, כדברי המשנה?",
+    "asked_by": [
+     {
+      "name": "רש משאנץ",
+      "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+      "era": "rishon",
+      "quote": "ויש לתמוה דאמרינן בהשוכר את הפועלים (פח.) אמר רבי ינאי אין הטבל מתחייב במעשר עד שיראה פני הבית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לדעת רבנו תם, רבי ינאי מדבר על דין תורה, אבל מודה שמדרבנן חצר קובעת.",
+      "sources": [
+       {
+        "name": "רש משאנץ",
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:5:5",
+        "quote": "ומפרש רבינו תם דר' ינאי מדאורייתא קאמר אבל מודי דמדרבנן חצר קובעת"
+       },
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:5:1",
+        "quote": "מודה הוא דחצר קובעת מדרבנן"
+       }
+      ]
+     },
+     {
+      "text": "החצר קובעת למעשר כמו הבית.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 3:5:1",
+        "quote": "כמו שהבית קובעת למעשר כך החצר קובעת למעשר"
+       }
+      ]
+     }
+    ],
+    "why": "נוגע ביסוד הדין שהחצר נחשבת כבית.",
+    "mishnah": 5,
+    "anchors": [
+     "אֵיזוֹהִי חָצֵר שֶׁהִיא חַיֶּבֶת בַּמַּעַשְׂרוֹת"
+    ]
+   },
+   {
+    "title": "ירושלים: מה קובע, עיקר או נוף?",
+    "pasuk": {
+     "text": "הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף",
+     "ref": "Mishnah Maasrot 3:10",
+     "label": "משנה מעשרות ג, 10"
+    },
+    "question": "רש\"י מסביר שמעשר שני תחת נוף בירושלים צריך להיפדות קודם שנכנס. מהיכן הוכרח לפרש כך?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 3:10:1",
+      "era": "acharon",
+      "quote": "מהיכן הכרי' רש\"י כן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב מסביר שאי אפשר להביא אותו לעיקר לאכלו שם אלא אם כן נפדה קודם.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 3:10:4",
+        "quote": "דלא מצי להביאו לעיקרו לאכלו שם"
+       }
+      ]
+     },
+     {
+      "text": "הבועז מציע שכוונת רש\"י שאחרי שנכנס לירושלים אסור להחזירו לשם ולאכלו אלא אם כן נפדה קודם, ואין כאן שתי חומרות הסותרות.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Maasrot 3:2",
+        "quote": "ר\"ל דכוונת רש\"י דבאם כבר נכנס המעשר לירושלים ממש אסור להחזירו לשם ולאכלו"
+       }
+      ]
+     }
+    ],
+    "why": "מראה איך האחרונים מתדיינים בדברי רש\"י במכות.",
+    "mishnah": 10,
+    "anchors": [
+     "הַכֹּל הוֹלֵךְ אַחַר הַנּוֹף"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "רש\"ש",
+   "רש משאנץ",
+   "ברטנורא",
+   "רמב\"ם",
+   "לחם שמים",
+   "מלאכת שלמה",
+   "תוספות רבי עקיבא איגר",
+   "בועז"
+  ]
+ }
 }
