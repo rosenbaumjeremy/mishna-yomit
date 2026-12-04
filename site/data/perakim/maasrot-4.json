@@ -1,31 +1,1058 @@
 {
+ "date": "2026-12-04",
+ "hebrew_date": {
+  "hebrew": "כ״ד בְּכִסְלֵו תשפ״ז",
+  "english": "24 Kislev 5787"
+ },
  "masechet": "maasrot",
  "perek": 4,
  "ref": "Mishnah Maasrot 4",
  "mishnayot": [
   {
-   "he": "הַכּוֹבֵשׁ, הַשּׁוֹלֵק, הַמּוֹלֵחַ, חַיָּב. הַמְכַמֵּן בָּאֲדָמָה, פָּטוּר. הַמְטַבֵּל בַּשָּׂדֶה, פָּטוּר. הַפּוֹצֵעַ זֵיתִים שֶׁיֵּצֵא מֵהֶם הַשְּׂרָף, פָּטוּר. הַסּוֹחֵט זֵיתִים עַל בְּשָׂרוֹ, פָּטוּר. אִם סָחַט וְנָתַן לְתוֹךְ יָדוֹ, חַיָּב. הַמְקַפֵּא לְתַבְשִׁיל, פָּטוּר. לִקְדֵרָה, חַיָּב, מִפְּנֵי שֶׁהוּא כְבוֹר קָטָן:  ",
+   "he": "הַכּוֹבֵשׁ, הַשּׁוֹלֵק, הַמּוֹלֵחַ בַּשָּׂדֶה — חַיָּב. הַמְכַמֵּן בָּאֲדָמָה, פָּטוּר. הַמְטַבֵּל בַּשָּׂדֶה, פָּטוּר. הַפּוֹצֵעַ זֵיתִים שֶׁיֵּצֵא מֵהֶם הַשְּׂרָף, פָּטוּר. הַסּוֹחֵט זֵיתִים עַל בְּשָׂרוֹ, פָּטוּר; אִם סָחַט וְנָתַן לְתוֹךְ יָדוֹ, חַיָּב. הַמְקַפֵּא לַתַּבְשִׁיל, פָּטוּר; לַקְּדֵרָה — חַיָּב, מִפְּנֵי שֶׁהוּא כְּבוֹר קָטָן.",
    "en": "If he pickled, stewed, or salted [produce], he is liable [to give tithes]. If he stored [produce] in the ground [in order to warm it up] he is exempt. If he dipped it [while yet] in the field, he is exempt. If he split olives so that the bitter taste may come out of them, he is exempt. If he squeezed olives against his skin, he is exempt. If he squeezed them and put [the oil] into his hand, he is liable. One who makes a viscous liquid [from grapes or olives] in order to put it in a dish is exempt. But if to put it in an [empty] pot, he is liable for it is like a small vat."
   },
   {
-   "he": "תִּינוֹקוֹת שֶׁטָּמְנוּ תְאֵנִים לְשַׁבָּת, וְשָׁכְחוּ לְעַשְּׂרָן, לֹא יֹאכְלוּ לְמוֹצָאֵי שַׁבָּת עַד שֶׁיְּעַשְּׂרוּ. כַּלְכָּלַת שַׁבָּת, בֵּית שַׁמַּאי פּוֹטְרִין וּבֵית הִלֵּל מְחַיְּבִין. רַבִּי יְהוּדָה אוֹמֵר, אַף הַלּוֹקֵט אֶת הַכַּלְכָּלָה לִשְׁלֹחַ לַחֲבֵרוֹ, לֹא יֹאכַל עַד שֶׁיִּתְעַשֵּׂר:  ",
+   "he": "תִּינוֹקוֹת שֶׁטָּמְנוּ תְּאֵנִים לְשַׁבָּת, וְשָׁכְחוּ לְעַשְּׂרָן — לֹא יֹאכְלוּ לְמוֹצָאֵי שַׁבָּת עַד שֶׁיְּעַשְּׂרוּ. כַּלְכָּלַת שַׁבָּת — בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין. רַבִּי יְהוּדָה אוֹמֵר: אַף הַלּוֹקֵט אֶת הַכַּלְכָּלָה לִשְׁלוֹחַ לַחֲבֵרוֹ, לֹא יֹאכַל עַד שֶׁיְּעַשֵּׂר.",
    "en": "Children who have hidden figs [in the field] for Shabbat and they forgot to tithe them, they must not be eaten after Shabbat until they have been tithed. In the case of a basket of fruits for Shabbat: Bet Shammai exempt it from tithes; But Bet Hillel makes it liable. Rabbi Judah says: even one who has gathered a basket of fruit to send as a present to his friend, must not eat of them, until they have been tithed."
   },
   {
-   "he": "הַנּוֹטֵל זֵיתִים מִן הַמַּעֲטָן, טוֹבֵל אֶחָד אֶחָד בְּמֶלַח וְאוֹכֵל. אִם מָלַח וְנָתַן לְפָנָיו, חַיָּב. רַבִּי אֱלִיעֶזֶר אוֹמֵר, מִן הַמַּעֲטָן הַטָּהוֹר חַיָּב, וּמִן הַטָּמֵא פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר:  ",
+   "he": "הַנּוֹטֵל זֵיתִים מִן הַמַּעֲטָן, טוֹבֵל אֶחָד אֶחָד בַּמֶּלַח, וְאוֹכֵל; אִם מָלַח וְנָתַן לְפָנָיו, חַיָּב. רַבִּי אֱלִיעֶזֶר אוֹמֵר: מִן הַמַּעֲטָן הַטָּהוֹר — חַיָּב, וּמִן הַטָּמֵא — פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר.",
    "en": "One who took olives from a vat may dip them one at a time in salt, and eat them. But if he salted them, and put them in front of him, he is liable [for tithes]. Rabbi Eliezer said: from a pure vat he is liable but from an impure [vat] he is exempt because can put back the leftovers."
   },
   {
-   "he": "שׁוֹתִים עַל הַגַּת, בֵּין עַל הַחַמִּין בֵּין עַל הַצּוֹנֵן פָּטוּר, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי אֶלְעָזָר בְּרַבִּי צָדוֹק מְחַיֵּב. וַחֲכָמִים אוֹמְרִים, עַל הַחַמִּין חַיָּב, וְעַל הַצּוֹנֵן פָּטוּר:  ",
+   "he": "שׁוֹתִים עַל הַגַּת, בֵּין עַל הַחַמִּין בֵּין עַל הַצּוֹנֵן, פָּטוּר; דִּבְרֵי רַבִּי מֵאִיר. רַבִּי אֶלְעָזָר בֵּרַבִּי צָדוֹק מְחַיֵּב. וַחֲכָמִים אוֹמְרִים: עַל הַחַמִּין חַיָּב, וְעַל הַצּוֹנֵן פָּטוּר.",
    "en": "One may drink [wine] out of the winepress, whether [it is mixed] with hot or cold water, and be exempt [from tithes], the words of Rabbi Meir. Rabbi Eliezer bar Zadok says he is liable. But the sages say: with hot water he is liable [to tithe] but with cold water, he is exempt."
   },
   {
-   "he": "הַמְקַלֵּף שְׂעוֹרִים, מְקַלֵּף אַחַת אַחַת וְאוֹכֵל. וְאִם קִלֵּף וְנָתַן לְתוֹךְ יָדוֹ, חַיָּב. הַמּוֹלֵל מְלִילוֹת שֶׁל חִטִּים, מְנַפֶּה מִיָּד לְיָד וְאוֹכֵל. וְאִם נִפָּה וְנָתַן לְתוֹךְ חֵיקוֹ, חַיָּב. כֻּסְבָּר שֶׁזְּרָעָהּ לְזֶרַע, יַרְקָהּ פָּטוּר. זְרָעָהּ לְיָרָק, מִתְעַשֶּׂרֶת זֶרַע וְיָרָק. רַבִּי אֱלִיעֶזֶר אוֹמֵר, הַשֶּׁבֶת מִתְעַשֶּׂרֶת זֶרַע וְיָרָק וְזֵירִין. וַחֲכָמִים אוֹמְרִים, אֵינוֹ מִתְעַשֵּׂר זֶרַע וְיָרָק אֶלָּא הַשַּׁחֲלַיִם וְהַגַּרְגִּיר בִּלְבָד:  ",
+   "he": "הַמְקַלֵּף שְׂעוֹרִים, מְקַלֵּף אַחַת אַחַת, וְאוֹכֵל; וְאִם קִלֵּף, וְנָתַן לְתוֹךְ יָדוֹ — חַיָּב. הַמּוֹלֵל מְלִילוֹת שֶׁל חִטִּים, מְנַפֶּה מִיָּד לְיָד, וְאוֹכֵל; וְאִם נִפָּה וְנָתַן לְתוֹךְ חֵיקוֹ — חַיָּב. כֻּסְבָּר שֶׁזְּרָעָהּ לְזֶרַע, יְרָקָהּ פָּטוּר; זְרָעָהּ לְיָרָק, מִתְעַשֶּׂרֶת זֶרַע וְיָרָק. רַבִּי אֱלִיעֶזֶר אוֹמֵר: הַשֶּׁבֶת מִתְעַשֶּׂרֶת זֶרַע וְיָרָק וְזִירִין. וַחֲכָמִים אוֹמְרִים: אֵינוֹ מִתְעַשֵּׂר זֶרַע וְיָרָק, אֶלָּא הַשִּׁחֲלַיִם וְהַגַּרְגִּיר בִּלְבַד.",
    "en": "One who husks barley may husk one at a time and eat [without tithing], but if he husked and put them into his hand, he is liable [to tithe]. One who rubs [ears of] wheat may blow out [the chaff of the wheat] from hand to hand and eat, but if he blows and puts the grain in his lap he is liable. Coriander which was sown for the sake of the seed, the plant is exempt [from tithes]. If he sowed it for the sake of the plant then both the seed and the plant must be tithed. Rabbi Eliezer said: as for dill, tithe must be given from the seed and the plant, and the pods. But the sages say: only in the case of cress and eruca are both the seeds and plant tithed."
   },
   {
-   "he": "רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר, תְּמָרוֹת שֶׁל תִּלְתָּן וְשֶׁל חַרְדָּל וְשֶׁל פּוֹל הַלָּבָן, חַיָּבוֹת בַּמַּעֲשֵׂר. רַבִּי אֱלִיעֶזֶר אוֹמֵר, הַצָּלָף מִתְעַשֵּׂר תְּמָרוֹת וַאֲבִיּוֹנוֹת וְקַפְרָס. רַבִּי עֲקִיבָא אוֹמֵר, אֵין מִתְעַשֵּׂר אֶלָּא אֲבִיּוֹנוֹת, מִפְּנֵי שֶׁהֵן פֶּרִי:  ",
+   "he": "רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: תְּמָרוֹת שֶׁל תִּלְתָּן, וְשֶׁל חַרְדָּל, וְשֶׁל פּוֹל הַלָּבָן, חַיָּבוֹת בַּמַּעֲשֵׂר. רַבִּי אֱלִיעֶזֶר אוֹמֵר: הַצְּלַף מִתְעַשֵּׂר תְּמָרוֹת וַאֲבִיּוֹנוֹת וְקַפְרַס. רַבִּי עֲקִיבָא אוֹמֵר: אֵין מִתְעַשֵּׂר אֶלָּא אֲבִיּוֹנוֹת, מִפְּנֵי שֶׁהֵן פְּרִי.",
    "en": "Rabban Gamaliel says: shoots of fenugreek, of mustard, and of white beans are liable [to tithe]. Rabbi Eliezer says: as for the caper bush, tithes must be given from the shoots, the berries and the blossoms. Rabbi Akiba says: only the berries are tithed since they [alone] count as fruit."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1: Pickling, stewing or salting produce in the field fixes it for tithes, while burying, dipping, splitting or squeezing olives into the body is exempt; squeezing into the hand, or thickening into a pot, is liable. Mishnah 2: Figs hidden by children for Shabbat must be tithed after Shabbat; Beit Shammai exempt a Shabbat basket and Beit Hillel obligate it, and Rabbi Judah extends this to a basket gathered for a friend. Mishnah 3: One may dip olives one at a time in salt and eat; salting and placing them in front of him is liable; Rabbi Eliezer distinguishes a pure vat from an impure one. Mishnah 4: Drinking at the winepress is exempt according to Rabbi Meir, Rabbi Eliezer bar Zadok obligates, and the Sages distinguish hot water from cold. Mishnah 5: Husking barley one at a time or winnowing wheat from hand to hand is exempt, but gathering is liable; coriander, dill, cress and eruca are tithed by what they were sown for, with Rabbi Eliezer and the Sages disagreeing. Mishnah 6: Shoots of fenugreek, mustard and white beans are liable according to Rabban Shimon ben Gamliel; Rabbi Eliezer tithes all parts of the caper, and Rabbi Akiva only the berries.",
+  "topics": [
+   {
+    "term": "Fixing for tithes: fire, salt, purchase and Shabbat",
+    "explanation": "Produce eaten casually in the field is exempt from tithes, but certain acts fix it, so it must be tithed before eating. Fire, salt, purchase, terumah, Shabbat, a courtyard and a guarded house each fix it. Cooking, stewing and salting in the mishnah belong to this list.",
+    "mishnah": 1,
+    "anchors": [
+     "השולק",
+     "המולח"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 4:1:1",
+     "quote": "אור ומלח ומקח ותרומה ושבת וחצר ובית שמירה כולם טובלים"
+    }
+   },
+   {
+    "term": "Kalkelet Shabbat (the Shabbat basket)",
+    "explanation": "A basket of fruit set aside to eat on Shabbat. Beit Hillel say it is fixed for tithes at once, once it was set aside for Shabbat; Beit Shammai exempt it.",
+    "mishnah": 2,
+    "anchors": [
+     "כלכלת שבת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 4:2:3",
+     "quote": "כַּלְכָּלָה מְלֵאָה פֵּרוֹת שֶׁיִּחֲדָהּ לַשַּׁבָּת"
+    }
+   },
+   {
+    "term": "Ma'atan (the olive heap)",
+    "explanation": "The place where olives are piled until they soften and can give their oil. Eating from it one olive at a time with salt is casual, but salting and placing them before himself is fixed eating.",
+    "mishnah": 3,
+    "anchors": [
+     "מן המעטן"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 4:3:1",
+     "quote": "מקום שמקבצים שם הזיתים עד שיתרככו"
+    }
+   },
+   {
+    "term": "Returning the leftover (machzir et hamotar)",
+    "explanation": "A person who can put back what he did not eat is eating casually, and is exempt. If he cannot return the leftover, his eating is fixed and he must tithe.",
+    "mishnah": 3,
+    "anchors": [
+     "מפני שהוא מחזיר את המותר"
+    ],
+    "source": {
+     "name": "Melekhet Shelomoh",
+     "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:3:3",
+     "quote": "וכשהוא יכול להחזיר את המותר פטור"
+    }
+   },
+   {
+    "term": "Drinking at the winepress (gat)",
+    "explanation": "Drinking from the vat itself, with one's head and most of one's body in it, is casual drinking and exempt. Drinking outside the press is fixed.",
+    "mishnah": 4,
+    "anchors": [
+     "שותים על הגת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 4:4:1",
+     "quote": "דְּחוּץ לַגַּת הֲוֵי קֶבַע וְאָסוּר לִשְׁתּוֹת"
+    }
+   },
+   {
+    "term": "Seed and plant: coriander sown for seed or for greens",
+    "explanation": "Produce is tithed according to what it was grown for. Coriander sown for seed has an exempt leaf; sown for greens, both seed and leaf are tithed.",
+    "mishnah": 5,
+    "anchors": [
+     "זְרָעָהּ לְזֶרַע",
+     "זְרָעָהּ לְיָרָק"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 4:5:6",
+     "quote": "שֶׁהַזֶּרַע עִקָּר, וְיַרְקָהּ לֹא חָשִׁיב"
+    }
+   },
+   {
+    "term": "Tzalaf (the caper bush) and its parts",
+    "explanation": "The caper bush gives flower buds (tamarot), the fruit (aviyonot) and leaves (kapris). Rabbi Eliezer tithes all of them; Rabbi Akiva only the fruit.",
+    "mishnah": 6,
+    "anchors": [
+     "הַצְּלַף",
+     "אֲבִיּוֹנוֹת"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 4:6:2",
+     "quote": "צלף הוא בערבי אל נכר יש ממנו שהוא הפרח והוא נקרא תמרות"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why is the 'kovesh' not counted among the things that fix tithing?",
+    "pasuk": {
+     "text": "הַכּוֹבֵשׁ, הַשּׁוֹלֵק, הַמּוֹלֵחַ בַּשָּׂדֶה — חַיָּב",
+     "ref": "Mishnah Maasrot 4:1",
+     "label": "Mishnah Maasrot 4:1"
+    },
+    "question": "The Rambam did not list 'kovesh' (pickling) among the things that fix produce for tithes, yet the mishnah names it. The Ra'avad, quoted by Tosafot Yom Tov, asks why it was left out.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 4:1:1",
+      "quote": "ולמה לא מנה הכובש אע\"פ שלא כבש אלא בחומץ",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam in his commentary explains that kovesh means soaking the produce in salt and water, so it is salting, which fixes it.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 4:1:1",
+        "quote": "והכובש זה שישרה אותם במלח ומים"
+       }
+      ]
+     },
+     {
+      "text": "The Kesef Mishneh, quoted by Tosafot Yom Tov, reads 'kovesh' and 'molei'ach' as one thing, the second explaining the first.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 4:1:1",
+        "quote": "חדא קתני ופירושא קא מפרש הכובש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Rambam understood the opening list of ways to fix produce for tithing.",
+    "mishnah": 1,
+    "anchors": [
+     "הַכּוֹבֵשׁ, הַשּׁוֹלֵק, הַמּוֹלֵחַ בַּשָּׂדֶה — חַיָּב"
+    ]
+   },
+   {
+    "title": "Does Shabbat fix tithing even for fruit not set aside for it?",
+    "pasuk": {
+     "text": "כַּלְכָּלַת שַׁבָּת — בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין",
+     "ref": "Mishnah Maasrot 4:2",
+     "label": "Mishnah Maasrot 4:2"
+    },
+    "question": "Bartenura reads the basket as fruit designated for Shabbat. Rabbi Akiva Eiger and the Rashash ask whether that is required, or whether Shabbat fixes any fruit, a dispute between Rabbi Yochanan and Reish Lakish.",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 4:2:3",
+      "quote": "ולכאורה זהו לדעת ר\"ל אבל לדעת ר\"י בירושלמי",
+      "era": "acharon"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maasrot 4:2:1",
+      "quote": "דאף לריו\"ח דלא בעי יחוד מ\"מ ראוי לה בעינן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: it is a basket full of fruit that was designated for Shabbat.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 4:2:3",
+        "quote": "כלכלה מלאה פירות שיחדה לשבת"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: the fruit was readied for Shabbat, and Shabbat fixes it.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 4:2:2",
+        "quote": "כיון שאותן הפירות מוכנות לשבת ושבת קובעת"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: the dispute of Rabbi Yochanan and Reish Lakish is about fruit gathered not for Shabbat.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:2:1",
+        "quote": "פלוגתא דר' יוחנן וריש לקיש היא בפירות שלקטן שלא לצורך שבת"
+       }
+      ]
+     }
+    ],
+    "why": "It decides when Shabbat itself makes produce forbidden until tithed.",
+    "mishnah": 2,
+    "anchors": [
+     "כַּלְכָּלַת שַׁבָּת — בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין"
+    ]
+   },
+   {
+    "title": "What does Rabbi Judah add with the basket sent to a friend?",
+    "pasuk": {
+     "text": "אַף הַלּוֹקֵט אֶת הַכַּלְכָּלָה לִשְׁלוֹחַ לַחֲבֵרוֹ, לֹא יֹאכַל עַד שֶׁיְּעַשֵּׂר",
+     "ref": "Mishnah Maasrot 4:2",
+     "label": "Mishnah Maasrot 4:2"
+    },
+    "question": "If everyone agrees that Shabbat fixes produce, what does Rabbi Judah's case teach, and why does the first Tanna not agree with him?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 4:2:1-4",
+      "quote": "וא\"ת מאי קמ\"ל דהא אליבא דכ\"ע שבת קבעה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim: Rabbi Judah holds the fruit is fixed at once, even before Shabbat, so one person's intention obligates another's produce.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 4:2:1-4",
+        "quote": "דנתחייב זה במחשבתו של זה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: it is fixed at once, even if he never sent it, since he set it aside to send.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 4:2:5",
+        "quote": "נִטְבַּל מִיָּד, וְלֹא יֹאכַל עֲרַאי עַד שֶׁיְּעַשֵּׂר"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: the fruit was meant for the friend's table, and the halakha does not follow Rabbi Judah.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 4:2:2",
+        "quote": "ואין הלכה כרבי יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how far intention alone can fix produce for tithing.",
+    "mishnah": 2,
+    "anchors": [
+     "אַף הַלּוֹקֵט אֶת הַכַּלְכָּלָה לִשְׁלוֹחַ לַחֲבֵרוֹ, לֹא יֹאכַל עַד שֶׁיְּעַשֵּׂר"
+    ]
+   },
+   {
+    "title": "Why is the olives' own vat not made impure when the impure person takes from it?",
+    "pasuk": {
+     "text": "מִן הַמַּעֲטָן הַטָּהוֹר — חַיָּב, וּמִן הַטָּמֵא — פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר",
+     "ref": "Mishnah Maasrot 4:3",
+     "label": "Mishnah Maasrot 4:3"
+    },
+    "question": "Rabbi Eliezer's case is explained as an impure person taking from a pure vat. But then the olives he touched are impure and cannot be returned. Doesn't the whole vat become impure when he takes from it?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 4:3:1",
+      "quote": "וא\"ת הרי נטמאו זיתי המעטן כשנטל מהן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov and Ikar Tosafot Yom Tov: he was careful to make impure only the place he touched, those olives he took, or he used a wooden tool.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 4:3:1",
+        "quote": "דִּקְדֵּק שֶׁלֹּא יְטַמֵּא אֶלָּא מְקוֹם מַגָּעוֹ"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the person is impure, so all he took is impure and he cannot return the leftovers.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 4:3:3",
+        "quote": "שֶׁכְּבָר נִטְמְאוּ כָּל אוֹתָן שֶׁנָּטַל בְּיָדוֹ"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Yerushalmi: the dispute is about a man whose own vat is pure and his friend's impure; Rabbi Eliezer sees him as having both.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:3:2",
+        "quote": "אין אדם מחזיר מותרו למעטנו של חברו"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies when taking an olive counts as casual eating (arai).",
+    "mishnah": 3,
+    "anchors": [
+     "מִן הַמַּעֲטָן הַטָּהוֹר — חַיָּב, וּמִן הַטָּמֵא — פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר"
+    ]
+   },
+   {
+    "title": "Why is hot water different from cold if fire fixes tithing?",
+    "pasuk": {
+     "text": "עַל הַחַמִּין חַיָּב, וְעַל הַצּוֹנֵן פָּטוּר",
+     "ref": "Mishnah Maasrot 4:4",
+     "label": "Mishnah Maasrot 4:4"
+    },
+    "question": "Bartenura says the Sages obligate hot water because the leftover cannot be returned. Lechem Shamayim asks why not simply say that fire fixes tithing.",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 4:4:1-3",
+      "quote": "וקשיא לי תיפוק ליה משום שהאור קובעת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim: fire fixes only by cooking and boiling, and water poured in a mixture is only lukewarm.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 4:4:1-3",
+        "quote": "דאין האש קובעת אלא בבישול ושליקה"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: the Sages' reason is that fire fixes tithing, and the halakha follows them.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 4:4:1",
+        "quote": "החמין נקבעו למעשר כמו שבארנו שהאור קובעת"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: with hot water he cannot return the leftover without spoiling the wine in the press.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 4:4:4",
+        "quote": "שֶׁיְּקַלְקֵל הַיַּיִן שֶׁבַּגַּת"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing Rabbi Yosef: returning the leftover does not obligate, it is the mixing that makes it fixed.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:4:2",
+        "quote": "אין טעם החזרה מחייב אלא המזיגה מחייבת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows two different reasons for the same ruling of the Sages.",
+    "mishnah": 4,
+    "anchors": [
+     "עַל הַחַמִּין חַיָּב, וְעַל הַצּוֹנֵן פָּטוּר"
+    ]
+   },
+   {
+    "title": "What makes husking barley into the hand an obligation?",
+    "pasuk": {
+     "text": "וְאִם קִלֵּף, וְנָתַן לְתוֹךְ יָדוֹ — חַיָּב",
+     "ref": "Mishnah Maasrot 4:5",
+     "label": "Mishnah Maasrot 4:5"
+    },
+    "question": "What is the finishing of the work (merucha) in husking barley that obligates tithes, and does the mishnah mean liability even for a single grain?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:5:1",
+      "quote": "צ\"ע מה יש בו שמחייב במעשר או מה הוא המירוח שלו",
+      "era": "acharon"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 4:5:1",
+      "quote": "דְּאִי תֵימָא דַּוְקָא בְּצֵרַף וְנָתַן לְתוֹךְ יָדוֹ קַשְׁיָא רֵישָׁא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Melekhet Shelomoh: removing the husk of barley or winnowing wheat may count as the merucha.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:5:1",
+        "quote": "הסרת הקליפה בשעורים או הנפוח שמנפח בחטים הוי מירוח"
+       }
+      ]
+     },
+     {
+      "text": "Ikar Tosafot Yom Tov: the Tanna spoke of the usual way, since one who gathers puts them into his hand.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 4:5:1",
+        "quote": "דְּתַנָּא אוֹרְחָא דְמִלְּתָא נָקַט"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: one-by-one is only when not near the threshing floor; near it, even more is exempt.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 4:5:2",
+        "quote": "וְדַוְקָא כְּשֶׁאֵינוֹ סָמוּךְ לַגֹּרֶן"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Yerushalmi: two are also exempt, three obligate.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:5:2",
+        "quote": "שתים נמי פטור ושלש חייב"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the limit between eating in passing and a fixed meal.",
+    "mishnah": 5,
+    "anchors": [
+     "וְאִם קִלֵּף, וְנָתַן לְתוֹךְ יָדוֹ — חַיָּב"
+    ]
+   },
+   {
+    "title": "What are the 'tamarot' of fenugreek and mustard?",
+    "pasuk": {
+     "text": "תְּמָרוֹת שֶׁל תִּלְתָּן, וְשֶׁל חַרְדָּל, וְשֶׁל פּוֹל הַלָּבָן, חַיָּבוֹת בַּמַּעֲשֵׂר",
+     "ref": "Mishnah Maasrot 4:6",
+     "label": "Mishnah Maasrot 4:6"
+    },
+    "question": "The mefarshim disagree on what 'tamarot' are: tender shoots, a thick seed forming at the stem, a flower, or long pods.",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Maasrot 4:6:1",
+      "quote": "יֵשׁ מְפָרְשִׁים לוּלָבֵי תִלְתָּן",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam: tamarot are the flower of fenugreek and mustard.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 4:6:1",
+        "quote": "הם פרח התלתן והחרדל"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: tender shoots that stand upright like a date palm, which some eat, and not as Rashi explains.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:6:2",
+        "quote": "כל זמן שהן זקופין למעלה כתמר קרויין תמרות"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: the long pods in which the beans lie, which are also good to eat.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 4:6:1",
+        "quote": "נ\"ל שהן השרביטין הארוכים"
+       }
+      ]
+     }
+    ],
+    "why": "It decides which part of the plant is fruit liable to tithes.",
+    "mishnah": 6,
+    "anchors": [
+     "תְּמָרוֹת שֶׁל תִּלְתָּן, וְשֶׁל חַרְדָּל, וְשֶׁל פּוֹל הַלָּבָן, חַיָּבוֹת בַּמַּעֲשֵׂר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Rambam",
+   "Tosafot Rabbi Akiva Eiger",
+   "Rashash",
+   "Bartenura",
+   "Melekhet Shelomoh",
+   "Lechem Shamayim",
+   "Ikar Tosafot Yom Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א הכובש, השולק והמולח בשדה חייב; המכמן באדמה, המטבל בשדה, הפוצע זיתים והסוחט על בשרו פטורים, והסוחט לתוך ידו או המקפה לקדרה חייב. משנה ב תינוקות שטמנו תאנים לשבת חייבים לעשר אחרי שבת; כלכלת שבת בית שמאי פוטרים ובית הלל מחייבים, ורבי יהודה מרחיב גם ללוקט כלכלה לשלוח לחברו. משנה ג הנוטל זיתים מן המעטן טובל אחד אחד במלח ואוכל, ואם מלח ונתן לפניו חייב; רבי אליעזר מחלק בין מעטן טהור לטמא. משנה ד השותה על הגת פטור לרבי מאיר, רבי אלעזר ברבי צדוק מחייב, וחכמים מחלקים בין חמין לצונן. משנה ה המקלף שעורים אחת אחת והמנפה חטים מיד ליד פטור, אבל המצרף חייב; כוסבר ושבת מתעשרים לפי מה שנזרעו, ורבי אליעזר וחכמים חלוקים. משנה ו רבן שמעון בן גמליאל מחייב תמרות תלתן, חרדל ופול הלבן; רבי אליעזר מחייב את כל חלקי הצלף, ורבי עקיבא רק את האביונות.",
+  "topics": [
+   {
+    "term": "קביעה למעשר: אור, מלח, מקח ושבת",
+    "explanation": "פירות שנאכלים אכילת עראי בשדה פטורים ממעשר, אבל פעולות מסוימות קובעות אותם ואסור לאכול מהם בלי להפריש. אור, מלח, מקח, תרומה, שבת, חצר ובית שמירה כולם קובעים. כבישה, שליקה ומליחה שבמשנה שייכות לרשימה זו.",
+    "mishnah": 1,
+    "anchors": [
+     "השולק",
+     "המולח"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 4:1:1",
+     "quote": "אור ומלח ומקח ותרומה ושבת וחצר ובית שמירה כולם טובלים"
+    }
+   },
+   {
+    "term": "כלכלת שבת",
+    "explanation": "כלכלה מלאה פירות שיועדה לאכילה בשבת. לבית הלל היא נקבעת למעשר מיד כשיוחדה לשבת, ובית שמאי פוטרים.",
+    "mishnah": 2,
+    "anchors": [
+     "כלכלת שבת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 4:2:3",
+     "quote": "כַּלְכָּלָה מְלֵאָה פֵּרוֹת שֶׁיִּחֲדָהּ לַשַּׁבָּת"
+    }
+   },
+   {
+    "term": "מעטן",
+    "explanation": "המקום שבו צוברים זיתים עד שיתרככו ויוציאו שמן. אכילה ממנו זית אחד אחד עם מלח היא עראי, אבל מליחה והנחה לפניו היא אכילת קבע.",
+    "mishnah": 3,
+    "anchors": [
+     "מן המעטן"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 4:3:1",
+     "quote": "מקום שמקבצים שם הזיתים עד שיתרככו"
+    }
+   },
+   {
+    "term": "מחזיר את המותר",
+    "explanation": "מי שיכול להחזיר את מה שלא אכל אוכל עראי ופטור. אם אינו יכול להחזיר את המותר, אכילתו קבע וחייב לעשר.",
+    "mishnah": 3,
+    "anchors": [
+     "מפני שהוא מחזיר את המותר"
+    ],
+    "source": {
+     "name": "מלאכת שלמה",
+     "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:3:3",
+     "quote": "וכשהוא יכול להחזיר את המותר פטור"
+    }
+   },
+   {
+    "term": "שתייה על הגת",
+    "explanation": "שתייה מן הגת עצמה, כשראשו ורובו בתוכה, היא עראי ופטורה. שתייה מחוץ לגת היא קבע.",
+    "mishnah": 4,
+    "anchors": [
+     "שותים על הגת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 4:4:1",
+     "quote": "דְּחוּץ לַגַּת הֲוֵי קֶבַע וְאָסוּר לִשְׁתּוֹת"
+    }
+   },
+   {
+    "term": "זרע וירק: כוסבר שנזרע לזרע או לירק",
+    "explanation": "פירות מתעשרים לפי מה שנזרעו בשבילו. כוסבר שנזרע לזרע, ירקו פטור; נזרע לירק, מתעשרים זרע וירק.",
+    "mishnah": 5,
+    "anchors": [
+     "זְרָעָהּ לְזֶרַע",
+     "זְרָעָהּ לְיָרָק"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 4:5:6",
+     "quote": "שֶׁהַזֶּרַע עִקָּר, וְיַרְקָהּ לֹא חָשִׁיב"
+    }
+   },
+   {
+    "term": "צלף ומרכיביו",
+    "explanation": "הצלף נותן ניצנים (תמרות), פרי (אביונות) ועלים (קפריסין). רבי אליעזר מחייב את כולם, ורבי עקיבא רק את הפרי.",
+    "mishnah": 6,
+    "anchors": [
+     "הַצְּלַף",
+     "אֲבִיּוֹנוֹת"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 4:6:2",
+     "quote": "צלף הוא בערבי אל נכר יש ממנו שהוא הפרח והוא נקרא תמרות"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מדוע אין ה'כובש' נמנה בין הדברים הקובעים למעשר?",
+    "pasuk": {
+     "text": "הַכּוֹבֵשׁ, הַשּׁוֹלֵק, הַמּוֹלֵחַ בַּשָּׂדֶה — חַיָּב",
+     "ref": "Mishnah Maasrot 4:1",
+     "label": "משנה מעשרות ד, א"
+    },
+    "question": "הרמב\"ם לא מנה 'כובש' בין הדברים הקובעים למעשר, ואילו המשנה מזכירה אותו. הראב\"ד, שמובא בתוספות יום טוב, שואל למה לא מנאו.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 4:1:1",
+      "quote": "ולמה לא מנה הכובש אע\"פ שלא כבש אלא בחומץ",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם בפירושו מפרש שכובש הוא להשרות במלח ומים, ולכן הוא בכלל מליחה, שקובעת.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 4:1:1",
+        "quote": "והכובש זה שישרה אותם במלח ומים"
+       }
+      ]
+     },
+     {
+      "text": "הכסף משנה, כפי שמובא בתוספות יום טוב, מבין ש'הכובש' ו'המולח' דבר אחד, והשני מפרש את הראשון.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 4:1:1",
+        "quote": "חדא קתני ופירושא קא מפרש הכובש"
+       }
+      ]
+     }
+    ],
+    "why": "מראה איך הבין הרמב\"ם את רשימת הדברים הקובעים למעשר.",
+    "mishnah": 1,
+    "anchors": [
+     "הַכּוֹבֵשׁ, הַשּׁוֹלֵק, הַמּוֹלֵחַ בַּשָּׂדֶה — חַיָּב"
+    ]
+   },
+   {
+    "title": "האם שבת קובעת למעשר גם בפירות שלא יוחדו לה?",
+    "pasuk": {
+     "text": "כַּלְכָּלַת שַׁבָּת — בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין",
+     "ref": "Mishnah Maasrot 4:2",
+     "label": "משנה מעשרות ד, ב"
+    },
+    "question": "הברטנורא מפרש שהכלכלה היא פירות שיוחדו לשבת. רבי עקיבא איגר והרש\"ש שואלים אם צריך ייחוד, או שהשבת קובעת בכל פירות, והוא מחלוקת רבי יוחנן וריש לקיש.",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 4:2:3",
+      "quote": "ולכאורה זהו לדעת ר\"ל אבל לדעת ר\"י בירושלמי",
+      "era": "acharon"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maasrot 4:2:1",
+      "quote": "דאף לריו\"ח דלא בעי יחוד מ\"מ ראוי לה בעינן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: כלכלה מלאה פירות שייחדה לשבת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 4:2:3",
+        "quote": "כלכלה מלאה פירות שיחדה לשבת"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: הפירות מוכנות לשבת ושבת קובעת.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 4:2:2",
+        "quote": "כיון שאותן הפירות מוכנות לשבת ושבת קובעת"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: מחלוקת רבי יוחנן וריש לקיש היא בפירות שלקטן שלא לצורך שבת.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:2:1",
+        "quote": "פלוגתא דר' יוחנן וריש לקיש היא בפירות שלקטן שלא לצורך שבת"
+       }
+      ]
+     }
+    ],
+    "why": "קובע מתי השבת עצמה אוסרת פירות עד שיעשרו.",
+    "mishnah": 2,
+    "anchors": [
+     "כַּלְכָּלַת שַׁבָּת — בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין"
+    ]
+   },
+   {
+    "title": "מה מחדש רבי יהודה בכלכלה שנשלחת לחבר?",
+    "pasuk": {
+     "text": "אַף הַלּוֹקֵט אֶת הַכַּלְכָּלָה לִשְׁלוֹחַ לַחֲבֵרוֹ, לֹא יֹאכַל עַד שֶׁיְּעַשֵּׂר",
+     "ref": "Mishnah Maasrot 4:2",
+     "label": "משנה מעשרות ד, ב"
+    },
+    "question": "אם לדברי הכל שבת קובעת, מה מחדש רבי יהודה, ולמה אין התנא הראשון מסכים לו?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 4:2:1-4",
+      "quote": "וא\"ת מאי קמ\"ל דהא אליבא דכ\"ע שבת קבעה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים: לרבי יהודה הפירות נקבעים מיד אפילו לפני שבת, ומחדש שנתחייב בכוונתו של אחר.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 4:2:1-4",
+        "quote": "דנתחייב זה במחשבתו של זה"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: נקבעת מיד, ואפילו לא שלחה, כיון שייחדה לשלוח.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 4:2:5",
+        "quote": "נִטְבַּל מִיָּד, וְלֹא יֹאכַל עֲרַאי עַד שֶׁיְּעַשֵּׂר"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: הפירות מיועדות לשולחן החבר, ואין הלכה כרבי יהודה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 4:2:2",
+        "quote": "ואין הלכה כרבי יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "מראה עד כמה כוונה לבדה יכולה לקבוע פירות למעשר.",
+    "mishnah": 2,
+    "anchors": [
+     "אַף הַלּוֹקֵט אֶת הַכַּלְכָּלָה לִשְׁלוֹחַ לַחֲבֵרוֹ, לֹא יֹאכַל עַד שֶׁיְּעַשֵּׂר"
+    ]
+   },
+   {
+    "title": "למה זיתי המעטן אינם מיטמאים כשהטמא נוטל מהם?",
+    "pasuk": {
+     "text": "מִן הַמַּעֲטָן הַטָּהוֹר — חַיָּב, וּמִן הַטָּמֵא — פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר",
+     "ref": "Mishnah Maasrot 4:3",
+     "label": "משנה מעשרות ד, ג"
+    },
+    "question": "מפרשים את דברי רבי אליעזר באדם טמא הנוטל ממעטן טהור, ולכן אינו יכול להחזיר. אך הלא נטמאו זיתי המעטן כשנטל מהם?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 4:3:1",
+      "quote": "וא\"ת הרי נטמאו זיתי המעטן כשנטל מהן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב ועיקר תוספות יום טוב: דקדק שלא יטמא אלא מקום מגעו, או שנטלם בפשוטי כלי עץ.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 4:3:1",
+        "quote": "דִּקְדֵּק שֶׁלֹּא יְטַמֵּא אֶלָּא מְקוֹם מַגָּעוֹ"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: האדם הנוטל טמא, ולכן אי אפשר להחזיר את המותר, שכבר נטמאו כל אותן שנטל.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 4:3:3",
+        "quote": "שֶׁכְּבָר נִטְמְאוּ כָּל אוֹתָן שֶׁנָּטַל בְּיָדוֹ"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם הירושלמי: המחלוקת במי שמעטנו טהור ושל חברו טמא; לרבי אליעזר הוא כאילו יש לו שניהם.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:3:2",
+        "quote": "אין אדם מחזיר מותרו למעטנו של חברו"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר מתי נטילת זית נחשבת לאכילת עראי.",
+    "mishnah": 3,
+    "anchors": [
+     "מִן הַמַּעֲטָן הַטָּהוֹר — חַיָּב, וּמִן הַטָּמֵא — פָּטוּר, מִפְּנֵי שֶׁהוּא מַחֲזִיר אֶת הַמּוֹתָר"
+    ]
+   },
+   {
+    "title": "מדוע חמין שונה מצונן, והאש קובעת?",
+    "pasuk": {
+     "text": "עַל הַחַמִּין חַיָּב, וְעַל הַצּוֹנֵן פָּטוּר",
+     "ref": "Mishnah Maasrot 4:4",
+     "label": "משנה מעשרות ד, ד"
+    },
+    "question": "הברטנורא אומר שחכמים מחייבים בחמין משום שאינו יכול להחזיר את המותר. לחם שמים שואל מדוע לא להסביר שהאור קובעת.",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 4:4:1-3",
+      "quote": "וקשיא לי תיפוק ליה משום שהאור קובעת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים: האש קובעת רק בבישול ושליקה, והחמין שמוזגים בהם פושרים.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 4:4:1-3",
+        "quote": "דאין האש קובעת אלא בבישול ושליקה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: טעם חכמים הוא שהאור קובעת, וההלכה כמותם.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 4:4:1",
+        "quote": "החמין נקבעו למעשר כמו שבארנו שהאור קובעת"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: בחמין אינו יכול להחזיר את המותר שיקלקל את היין שבגת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 4:4:4",
+        "quote": "שֶׁיְּקַלְקֵל הַיַּיִן שֶׁבַּגַּת"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה בשם ר' יוסף: אין טעם החזרה מחייב אלא המזיגה מחייבת.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:4:2",
+        "quote": "אין טעם החזרה מחייב אלא המזיגה מחייבת"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שני טעמים שונים לאותה הלכה של חכמים.",
+    "mishnah": 4,
+    "anchors": [
+     "עַל הַחַמִּין חַיָּב, וְעַל הַצּוֹנֵן פָּטוּר"
+    ]
+   },
+   {
+    "title": "מה מחייב בקילוף שעורים לתוך היד?",
+    "pasuk": {
+     "text": "וְאִם קִלֵּף, וְנָתַן לְתוֹךְ יָדוֹ — חַיָּב",
+     "ref": "Mishnah Maasrot 4:5",
+     "label": "משנה מעשרות ד, ה"
+    },
+    "question": "מהו גמר המלאכה בקילוף שעורים המחייב במעשר, והאם המשנה מחייבת אפילו בגרגיר אחד?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:5:1",
+      "quote": "צ\"ע מה יש בו שמחייב במעשר או מה הוא המירוח שלו",
+      "era": "acharon"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 4:5:1",
+      "quote": "דְּאִי תֵימָא דַּוְקָא בְּצֵרַף וְנָתַן לְתוֹךְ יָדוֹ קַשְׁיָא רֵישָׁא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלאכת שלמה: הסרת הקליפה בשעורים או הניפוח בחטים הוא המירוח.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:5:1",
+        "quote": "הסרת הקליפה בשעורים או הנפוח שמנפח בחטים הוי מירוח"
+       }
+      ]
+     },
+     {
+      "text": "עיקר תוספות יום טוב: התנא נקט אורחא דמילתא, שכשמצרף נותן לתוך ידו.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 4:5:1",
+        "quote": "דְּתַנָּא אוֹרְחָא דְמִלְּתָא נָקַט"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: אחת אחת דווקא כשאינו סמוך לגורן; אם סמוך, אפילו יותר פטור.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 4:5:2",
+        "quote": "וְדַוְקָא כְּשֶׁאֵינוֹ סָמוּךְ לַגֹּרֶן"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה בשם הירושלמי: שתים נמי פטור ושלש חייב.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:5:2",
+        "quote": "שתים נמי פטור ושלש חייב"
+       }
+      ]
+     }
+    ],
+    "why": "קובע את הגבול בין אכילת עראי לאכילת קבע.",
+    "mishnah": 5,
+    "anchors": [
+     "וְאִם קִלֵּף, וְנָתַן לְתוֹךְ יָדוֹ — חַיָּב"
+    ]
+   },
+   {
+    "title": "מהן 'תמרות' התלתן והחרדל?",
+    "pasuk": {
+     "text": "תְּמָרוֹת שֶׁל תִּלְתָּן, וְשֶׁל חַרְדָּל, וְשֶׁל פּוֹל הַלָּבָן, חַיָּבוֹת בַּמַּעֲשֵׂר",
+     "ref": "Mishnah Maasrot 4:6",
+     "label": "משנה מעשרות ד, ו"
+    },
+    "question": "המפרשים נחלקו מהן 'תמרות': לולבים רכים, גרגיר עב בראש הגבעול, פרח, או שרביטים ארוכים.",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Maasrot 4:6:1",
+      "quote": "יֵשׁ מְפָרְשִׁים לוּלָבֵי תִלְתָּן",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: תמרות הם פרח התלתן והחרדל.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 4:6:1",
+        "quote": "הם פרח התלתן והחרדל"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: לולבים רכים הזקופים כתמר, ויש אוכלים אותם, ודלא כרש\"י.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 4:6:2",
+        "quote": "כל זמן שהן זקופין למעלה כתמר קרויין תמרות"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: השרביטים הארוכים שהפולין מונחין בהם, וגם הם טובים לאכילה.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 4:6:1",
+        "quote": "נ\"ל שהן השרביטין הארוכים"
+       }
+      ]
+     }
+    ],
+    "why": "קובע איזה חלק בצמח הוא פרי החייב במעשר.",
+    "mishnah": 6,
+    "anchors": [
+     "תְּמָרוֹת שֶׁל תִּלְתָּן, וְשֶׁל חַרְדָּל, וְשֶׁל פּוֹל הַלָּבָן, חַיָּבוֹת בַּמַּעֲשֵׂר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "רמב\"ם",
+   "תוספות רבי עקיבא איגר",
+   "רש\"ש",
+   "ברטנורא",
+   "מלאכת שלמה",
+   "לחם שמים",
+   "עיקר תוספות יום טוב"
+  ]
+ }
 }
