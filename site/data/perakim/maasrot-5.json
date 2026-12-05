@@ -1,39 +1,930 @@
 {
+ "date": "2026-12-05",
+ "hebrew_date": {
+  "hebrew": "כ״ה בְּכִסְלֵו תשפ״ז",
+  "english": "25 Kislev 5787"
+ },
  "masechet": "maasrot",
  "perek": 5,
  "ref": "Mishnah Maasrot 5",
  "mishnayot": [
   {
-   "he": "הָעוֹקֵר שְׁתָלִים מִתּוֹךְ שֶׁלּוֹ וְנָטַע לְתוֹךְ שֶׁלּוֹ, פָּטוּר. לָקַח בִּמְחֻבָּר לַקַּרְקַע, פָּטוּר. לָקַט לִשְׁלֹחַ לַחֲבֵרוֹ, פָּטוּר. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר, אִם יֵשׁ כַּיּוֹצֵא בָהֶם נִמְכָּרִים בַּשּׁוּק, הֲרֵי אֵלּוּ חַיָּבִין: \n",
+   "he": "הָעוֹקֵר שְׁתָלִים מִתּוֹךְ שֶׁלּוֹ, וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ — פָּטוּר. לָקַח בִּמְחֻבָּר לַקַּרְקַע, פָּטוּר. לָקַט לִשְׁלוֹחַ לַחֲבֵרוֹ, פָּטוּר. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: אִם יֵשׁ כַּיּוֹצֵא בָהֶם נִמְכָּרִים בַּשּׁוּק, הֲרֵי אֵלּוּ חַיָּבִין.",
    "en": "One who uproots saplings from of his own [property] and plants them [elsewhere] within his own [property] is exempt [from tithes]. If he bought [saplings] attached to the ground, he is exempt. If he gathered them in order to send them to his fellow, he is exempt. Rabbi Elazar ben Azariah said: if similar ones were being sold in the market, behold they are liable [for tithes]."
   },
   {
-   "he": "הָעוֹקֵר לֶפֶת וּצְנוֹנוֹת מִתּוֹךְ שֶׁלּוֹ וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ לְזֶרַע, חַיָּב, מִפְּנֵי שֶׁהוּא גָּרְנָן. בְּצָלִים, מִשֶּׁהִשְׁרִישׁוּ בָעֲלִיָּה, טָהֲרוּ מִלְּטַמֵּא. נָפְלָה עֲלֵיהֶם מַפֹּלֶת וְהֵם מְגֻלִּים, הֲרֵי אֵלּוּ כִּנְטוּעִים בַּשָּׂדֶה: \n",
+   "he": "הָעוֹקֵר לֶפֶת וּצְנוֹנוֹת מִתּוֹךְ שֶׁלּוֹ, וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ לְזֶרַע — חַיָּב, מִפְּנֵי שֶׁהוּא גָּרְנָן. בְּצָלִים, מִשֶּׁהִשְׁרִישׁוּ בָּעֲלִיָּה — טָהֲרוּ מִלְּטַמֵּא. נָפְלָה עֲלֵיהֶם מַפֹּלֶת, וְהֵם מְגֻלִּים — הֲרֵי אֵלּוּ כִּנְטוּעִים בַּשָּׂדֶה.",
    "en": "One who uproots turnips and radishes from within his own [property] and plants [them elsewhere] within his own [property] for the purpose of seed, he is liable to tithe, since this is [equivalent to] their threshing floor. If onions take root in an upper story they become clean from any impurity. If some debris fell upon them and they are uncovered, they are regarded as though they were planted in the field."
   },
   {
-   "he": "לֹא יִמְכֹּר אָדָם אֶת פֵּרוֹתָיו מִשֶׁבָּאוּ לְעוֹנַת הַמַּעַשְׂרוֹת לְמִי שֶׁאֵינוֹ נֶאֱמָן עַל הַמַּעַשְׂרוֹת, וְלֹא בַשְּׁבִיעִית לְמִי שֶׁהוּא חָשׁוּד עַל הַשְּׁבִיעִית. וְאִם בִּכְּרוּ, נוֹטֵל אֶת הַבַּכּוּרוֹת וּמוֹכֵר אֶת הַשְּׁאָר: \n",
+   "he": "לֹא יִמְכֹּר אָדָם אֶת פֵּרוֹתָיו מִשֶּׁבָּאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, לְמִי שֶׁאֵינוֹ נֶאֱמָן עַל הַמַּעַשְׂרוֹת, וְלֹא בַּשְּׁבִיעִית לְמִי שֶׁהוּא חָשׁוּד עַל הַשְּׁבִיעִית. וְאִם בִּכְּרוּ, נוֹטֵל אֶת הַבַּכּוּרוֹת וּמוֹכֵר אֶת הַשְּׁאָר.",
    "en": "One may not sell produce after the season for tithing has arrived to one who is not trusted concerning tithes. Nor in the sabbatical year [may one sell sabbatical year produce] to one suspected of [transgressing] the sabbatical year. If only [some] produce ripened, he takes the ripe ones and may sell the remainder."
   },
   {
-   "he": "לֹא יִמְכֹּר אָדָם אֶת תִּבְנוֹ וְאֶת גִּפְתּוֹ וְאֶת זַגָּיו לְמִי שֶׁאֵינוֹ נֶאֱמָן עַל הַמַּעַשְׂרוֹת, לְהוֹצִיא מֵהֶן מַשְׁקִין. וְאִם הוֹצִיא, חַיָּב בַּמַּעַשְׂרוֹת וּפָטוּר מִן הַתְּרוּמָה, שֶׁהַתּוֹרֵם, בְּלִבּוֹ עַל הַקְּטוּעִים, עַל הַצְּדָדִים וְעַל מַה שֶּׁבְּתוֹךְ הַתֶּבֶן: \n",
+   "he": "לֹא יִמְכֹּר אָדָם אֶת תִּבְנוֹ וְאֶת גִּפְתּוֹ, וְאֶת זַגָּיו, לְמִי שֶׁאֵינוֹ נֶאֱמָן עַל הַמַּעַשְׂרוֹת, לְהוֹצִיא מֵהֶן מַשְׁקִין; וְאִם הוֹצִיא — חַיָּב בַּמַּעַשְׂרוֹת וּפָטוּר מִן הַתְּרוּמָה; שֶׁהַתּוֹרֵם, בְּלִבּוֹ עַל הַקֻּטָּעִים, וְעַל הַצְּדָדִים, וְעַל מַה שֶּׁבְּתוֹךְ הַתֶּבֶן.",
    "en": "One may not sell his straw, nor his olive peat, or his grape pulp to one who is not to be trusted in [with respect to] tithes, for him to extract the juice from them. If he did extract the juice he is liable for tithes, but is exempt from terumah, because when one separates terumah he has in mind the fragments which [is] by the sides, and that which is inside the straw."
   },
   {
-   "he": "הַלּוֹקֵחַ שְׂדֵה יָרָק בְּסוּרְיָא, אִם עַד שֶׁלֹּא בָא לְעוֹנַת הַמַּעַשְׂרוֹת, חַיָּב. וּמִשֶּׁבָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר, וְלוֹקֵט כְּדַרְכּוֹ וְהוֹלֵךְ. רַבִּי יְהוּדָה אוֹמֵר, אַף יִשְׂכֹּר פּוֹעֲלִים וִילַקֵּט. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל, בַּמֶּה דְבָרִים אֲמוּרִים, בִּזְמַן שֶׁקָּנָה קַרְקַע, אֲבָל בִּזְמַן שֶׁלֹּא קָנָה קַרְקַע, אִם עַד שֶׁלֹּא בָא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר. רַבִּי אוֹמֵר, אַף לְפִי חֶשְׁבּוֹן: \n",
+   "he": "הַלּוֹקֵחַ שְׂדֵה יָרָק בְּסוּרְיָא — אִם עַד שֶׁלֹּא בָּא לְעוֹנַת הַמַּעַשְׂרוֹת, חַיָּב; וּמִשֶּׁבָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר; וְלוֹקֵט כְּדַרְכּוֹ וְהוֹלֵךְ. רַבִּי יְהוּדָה אוֹמֵר: אַף יִשְׂכֹּר פּוֹעֲלִים וְיִלְקֹט. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: בַּמֶּה דְּבָרִים אֲמוּרִים? בִּזְמַן שֶׁקָּנָה קַרְקַע; אֲבָל בִּזְמַן שֶׁלֹּא קָנָה קַרְקַע — אִם עַד שֶׁלֹּא בָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר. רַבִּי אוֹמֵר: אַף לְפִי חֶשְׁבּוֹן.",
    "en": "One who buys a field of vegetables in Syria: If before the season for tithing arrived, then he is liable to tithe. If after the season for tithing he is exempt, and he may go on gathering in his usual manner. Rabbi Judah says: he may even hire workers and gather. Rabban Shimon ben Gamaliel says: When does this apply? If he has bought the land. But if, he has not bought the land, even before the season for tithing arrived he is exempt. Rabbi [Judah Hanasi] says: he must also tithe according to calculation."
   },
   {
-   "he": "הַמְתַמֵּד וְנָתַן מַיִם בַּמִּדָּה וּמָצָא כְדֵי מִדָּתוֹ, פָּטוּר. רַבִּי יְהוּדָה מְחַיֵּב. מָצָא יוֹתֵר עַל כְּדֵי מִדָּתוֹ, מוֹצִיא עָלָיו מִמָּקוֹם אַחֵר לְפִי חֶשְׁבּוֹן: \n",
+   "he": "הַמְתַמֵּד וְנָתַן מַיִם בַּמִּדָּה, וּמָצָא כְּדֵי מִדָּתוֹ — פָּטוּר. רַבִּי יְהוּדָה מְחַיֵּב. מָצָא יוֹתֵר עַל כְּדֵי מִדָּתוֹ — מוֹצִיא עָלָיו מִמָּקוֹם אַחֵר לְפִי חֶשְׁבּוֹן.",
    "en": "One who makes grape-skin wine, and he put water on by measure, and he finds [afterwards] the same quantity, he is exempt from tithe. Rabbi Judah makes him liable. If he found more than the measure, he must give [tithe] for it from another place, in proportion."
   },
   {
-   "he": "חוֹרֵי הַנְּמָלִים שֶׁלָּנוּ בְצַד הָעֲרֵמָה הַחַיֶּבֶת, הֲרֵי אֵלּוּ חַיָּבִים, שֶׁיָּדוּעַ שֶׁמִּדָּבָר הַגָּמוּר הָיוּ גּוֹרְרִין כָּל הַלָּיְלָה: \n",
+   "he": "חוֹרֵי הַנְּמָלִים שֶׁלָּנוּ בְּצַד הָעֲרֵמָה הַחַיֶּבֶת — הֲרֵי אֵלּוּ חַיָּבִים, שֶׁיָּדוּעַ שֶׁמִּדָּבָר הַגָּמוּר הָיוּ גּוֹרְרִין כָּל הַלַּיְלָה.",
    "en": "Anthills which have remained the whole night near a pile of grain which was liable to tithe, [the grain found in them] is liable, since it is obvious that they [the ants] have been dragging away the whole night from something [of which the work] had been completed."
   },
   {
-   "he": "שׁוּם בַּעַל בֶּכִי, וּבָצָל שֶׁל רִכְפָּא, וּגְרִיסִין הַקִּילְקִין, וְהָעֲדָשִׁים הַמִּצְרִיּוֹת, רַבִּי מֵאִיר אוֹמֵר, אַף הַקַּרְקָס, רַבִּי יוֹסֵי אוֹמֵר אַף הַקּוּטְנִים, פְּטוּרִים מִן הַמַּעַשְׂרוֹת, וְנִלְקָחִין מִכָּל אָדָם בַּשְּׁבִיעִית. זֶרַע לוּף הָעֶלְיוֹן, זֶרַע כְּרֵשִׁים, זֶרַע בְּצָלִים, זֶרַע לֶפֶת וּצְנוֹנוֹת, וּשְׁאָר זֵרְעוֹנֵי גִנָּה שֶׁאֵינָן נֶאֱכָלִים, פְּטוּרִים מִן הַמַּעַשְׂרוֹת, וְנִלְקָחִין מִכָּל אָדָם בַּשְּׁבִיעִית, שֶׁאַף עַל פִּי שֶׁאֲבִיהֶן תְּרוּמָה, הֲרֵי אֵלּוּ יֵאָכֵלוּ: \n",
+   "he": "שׁוּם בַּעַל בֶּכִי, וּבָצָל שֶׁל רַכְפָּא, וּגְרִיסִין הַקִּילָקִין, וְהָעֲדָשִׁים הַמִּצְרִיּוֹת — רַבִּי מֵאִיר אוֹמֵר: אַף הַקַּרְקָס; רַבִּי יוֹסֵי אוֹמֵר: אַף הַקָּטְנִים — פְּטוּרִים מִן הַמַּעַשְׂרוֹת, וְנִלְקָחִים מִכָּל אָדָם בַּשְּׁבִיעִית. זֶרַע לוּף הָעֶלְיוֹן, זֶרַע כְּרֵשִׁים, זֶרַע בְּצָלִים, זֶרַע לֶפֶת וּצְנוֹנוֹת, וּשְׁאָר זֵרְעוֹנֵי גִנָּה שֶׁאֵינָן נֶאֱכָלִים — פְּטוּרִים מִן הַמַּעַשְׂרוֹת, וְנִלְקָחִין מִכָּל אָדָם בַּשְּׁבִיעִית; שֶׁאַף עַל פִּי שֶׁאֲבִיהֶן תְּרוּמָה, הֲרֵי אֵלּוּ יֵאָכְלוּ.",
    "en": "Garlic from Balbeck, onions from Rikpa, Cilician beans and Egyptians lentils, and Rabbi Meir says qirqas, and Rabbi Yose says qotnym are exempt from tithes and may be brought from any man in the seventh year. The seeds of upper arum pods, the seeds of leeks, the seeds of onions, the seeds of turnips and radishes, and other seeds of garden produce which are not eaten, are exempt from tithes, and may be bought from any man in the seventh year; and even though the plants from they grew were terumah, they may still be eaten [by non-priests]."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 One who uproots saplings from his own field and plants them within his own field is exempt from tithes, as is one who bought them attached or gathered them to send to a friend; Rabbi Elazar ben Azariah makes them liable if similar ones are sold in the market.\nMishnah 2 Turnips and radishes uprooted and replanted for seed are liable, since uprooting is their threshing floor, and onions that took root in an upper story are like planted ones once debris covers and uncovers them.\nMishnayot 3–4 One may not sell produce after the season of tithing to one not trusted with tithes, nor straw, olive pulp or grape skins to extract liquids; if he extracted them he is liable to tithes but exempt from terumah.\nMishnah 5 One who buys a vegetable field in Syria is liable if before the season and exempt after it, with Rabbi Judah, Rabban Shimon ben Gamliel and Rabbi disagreeing on details.\nMishnayot 6–7 One who makes a drink from lees and finds the same measure is exempt, but Rabbi Judah makes him liable; ant holes by a liable pile are liable.\nMishnah 8 Certain foods, such as garlic of Balbek and Egyptian lentils, and certain seeds, are exempt from tithes and may be bought from anyone in the seventh year.",
+  "topics": [
+   {
+    "term": "Saplings (shtalim)",
+    "explanation": "Young plants uprooted from one place and replanted in another. The mishnah rules that one who moves his own saplings within his own field is exempt from tithes, because their work is not yet finished.",
+    "mishnah": 1,
+    "anchors": [
+     "שְׁתָלִים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 5:1:1",
+     "quote": "נְטִיעוֹת אַחַר שֶׁצָּמְחוּ וְגָדְלוּ קְצָת עוֹקְרִין אוֹתָן וְשׁוֹתְלִין אוֹתָם בְּמָקוֹם אַחֵר"
+    }
+   },
+   {
+    "term": "The threshing floor (goren) of turnips",
+    "explanation": "Turnips and radishes have no threshing floor. For them, uprooting counts as the end of the work, so one who uproots them to replant for seed is liable to tithe.",
+    "mishnah": 2,
+    "anchors": [
+     "מִפְּנֵי שֶׁהוּא גָּרְנָן"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 5:2:2",
+     "quote": "עֲקִירָתָן הוּא גָּרְנָן, שֶׁאֵין לָהֶם גֹּרֶן אַחֵר לְהִתְחַיֵּב בַּמַּעֲשֵׂר"
+    }
+   },
+   {
+    "term": "The season of tithing (onat hamaasrot)",
+    "explanation": "The stage when produce becomes liable to tithes. Before it arrives, the produce is not yet obligated, and one may take the ripe early produce and sell the rest.",
+    "mishnah": 3,
+    "anchors": [
+     "לְעוֹנַת הַמַּעַשְׂרוֹת"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 5:3:1",
+     "quote": "ואם היו כל הפירות לא באו לעונת המעשרות מלקט הבכורות ומוכר את השאר שלא נתחייבו במעשרות"
+    }
+   },
+   {
+    "term": "Grape skins (zagim)",
+    "explanation": "The skins left over from grapes after they are pressed. The mishnah forbids selling them to one not trusted with tithes if he will extract liquid from them.",
+    "mishnah": 4,
+    "anchors": [
+     "זַגָּיו"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 5:4:2",
+     "quote": "וזג הוא קליפת הענבים הנשארים אחר דריכתן וסחיטתן"
+    }
+   },
+   {
+    "term": "Syria (Suria)",
+    "explanation": "The lands conquered by King David outside Israel. For some laws they are treated as the Land of Israel and for some they are not, which is why the mishnah distinguishes by when the field was bought.",
+    "mishnah": 5,
+    "anchors": [
+     "בְּסוּרְיָא"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 5:5:2",
+     "quote": "הֵם אֲרָצוֹת שֶׁכָּבַשׁ דָּוִד, כְּגוֹן דַּמֶּשֶׂק וַאֲרַם נַהֲרַיִם וַאֲרַם צוֹבָה"
+    }
+   },
+   {
+    "term": "Temed (water-wine from lees)",
+    "explanation": "A drink made by pouring water on grape skins or lees and letting it draw out their strength. The mishnah asks how much wine it contains to decide the tithe.",
+    "mishnah": 6,
+    "anchors": [
+     "הַמְתַמֵּד"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maasrot 5:6:2",
+     "quote": "ומתמד הוא שנותנים מים על התמד ומניחין אותו עד שיצא ממנו כחו במים"
+    }
+   },
+   {
+    "term": "Exempt foods (chezkatan min hahefker)",
+    "explanation": "Wild foods are presumed to come from ownerless land, since they are not sown in gardens, so they are exempt from tithes and may be bought from anyone in the seventh year.",
+    "mishnah": 8,
+    "anchors": [
+     "פְּטוּרִים מִן הַמַּעַשְׂרוֹת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maasrot 5:8:4",
+     "quote": "וְחֶזְקָתָן מִן הַהֶפְקֵר, לְפִי שֶׁאֵינָן נִזְרָעִים בַּגִּנָּה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why does Tosafot Yom Tov ask about tithes on saplings?",
+    "pasuk": {
+     "text": "הָעוֹקֵר שְׁתָלִים מִתּוֹךְ שֶׁלּוֹ",
+     "ref": "Mishnah Maasrot 5:1",
+     "label": "Mishnah Maasrot 5:1"
+    },
+    "question": "Bartenura explains 'saplings' as young plantings; Tosafot Yom Tov asks what tithing has to do with plantings, and suggests the text of Bartenura is missing something.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:1:1",
+      "era": "acharon",
+      "quote": "ותמיה לי מאי מעשר שייך בנטיעות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov himself suggests two explanations: the Rambam's, and that of the Rash, who says the mishnah speaks of gardeners who uproot sprouting onions and leeks and replant them elsewhere.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:1:1",
+        "quote": "והפירוש השני הוא פי' הר\"ש שכ' העוקר שתלים דרך הגננים"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim disagrees: the Tosafot Yom Tov labored needlessly, since saplings and plantings are the same thing, and the mishnah speaks of onion and leek seedlings as the Rash says.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 5:1:1",
+        "quote": "בחנם האריך התי\"ט בכאן להגיה לשון הרע\"ב וטרח בלי צורך כלל. כי הכל א' שתילים או נטיעות"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes what the first mishnah is about before the tithing law is applied.",
+    "mishnah": 1,
+    "anchors": [
+     "הָעוֹקֵר שְׁתָלִים מִתּוֹךְ שֶׁלּוֹ"
+    ]
+   },
+   {
+    "title": "Why teach that planting in his own field is exempt?",
+    "pasuk": {
+     "text": "וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ",
+     "ref": "Mishnah Maasrot 5:1",
+     "label": "Mishnah Maasrot 5:1"
+    },
+    "question": "Lechem Shamayim asks what the mishnah is teaching us by saying that one who replants within his own property is exempt.",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 5:1:2",
+      "era": "acharon",
+      "quote": "צ\"ע מאי קמ\"ל בהא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim suggests it means even if he planted it in his own courtyard, which is liable to tithes: since their work is not finished, the courtyard does not fix them for tithing.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 5:1:2",
+        "quote": "ואפשר דר\"ל אפי' נטען בתוך חצרו החייבת"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam gives the reason: wheat has finished its work, but saplings have not.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 5:1:1",
+        "quote": "חטים נגמר מלאכתן שתלים לא נגמר מלאכתן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the principle behind the whole chapter: tithing depends on when the produce's work is finished.",
+    "mishnah": 1,
+    "anchors": [
+     "וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ"
+    ]
+   },
+   {
+    "title": "Why is buying attached produce exempt?",
+    "pasuk": {
+     "text": "לָקַח בִּמְחֻבָּר לַקַּרְקַע",
+     "ref": "Mishnah Maasrot 5:1",
+     "label": "Mishnah Maasrot 5:1"
+    },
+    "question": "Bartenura and the Rambam explain that a purchase fixes tithing only when the buyer buys detached produce. Tosafot Yom Tov asks why they need this reason when the saplings' work is not finished anyway.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:1:3",
+      "era": "acharon",
+      "quote": "ותמיהה לי דתיפוק להו שאינו נגמר למעשר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: a purchase fixes tithing only for one who buys detached produce, not attached.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 5:1:3",
+        "quote": "שֶׁאֵין הַמִּקָּח קוֹבֵעַ לַמַּעֲשֵׂר אֶלָּא בְקוֹנֶה בְּתָלוּשׁ, לֹא בִמְחֻבָּר"
+       }
+      ]
+     },
+     {
+      "text": "The Rash, as cited in Ikar Tosafot Yom Tov: a purchase does not fix tithing for attached produce, but for detached produce it does even if the work was not finished.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 5:1:2",
+        "quote": "אֲבָל תָּלוּשׁ דּוּמְיָא דִמְחֻבָּר קוֹבֵעַ אַף עַל פִּי שֶׁלֹּא נִגְמְרָה מְלַאכְתּוֹ"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether a purchase of detached saplings obligates tithing even before the work is finished.",
+    "mishnah": 1,
+    "anchors": [
+     "לָקַח בִּמְחֻבָּר לַקַּרְקַע"
+    ]
+   },
+   {
+    "title": "Why does it matter that hired workers may not gather?",
+    "pasuk": {
+     "text": "אַף יִשְׂכֹּר פּוֹעֲלִים וְיִלְקֹט",
+     "ref": "Mishnah Maasrot 5:5",
+     "label": "Mishnah Maasrot 5:5"
+    },
+    "question": "Tosafot Yom Tov says it is not clear to him what difference it makes if workers gather in a field bought in Syria.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:5:1",
+      "era": "acharon",
+      "quote": "ולא אתברר לי מאי איכפת לן בלקיטת פועלים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: we are concerned that he might come to do the same in a field he bought before the season of tithing.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 5:5:4",
+        "quote": "דְּחַיְשִׁינַן דִּלְמָא אָתֵי לְמֵעֲבָד הָכִי אַף בְּשָׂדֶה שֶׁלָּקַח עַד שֶׁלֹּא בָא"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir: the change reminds him that Syria is not as lenient as outside Israel, so he will not forget to tithe in a field bought before the season of tithing; this, he says, answers the Tosafot Yom Tov's difficulty.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maasrot 5:5:1",
+        "quote": "שעל ידי שינוי זה יזכור דלא הותרה הרצועה בסורי' כחוצה לארץ"
+       },
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maasrot 5:5:1",
+        "quote": "ובזה יתברר לרב בעל תי\"ט מה איכפת לן בלקיטת פועלין"
+       }
+      ]
+     }
+    ],
+    "why": "It explains the logic of the line between Syria and the Land of Israel.",
+    "mishnah": 5,
+    "anchors": [
+     "אַף יִשְׂכֹּר פּוֹעֲלִים וְיִלְקֹט"
+    ]
+   },
+   {
+    "title": "Why does Rabban Shimon ben Gamliel say 'if before the season'?",
+    "pasuk": {
+     "text": "אִם עַד שֶׁלֹּא בָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר",
+     "ref": "Mishnah Maasrot 5:5",
+     "label": "Mishnah Maasrot 5:5"
+    },
+    "question": "The Rashash asks why the mishnah says 'if before the season' and not 'even before the season', as the Rambam and Rash read it.",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maasrot 5:5:1",
+      "era": "acharon",
+      "quote": "לכאורה הל\"ל אפילו עד שלא כו' וכבפי' הרמב\"ם והר\"ש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rashash: according to our text, he used the habitual wording of the first tanna.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Maasrot 5:5:1",
+        "quote": "ולפי' שלפנינו י\"ל דנקיט אשיגרת לישנא דת\"ק"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: the text of the mishnah in the Yerushalmi print reads 'even though it had not come'.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:5:2",
+        "quote": "נוסח המשנה בדפוס הירושלמי אע\"פ שלא בא"
+       }
+      ]
+     }
+    ],
+    "why": "The wording changes whether Rabban Shimon ben Gamliel is saying something new or explaining the first view.",
+    "mishnah": 5,
+    "anchors": [
+     "אִם עַד שֶׁלֹּא בָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר"
+    ]
+   },
+   {
+    "title": "Why is a drink with water exempt from tithe only 'by measure'?",
+    "pasuk": {
+     "text": "וְנָתַן מַיִם בַּמִּדָּה, וּמָצָא כְּדֵי מִדָּתוֹ — פָּטוּר",
+     "ref": "Mishnah Maasrot 5:6",
+     "label": "Mishnah Maasrot 5:6"
+    },
+    "question": "Tosafot Yom Tov, citing the Rash, asks why the yeast-lees drink is exempt, since the lees gave taste and the rule of tevel is that taste forbids; Mishnat Eretz Yisrael asks why the mishnah uses this unusual measure instead of the usual test of giving taste.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:6:1",
+      "era": "acharon",
+      "quote": "ואע\"ג דשמרים יהבו בהו טעם. וכל איסורים שבתורה בנותן טעם"
+     },
+     {
+      "name": "Mishnat Eretz Yisrael",
+      "ref": "Mishnat Eretz Yisrael on Mishnah Maasrot 5:6:4",
+      "era": "acharon",
+      "quote": "מדוע המשנה נוקטת במידה חריגה זו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: even though lees give taste, the taste of tevel lees is not reckoned a complete taste, but only a trace.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maasrot 5:6:3",
+        "quote": "דְּטַעַם שְׁמָרִים שֶׁל טֶבֶל לֹא חָשִׁיב טַעַם גָּמוּר אֶלָּא קְיוּהָא בְּעַלְמָא"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Rabbi Akiva Eiger, citing the Ramban: lees are not tevel at all, but food waste; only when they are turned into wine are they fixed for tithing.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 5:6:1",
+        "quote": "דשמרים לאו טבל הוא"
+       },
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 5:6:1",
+        "quote": "ורק כשמתמד השמרים ונעשים יין עכשיו הוא שנקבע למעשר"
+       }
+      ]
+     },
+     {
+      "text": "Mishnat Eretz Yisrael: the practice was to pour the same drink several times over more lees until it reached the desired taste, so the usual test of giving taste would not be practical.",
+      "sources": [
+       {
+        "name": "Mishnat Eretz Yisrael",
+        "ref": "Mishnat Eretz Yisrael on Mishnah Maasrot 5:6:4",
+        "quote": "נראה שהשיטה הייתה למזוג מים על הזגים ולאחר מכן למזוג את אותו תמד כמה פעמים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why the mishnah measures the liquid instead of asking whether taste was given.",
+    "mishnah": 6,
+    "anchors": [
+     "וְנָתַן מַיִם בַּמִּדָּה, וּמָצָא כְּדֵי מִדָּתוֹ — פָּטוּר"
+    ]
+   },
+   {
+    "title": "How can he tithe 'from itself' by proportion?",
+    "pasuk": {
+     "text": "מוֹצִיא עָלָיו מִמָּקוֹם אַחֵר לְפִי חֶשְׁבּוֹן",
+     "ref": "Mishnah Maasrot 5:6",
+     "label": "Mishnah Maasrot 5:6"
+    },
+    "question": "Bartenura says he may tithe even from another place, and certainly from itself. Hon Ashir finds this surprising: how can he tithe from the same drink by proportion, when it contains three parts water and one part wine?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Maasrot 5:6:2",
+      "era": "acharon",
+      "quote": "ותימא דאיך יכול להפריש מיניה וביה לפי חשבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir: whoever has a livelihood from another place should tithe from the other place by the proportion of the wine, to begin with.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maasrot 5:6:2",
+        "quote": "שכל שיש לו פרנסה ממקום אחר יוציא עליו ממקום אחר"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: he tithes the surplus from another place, in proportion.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maasrot 5:6:2",
+        "quote": "ומוציא עליו ממקום אחר כמה שהוא חייב באותו התוספת"
+       }
+      ]
+     }
+    ],
+    "why": "It decides where the tithe on the extra wine may come from.",
+    "mishnah": 6,
+    "anchors": [
+     "מוֹצִיא עָלָיו מִמָּקוֹם אַחֵר לְפִי חֶשְׁבּוֹן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Lechem Shamayim",
+   "Rambam",
+   "Bartenura",
+   "Ikar Tosafot Yom Tov",
+   "Hon Ashir",
+   "Rashash",
+   "Mishnat Eretz Yisrael",
+   "Tosafot Rabbi Akiva Eiger"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א העוקר שתלים מתוך שלו ונוטע לתוך שלו פטור, וכן הלוקח במחובר או הלוקט לשלוח לחברו; רבי אלעזר בן עזריה מחייב אם יש כיוצא בהם נמכרים בשוק.\nמשנה ב העוקר לפת וצנונות ונוטע לזרע חייב, מפני שהוא גרנן; ובצלים שהשרישו בעליה טהרו מלטמא, ואם נפלה עליהם מפולת והם מגולים הרי הם כנטועים בשדה.\nמשניות ג-ד לא ימכור אדם פירותיו משבאו לעונת המעשרות למי שאינו נאמן, ולא תבנו וגפתו וזגיו להוציא מהן משקין; ואם הוציא חייב במעשרות ופטור מן התרומה.\nמשנה ה הלוקח שדה ירק בסוריא חייב אם לפני עונת המעשרות ופטור אחריה, ורבי יהודה, רבן שמעון בן גמליאל ורבי חלוקים בפרטים.\nמשניות ו-ז המתמד ומצא כדי מדתו פטור, ורבי יהודה מחייב; חורי נמלים בצד ערמה חייבת חייבים.\nמשנה ח שום בעל בכי ושאר מינים וזרעוני גנה שאינם נאכלים פטורים מן המעשרות ונלקחים מכל אדם בשביעית.",
+  "topics": [
+   {
+    "term": "שתלים",
+    "explanation": "צמחים צעירים שעוקרים ממקום אחד ונוטעים במקום אחר. המשנה פוטרת את העוקר שתלים משלו לתוך שלו, כי עדיין לא נגמרה מלאכתם.",
+    "mishnah": 1,
+    "anchors": [
+     "שְׁתָלִים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 5:1:1",
+     "quote": "נְטִיעוֹת אַחַר שֶׁצָּמְחוּ וְגָדְלוּ קְצָת עוֹקְרִין אוֹתָן וְשׁוֹתְלִין אוֹתָם בְּמָקוֹם אַחֵר"
+    }
+   },
+   {
+    "term": "גורן של לפת וצנונות",
+    "explanation": "ללפת וצנונות אין גורן אחר. העקירה היא גמר מלאכתן, ולכן העוקר אותם כדי לנטוע לזרע חייב במעשר.",
+    "mishnah": 2,
+    "anchors": [
+     "מִפְּנֵי שֶׁהוּא גָּרְנָן"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 5:2:2",
+     "quote": "עֲקִירָתָן הוּא גָּרְנָן, שֶׁאֵין לָהֶם גֹּרֶן אַחֵר לְהִתְחַיֵּב בַּמַּעֲשֵׂר"
+    }
+   },
+   {
+    "term": "עונת המעשרות",
+    "explanation": "השלב שבו הפירות נתחייבים במעשרות. לפניו הפירות עדיין פטורים, ונוטלים את הבכורות ומוכרים את השאר.",
+    "mishnah": 3,
+    "anchors": [
+     "לְעוֹנַת הַמַּעַשְׂרוֹת"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 5:3:1",
+     "quote": "ואם היו כל הפירות לא באו לעונת המעשרות מלקט הבכורות ומוכר את השאר שלא נתחייבו במעשרות"
+    }
+   },
+   {
+    "term": "זגים",
+    "explanation": "קליפות הענבים שנשארות אחרי הדריכה. המשנה אוסרת למכור אותן למי שאינו נאמן על המעשרות כדי להוציא מהן משקין.",
+    "mishnah": 4,
+    "anchors": [
+     "זַגָּיו"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 5:4:2",
+     "quote": "וזג הוא קליפת הענבים הנשארים אחר דריכתן וסחיטתן"
+    }
+   },
+   {
+    "term": "סוריא",
+    "explanation": "הארצות שכבש דוד מחוץ לארץ ישראל. בחלק מהדינים הן כארץ ישראל ובחלקם לא, ולכן המשנה מבחינה לפי מועד הקנייה.",
+    "mishnah": 5,
+    "anchors": [
+     "בְּסוּרְיָא"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 5:5:2",
+     "quote": "הֵם אֲרָצוֹת שֶׁכָּבַשׁ דָּוִד, כְּגוֹן דַּמֶּשֶׂק וַאֲרַם נַהֲרַיִם וַאֲרַם צוֹבָה"
+    }
+   },
+   {
+    "term": "תמד",
+    "explanation": "משקה שנעשה מנתינת מים על זגים או שמרים עד שיצא מהם כחם. המשנה בודקת כמה יין יש בו כדי לקבוע את המעשר.",
+    "mishnah": 6,
+    "anchors": [
+     "הַמְתַמֵּד"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maasrot 5:6:2",
+     "quote": "ומתמד הוא שנותנים מים על התמד ומניחין אותו עד שיצא ממנו כחו במים"
+    }
+   },
+   {
+    "term": "חזקתן מן ההפקר",
+    "explanation": "מינים מדבריים נחשבים כבאים מן ההפקר כי אינם נזרעים בגינה, ולכן פטורים מן המעשרות ונלקחים מכל אדם בשביעית.",
+    "mishnah": 8,
+    "anchors": [
+     "פְּטוּרִים מִן הַמַּעַשְׂרוֹת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maasrot 5:8:4",
+     "quote": "וְחֶזְקָתָן מִן הַהֶפְקֵר, לְפִי שֶׁאֵינָן נִזְרָעִים בַּגִּנָּה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מה קושיית התוספות יום טוב על שתילים?",
+    "pasuk": {
+     "text": "הָעוֹקֵר שְׁתָלִים מִתּוֹךְ שֶׁלּוֹ",
+     "ref": "Mishnah Maasrot 5:1",
+     "label": "משנה מעשרות ה, א"
+    },
+    "question": "הרע\"ב מפרש שתלים כנטיעות, והתוספות יום טוב שואל איזה מעשר שייך בנטיעות, ומציע שיש חסרון בדברי הרע\"ב.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:1:1",
+      "era": "acharon",
+      "quote": "ותמיה לי מאי מעשר שייך בנטיעות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב עצמו מציע שני פירושים: של הרמב\"ם, ושל הר\"ש, שמדובר בגננים שעוקרים בצלים וכרשים שצמחו ונוטעים אותם במקום אחר.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:1:1",
+        "quote": "והפירוש השני הוא פי' הר\"ש שכ' העוקר שתלים דרך הגננים"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים חולק: התוספות יום טוב טרח בחנם, שכן שתילים ונטיעות הכול אחד, ומדובר בשתילי בצלים וכרישין כלשון הר\"ש.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 5:1:1",
+        "quote": "בחנם האריך התי\"ט בכאן להגיה לשון הרע\"ב וטרח בלי צורך כלל. כי הכל א' שתילים או נטיעות"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע על מה מדברת המשנה הראשונה לפני שמחילים עליה את דין המעשרות.",
+    "mishnah": 1,
+    "anchors": [
+     "הָעוֹקֵר שְׁתָלִים מִתּוֹךְ שֶׁלּוֹ"
+    ]
+   },
+   {
+    "title": "למה צריך לומר שנוטע לתוך שלו פטור?",
+    "pasuk": {
+     "text": "וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ",
+     "ref": "Mishnah Maasrot 5:1",
+     "label": "משנה מעשרות ה, א"
+    },
+    "question": "לחם שמים שואל מה משנתנו באה ללמד בזה שהנוטע לתוך שלו פטור.",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maasrot 5:1:2",
+      "era": "acharon",
+      "quote": "צ\"ע מאי קמ\"ל בהא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים מציע שמדובר אפילו כשנטע בחצרו החייבת: מאחר שלא נגמרה מלאכתן, אין החצר קובעת אותן.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maasrot 5:1:2",
+        "quote": "ואפשר דר\"ל אפי' נטען בתוך חצרו החייבת"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם נותן את הטעם: חיטים נגמרה מלאכתן, שתילים לא נגמרה מלאכתן.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 5:1:1",
+        "quote": "חטים נגמר מלאכתן שתלים לא נגמר מלאכתן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את העיקרון שבפרק: חיוב המעשר תלוי בגמר מלאכה.",
+    "mishnah": 1,
+    "anchors": [
+     "וְנוֹטֵעַ לְתוֹךְ שֶׁלּוֹ"
+    ]
+   },
+   {
+    "title": "למה לקח במחובר פטור?",
+    "pasuk": {
+     "text": "לָקַח בִּמְחֻבָּר לַקַּרְקַע",
+     "ref": "Mishnah Maasrot 5:1",
+     "label": "משנה מעשרות ה, א"
+    },
+    "question": "הרע\"ב והרמב\"ם מפרשים שמקח קובע רק בתלוש. התוספות יום טוב שואל למה צריך טעם זה, והרי עבודת השתילים לא נגמרה.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:1:3",
+      "era": "acharon",
+      "quote": "ותמיהה לי דתיפוק להו שאינו נגמר למעשר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרע\"ב: מקח קובע למעשר רק בקונה בתלוש ולא במחובר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 5:1:3",
+        "quote": "שֶׁאֵין הַמִּקָּח קוֹבֵעַ לַמַּעֲשֵׂר אֶלָּא בְקוֹנֶה בְּתָלוּשׁ, לֹא בִמְחֻבָּר"
+       }
+      ]
+     },
+     {
+      "text": "הר\"ש, כפי שמובא בעיקר תוספות יום טוב: מקח אינו קובע במחובר, אבל בתלוש קובע אף על פי שלא נגמרה מלאכתו.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maasrot 5:1:2",
+        "quote": "אֲבָל תָּלוּשׁ דּוּמְיָא דִמְחֻבָּר קוֹבֵעַ אַף עַל פִּי שֶׁלֹּא נִגְמְרָה מְלַאכְתּוֹ"
+       }
+      ]
+     }
+    ],
+    "why": "זה מכריע אם קניית שתילים תלושים מחייבת במעשר אף לפני גמר המלאכה.",
+    "mishnah": 1,
+    "anchors": [
+     "לָקַח בִּמְחֻבָּר לַקַּרְקַע"
+    ]
+   },
+   {
+    "title": "מה איכפת לן בלקיטת פועלים?",
+    "pasuk": {
+     "text": "אַף יִשְׂכֹּר פּוֹעֲלִים וְיִלְקֹט",
+     "ref": "Mishnah Maasrot 5:5",
+     "label": "משנה מעשרות ה, ה"
+    },
+    "question": "התוספות יום טוב אומר שלא התברר לו מה איכפת לנו בלקיטת פועלים בשדה שקנה בסוריא.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:5:1",
+      "era": "acharon",
+      "quote": "ולא אתברר לי מאי איכפת לן בלקיטת פועלים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרע\"ב: חוששים שמא יבוא לעשות כן גם בשדה שלקח עד שלא בא לעונת המעשרות.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 5:5:4",
+        "quote": "דְּחַיְשִׁינַן דִּלְמָא אָתֵי לְמֵעֲבָד הָכִי אַף בְּשָׂדֶה שֶׁלָּקַח עַד שֶׁלֹּא בָא"
+       }
+      ]
+     },
+     {
+      "text": "הון עשיר: השינוי מזכיר לו שלא הותרה הרצועה בסוריא כבחוצה לארץ, ולא ישכח לעשר; ובזה מתיישבת קושיית התוספות יום טוב.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maasrot 5:5:1",
+        "quote": "שעל ידי שינוי זה יזכור דלא הותרה הרצועה בסורי' כחוצה לארץ"
+       },
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maasrot 5:5:1",
+        "quote": "ובזה יתברר לרב בעל תי\"ט מה איכפת לן בלקיטת פועלין"
+       }
+      ]
+     }
+    ],
+    "why": "זה מבאר את ההגיון בהבחנה בין סוריא לארץ ישראל.",
+    "mishnah": 5,
+    "anchors": [
+     "אַף יִשְׂכֹּר פּוֹעֲלִים וְיִלְקֹט"
+    ]
+   },
+   {
+    "title": "למה אומר רשב\"ג 'אם עד שלא בא'?",
+    "pasuk": {
+     "text": "אִם עַד שֶׁלֹּא בָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר",
+     "ref": "Mishnah Maasrot 5:5",
+     "label": "משנה מעשרות ה, ה"
+    },
+    "question": "הרש\"ש שואל למה כתוב 'אם עד שלא בא' ולא 'אפילו עד שלא בא', כפירוש הרמב\"ם והר\"ש.",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maasrot 5:5:1",
+      "era": "acharon",
+      "quote": "לכאורה הל\"ל אפילו עד שלא כו' וכבפי' הרמב\"ם והר\"ש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש\"ש: לפי הנוסח שלפנינו נקט את לשון הת\"ק הרגילה.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Maasrot 5:5:1",
+        "quote": "ולפי' שלפנינו י\"ל דנקיט אשיגרת לישנא דת\"ק"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב: נוסח המשנה בדפוס הירושלמי הוא 'אע\"פ שלא בא'.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:5:2",
+        "quote": "נוסח המשנה בדפוס הירושלמי אע\"פ שלא בא"
+       }
+      ]
+     }
+    ],
+    "why": "הנוסח משנה אם רשב\"ג אומר דבר חדש או מפרש את דברי הראשון.",
+    "mishnah": 5,
+    "anchors": [
+     "אִם עַד שֶׁלֹּא בָּא לְעוֹנַת הַמַּעַשְׂרוֹת, פָּטוּר"
+    ]
+   },
+   {
+    "title": "למה המתמד פטור רק 'כדי מדתו'?",
+    "pasuk": {
+     "text": "וְנָתַן מַיִם בַּמִּדָּה, וּמָצָא כְּדֵי מִדָּתוֹ — פָּטוּר",
+     "ref": "Mishnah Maasrot 5:6",
+     "label": "משנה מעשרות ה, ו"
+    },
+    "question": "התוספות יום טוב בשם הר\"ש שואל למה פטור, והרי השמרים נתנו טעם וטבל נאסר בנותן טעם; ומשנת ארץ ישראל שואלת למה המשנה נוקטת מידה חריגה זו ולא נתינת טעם.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maasrot 5:6:1",
+      "era": "acharon",
+      "quote": "ואע\"ג דשמרים יהבו בהו טעם. וכל איסורים שבתורה בנותן טעם"
+     },
+     {
+      "name": "משנת ארץ ישראל",
+      "ref": "Mishnat Eretz Yisrael on Mishnah Maasrot 5:6:4",
+      "era": "acharon",
+      "quote": "מדוע המשנה נוקטת במידה חריגה זו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרע\"ב: אף על פי ששמרים נותנים טעם, טעם שמרים של טבל אינו נחשב טעם גמור אלא קיוהא בעלמא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maasrot 5:6:3",
+        "quote": "דְּטַעַם שְׁמָרִים שֶׁל טֶבֶל לֹא חָשִׁיב טַעַם גָּמוּר אֶלָּא קְיוּהָא בְּעַלְמָא"
+       }
+      ]
+     },
+     {
+      "text": "תוספות רבי עקיבא איגר בשם הרמב\"ן: שמרים לאו טבל הם אלא פסולת אוכלים, ורק כשנעשים יין נקבעים למעשר.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 5:6:1",
+        "quote": "דשמרים לאו טבל הוא"
+       },
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maasrot 5:6:1",
+        "quote": "ורק כשמתמד השמרים ונעשים יין עכשיו הוא שנקבע למעשר"
+       }
+      ]
+     },
+     {
+      "text": "משנת ארץ ישראל: השיטה הייתה למזוג את אותו התמד כמה פעמים על זגים נוספים עד הטעם הרצוי, ולכן נתינת טעם אינה מעשית.",
+      "sources": [
+       {
+        "name": "משנת ארץ ישראל",
+        "ref": "Mishnat Eretz Yisrael on Mishnah Maasrot 5:6:4",
+        "quote": "נראה שהשיטה הייתה למזוג מים על הזגים ולאחר מכן למזוג את אותו תמד כמה פעמים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה למה המשנה מודדת את הנוזל ואינה בודקת נתינת טעם.",
+    "mishnah": 6,
+    "anchors": [
+     "וְנָתַן מַיִם בַּמִּדָּה, וּמָצָא כְּדֵי מִדָּתוֹ — פָּטוּר"
+    ]
+   },
+   {
+    "title": "איך מפרישים 'מיניה וביה' לפי חשבון?",
+    "pasuk": {
+     "text": "מוֹצִיא עָלָיו מִמָּקוֹם אַחֵר לְפִי חֶשְׁבּוֹן",
+     "ref": "Mishnah Maasrot 5:6",
+     "label": "משנה מעשרות ה, ו"
+    },
+    "question": "הרע\"ב אומר שמוציא אף ממקום אחר וכל שכן מיניה וביה. הון עשיר תמה: איך אפשר להפריש מיניה וביה לפי חשבון, והרי יש בו שלושה חלקי מים וחלק אחד יין.",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Maasrot 5:6:2",
+      "era": "acharon",
+      "quote": "ותימא דאיך יכול להפריש מיניה וביה לפי חשבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר: מי שיש לו פרנסה ממקום אחר יוציא עליו ממקום אחר לפי חשבון היין לכתחילה.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maasrot 5:6:2",
+        "quote": "שכל שיש לו פרנסה ממקום אחר יוציא עליו ממקום אחר"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: מוציא על התוספת ממקום אחר לפי חשבון.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maasrot 5:6:2",
+        "quote": "ומוציא עליו ממקום אחר כמה שהוא חייב באותו התוספת"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מאין מותר להפריש את המעשר על תוספת היין.",
+    "mishnah": 6,
+    "anchors": [
+     "מוֹצִיא עָלָיו מִמָּקוֹם אַחֵר לְפִי חֶשְׁבּוֹן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "לחם שמים",
+   "רמב\"ם",
+   "ברטנורא",
+   "עיקר תוספות יום טוב",
+   "הון עשיר",
+   "רש\"ש",
+   "משנת ארץ ישראל",
+   "תוספות רבי עקיבא איגר"
+  ]
+ }
 }
