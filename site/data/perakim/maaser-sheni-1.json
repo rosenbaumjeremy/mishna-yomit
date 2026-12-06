@@ -1,35 +1,878 @@
 {
+ "date": "2026-12-06",
+ "hebrew_date": {
+  "hebrew": "כ״ו בְּכִסְלֵו תשפ״ז",
+  "english": "26 Kislev 5787"
+ },
  "masechet": "maaser-sheni",
  "perek": 1,
  "ref": "Mishnah Maaser Sheni 1",
  "mishnayot": [
   {
-   "he": "מַעֲשֵׂר שֵׁנִי, אֵין מוֹכְרִין אוֹתוֹ, וְאֵין מְמַשְׁכְּנִין אוֹתוֹ, וְאֵין מַחֲלִיפִין אוֹתוֹ, וְלֹא שׁוֹקְלִין כְּנֶּגְדּוֹ. וְלֹא יֹאמַר אָדָם לַחֲבֵרוֹ בִּירוּשָׁלַיִם, הֵילָךְ יַיִן וְתֶן לִי שָׁמֶן. וְכֵן שְׁאָר כָּל הַפֵּרוֹת. אֲבָל נוֹתְנִין זֶה לָזֶה מַתְּנַת חִנָּם: \n",
+   "he": "מַעֲשֵׂר שֵׁנִי, אֵין מוֹכְרִין אוֹתוֹ, וְאֵין מְמַשְׁכְּנִין אוֹתוֹ, וְאֵין מַחֲלִיפִין אוֹתוֹ, וְלֹא שׁוֹקְלִין כְּנֶגְדּוֹ, וְלֹא יֹאמַר אָדָם לַחֲבֵרוֹ בִּירוּשָׁלַיִם: הֵילָךְ יַיִן וְתֶן לִי שֶׁמֶן. וְכֵן שְׁאָר כָּל הַפֵּרוֹת. אֲבָל נוֹתְנִין זֶה לָזֶה מַתְּנַת חִנָּם.",
    "en": "Second tithe: one may not sell it, use it as a pledge, exchange it, or use it as a weight. One may not say to his friend [even] in Jerusalem: “Here is [second tithe] wine, give me [in exchange] oil, and the same with all other produce. But people may give it to one another as a free gift."
   },
   {
-   "he": "מַעְשַׂר בְּהֵמָה, אֵין מוֹכְרִין אוֹתוֹ תָּמִים חַי, וְלֹא בַעַל מוּם חַי וְשָׁחוּט, וְאֵין מְקַדְּשִׁין בּוֹ הָאִשָּׁה. הַבְּכוֹר מוֹכְרִין אוֹתוֹ תָּמִים חַי, וּבַעַל מוּם חַי וְשָׁחוּט, וּמְקַדְּשִׁין בּוֹ הָאִשָּׁה. אֵין מְחַלְּלִין מַעֲשֵׂר שֵׁנִי עַל אֲסִימוֹן, וְלֹא עַל הַמַּטְבֵּעַ שֶׁאֵינוֹ יוֹצֵא, וְלֹא עַל הַמָּעוֹת שֶׁאֵינָן בִּרְשׁוּתוֹ: \n",
+   "he": "מַעֲשַׂר בְּהֵמָה, אֵין מוֹכְרִין אוֹתוֹ תָּמִים חַי, וְלֹא בַּעַל מוּם חַי וְשָׁחוּט, וְאֵין מְקַדְּשִׁין בּוֹ אֶת הָאִשָּׁה. הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי, וּבַעַל מוּם חַי וְשָׁחוּט, וּמְקַדְּשִׁין בּוֹ אֶת הָאִשָּׁה. אֵין מְחַלְּלִין מַעֲשֵׂר שֵׁנִי עַל אֲסִימוֹן, וְלֹא עַל הַמַּטְבֵּעַ שֶׁאֵינוֹ יוֹצֵא, וְלֹא עַל הַמָּעוֹת שֶׁאֵינָן בִּרְשׁוּתוֹ.",
    "en": "Tithe of cattle: one may not sell it when it is unblemished and alive, and when it is blemished [one may not sell it] neither alive nor slaughtered, nor may one betroth a woman with it. A first-born animal: one may sell it when it is unblemished and alive, and when blemished [one may sell it] both alive and slaughtered, and one may betroth a wife with it. One may not redeem second tithe with unstamped coins, nor with coins which are not current, nor for money which is not in one's possession."
   },
   {
-   "he": "הַלּוֹקֵחַ בְּהֵמָה לְזִבְחֵי שְׁלָמִים, אוֹ חַיָּה לִבְשַׂר תַּאֲוָה, יָצָא הָעוֹר לְחֻלִּין, אַף עַל פִּי שֶׁהָעוֹר מְרֻבֶּה עַל הַבָּשָׂר. כַּדֵּי יַיִן סְתוּמוֹת, מְקוֹם שֶׁדַּרְכָּן לִמְכֹּר סְתוּמוֹת, יָצָא קַנְקַן לְחֻלִּין. הָאֱגוֹזִים וְהַשְּׁקֵדִים, יָצְאוּ קְלִפֵּיהֶם לְחֻלִּין. הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ, אֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר. וּמִשֶּׁהֶחְמִיץ, נִלְקָח בְּכֶסֶף מַעֲשֵׂר: \n",
+   "he": "הַלּוֹקֵחַ בְּהֵמָה לְזִבְחֵי שְׁלָמִים, אוֹ חַיָּה לִבְשַׂר תַּאֲוָה — יָצָא הָעוֹר לְחֻלִּין, אַף עַל פִּי שֶׁהָעוֹר מְרֻבֶּה עַל הַבָּשָׂר. כַּדֵּי יַיִן סְתוּמוֹת, מְקוֹם שֶׁדַּרְכָּן לִמָּכֵר סְתוּמוֹת — יָצָא קַנְקַן לְחֻלִּין. הָאֱגוֹזִים וְהַשְּׁקֵדִים — יָצְאוּ קְלִפֵּיהֶם לְחֻלִּין. הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ — אֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר; וּמִשֶּׁהֶחְמִיץ — נִלְקָח בְּכֶסֶף מַעֲשֵׂר.",
    "en": "One who bought a domesticated animal for a shelamim offering or a wild animal for non-sacrificial eating, the hide becomes hullin [non-sacred], even though the value of the hide exceeds the value of the flesh. Sealed jars of wine [which were bought] in a place where they were usually sold sealed, the jars are hullin. Walnuts and almonds, their shells become hullin. Grape-skin wine: before it has fermented it cannot be bought with second tithe money, but after it has fermented it may be bought with second tithe money."
   },
   {
-   "he": "הַלּוֹקֵחַ חַיָּה לְזִבְחֵי שְׁלָמִים, בְּהֵמָה לִבְשַׂר תַּאֲוָה, לֹא יָצָא הָעוֹר לְחֻלִּין. כַּדֵּי יַיִן פְּתוּחוֹת אוֹ סְתוּמוֹת, מְקוֹם שֶׁדַּרְכָּן לִמָּכֵר פְּתוּחוֹת, לֹא יָצָא קַנְקַן לְחֻלִּין. סַלֵּי זֵיתִים וְסַלֵּי עֲנָבִים עִם הַכְּלִי, לֹא יָצְאוּ דְמֵי הַכְּלִי לְחֻלִּין: \n",
+   "he": "הַלּוֹקֵחַ חַיָּה לְזִבְחֵי שְׁלָמִים, בְּהֵמָה לִבְשַׂר תַּאֲוָה — לֹא יָצָא הָעוֹר לְחֻלִּין. כַּדֵּי יַיִן פְּתוּחוֹת אוֹ סְתוּמוֹת, מְקוֹם שֶׁדַּרְכָּן לִמָּכֵר פְּתוּחוֹת — לֹא יָצָא קַנְקַן לְחֻלִּין. סַלֵּי זֵיתִים וְסַלֵּי עֲנָבִים עִם הַכְּלִי — לֹא יָצְאוּ דְּמֵי הַכְּלִי לְחֻלִּין.",
    "en": "One who bought a wild animal for a shelamim offering or a domesticated beast for non-sacrificial eating, the hide does not become hullin. Open or sealed jars of wine [which were bought] in a place where they are usually sold open, the jars do not become hullin. Baskets of olives or baskets of grapes [bought] together with the vessel, the value of the vessel does not become hullin."
   },
   {
-   "he": "הַלּוֹקֵחַ מַיִם, וּמֶלַח, וּפֵרוֹת הַמְחֻבָּרִים לַקַּרְקַע, אוֹ פֵרוֹת שֶׁאֵינָן יְכוֹלִין לְהַגִּיעַ לִירוּשָׁלַיִם, לֹא קָנָה מַעֲשֵׂר. הַלּוֹקֵחַ פֵּרוֹת, שׁוֹגֵג, יַחְזְרוּ דָמִים לִמְקוֹמָן. מֵזִיד, יָעֳלוּ וְיֵאָכְלוּ בַמָּקוֹם. וְאִם אֵין מִקְדָּשׁ, יֵרַקְּבוּ: \n",
+   "he": "הַלּוֹקֵחַ מַיִם וּמֶלַח וּפֵרוֹת הַמְחֻבָּרִים לַקַּרְקַע, אוֹ פֵּרוֹת שֶׁאֵינָן יְכוֹלִין לְהַגִּיעַ לִירוּשָׁלַיִם — לֹא קָנָה מַעֲשֵׂר. הַלּוֹקֵחַ פֵּרוֹת, שׁוֹגֵג — יַחְזְרוּ דָּמִים לִמְקוֹמָן; מֵזִיד — יַעֲלוּ וְיֵאָכְלוּ בַּמָּקוֹם. וְאִם אֵין מִקְדָּשׁ, יִרְקָבוּ.",
    "en": "One who bought water or salt, or produce still joined to the soil, or produce which cannot reach Jerusalem, he has not purchased maaser [sheni]. One who bought produce unwittingly, the money must be restored to its former place. But if intentionally, the produce must be taken up and be consumed in the [holy] place, and when there is no Temple, it must be left to rot."
   },
   {
-   "he": "הַלּוֹקֵחַ בְּהֵמָה, שׁוֹגֵג, יַחְזְרוּ דָמֶיהָ לִמְקוֹמָן. מֵזִיד, תָּעֳלֶה וְתֵאָכֵל בַּמָּקוֹם. וְאִם אֵין מִקְדָּשׁ, תִּקָּבֵר עַל יְדֵי עוֹרָהּ: \n",
+   "he": "הַלּוֹקֵחַ בְּהֵמָה, שׁוֹגֵג — יַחְזְרוּ דָּמֶיהָ לִמְקוֹמָן; מֵזִיד — תַּעֲלֶה וְתֵאָכֵל בַּמָּקוֹם. וְאִם אֵין מִקְדָּשׁ, תִּקָּבֵר עַל יְדֵי עוֹרָהּ.",
    "en": "One who bought a domesticated animal unwittingly, the money must be restored to its former place. Intentionally, it must be taken up and eaten in the [holy] place. And when there is no Temple, it must be buried together with its hide."
   },
   {
-   "he": "אֵין לוֹקְחִין עֲבָדִים וּשְׁפָחוֹת וְקַרְקָעוֹת וּבְהֵמָה טְמֵאָה מִדְּמֵי מַעֲשֵׂר שֵׁנִי. וְאִם לָקַח, יֹאכַל כְּנֶגְדָּן. אֵין מְבִיאִין קִנֵּי זָבִים, וְקִנֵּי זָבוֹת, וְקִנֵּי יוֹלְדוֹת, חַטָּאוֹת, וַאֲשָׁמוֹת, מִדְּמֵי מַעֲשֵׂר שֵׁנִי. וְאִם הֵבִיא, יֹאכַל כְּנֶגְדָּם. זֶה הַכְּלָל, כָּל שֶׁהוּא חוּץ לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה מִדְּמֵי מַעֲשֵׂר שֵׁנִי, יֹאכַל כְּנֶגְדּוֹ: \n",
+   "he": "אֵין לוֹקְחִין עֲבָדִים, וּשְׁפָחוֹת, וְקַרְקָעוֹת, וּבְהֵמָה טְמֵאָה, מִדְּמֵי מַעֲשֵׂר שֵׁנִי; וְאִם לָקַח, יֹאכַל כְּנֶגְדָּן. אֵין מְבִיאִין קִנֵּי זָבִים, וְקִנֵּי זָבוֹת, וְקִנֵּי יוֹלְדוֹת, חַטָּאוֹת, וַאֲשָׁמוֹת מִדְּמֵי מַעֲשֵׂר שֵׁנִי; וְאִם הֵבִיא, יֹאכַל כְּנֶגְדָּם. זֶה הַכְּלָל: כָּל שֶׁהוּא חוּץ לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה מִדְּמֵי מַעֲשֵׂר שֵׁנִי, יֹאכַל כְּנֶגְדּוֹ.",
    "en": "One may not buy male slaves or female slaves, land, or unclean animals with maaser sheni money. And if he did buy [one of these], its value must be consumed [as maaser sheni in Jerusalem]. One may not bring bird-offerings of a zav or zavah, or bird-offerings of women after child-birth, or sin-offerings, or guilt-offerings, from maaser sheni money. And if he did buy [one of these], their value must be consumed [as maaser sheni in Jerusalem]. This is the general rule: whatever [is bought] out of maaser sheni money which cannot be used for eating or drinking or anointing, its value must be consumed [as maaser sheni in Jerusalem]."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 forbids selling, pledging, exchanging or weighing maaser sheni against ordinary money, though one may give it as a free gift. Mishnah 2 contrasts the animal tithe, which may not be sold, with the firstborn, which may, and lists coins that cannot redeem maaser sheni. Mishnah 3 says that when maaser money buys an animal for shelamim, or other goods, the hide, the jar and the shells go out to chullin. Mishnah 4 gives the cases where they do not. Mishnah 5 excludes water, salt, attached produce and fruit that cannot reach Jerusalem, and distinguishes a mistaken buyer from a knowing one. Mishnah 6 applies the same to animals, and Mishnah 7 lists items not bought with maaser money and lays down the rule of eating the equivalent.",
+  "topics": [
+   {
+    "term": "Maaser sheni and the ban on selling",
+    "explanation": "Maaser sheni is the second tithe, which the owner takes up to Jerusalem and eats there. The mishnah forbids selling, pledging, exchanging or weighing it against ordinary money. Bartenura says this is because it is holy.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין מוֹכְרִין אוֹתו"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:1:1",
+     "quote": "אֲפִלּוּ לְהוֹלִיכוֹ לִירוּשָׁלַיִם, לְפִי שֶׁהוּא קֹדֶש"
+    }
+   },
+   {
+    "term": "Maaser behemah versus the firstborn",
+    "explanation": "The mishnah contrasts the animal tithe, which may not be sold, with the firstborn, which may be sold. Bartenura says the firstborn may be sold because the verse says only that it may not be redeemed.",
+    "mishnah": 2,
+    "anchors": [
+     "הַבְּכוֹר",
+     "מַעֲשַׂר בְּהֵמָה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:2:4",
+     "quote": "מִשּׁוּם דְּבִבְכוֹר כְּתִיב (במדבר יח) לֹא תִפְדֶּה, אֲבָל נִמְכָּר הוּא"
+    }
+   },
+   {
+    "term": "Asimon, a coin without a stamp",
+    "explanation": "Asimon is a coin with no image stamped on it. The mishnah says maaser sheni cannot be redeemed on it, based on the verse that speaks of money bound in your hand.",
+    "mishnah": 2,
+    "anchors": [
+     "אֲסִימוֹן"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:2:6",
+     "quote": "מַטְבֵּעַ שֶׁאֵין עָלָיו צוּרָה"
+    }
+   },
+   {
+    "term": "Shelamim and ordinary meat",
+    "explanation": "Maaser money may be spent on an animal for a shelamim offering, which the owner eats. Bartenura says an animal bought for ordinary meat, \"basar taavah\", means chullin.",
+    "mishnah": 4,
+    "anchors": [
+     "לְזִבְחֵי שְׁלָמִים",
+     "לִבְשַׂר תַּאֲוָה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:3:2",
+     "quote": "שֶׁאֵינָהּ רְאוּיָה לְהַקְרָבָה, וּקְנָאָהּ מִמְּעוֹת מַעֲשֵׂר שֵׁנִי לֶאֱכֹל אוֹתָהּ בְּשַׂר תַּאֲוָה"
+    }
+   },
+   {
+    "term": "Tamad, the water-soaked grape skins",
+    "explanation": "Tamad is made from grape skins with water poured on them. Bartenura says it is treated as water until it sours, and once it sours it counts as food and may be bought with maaser money.",
+    "mishnah": 3,
+    "anchors": [
+     "הַתֶּמֶד"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:3:5",
+     "quote": "פְּסֹלֶת שֶׁל עֲנָבִים שֶׁנָּתַן עֲלֵיהֶם מַיִם"
+    }
+   },
+   {
+    "term": "Water and salt, not ground-grown",
+    "explanation": "The mishnah says one who buys water, salt or fruit still attached to the ground does not acquire maaser. The Rambam reasons from the verse that the purchase must resemble the animals and wine it lists, and water is a simple element, not grown from the earth.",
+    "mishnah": 5,
+    "anchors": [
+     "מַיִם וּמֶלַח"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 1:5:1",
+     "quote": "כי המים יסוד פשוט הם"
+    }
+   },
+   {
+    "term": "Shogeg and mezid in buying",
+    "explanation": "If the buyer did not know the money was maaser, the money returns to its place. If he knew, the produce goes up to Jerusalem and is eaten there. Bartenura treats the mistaken case as a mistaken purchase.",
+    "mishnah": 5,
+    "anchors": [
+     "שׁוֹגֵג",
+     "מֵזִיד"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:5:4",
+     "quote": "מִשּׁוּם דַּהֲוֵי כְּמִקַּח טָעוּת"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Is the mishnah only like R. Meir?",
+    "pasuk": {
+     "text": "אֵין מוֹכְרִין אוֹתו",
+     "ref": "Mishnah Maaser Sheni 1:1",
+     "label": "Mishnah Maaser Sheni 1:1"
+    },
+    "question": "Bartenura says the unattributed mishnah follows R. Meir, who holds that maaser sheni is money of the Most High. That implies the Rabbanan hold it is ordinary property even outside Jerusalem, yet Tosafot Yom Tov proves from Sanhedrin that outside Jerusalem all agree it belongs to the Most High. Is that implication correct?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 1:1:1",
+      "era": "acharon",
+      "quote": "משמע דס\"ל דלרבנן אף חוץ לירושלים מוכרין אותו וע\"כ דס\"ל להר\"ב דלרבנן אף חוץ לירושלים ממון הדיוט הוא. ועי' בתי\"ט (פ\"ג מ\"ה דסוכה בד\"ה בירושלים) דכ' בפשיטות דמוכח בסנהדרין (ד' קי\"ב) דחוץ לירושלים לכ\"ע ממון גבוה הוא וצ\"ע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Boaz answers that the Sanhedrin passage says only that everyone agrees there is an exemption from challah, which is a different matter from selling.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Maaser Sheni 1",
+        "quote": "רק לכ\"ע פטור מחלה קאמרי' והטעם משום דהעיסה לא חזי ליה"
+       }
+      ]
+     },
+     {
+      "text": "Tiferet Yisrael (Yachin) states that the mishnah is R. Meir's, as we rule that maaser sheni is money of the Most High.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Maaser Sheni 1:1:1",
+        "quote": "ומתני' ר\"מ היא וכדקיי\"ל דמע\"ש ממון גבוה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the ban on selling rests on the sanctity of the produce or on one opinion alone.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין מוֹכְרִין אוֹתו"
+    ]
+   },
+   {
+    "title": "Why buy a firstborn that belongs to a kohen?",
+    "pasuk": {
+     "text": "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי",
+     "ref": "Mishnah Maaser Sheni 1:2",
+     "label": "Mishnah Maaser Sheni 1:2"
+    },
+    "question": "The mishnah allows selling a bechor, and one may even betroth a woman with it. Since the bechor belongs to the kohen, what does the buyer gain by acquiring it?",
+    "asked_by": [
+     {
+      "name": "Rambam",
+      "ref": "Rambam on Mishnah Maaser Sheni 1:2:2",
+      "era": "rishon",
+      "quote": "ושמא תאמר כיון שהבכור לכהן מה התועלת לזה שקנאו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam answers that the benefit is plain: if a blemish falls on it, the buyer may eat it.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 1:2:2",
+        "quote": "הנה התועלת גלויה ומפורסמת כי אם נפל בו מום והוא אצלו יאכל אותו הקונה אותו"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov adds that the mishnah speaks in our time, because in Temple times one may not sell a perfect firstborn, since it stands to be offered.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:2:2",
+        "quote": "ומתני' בזמן הזה. דבזמן המקדש אין מוכרים אותו תמים שעומד לקרבן"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes the setting of the mishnah: a time without a Temple.",
+    "mishnah": 2,
+    "anchors": [
+     "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי"
+    ]
+   },
+   {
+    "title": "Why does the bechor clause omit a slaughtered perfect animal?",
+    "pasuk": {
+     "text": "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי, וּבַעַל מוּם חַי וְשָׁחוּט",
+     "ref": "Mishnah Maaser Sheni 1:2",
+     "label": "Mishnah Maaser Sheni 1:2"
+    },
+    "question": "The first clause lists a perfect animal alive and a blemished one alive or slaughtered, but does not list a perfect one slaughtered. Why, and does the reason apply to the maaser of an animal too?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 1:2:2",
+      "era": "acharon",
+      "quote": "ובאמת קשה לי בסוגיין (תמורה דף ז' ע\"ב) דפריך רבא לר\"נ מדקתני חי. חי אין שחוט לא. ואי בזה\"ז מי איכא תם שחוט הא כי היכי דהוא סבר לנפשיה דתם שחוט אין מוכרין דהוי בזיון דלמא גם ר\"נ סבר כן. והכי קתני דמוכרים תם חי היינו דלא משכחת מכירה רק בחי דמשכחת בזה\"ז אבל שחוט אין מוכרין בשום פעם ואשמעינן דאף בזמן הבית א\"י למכור אף דאחר הקטרה זכה הכהן מ\"מ אין מוכרין משום דהוי בזיון וצ\"ע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov answers that a perfect slaughtered bechor in our time must be buried, so it cannot be sold.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:2:2",
+        "quote": "דתמים שחוט בזמן הזה יקבר"
+       }
+      ]
+     },
+     {
+      "text": "Tiferet Yisrael (Yachin) gives the same reason: a perfect slaughtered bechor is buried.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Maaser Sheni 1:8:1",
+        "quote": "משא\"כ תמים שחוט יקבר"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how one clause of the mishnah is read against the Temple and non-Temple settings.",
+    "mishnah": 2,
+    "anchors": [
+     "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי, וּבַעַל מוּם חַי וְשָׁחוּט"
+    ]
+   },
+   {
+    "title": "Why does the hide not leave in mishnah 4?",
+    "pasuk": {
+     "text": "הַלּוֹקֵחַ חַיָּה לְזִבְחֵי שְׁלָמִים, בְּהֵמָה לִבְשַׂר תַּאֲוָה — לֹא יָצָא הָעוֹר לְחֻלִּין",
+     "ref": "Mishnah Maaser Sheni 1:4",
+     "label": "Mishnah Maaser Sheni 1:4"
+    },
+    "question": "In mishnah 3 the hide of an animal bought for shelamim or for ordinary meat goes out to chullin, but in mishnah 4 the hide of a chayah bought for shelamim, or a behemah for ordinary meat, does not. Rash MiShantz calls it surprising that a behemah for ordinary meat differs from a chayah for ordinary meat in mishnah 3. What is the difference?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Maaser Sheni 1:4:1",
+      "era": "rishon",
+      "quote": "וזה תימה ובהמה לבשר תאוה יצא העור לחולין כמו בחיה לבשר תאוה דמאי שנא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura explains that the buyer is like one who buys an ox for plowing with maaser money: the purchase takes no effect.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 1:4:3",
+        "quote": "דְּנַעֲשֶׂה כְּקוֹנֶה שׁוֹר לַחֲרִישָׁה בִּדְמֵי מַעֲשֵׂר, דְּלֹא קָנָה מַעֲשֵׂר"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov explains that in mishnah 6 the animal is buried and so the buyer showed no interest in the meat, unlike mishnah 3 where it was bought for shelamim and he looks to the meat.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:6:2",
+        "quote": "דהתם לזבחי שלמים נקנית ונותן עינו בבשר. אבל הכא דתקבר נמצא שהוא כאילו לא נתן עיניו בבשר"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies when the sanctity of maaser reaches the byproducts of a purchase.",
+    "mishnah": 4,
+    "anchors": [
+     "הַלּוֹקֵחַ חַיָּה לְזִבְחֵי שְׁלָמִים, בְּהֵמָה לִבְשַׂר תַּאֲוָה — לֹא יָצָא הָעוֹר לְחֻלִּין"
+    ]
+   },
+   {
+    "title": "If the purchase failed, why not return the money?",
+    "pasuk": {
+     "text": "לֹא יָצָא הָעוֹר לְחֻלִּין",
+     "ref": "Mishnah Maaser Sheni 1:4",
+     "label": "Mishnah Maaser Sheni 1:4"
+    },
+    "question": "Yachin asks about mishnah 4: if the hide does not go out to chullin because the purchase never took effect, why does the mishnah not say that the money is returned, as it does in the case of a mistaken purchase in mishnah 5?",
+    "asked_by": [
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Maaser Sheni 1:22:1",
+      "era": "acharon",
+      "quote": "ואת\"ל א\"כ יחזרו הדמים למקומן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Yachin answers that the mishnah speaks where the seller ran away, so the buyer eats the equivalent himself.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Maaser Sheni 1:22:1",
+        "quote": "י\"ל דהכא מיירי שברח המוכר דיאכל כנגדן"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura gives the same explanation in mishnah 7: it speaks where the seller fled; or it speaks of deliberate buying, since a mistaken buyer gets his money back.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 1:7:2",
+        "quote": "וְהָכָא מַיְרֵי כְּשֶׁבָּרַח הַמּוֹכֵר, וּמִשּׁוּם הָכִי לֹא תְנָא יַחְזְרוּ דָמִים לִמְקוֹמָן"
+       }
+      ]
+     }
+    ],
+    "why": "It reconciles the different outcomes the mishnah gives for failed purchases.",
+    "mishnah": 4,
+    "anchors": [
+     "לֹא יָצָא הָעוֹר לְחֻלִּין"
+    ]
+   },
+   {
+    "title": "Why are water and salt excluded?",
+    "pasuk": {
+     "text": "הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ — אֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר",
+     "ref": "Mishnah Maaser Sheni 1:3",
+     "label": "Mishnah Maaser Sheni 1:3"
+    },
+    "question": "Tosafot Yom Tov notes a difficulty on both Bartenura and the Rambam: the baraita they cite excludes water and salt but would also seem to exclude fish, which grow in water. Why are fish not excluded?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:3:4",
+      "era": "acharon",
+      "quote": "ומ\"מ קשיא בין להר\"ב בין להרמב\"ם דלא ה\"ל להביא ברייתא זו דממעטת אף דגים דממים גדלים ונזונים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam explains that water is a simple element that does not grow from the earth, and salt is burnt earth.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 1:5:1",
+        "quote": "כי המים יסוד פשוט הם ואינו גדל מן הארץ והמלח אדמה שרופה הוא"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov himself answers that the baraita that excludes only water and salt is the one that expounds by rule and detail.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:3:4",
+        "quote": "אלא הברייתא דדרשה ברבוי ומיעוט דלא ממעט אלא מים ומלח"
+       }
+      ]
+     }
+    ],
+    "why": "It defines what counts as produce of the ground for buying with maaser money.",
+    "mishnah": 3,
+    "anchors": [
+     "הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ — אֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר"
+    ]
+   },
+   {
+    "title": "Does the rule of fruit that cannot reach Jerusalem apply inside Jerusalem?",
+    "pasuk": {
+     "text": "אוֹ פֵּרוֹת שֶׁאֵינָן יְכוֹלִין לְהַגִּיעַ לִירוּשָׁלַיִם",
+     "ref": "Mishnah Maaser Sheni 1:5",
+     "label": "Mishnah Maaser Sheni 1:5"
+    },
+    "question": "Hon Ashir says he could not settle the matter: the Bartenura and the Rambam derive from the baraita that the purchase must be of something that keeps. Does that exclude such fruit even inside Jerusalem, or only outside it?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Maaser Sheni 1:5:1",
+      "era": "acharon",
+      "quote": "לא יכלתי לעמוד על אמיתות הענין הזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir inclines to the view of the Rash, that this is only outside Jerusalem, though he adds that the matter needs further settling.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maaser Sheni 1:5:1",
+        "quote": "ונראה דהדין עם הר\"ש, אבל עדיין צריכים אנו למודעי אם יש להם קצבה לפירות אשר יש להם דין זה, או אי דיינינן בהו לפי ריחוק המקום מירושלם ולפי מין הפרי. והנראה לכאורה הוא דדיינינן הכל לפי המין ולפי ריחוק המקום, אבל אין בידי להכריח זה כי יש לדחות, והדבר צריך ישוב"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura lists produce that rots before reaching Jerusalem among those excluded from purchase with maaser money.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 1:5:1",
+        "quote": "יָצְאוּ פֵרוֹת הַנִּרְקָבִים קֹדֶם שֶׁיַּגִּיעוּ לִירוּשָׁלַיִם"
+       }
+      ]
+     }
+    ],
+    "why": "It affects when produce may be bought with second-tithe money.",
+    "mishnah": 5,
+    "anchors": [
+     "אוֹ פֵּרוֹת שֶׁאֵינָן יְכוֹלִין לְהַגִּיעַ לִירוּשָׁלַיִם"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Rabbi Akiva Eiger",
+   "Boaz",
+   "Yachin",
+   "Rambam",
+   "Tosafot Yom Tov",
+   "Rash MiShantz",
+   "Bartenura",
+   "Hon Ashir"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א אוסרת למכור, למשכן, להחליף או לשקול מעשר שני כנגד חולין, אך מותר לתתו במתנת חנם. משנה ב מנגדת מעשר בהמה, שאין מוכרים אותו, לבכור שמוכרים אותו, ומונה מטבעות שאין מחללים עליהם מעשר שני. משנה ג אומרת שכשקונים בכסף מעשר בהמה לזבחי שלמים או דברים אחרים, העור, הקנקן והקליפות יוצאים לחולין. משנה ד מביאה את המקרים שבהם אינם יוצאים. משנה ה ממעטת מים, מלח, פירות מחוברים ופירות שאינם יכולים להגיע לירושלים, ומבחינה בין לוקח שוגג למזיד. משנה ו חוזרת על כך בבהמה, ומשנה ז מונה דברים שאין לוקחים בכסף מעשר ואת הכלל של יאכל כנגדן.",
+  "topics": [
+   {
+    "term": "מעשר שני ואיסור המכירה",
+    "explanation": "מעשר שני הוא המעשר השני שהבעלים מעלה לירושלים ואוכל שם. המשנה אוסרת למכרו, למשכנו, להחליפו או לשקול כנגדו. הברטנורא מסביר שהטעם הוא שהוא קדש.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין מוֹכְרִין אוֹתו"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:1:1",
+     "quote": "אֲפִלּוּ לְהוֹלִיכוֹ לִירוּשָׁלַיִם, לְפִי שֶׁהוּא קֹדֶש"
+    }
+   },
+   {
+    "term": "מעשר בהמה ובכור",
+    "explanation": "המשנה מנגדת את מעשר בהמה, שאסור למכרו, לבכור שמותר למכרו. הברטנורא מסביר שבבכור כתוב רק שלא יפדה, ולכן הוא נמכר.",
+    "mishnah": 2,
+    "anchors": [
+     "הַבְּכוֹר",
+     "מַעֲשַׂר בְּהֵמָה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:2:4",
+     "quote": "מִשּׁוּם דְּבִבְכוֹר כְּתִיב (במדבר יח) לֹא תִפְדֶּה, אֲבָל נִמְכָּר הוּא"
+    }
+   },
+   {
+    "term": "אסימון",
+    "explanation": "אסימון הוא מטבע שאין עליו צורה. המשנה אומרת שאין מחללין עליו מעשר שני, מן הכתוב על כסף שיש עליו צורה.",
+    "mishnah": 2,
+    "anchors": [
+     "אֲסִימוֹן"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:2:6",
+     "quote": "מַטְבֵּעַ שֶׁאֵין עָלָיו צוּרָה"
+    }
+   },
+   {
+    "term": "שלמים ובשר תאוה",
+    "explanation": "בכסף מעשר מותר לקנות בהמה לזבחי שלמים שהבעלים אוכלים. הברטנורא מסביר שבשר תאוה פירושו חולין.",
+    "mishnah": 4,
+    "anchors": [
+     "לְזִבְחֵי שְׁלָמִים",
+     "לִבְשַׂר תַּאֲוָה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:3:2",
+     "quote": "שֶׁאֵינָהּ רְאוּיָה לְהַקְרָבָה, וּקְנָאָהּ מִמְּעוֹת מַעֲשֵׂר שֵׁנִי לֶאֱכֹל אוֹתָהּ בְּשַׂר תַּאֲוָה"
+    }
+   },
+   {
+    "term": "תמד",
+    "explanation": "תמד נעשה מפסולת ענבים שנותנים עליה מים. הברטנורא מסביר שעד שיחמיץ הוא כמים, ומשהחמיץ הוא נחשב אוכל ונלקח בכסף מעשר.",
+    "mishnah": 3,
+    "anchors": [
+     "הַתֶּמֶד"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:3:5",
+     "quote": "פְּסֹלֶת שֶׁל עֲנָבִים שֶׁנָּתַן עֲלֵיהֶם מַיִם"
+    }
+   },
+   {
+    "term": "מים ומלח",
+    "explanation": "המשנה אומרת שהלוקח מים, מלח ופירות מחוברים לקרקע לא קנה מעשר. הרמב\"ם מסביר שצריך שיהיה דומה לבקר וצאן ויין שבפסוק, והמים יסוד פשוט שאינו גדל מן הארץ.",
+    "mishnah": 5,
+    "anchors": [
+     "מַיִם וּמֶלַח"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 1:5:1",
+     "quote": "כי המים יסוד פשוט הם"
+    }
+   },
+   {
+    "term": "שוגג ומזיד בקנייה",
+    "explanation": "אם הלוקח לא ידע שהכסף מעשר, הדמים חוזרים למקומם. אם ידע, הפירות עולים ונאכלים בירושלים. הברטנורא רואה בשוגג מקח טעות.",
+    "mishnah": 5,
+    "anchors": [
+     "שׁוֹגֵג",
+     "מֵזִיד"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 1:5:4",
+     "quote": "מִשּׁוּם דַּהֲוֵי כְּמִקַּח טָעוּת"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "האם המשנה כרבי מאיר בלבד?",
+    "pasuk": {
+     "text": "אֵין מוֹכְרִין אוֹתו",
+     "ref": "Mishnah Maaser Sheni 1:1",
+     "label": "משנה מעשר שני א, א"
+    },
+    "question": "הברטנורא כותב שסתם משנה כרבי מאיר, שמעשר שני ממון גבוה. מכאן משמע שלרבנן הוא ממון הדיוט אף חוץ לירושלים, אך התוספות יום טוב מוכיח מסנהדרין שחוץ לירושלים לכולי עלמא הוא ממון גבוה. האם המסקנה נכונה?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 1:1:1",
+      "era": "acharon",
+      "quote": "משמע דס\"ל דלרבנן אף חוץ לירושלים מוכרין אותו וע\"כ דס\"ל להר\"ב דלרבנן אף חוץ לירושלים ממון הדיוט הוא. ועי' בתי\"ט (פ\"ג מ\"ה דסוכה בד\"ה בירושלים) דכ' בפשיטות דמוכח בסנהדרין (ד' קי\"ב) דחוץ לירושלים לכ\"ע ממון גבוה הוא וצ\"ע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הבועז משיב שהגמרא בסנהדרין אומרת רק שלכולי עלמא יש פטור מחלה, וזה עניין אחר ממכירה.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Maaser Sheni 1",
+        "quote": "רק לכ\"ע פטור מחלה קאמרי' והטעם משום דהעיסה לא חזי ליה"
+       }
+      ]
+     },
+     {
+      "text": "התפארת ישראל (יכין) קובע שהמשנה היא כרבי מאיר, וכפי שאנו פוסקים שמעשר שני ממון גבוה.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Maaser Sheni 1:1:1",
+        "quote": "ומתני' ר\"מ היא וכדקיי\"ל דמע\"ש ממון גבוה"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם איסור המכירה נובע מקדושת הפירות או משיטה אחת בלבד.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין מוֹכְרִין אוֹתו"
+    ]
+   },
+   {
+    "title": "מה התועלת בקניית בכור שהוא של כהן?",
+    "pasuk": {
+     "text": "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי",
+     "ref": "Mishnah Maaser Sheni 1:2",
+     "label": "משנה מעשר שני א, ב"
+    },
+    "question": "המשנה מתירה למכור את הבכור ואף לקדש בו אשה. כיון שהבכור הוא של הכהן, מה התועלת לקונה בקנייתו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ם",
+      "ref": "Rambam on Mishnah Maaser Sheni 1:2:2",
+      "era": "rishon",
+      "quote": "ושמא תאמר כיון שהבכור לכהן מה התועלת לזה שקנאו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם משיב שהתועלת גלויה ומפורסמת: אם נפל בו מום, הקונה אוכלו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 1:2:2",
+        "quote": "הנה התועלת גלויה ומפורסמת כי אם נפל בו מום והוא אצלו יאכל אותו הקונה אותו"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מוסיף שהמשנה עוסקת בזמן הזה, שכן בזמן המקדש אין מוכרים אותו תמים מפני שעומד לקרבן.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:2:2",
+        "quote": "ומתני' בזמן הזה. דבזמן המקדש אין מוכרים אותו תמים שעומד לקרבן"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע את זמנה של המשנה: זמן שאין בו מקדש.",
+    "mishnah": 2,
+    "anchors": [
+     "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי"
+    ]
+   },
+   {
+    "title": "מדוע בבכור לא נזכר תמים שחוט?",
+    "pasuk": {
+     "text": "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי, וּבַעַל מוּם חַי וְשָׁחוּט",
+     "ref": "Mishnah Maaser Sheni 1:2",
+     "label": "משנה מעשר שני א, ב"
+    },
+    "question": "ברישא של הבכור נזכר תמים חי ובעל מום חי ושחוט, אך לא נזכר תמים שחוט. מה הטעם, והאם הוא נאמר גם במעשר בהמה?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 1:2:2",
+      "era": "acharon",
+      "quote": "ובאמת קשה לי בסוגיין (תמורה דף ז' ע\"ב) דפריך רבא לר\"נ מדקתני חי. חי אין שחוט לא. ואי בזה\"ז מי איכא תם שחוט הא כי היכי דהוא סבר לנפשיה דתם שחוט אין מוכרין דהוי בזיון דלמא גם ר\"נ סבר כן. והכי קתני דמוכרים תם חי היינו דלא משכחת מכירה רק בחי דמשכחת בזה\"ז אבל שחוט אין מוכרין בשום פעם ואשמעינן דאף בזמן הבית א\"י למכור אף דאחר הקטרה זכה הכהן מ\"מ אין מוכרין משום דהוי בזיון וצ\"ע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב משיב שתמים שחוט בזמן הזה יקבר ולכן אינו נמכר.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:2:2",
+        "quote": "דתמים שחוט בזמן הזה יקבר"
+       }
+      ]
+     },
+     {
+      "text": "התפארת ישראל (יכין) מביא אותו טעם: תמים שחוט יקבר.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Maaser Sheni 1:8:1",
+        "quote": "משא\"כ תמים שחוט יקבר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד סעיף במשנה נקרא לפי המציאות עם מקדש ובלעדיו.",
+    "mishnah": 2,
+    "anchors": [
+     "הַבְּכוֹר, מוֹכְרִין אוֹתוֹ תָּמִים חַי, וּבַעַל מוּם חַי וְשָׁחוּט"
+    ]
+   },
+   {
+    "title": "מדוע במשנה ד העור אינו יוצא לחולין?",
+    "pasuk": {
+     "text": "הַלּוֹקֵחַ חַיָּה לְזִבְחֵי שְׁלָמִים, בְּהֵמָה לִבְשַׂר תַּאֲוָה — לֹא יָצָא הָעוֹר לְחֻלִּין",
+     "ref": "Mishnah Maaser Sheni 1:4",
+     "label": "משנה מעשר שני א, ד"
+    },
+    "question": "במשנה ג העור יוצא לחולין, ואילו במשנה ד העור של חיה לשלמים או של בהמה לבשר תאוה אינו יוצא. הרש משנץ מציין שזה תימה, ומשווה בין בהמה לבשר תאוה לבין חיה לבשר תאוה במשנה ג. מה ההבדל?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Maaser Sheni 1:4:1",
+      "era": "rishon",
+      "quote": "וזה תימה ובהמה לבשר תאוה יצא העור לחולין כמו בחיה לבשר תאוה דמאי שנא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא מסביר שהוא נעשה כקונה שור לחרישה בדמי מעשר, ולכן לא קנה מעשר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 1:4:3",
+        "quote": "דְּנַעֲשֶׂה כְּקוֹנֶה שׁוֹר לַחֲרִישָׁה בִּדְמֵי מַעֲשֵׂר, דְּלֹא קָנָה מַעֲשֵׂר"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מסביר שבמשנה ו הבהמה נקברת ונמצא שלא נתן עיניו בבשר, בשונה ממשנה ג שנקנית לשלמים ונותן עיניו בבשר.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:6:2",
+        "quote": "דהתם לזבחי שלמים נקנית ונותן עינו בבשר. אבל הכא דתקבר נמצא שהוא כאילו לא נתן עיניו בבשר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מברר מתי קדושת המעשר חלה על תוצרי הקנייה.",
+    "mishnah": 4,
+    "anchors": [
+     "הַלּוֹקֵחַ חַיָּה לְזִבְחֵי שְׁלָמִים, בְּהֵמָה לִבְשַׂר תַּאֲוָה — לֹא יָצָא הָעוֹר לְחֻלִּין"
+    ]
+   },
+   {
+    "title": "אם המקח בטל, מדוע אין מחזירים את הדמים?",
+    "pasuk": {
+     "text": "לֹא יָצָא הָעוֹר לְחֻלִּין",
+     "ref": "Mishnah Maaser Sheni 1:4",
+     "label": "משנה מעשר שני א, ד"
+    },
+    "question": "התפארת ישראל (יכין) שואל על משנה ד: אם העור אינו יוצא לחולין משום שהמקח לא חל, מדוע לא נאמר שהדמים חוזרים למקומם, כפי שנאמר בלוקח פירות בשוגג במשנה ה?",
+    "asked_by": [
+     {
+      "name": "תפארת ישראל (יכין)",
+      "ref": "Yachin on Mishnah Maaser Sheni 1:22:1",
+      "era": "acharon",
+      "quote": "ואת\"ל א\"כ יחזרו הדמים למקומן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "היכין משיב שהמשנה עוסקת כשברח המוכר, ולכן הלוקח אוכל כנגדן.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Maaser Sheni 1:22:1",
+        "quote": "י\"ל דהכא מיירי שברח המוכר דיאכל כנגדן"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא מביא כך במשנה ז: מדובר כשברח המוכר, או במזיד, שכן בשוגג חוזרים הדמים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 1:7:2",
+        "quote": "וְהָכָא מַיְרֵי כְּשֶׁבָּרַח הַמּוֹכֵר, וּמִשּׁוּם הָכִי לֹא תְנָא יַחְזְרוּ דָמִים לִמְקוֹמָן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מיישב את התוצאות השונות שהמשנה נותנת במקחים שלא חלו.",
+    "mishnah": 4,
+    "anchors": [
+     "לֹא יָצָא הָעוֹר לְחֻלִּין"
+    ]
+   },
+   {
+    "title": "מדוע מים ומלח נאסרים?",
+    "pasuk": {
+     "text": "הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ — אֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר",
+     "ref": "Mishnah Maaser Sheni 1:3",
+     "label": "משנה מעשר שני א, ג"
+    },
+    "question": "התוספות יום טוב מעיר שיש קושי הן על הברטנורא הן על הרמב\"ם: הברייתא שהביאו ממעטת מים ומלח, אך נראה שהיא ממעטת גם דגים הגדלים במים. מדוע דגים אינם מתמעטים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:3:4",
+      "era": "acharon",
+      "quote": "ומ\"מ קשיא בין להר\"ב בין להרמב\"ם דלא ה\"ל להביא ברייתא זו דממעטת אף דגים דממים גדלים ונזונים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם מסביר שהמים יסוד פשוט שאינו גדל מן הארץ, והמלח אדמה שרופה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 1:5:1",
+        "quote": "כי המים יסוד פשוט הם ואינו גדל מן הארץ והמלח אדמה שרופה הוא"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב עצמו משיב שהברייתא שממעטת רק מים ומלח היא הדורשת ברבוי ומיעוט.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:3:4",
+        "quote": "אלא הברייתא דדרשה ברבוי ומיעוט דלא ממעט אלא מים ומלח"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגדיר מה נחשב גידולי קרקע לקנייה בכסף מעשר.",
+    "mishnah": 3,
+    "anchors": [
+     "הַתֶּמֶד, עַד שֶׁלֹּא הֶחְמִיץ — אֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר"
+    ]
+   },
+   {
+    "title": "האם דין פירות שאינם יכולים להגיע חל גם בירושלים?",
+    "pasuk": {
+     "text": "אוֹ פֵּרוֹת שֶׁאֵינָן יְכוֹלִין לְהַגִּיעַ לִירוּשָׁלַיִם",
+     "ref": "Mishnah Maaser Sheni 1:5",
+     "label": "משנה מעשר שני א, ה"
+    },
+    "question": "הון עשיר כותב שלא יכול היה לעמוד על אמיתות הענין: הברטנורא והרמב\"ם למדו מהברייתא שהקנוי צריך להיות דבר המתקיים. האם זה מוציא פירות כאלה אף בירושלים, או רק חוצה לה?",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Maaser Sheni 1:5:1",
+      "era": "acharon",
+      "quote": "לא יכלתי לעמוד על אמיתות הענין הזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר נוטה לדעת הר\"ש שמדובר רק חוץ לירושלים, אך מוסיף שהדבר צריך ישוב.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maaser Sheni 1:5:1",
+        "quote": "ונראה דהדין עם הר\"ש, אבל עדיין צריכים אנו למודעי אם יש להם קצבה לפירות אשר יש להם דין זה, או אי דיינינן בהו לפי ריחוק המקום מירושלם ולפי מין הפרי. והנראה לכאורה הוא דדיינינן הכל לפי המין ולפי ריחוק המקום, אבל אין בידי להכריח זה כי יש לדחות, והדבר צריך ישוב"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא מונה פירות שנרקבים לפני שמגיעים לירושלים בין אלה שאינם נקנים בכסף מעשר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 1:5:1",
+        "quote": "יָצְאוּ פֵרוֹת הַנִּרְקָבִים קֹדֶם שֶׁיַּגִּיעוּ לִירוּשָׁלַיִם"
+       }
+      ]
+     }
+    ],
+    "why": "זה משפיע על מתי מותר לקנות פירות בכסף מעשר שני.",
+    "mishnah": 5,
+    "anchors": [
+     "אוֹ פֵּרוֹת שֶׁאֵינָן יְכוֹלִין לְהַגִּיעַ לִירוּשָׁלַיִם"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות רבי עקיבא איגר",
+   "בועז",
+   "תפארת ישראל (יכין)",
+   "רמב\"ם",
+   "תוספות יום טוב",
+   "רש משנץ",
+   "ברטנורא",
+   "הון עשיר"
+  ]
+ }
 }
