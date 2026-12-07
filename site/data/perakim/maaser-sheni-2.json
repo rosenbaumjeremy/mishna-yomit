@@ -1,47 +1,928 @@
 {
+ "date": "2026-12-07",
+ "hebrew_date": {
+  "hebrew": "כ״ז בְּכִסְלֵו תשפ״ז",
+  "english": "27 Kislev 5787"
+ },
  "masechet": "maaser-sheni",
  "perek": 2,
  "ref": "Mishnah Maaser Sheni 2",
  "mishnayot": [
   {
-   "he": "מַעֲשֵׂר שֵׁנִי, נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה, לֶאֱכֹל דָּבָר שֶׁדַּרְכּוֹ לֶאֱכֹל, לָסוּךְ דָּבָר שֶׁדַּרְכּוֹ לָסוּךְ. לֹא יָסוּךְ יַיִן וְחֹמֶץ, אֲבָל סָךְ הוּא אֶת הַשֶּׁמֶן. אֵין מְפַטְּמִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי, וְאֵין לוֹקְחִין בִּדְמֵי מַעֲשֵׂר שֵׁנִי שֶׁמֶן מְפֻטָּם, אֲבָל מְפַטֵּם הוּא אֶת הַיַּיִן. נָפַל לְתוֹכוֹ דְבַשׁ וּתְבָלִין וְהִשְׁבִּיחוֹ, הַשֶּׁבַח לְפִי חֶשְׁבּוֹן. דָּגִים שֶׁנִּתְבַּשְּׁלוּ עִם הַקַּפְלוֹטוֹת שֶׁל מַעֲשֵׂר שֵׁנִי וְהִשְׁבִּיחוּ, הַשֶּׁבַח לְפִי חֶשְׁבּוֹן. עִסָּה שֶׁל מַעֲשֵׂר שֵׁנִי שֶׁאֲפָאָהּ וְהִשְׁבִּיחַ, הַשֶּׁבַח לַשֵּׁנִי. זֶה הַכְּלָל, כָּל שֶׁשִּׁבְחוֹ נִכָּר, הַשֶּׁבַח לְפִי הַחֶשְׁבּוֹן. וְכָל שֶׁאֵין שִׁבְחוֹ נִכָּר, הַשֶּׁבַח לַשֵּׁנִי: \n",
+   "he": "מַעֲשֵׂר שֵׁנִי נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה, לֶאֱכוֹל דָּבָר שֶׁדַּרְכּוֹ לֶאֱכוֹל, וְלָסוּךְ דָּבָר שֶׁדַּרְכּוֹ לָסוּךְ. לֹא יָסוּךְ יַיִן וָחֹמֶץ, אֲבָל סָךְ הוּא אֶת הַשֶּׁמֶן. אֵין מְפַטְּמִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי, וְאֵין לוֹקְחִין בִּדְמֵי מַעֲשֵׂר שֵׁנִי שֶׁמֶן מְפֻטָּם; אֲבָל מְפַטֵּם הוּא אֶת הַיַּיִן. נָפַל לְתוֹכוֹ דְּבַשׁ וְתַבְלִין וְהִשְׁבִּיחוּ, הַשְּׁבָח לְפִי חֶשְׁבּוֹן. דָּגִים שֶׁנִּתְבַּשְּׁלוּ עִם הַקַּפְלוֹטוֹת שֶׁל מַעֲשֵׂר שֵׁנִי וְהִשְׁבִּיחוּ, הַשְּׁבָח לְפִי חֶשְׁבּוֹן. עִסָּה שֶׁל מַעֲשֵׂר שֵׁנִי שֶׁאֲפָאָהּ וְהִשְׁבִּיחָה, הַשְּׁבָח לַשֵּׁנִי. זֶה הַכְּלָל: כָּל שֶׁשְּׁבָחוֹ נִכָּר, הַשְּׁבָח לְפִי חֶשְׁבּוֹן; וְכָל שֶׁאֵין שְׁבָחוֹ נִכָּר, הַשְּׁבָח לַשֵּׁנִי.",
    "en": "Second tithe is set apart for eating, for drinking and for anointing; for eating what is usually eaten, for drinking what is usually drunk, and for anointing what is usually used for anointing. One may not anoint oneself with wine or with vinegar, but one may anoint oneself with oil. One may not spice oil of second tithe, nor may one buy spiced oil with second tithe money. But one may spice wine. If honey or spices fell into wine and improved its value, the improved value [is divided] according to the proportion. If fish was cooked with leek of second tithe and it improved in value, the improved value [is divided] according to the proportion. If dough of second tithe was baked and it improved in value, the whole improved value is second [tithe]. This is the general rule: whenever the improvement is recognizable the improved value [is divided] according to the proportion, but whenever the improved value is not recognizable the improved value belongs to the second [tithe]."
   },
   {
-   "he": "רַבִּי שִׁמְעוֹן אוֹמֵר, אֵין סָכִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי בִּירוּשָׁלַיִם. וַחֲכָמִים מַתִּירִין. אָמְרוּ לוֹ לְרַבִּי שִׁמְעוֹן, אִם הֵקֵל בִּתְרוּמָה חֲמוּרָה, לֹא נָקֵל בְּמַעֲשֵׂר שֵׁנִי הַקַּל. אָמַר לָהֶם, מַה, לֹא, אִם הֵקֵל בִּתְרוּמָה הַחֲמוּרָה מְקוֹם שֶׁהֵקֵל בְּכַרְשִׁינִים וּבְתִלְתָּן, נָקֵל בְּמַעֲשֵׂר שֵׁנִי הַקַּל מְקוֹם שֶׁלֹּא הֵקֵל בְּכַרְשִׁינִים וּבְתִלְתָּן: \n",
+   "he": "רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין סָכִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי בִּירוּשָׁלַיִם; וַחֲכָמִים מַתִּירִין. אָמְרוּ לוֹ לְרַבִּי שִׁמְעוֹן: אִם הֵקֵל בִּתְרוּמָה הַחֲמוּרָה, לֹא נָקֵל בְּמַעֲשֵׂר שֵׁנִי הַקַּל? אָמַר לָהֶם: מַה לֹּא אִם הֵקֵל בִּתְרוּמָה הַחֲמוּרָה, מְקוֹם שֶׁהֵקֵל בַּכַּרְשִׁינִים וּבַתִּלְתָּן; נָקֵל בְּמַעֲשֵׂר שֵׁנִי הַקַּל, מְקוֹם שֶׁלֹּא הֵקֵל בַּכַּרְשִׁינִים וּבַתִּלְתָּן?",
    "en": "Rabbi Shimon says: one may not anoint oneself with oil of second tithe in Jerusalem. But the sages allow it. They said to Rabbi Shimon: if a lenient ruling has been adopted in the case of terumah which is a grave matter, should we not also adopt a lenient ruling in the case of second tithe which is a light matter? He said to them: No; a lenient ruling has been adopted in the case of terumah though it is a grave matter, because in terumah we have adopted a lenient ruling also with regard to vetches and fenugreek, but how can we adopt a lenient ruling in the case of second tithe though it is a light matter, when we have not adopted a lenient ruling in second tithe with regard to vetches and fenugreek?"
   },
   {
-   "he": "תִּלְתָּן שֶׁל מַעֲשֵׂר שֵׁנִי, תֵּאָכֵל צִמְחוֹנִים. וְשֶׁל תְּרוּמָה, בֵּית שַׁמַּאי אוֹמְרִים, כָּל מַעֲשֶׂיהָ בְּטָהֳרָה, חוּץ מֵחֲפִיפָתָהּ. וּבֵית הִלֵּל אוֹמְרִים, כָּל מַעֲשֶׂיהָ בְטֻמְאָה, חוּץ מִשְּׁרִיָּתָהּ: \n",
+   "he": "תִּלְתָּן שֶׁל מַעֲשֵׂר שֵׁנִי תֵּאָכֵל צִמְחוֹנִים; וְשֶׁל תְּרוּמָה — בֵּית שַׁמַּאי אוֹמְרִים: כָּל מַעֲשֶׂיהָ בְּטַהֲרָה, חוּץ מֵחֲפִיפָתָהּ; וּבֵית הִלֵּל אוֹמְרִים: כָּל מַעֲשֶׂיהָ בְּטֻמְאָה, חוּץ מִשְּׁרִיָּתָהּ.",
    "en": "Fenugreek of second tithe may be eaten when it is still tender. Fenugreek of terumah: Bet Shammai says: whatever is done with it must be done in a state of purity, except when it is used for cleansing the head. But Bet Hillel says: whatever is done with it may be done in a state of impurity, except soaking it in water."
   },
   {
-   "he": "כַּרְשִׁינֵי מַעֲשֵׂר שֵׁנִי, יֵאָכְלוּ צִמְחוֹנִים, וְנִכְנָסִין לִירוּשָׁלַיִם וְיוֹצְאִין. נִטְמְאוּ, רַבִּי טַרְפוֹן אוֹמֵר, יִתְחַלְּקוּ לְעִסּוֹת, וַחֲכָמִים אוֹמְרִים, יִפָּדוּ. וְשֶׁל תְּרוּמָה, בֵּית שַׁמַּאי אוֹמְרִים, שׁוֹרִין וְשָׁפִין בְּטָהֳרָה, וּמַאֲכִילִין בְּטֻמְאָה. וּבֵית הִלֵּל אוֹמְרִים, שׁוֹרִין בְּטָהֳרָה, וְשָׁפִין וּמַאֲכִילִין בְּטֻמְאָה. שַׁמַּאי אוֹמֵר, יֵאָכְלוּ צָרִיד. רַבִּי עֲקִיבָא אוֹמֵר, כָּל מַעֲשֵׂיהֶן בְּטֻמְאָה: \n",
+   "he": "כַּרְשִׁינֵי מַעֲשֵׂר שֵׁנִי יֵאָכְלוּ צִמְחוֹנִים, וְנִכְנָסִים לִירוּשָׁלַיִם וְיוֹצְאִין. נִטְמְאוּ — רַבִּי טַרְפוֹן אוֹמֵר: יִתְחַלְּקוּ לְעִסּוֹת; וַחֲכָמִים אוֹמְרִים: יִפָּדוּ. וְשֶׁל תְּרוּמָה — בֵּית שַׁמַּאי אוֹמְרִים: שׁוֹרִין וְשָׁפִין בְּטַהֲרָה וּמַאֲכִילִין בְּטֻמְאָה; וּבֵית הִלֵּל אוֹמְרִים: שׁוֹרִין בְּטַהֲרָה, וְשָׁפִין וּמַאֲכִילִין בְּטֻמְאָה. שַׁמַּאי אוֹמֵר: יֵאָכְלוּ צָרִיד. רַבִּי עֲקִיבָא אוֹמֵר: כָּל מַעֲשֵׂיהֶן בְּטֻמְאָה.",
    "en": "Vetches of second tithe may be eaten when still tender. And they may be brought into Jerusalem and taken out again. If they became unclean: Rabbi Tarfon says: they must be divided among pieces of dough. But the sages say: they may be redeemed. [Vetches] of terumah: Bet Shammai says: they must be soaked and rubbed in a state of purity, but may be given as food [to an animal] in a state of impurity. Bet Hillel says: they must be soaked [only] in a state of purity, but they may be rubbed and given as food [to an animal] in a state of impurity. Shammai says: they must be eaten dry [only]. Rabbi Akiba says: whatever is done with them may be done in a state of impurity."
   },
   {
-   "he": "מְעוֹת חֻלִּין וּמְעוֹת מַעֲשֵׂר שֵׁנִי שֶׁנִּתְפַּזְּרוּ, מַה שֶּׁלִּקֵּט, לִקֵּט לְמַעֲשֵׂר שֵׁנִי, עַד שֶׁיַּשְׁלִים, וְהַשְּׁאָר חֻלִּין. אִם בָּלַל וְחָפַן, לְפִי חֶשְׁבּוֹן. זֶה הַכְּלָל, הַמִּתְלַקְּטִים, לְמַעֲשֵׂר שֵׁנִי. וְהַנִּבְלָלִים, לְפִי חֶשְׁבּוֹן: \n",
+   "he": "מְעוֹת חֻלִּין וּמְעוֹת מַעֲשֵׂר שֵׁנִי שֶׁנִּתְפַּזְּרוּ — מַה שֶּׁלִּקֵּט, לִקֵּט לְמַעֲשֵׂר שֵׁנִי עַד שֶׁיַּשְׁלִים, וְהַשְּׁאָר חֻלִּין. אִם בָּלַל וְחָפַן — לְפִי חֶשְׁבּוֹן. זֶה הַכְּלָל: הַמִּתְלַקְּטִים — לְמַעֲשֵׂר שֵׁנִי, וְהַנִּבְלָלִים — לְפִי חֶשְׁבּוֹן.",
    "en": "Hullin coins and second tithe coins which were scattered together: whatever is picked up [one at a time] belongs to second tithe until the sum is completed, and the remainder is hullin. If they were so mixed up as to be taken up by the handful, [they are divided] according to the proportion. This is the general rule: what is picked up [one at a time] must be first given to second tithe, but [what is picked up] mixed [quantity is divided] according to the proportion."
   },
   {
-   "he": "סֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי וְשֶׁל חֻלִּין שֶׁנִּתְעָרְבוּ, מֵבִיא בְסֶלַע מָעוֹת וְאוֹמֵר, סֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי, בְּכָל מָקוֹם שֶׁהִיא, מְחֻלֶּלֶת עַל הַמָּעוֹת הָאֵלּוּ, וּבוֹרֵר אֶת הַיָּפָה שֶׁבָּהּ, וּמְחַלְּלָן עָלֶיהָ, מִפְּנֵי שֶׁאָמְרוּ, מְחַלְּלִין כֶּסֶף עַל נְחֹשֶׁת מִדֹּחַק, וְלֹא שֶׁיִּתְקַיֵּם כֵּן, אֶלָּא חוֹזֵר וּמְחַלְּלָם עַל הַכָּסֶף: \n",
+   "he": "סֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי וְשֶׁל חֻלִּין שֶׁנִּתְעָרְבוּ — מֵבִיא בְּסֶלַע מָעוֹת וְאוֹמֵר: סֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי, בְּכָל מָקוֹם שֶׁהִיא, מְחֻלֶּלֶת עַל הַמָּעוֹת הָאֵלּוּ, וּבוֹרֵר אֶת הַיָּפָה שֶׁבָּהֶן, וּמְחַלְּלָן עָלֶיהָ; מִפְּנֵי שֶׁאָמְרוּ: מְחַלְּלִין כֶּסֶף עַל נְחֹשֶׁת מִדֹּחַק, וְלֹא שֶׁיִּתְקַיֵּם כֵּן, אֶלָּא חוֹזֵר וּמְחַלְּלָם עַל הַכֶּסֶף.",
    "en": "A sela of maaser sheni which was mixed up with a sela of hullin, one may bring copper coins for the sela and say: “Let the sela of maaser sheni wherever it may be, be exchanged for these coins.” Then he must select the better of the two selas, and change [again] the copper coins for it. For they have said: one may change silver for copper [only] in case of necessity, and not to leave it so but to change it again for silver."
   },
   {
-   "he": "בֵּית שַׁמַּאי אוֹמְרִים, לֹא יַעֲשֶׂה אָדָם אֶת סְלָעָיו דִּינְרֵי זָהָב, וּבֵית הִלֵּל מַתִּירִין. אָמַר רַבִּי עֲקִיבָא, אֲנִי עָשִׂיתִי לְרַבָּן גַּמְלִיאֵל וּלְרַבִּי יְהוֹשֻׁעַ אֶת כַּסְפָּן דִּינְרֵי זָהָב: \n",
+   "he": "בֵּית שַׁמַּאי אוֹמְרִים: לֹא יַעֲשֶׂה אָדָם אֶת סְלָעָיו דִּינְרֵי זָהָב; וּבֵית הִלֵּל מַתִּירִין. אָמַר רַבִּי עֲקִיבָא: אֲנִי עָשִׂיתִי לְרַבָּן גַּמְלִיאֵל וּלְרַבִּי יְהוֹשֻׁעַ אֶת כַּסְפָּן דִּינְרֵי זָהָב.",
    "en": "Bet Shammai says: one may not turn his selas into gold dinars. But Bet Hillel permits it. Rabbi Akiva said: For Rabban Gamaliel and Rabbi Joshua I turned silver into gold dinars."
   },
   {
-   "he": "הַפּוֹרֵט סֶלַע מִמְּעוֹת מַעֲשֵׂר שֵׁנִי, בֵּית שַׁמַּאי אוֹמְרִים, כָּל הַסֶּלַע מָעוֹת. וּבֵית הִלֵּל אוֹמְרִים, שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת. רַבִּי מֵאִיר אוֹמֵר, אֵין מְחַלְּלִין כֶּסֶף וּפֵרוֹת עַל הַכֶּסֶף, וַחֲכָמִים מַתִּירִים: \n",
+   "he": "הַפּוֹרֵט סֶלַע מִמְּעוֹת מַעֲשֵׂר שֵׁנִי — בֵּית שַׁמַּאי אוֹמְרִים: כָּל הַסֶּלַע מָעוֹת; וּבֵית הִלֵּל אוֹמְרִים: שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת. רַבִּי מֵאִיר אוֹמֵר: אֵין מְחַלְּלִין כֶּסֶף וּפֵרוֹת עַל הַכֶּסֶף; וַחֲכָמִים מַתִּירִים.",
    "en": "One who changes copper coins of second tithe for a sela: Bet Shammai says: he may change copper coins for a whole sela. But Bet Hillel says: a shekel of silver and a shekel’s worth of copper coins [can be exchanged for the sela]. Rabbi Meir says: one may not exchange silver and produce for silver. But the sages allow it."
   },
   {
-   "he": "הַפּוֹרֵט סֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי בִּירוּשָׁלַיִם, בֵּית שַׁמַּאי אוֹמְרִים, כָּל הַסֶּלַע מָעוֹת. וּבֵית הִלֵּל אוֹמְרִים, שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת. הַדָּנִין לִפְנֵי חֲכָמִים אוֹמְרִים, בִּשְׁלֹשָׁה דִינָרֵי כֶּסֶף וְדִינָר מָעוֹת. רַבִּי עֲקִיבָא אוֹמֵר, שְׁלֹשָׁה דִינָרִין כֶּסֶף, וּרְבִיעִית מָעוֹת. רַבִּי טַרְפוֹן אוֹמֵר, אַרְבָּעָה אַסְפְּרֵי כֶסֶף. שַׁמַּאי אוֹמֵר, יַנִּיחֶנָּה בַחֲנוּת וְיֹאכַל כְּנֶגְדָּהּ: \n",
+   "he": "הַפּוֹרֵט סֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי בִּירוּשָׁלַיִם — בֵּית שַׁמַּאי אוֹמְרִים: כָּל הַסֶּלַע מָעוֹת; וּבֵית הִלֵּל אוֹמְרִים: שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת. הַדָּנִין לִפְנֵי חֲכָמִים אוֹמְרִים: בִּשְׁלֹשָׁה דִּינָרִים כֶּסֶף וּבְדִינָר מָעוֹת. רַבִּי עֲקִיבָא אוֹמֵר: בִּשְׁלֹשָׁה דִּינָרִים כֶּסֶף, וּבִרְבִיעִית מָעוֹת. רַבִּי טַרְפוֹן אוֹמֵר: אַרְבָּעָה אַסְפְּרֵי כֶסֶף. שַׁמַּאי אוֹמֵר: יַנִּיחֶנָּה בַּחֲנוּת, וְיֹאכַל כְּנֶגְדָּהּ.",
    "en": "One who exchanges a sela of second tithe in Jerusalem:Bet Shammai says: he may exchange the whole sela for copper coins. Bet Hillel says: a shekel of silver and a shekel’s worth of copper coins [can be exchanged for the sela]. Those discussing before the sages say: silver for three dinars and copper coins for one denar. Rabbi Akiva says: silver for three denars and copper coins for a fourth [of the fourth denar]. Rabbi Tarfon says: four aspers in silver. Shammai says: he must leave it in a shop and eat as much as it is worth."
   },
   {
-   "he": "מִי שֶׁהָיוּ מִקְצָת בָּנָיו טְמֵאִין וּמִקְצָתָן טְהוֹרִים, מַנִּיחַ אֶת הַסֶּלַע וְאוֹמֵר, מַה שֶּׁהַטְּהוֹרִים שׁוֹתִים, סֶלַע זוֹ מְחֻלֶּלֶת עָלָיו. נִמְצְאוּ טְהוֹרִים וּטְמֵאִים שׁוֹתִין מִכַּד אֶחָד: \n",
+   "he": "מִי שֶׁהָיוּ מִקְצָת בָּנָיו טְמֵאִין וּמִקְצָתָן טְהוֹרִים, מַנִּיחַ אֶת הַסֶּלַע וְאוֹמֵר: מַה שֶּׁהַטְּהוֹרִים שׁוֹתִים, סֶלַע זוֹ מְחֻלֶּלֶת עָלָיו; נִמְצְאוּ טְהוֹרִים וּטְמֵאִים שׁוֹתִים מִכַּד אַחַת.",
    "en": "If one had some of his sons pure and some impure, he may put down a sela and say: “What the pure drink, this sela will be redeemed for it.” In this way the pure and the impure may drink from one jar."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 Second tithe may be used for eating, drinking and anointing, but only in the normal way: oil may be used for anointing, wine and vinegar may not, and spicing oil is forbidden while spicing wine is allowed. It also gives the rule for who owns an improvement in value, divided in proportion if it is recognizable and all second tithe if not.\nMishnah 2 Rabbi Shimon forbids anointing with second tithe oil in Jerusalem, while the Sages allow it. The Sages argue that if the law is lenient for terumah it should be lenient for second tithe, and Rabbi Shimon answers from fenugreek and vetches.\nMishnayot 3–4 Fenugreek and vetches of second tithe are eaten tender, and the vetches may enter Jerusalem and leave it again. Rabbi Tarfon and the Sages argue about unclean vetches, and Beit Shammai and Beit Hillel argue how terumah of these plants is handled.\nMishnayot 5–6 When ordinary coins and second tithe coins are scattered, what he picks up one by one belongs to second tithe, and what is mixed is divided by proportion. When two selas are mixed, he redeems on copper coins and then on the better sela.\nMishnayot 7–9 Beit Shammai forbid changing selas into gold dinars and Beit Hillel allow it, and Rabbi Akiva supports Beit Hillel. In the next two mishnayot, Beit Shammai and Beit Hillel argue how much of a sela may be changed to small coins, and Rabbi Meir, Rabbi Akiva, Rabbi Tarfon and Shammai have their own views.\nMishnah 10 A person with some sons pure and some impure puts down a sela and says it is redeemed for what the pure drink, so both can drink from one jar.",
+  "topics": [
+   {
+    "term": "Second tithe for eating, drinking and anointing",
+    "explanation": "Maaser sheni is produce that is taken to Jerusalem and eaten there, or redeemed for money that is spent on food and drink in Jerusalem. Our mishnah adds that it may also be used for anointing, as long as the thing used is one people normally use for anointing, such as oil.",
+    "mishnah": 1,
+    "anchors": [
+     "נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:1:1",
+     "quote": "וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ וְכַשֶּׁמֶן בְּעַצְמוֹתָיו:"
+    }
+   },
+   {
+    "term": "Improvement in value that is divided by proportion (hishbiach)",
+    "explanation": "When ordinary produce is mixed or cooked with second-tithe produce and the mixture becomes worth more, the mishnah asks who owns the added value. If the improvement can be recognized, the added value is divided in proportion to what each side contributed. If it cannot be recognized, as when dough is baked, all of it goes to the second tithe.",
+    "mishnah": 1,
+    "anchors": [
+     "הַשְּׁבָח לְפִי חֶשְׁבּוֹן",
+     "כָּל שֶׁשְּׁבָחוֹ נִכָּר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 2:1:4",
+     "quote": "וכשיתבשל הכל או נתערב ישוה הכל"
+    }
+   },
+   {
+    "term": "Fenugreek and vetches (tilton and karshinin)",
+    "explanation": "Fenugreek and vetches are plants that people eat only while they are still tender; later they are fit mostly for animals. The mishnah uses them to show how strict the law of second tithe and terumah is with them: second tithe must be eaten tender, and Beit Shammai and Beit Hillel argue about how terumah of these plants is handled.",
+    "mishnah": 3,
+    "anchors": [
+     "תִּלְתָּן שֶׁל מַעֲשֵׂר שֵׁנִי תֵּאָכֵל צִמְחוֹנִים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 2:4:1",
+     "quote": "הכרשינין הם נקראין בערבי כרסנא ואינם"
+    }
+   },
+   {
+    "term": "Redeeming silver for copper only in a pressing need",
+    "explanation": "Normally second tithe is redeemed on silver. The mishnah allows redeeming silver on copper coins only under pressure, and only as a step that is later reversed, because the copper must again be redeemed on silver.",
+    "mishnah": 6,
+    "anchors": [
+     "מחללין כסף על נחשת מדחק"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:6:4",
+     "quote": "כְּשֶׁהוּא דָּחוּק וְאֵינוֹ יָכוֹל לַעֲשׂוֹת בְּדֶרֶךְ אַחֶרֶת:"
+    }
+   },
+   {
+    "term": "Gold dinars and the pilgrim festival ascent",
+    "explanation": "Beit Shammai forbid a person to turn his second-tithe silver selas into gold dinars, and Beit Hillel allow it. Rabbi Akiva reports that he once did this for Rabban Gamliel and Rabbi Yehoshua, which supports Beit Hillel.",
+    "mishnah": 7,
+    "anchors": [
+     "לֹא יַעֲשֶׂה אָדָם אֶת סְלָעָיו דִּינְרֵי זָהָב"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:7:1",
+     "quote": "שֶׁמָּא יַשְׁהֶה עֲלִיּוֹתָיו עַד שֶׁיַּחֲלִיף סְלָעָיו וְיִתְבַּטֵּל"
+    }
+   },
+   {
+    "term": "Combining produce and silver in one redemption",
+    "explanation": "Rabbi Meir says one may not redeem silver together with produce on one piece of silver. The Sages allow it in a case where the person has only half a dinar in silver and produce worth half a dinar.",
+    "mishnah": 8,
+    "anchors": [
+     "אֵין מְחַלְּלִין כֶּסֶף וּפֵרוֹת עַל הַכֶּסֶף"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:8:5",
+     "quote": "לֹא יְצָרְפָם יַחַד לְחַלְּלָם עַל דִּינָר:"
+    }
+   },
+   {
+    "term": "Sela, shekel and dinar",
+    "explanation": "The mishnah measures coins by these three. In the usual counting a sela is two shekels and also four dinars, so a dinar is a quarter of a sela. The disputes in the ninth mishnah are about how much of a sela may be changed into small coins in Jerusalem.",
+    "mishnah": 9,
+    "anchors": [
+     "שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת",
+     "בִּשְׁלֹשָׁה דִּינָרִים כֶּסֶף"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 2:9:1",
+     "quote": "סלע הוא שני שקלים ודינר הוא רביע הסלע"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why is anointing allowed with second tithe?",
+    "pasuk": {
+     "text": "מַעֲשֵׂר שֵׁנִי נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה,",
+     "ref": "Mishnah Maaser Sheni 2:1",
+     "label": "Mishnah Maaser Sheni 2:1"
+    },
+    "question": "The Torah says second tithe is for eating. Why does the mishnah allow anointing with it, an act that does not seem to be an eating?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 2:1:2",
+      "quote": "וכאן קשה איך הקילו בקום ועשה לסוך",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: the Torah does not say so outright, and the allowance rests on the verse \"I have not given of it to the dead\", which the Sages read to include anointing.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 2:1:1",
+        "quote": "ואמרו אם להביא לו ארון ותכריכין דבר שאסור לחי"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: anointing is like drinking, as it says \"it came like water into his body and like oil into his bones\".",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:1:1",
+        "quote": "וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ וְכַשֶּׁמֶן בְּעַצְמוֹתָיו:"
+       }
+      ]
+     },
+     {
+      "text": "Boaz disagrees with the question. Losing second tithe by hand is itself only a rabbinic prohibition, so the Sages were lenient and made anointing like drinking.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Maaser Sheni 2:1",
+        "quote": "הקילו בו בסיכה דלהוי כשתיי':"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what the Sages consider the real limits of \"eating\" second tithe.",
+    "mishnah": 1,
+    "anchors": [
+     "מַעֲשֵׂר שֵׁנִי נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה,"
+    ]
+   },
+   {
+    "title": "Why may wine be spiced but not oil?",
+    "pasuk": {
+     "text": "אֲבָל מְפַטֵּם הוּא אֶת הַיַּיִן. נָפַל",
+     "ref": "Mishnah Maaser Sheni 2:1",
+     "label": "Mishnah Maaser Sheni 2:1"
+    },
+    "question": "The mishnah forbids spicing second-tithe oil and buying spiced oil with second-tithe money, but allows spicing wine. What is the difference between them?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maaser Sheni 2:1:1",
+      "quote": "אבל לטעם הרמב\"ם קשה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: spices spoil the taste of the oil, so less of it will be eaten.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 2:1:3",
+        "quote": "לפי שמפסידין טעמו וימעט באכילתו"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the roots soak up the oil and it goes to waste, since the roots are not eaten.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:1:3",
+        "quote": "מִשּׁוּם דְּבָלְעֵי הַשֶּׁמֶן וְאָזֵיל לְאִבּוּד,"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: wine does not absorb the spices, and the spices give it a good taste.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:1:3",
+        "quote": "לפי שאין היין נבלע בהם אבל הם נותנים טעם טוב"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the rule is about not wasting second tithe, not about spices as such.",
+    "mishnah": 1,
+    "anchors": [
+     "אֲבָל מְפַטֵּם הוּא אֶת הַיַּיִן. נָפַל"
+    ]
+   },
+   {
+    "title": "Why did Rabbi Shimon say \"in Jerusalem\"?",
+    "pasuk": {
+     "text": "רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין סָכִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי",
+     "ref": "Mishnah Maaser Sheni 2:2",
+     "label": "Mishnah Maaser Sheni 2:2"
+    },
+    "question": "If Rabbi Shimon holds that second tithe may not be used for anointing at all, why does he say that it is forbidden specifically in Jerusalem?",
+    "asked_by": [
+     {
+      "name": "Rambam",
+      "ref": "Rambam on Mishnah Maaser Sheni 2:2:1",
+      "quote": "או היה אומר מעשר שני לא ניתן לסיכה",
+      "era": "rishon"
+     },
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:2:1",
+      "quote": "ולמה לו להזכיר בירושלים או",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: Rabbi Shimon holds that second tithe oil is given only for eating, not for anointing.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:2:1",
+        "quote": "קָסָבַר לֹא נִתָּן שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי לְסִיכָה"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: Rabbi Shimon forbids a person in Jerusalem to ask another to anoint him and pay him for it from second-tithe money, and the Sages allow it.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 2:2:1",
+        "quote": "אסור לאדם שיאמר לחברו בירושלים שהוא מקום מיוחד להוצאת מעשר שני"
+       }
+      ]
+     }
+    ],
+    "why": "The two readings change what Rabbi Shimon and the Sages actually disagree about.",
+    "mishnah": 2,
+    "anchors": [
+     "רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין סָכִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי"
+    ]
+   },
+   {
+    "title": "Why bring copper coins, and not just take one sela?",
+    "pasuk": {
+     "text": "מֵבִיא בְּסֶלַע מָעוֹת",
+     "ref": "Mishnah Maaser Sheni 2:6",
+     "label": "Mishnah Maaser Sheni 2:6"
+    },
+    "question": "When a sela of second tithe is mixed with a sela of ordinary money, why does he bring copper coins to redeem on? Why not take one of the two selas and say, if this is the second tithe, fine, and if not, the other one is redeemed on it?",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Maaser Sheni 2:6:5",
+      "quote": "וְלָמָּה מֵבִיא בְסֶלַע מָעוֹת, יִקַּח",
+      "era": "rishon"
+     },
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:6:3",
+      "quote": "ותימה דמעיקרא נמי לישקול יפה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: we are afraid he will take one of them without making the condition.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:6:5",
+        "quote": "חַיְשִׁינַן דִּלְמָא אָתֵי לְמִשְׁקָל חַד מִנַּיְהוּ בְּלֹא תְנַאי:"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz: and even if he brings other silver to redeem on, we are still afraid that he will take one of them without a condition.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:6:3",
+        "quote": "ואי מצרכת ליה להביא כסף אחר מעלמא"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: with two selas he is more likely to forget the condition, and with two selas neither is likely to be the sharper.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:6:1",
+        "quote": "י\"ל דבשני סלעים מסתמא אין אחד חריף מהשני."
+       }
+      ]
+     }
+    ],
+    "why": "It shows how far the Sages went to prevent taking second tithe money without a stated redemption.",
+    "mishnah": 6,
+    "anchors": [
+     "מֵבִיא בְּסֶלַע מָעוֹת"
+    ]
+   },
+   {
+    "title": "How can he make a condition on the coins here?",
+    "pasuk": {
+     "text": "מַה שֶּׁלִּקֵּט, לִקֵּט לְמַעֲשֵׂר שֵׁנִי",
+     "ref": "Mishnah Maaser Sheni 2:5",
+     "label": "Mishnah Maaser Sheni 2:5"
+    },
+    "question": "Elsewhere the mishnah in Demai allows redeeming silver on silver only for doubtful second tithe, and implies that for certain second tithe it is not allowed. How can the mishnah here let the person redeem certain second tithe in this way?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:5:1",
+      "quote": "משמע דאילו ודאי לא.",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: with a large number of coins, some are certainly sharper than others, so he can redeem on the sharper ones.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:5:1",
+        "quote": "דמעות הרבה הוא ומסתמא יש ביניהם החריפים יותר מהאחרים"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz: the case of demai is different, because here the coins were certainly mixed and led to a problem.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:6:3",
+        "quote": "דמכסף על כסף לא מצי לאקשויי מדמאי אודאי דנתערבו שאני"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Sages treat redemption rules differently for certain and doubtful second tithe.",
+    "mishnah": 5,
+    "anchors": [
+     "מַה שֶּׁלִּקֵּט, לִקֵּט לְמַעֲשֵׂר שֵׁנִי"
+    ]
+   },
+   {
+    "title": "Which of Beit Shammai and Beit Hillel is lenient?",
+    "pasuk": {
+     "text": "בֵּית שַׁמַּאי אוֹמְרִים: כָּל הַסֶּלַע מָעוֹת; וּבֵית הִלֵּל אוֹמְרִים: שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת.",
+     "ref": "Mishnah Maaser Sheni 2:8",
+     "label": "Mishnah Maaser Sheni 2:8"
+    },
+    "question": "On Bartenura's and Rashi's reading Beit Hillel are the strict ones here. But then why is this mishnah not counted in Eduyot among the cases where Beit Shammai are lenient and Beit Hillel strict?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:8:2",
+      "quote": "וקשה דהוה למיתנייהו בעדיות גבי",
+      "era": "rishon"
+     },
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:9:1",
+      "quote": "וקשיא דבעדיות פ\"ק תני לה בהדי הני",
+      "era": "acharon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 2:8:2",
+      "quote": "והקשו תוס' וגם ה\"ר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: Beit Hillel require him to take small coins with him, because if everyone goes to the money changer the small coins will become dear and the second tithe will lose value.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:8:3",
+        "quote": "וְאִם יָרוּצוּ הַכֹּל אֵצֶל שֻׁלְחָנִי לִפְרֹט יוֹקִירוּ הַפְּרוּטוֹת וְנִמְצָא"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz: Beit Shammai hold that all of it should be changed to coins so that it does not rot.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:8:2",
+        "quote": "נראה דב\"ש סברי בכל הסלע מעות שלא יתעפשו"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, citing the Rash: Beit Shammai are strict here, so that he need not buy twice.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:9:1",
+        "quote": "והר\"ש מפרש דה\"נ ב\"ש לחומרא וסברי דדוקא יחליף בכל הסלע מעות"
+       }
+      ]
+     }
+    ],
+    "why": "It decides who is lenient and who is strict, which changes how the whole dispute is understood.",
+    "mishnah": 8,
+    "anchors": [
+     "בֵּית שַׁמַּאי אוֹמְרִים: כָּל הַסֶּלַע מָעוֹת; וּבֵית הִלֵּל אוֹמְרִים: שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת."
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Rabbi Akiva Eiger",
+   "Rambam",
+   "Bartenura",
+   "Boaz",
+   "Rashash",
+   "Tosafot Yom Tov",
+   "Rash MiShantz",
+   "Melekhet Shelomoh"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מעשר שני ניתן לאכילה, לשתייה ולסיכה, אבל רק בדרך הרגילה: סכים בשמן ולא ביין וחומץ, ואסור לפטם שמן ומותר לפטם יין. המשנה נותנת גם כלל לשבח: אם הוא ניכר הוא נחלק לפי חשבון, ואם אינו ניכר הוא כולו למעשר שני.\nמשנה ב רבי שמעון אוסר לסוך בשמן מעשר שני בירושלים, וחכמים מתירים. חכמים טוענים שאם הקלו בתרומה יקילו גם במעשר שני, ורבי שמעון משיב מתלתן וכרשינים.\nמשניות ג-ד תלתן וכרשינים של מעשר שני נאכלים צמחונים, והכרשינים נכנסים לירושלים ויוצאים. רבי טרפון וחכמים חולקים בכרשינים שנטמאו, ובית שמאי ובית הלל חולקים איך מטפלים בתרומה שלהם.\nמשניות ה-ו כשמעות חולין ומעות מעשר שני נתפזרו, מה שלקט אחד אחד הוא למעשר שני, והנבללים לפי חשבון. כששתי סלעים נתערבו, מביא מעות ומחלל עליהן, ואחר כך בורר את היפה ומחלל.\nמשניות ז-ט בית שמאי אוסרים לעשות סלעים דינרי זהב ובית הלל מתירים, ורבי עקיבא מביא ראיה לבית הלל. בשתי המשניות הבאות בית שמאי ובית הלל חולקים כמה מן הסלע אפשר לפרוט למעות, ורבי מאיר, רבי עקיבא, רבי טרפון ושמאי אומרים כל אחד את דעתו.\nמשנה י מי שחלק מבניו טמאים וחלק טהורים מניח סלע ואומר שהיא מחוללת על מה שהטהורים שותים, וכך טהורים וטמאים שותים מכד אחד.",
+  "topics": [
+   {
+    "term": "מעשר שני לאכילה, לשתייה ולסיכה",
+    "explanation": "מעשר שני הוא תבואה שעולים בה לירושלים ואוכלים אותה שם, או פודים אותה בכסף שקונים בו מאכל ומשקה בירושלים. המשנה מוסיפה שמותר גם לסוך בו, ובלבד שהדבר שסכים בו הוא דבר שדרכו לסוך, כמו שמן.",
+    "mishnah": 1,
+    "anchors": [
+     "נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:1:1",
+     "quote": "וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ וְכַשֶּׁמֶן בְּעַצְמוֹתָיו:"
+    }
+   },
+   {
+    "term": "שבח שנחלק לפי חשבון",
+    "explanation": "כשחולין מעורבים או מבושלים עם מעשר שני והתערובת עלתה בדמיה, המשנה שואלת של מי השבח. אם השבח ניכר, הוא נחלק לפי חשבון, לפי מה שנתן כל צד. אם אין השבח ניכר, כמו בעיסה שנאפתה, כולו למעשר שני.",
+    "mishnah": 1,
+    "anchors": [
+     "הַשְּׁבָח לְפִי חֶשְׁבּוֹן",
+     "כָּל שֶׁשְּׁבָחוֹ נִכָּר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 2:1:4",
+     "quote": "וכשיתבשל הכל או נתערב ישוה הכל"
+    }
+   },
+   {
+    "term": "תלתן וכרשינין",
+    "explanation": "תלתן וכרשינין הם צמחים שאוכלים אותם רק כשהם רכים, ואחר כך הם מתאימים בעיקר לבהמה. המשנה משתמשת בהם כדי להראות את חומרת הדין במעשר שני ובתרומה: מעשר שני נאכל צמחונים, ובית שמאי ובית הלל חולקים איך מטפלים בתרומה שלהם.",
+    "mishnah": 3,
+    "anchors": [
+     "תִּלְתָּן שֶׁל מַעֲשֵׂר שֵׁנִי תֵּאָכֵל צִמְחוֹנִים"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 2:4:1",
+     "quote": "הכרשינין הם נקראין בערבי כרסנא ואינם"
+    }
+   },
+   {
+    "term": "חילול כסף על נחושת מן הדוחק",
+    "explanation": "דרך הפדיון הרגילה של מעשר שני היא על כסף. המשנה מתירה לחלל כסף על נחושת רק מן הדוחק, ורק כשלב שחוזרים ומבטלים אותו, כי הנחושת חוזרת ומתחללת על הכסף.",
+    "mishnah": 6,
+    "anchors": [
+     "מחללין כסף על נחשת מדחק"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:6:4",
+     "quote": "כְּשֶׁהוּא דָּחוּק וְאֵינוֹ יָכוֹל לַעֲשׂוֹת בְּדֶרֶךְ אַחֶרֶת:"
+    }
+   },
+   {
+    "term": "דינרי זהב ועליה לרגל",
+    "explanation": "בית שמאי אוסרים להחליף סלעי מעשר שני בדינרי זהב, ובית הלל מתירים. רבי עקיבא מספר שעשה כך פעם לרבן גמליאל ולרבי יהושע, וזו ראיה לבית הלל.",
+    "mishnah": 7,
+    "anchors": [
+     "לֹא יַעֲשֶׂה אָדָם אֶת סְלָעָיו דִּינְרֵי זָהָב"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:7:1",
+     "quote": "שֶׁמָּא יַשְׁהֶה עֲלִיּוֹתָיו עַד שֶׁיַּחֲלִיף סְלָעָיו וְיִתְבַּטֵּל"
+    }
+   },
+   {
+    "term": "צירוף פירות וכסף בחילול",
+    "explanation": "רבי מאיר אומר שאין מחללים כסף ופירות על כסף אחד. חכמים מתירים כשיש לו רק חצי דינר כסף ופירות ששווים חצי דינר.",
+    "mishnah": 8,
+    "anchors": [
+     "אֵין מְחַלְּלִין כֶּסֶף וּפֵרוֹת עַל הַכֶּסֶף"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 2:8:5",
+     "quote": "לֹא יְצָרְפָם יַחַד לְחַלְּלָם עַל דִּינָר:"
+    }
+   },
+   {
+    "term": "סלע, שקל ודינר",
+    "explanation": "המשנה מודדת מטבעות לפי שלושה אלה. לפי החשבון הרגיל סלע היא שני שקלים וגם ארבעה דינרים, ולכן דינר הוא רביע סלע. המחלוקות במשנה התשיעית הן כמה מן הסלע מותר להמיר במטבעות קטנים בירושלים.",
+    "mishnah": 9,
+    "anchors": [
+     "שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת",
+     "בִּשְׁלֹשָׁה דִּינָרִים כֶּסֶף"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 2:9:1",
+     "quote": "סלע הוא שני שקלים ודינר הוא רביע הסלע"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מדוע מותר לסוך במעשר שני?",
+    "pasuk": {
+     "text": "מַעֲשֵׂר שֵׁנִי נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה,",
+     "ref": "Mishnah Maaser Sheni 2:1",
+     "label": "משנה מעשר שני ב, א"
+    },
+    "question": "התורה אמרה שמעשר שני הוא לאכילה. מדוע המשנה מתירה לסוך בו, מעשה שאינו נראה כאכילה?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 2:1:2",
+      "quote": "וכאן קשה איך הקילו בקום ועשה לסוך",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: אין הדבר כתוב בתורה במפורש, וההיתר נסמך על הפסוק \"ולא נתתי ממנו למת\", שחכמים למדו ממנו גם את הסיכה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 2:1:1",
+        "quote": "ואמרו אם להביא לו ארון ותכריכין דבר שאסור לחי"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: סיכה כשתייה, כמו שנאמר \"ותבא כמים בקרבו וכשמן בעצמותיו\".",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:1:1",
+        "quote": "וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ וְכַשֶּׁמֶן בְּעַצְמוֹתָיו:"
+       }
+      ]
+     },
+     {
+      "text": "בועז חולק על השאלה. אף איבוד מעשר שני בידיים הוא רק מדרבנן, ולכן הקילו חכמים והשוו סיכה לשתייה.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Maaser Sheni 2:1",
+        "quote": "הקילו בו בסיכה דלהוי כשתיי':"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה מהם גבולות ה\"אכילה\" של מעשר שני לדעת חכמים.",
+    "mishnah": 1,
+    "anchors": [
+     "מַעֲשֵׂר שֵׁנִי נִתָּן לַאֲכִילָה וְלִשְׁתִיָּה וּלְסִיכָה,"
+    ]
+   },
+   {
+    "title": "מדוע מותר לפטם יין ואסור לפטם שמן?",
+    "pasuk": {
+     "text": "אֲבָל מְפַטֵּם הוּא אֶת הַיַּיִן. נָפַל",
+     "ref": "Mishnah Maaser Sheni 2:1",
+     "label": "משנה מעשר שני ב, א"
+    },
+    "question": "המשנה אוסרת לפטם שמן של מעשר שני וללקוח בו שמן מפוטם, ומתירה לפטם יין. מה ההבדל ביניהם?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maaser Sheni 2:1:1",
+      "quote": "אבל לטעם הרמב\"ם קשה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: התבלינים מפסידים את טעם השמן וממעטים את אכילתו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 2:1:3",
+        "quote": "לפי שמפסידין טעמו וימעט באכילתו"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: השורשים בולעים את השמן והוא הולך לאיבוד, כי השורשים אינם נאכלים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:1:3",
+        "quote": "מִשּׁוּם דְּבָלְעֵי הַשֶּׁמֶן וְאָזֵיל לְאִבּוּד,"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב: היין אינו בולע את התבלינים, והם נותנים בו טעם טוב.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:1:3",
+        "quote": "לפי שאין היין נבלע בהם אבל הם נותנים טעם טוב"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שהדין נוגע לאי-איבוד מעשר שני ולא לתבלינים כשלעצמם.",
+    "mishnah": 1,
+    "anchors": [
+     "אֲבָל מְפַטֵּם הוּא אֶת הַיַּיִן. נָפַל"
+    ]
+   },
+   {
+    "title": "מדוע אמר רבי שמעון \"בירושלים\"?",
+    "pasuk": {
+     "text": "רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין סָכִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי",
+     "ref": "Mishnah Maaser Sheni 2:2",
+     "label": "משנה מעשר שני ב, ב"
+    },
+    "question": "אם רבי שמעון סבור שאין סכין במעשר שני כלל, מדוע הוא אומר דווקא \"בירושלים\"?",
+    "asked_by": [
+     {
+      "name": "רמב\"ם",
+      "ref": "Rambam on Mishnah Maaser Sheni 2:2:1",
+      "quote": "או היה אומר מעשר שני לא ניתן לסיכה",
+      "era": "rishon"
+     },
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:2:1",
+      "quote": "ולמה לו להזכיר בירושלים או",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: רבי שמעון סבור ששמן מעשר שני ניתן לאכילה בלבד ולא לסיכה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:2:1",
+        "quote": "קָסָבַר לֹא נִתָּן שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי לְסִיכָה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: רבי שמעון אוסר בירושלים לומר לחברו שימשח אותו ולשלם לו שכר ממעות מעשר שני, וחכמים מתירים.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 2:2:1",
+        "quote": "אסור לאדם שיאמר לחברו בירושלים שהוא מקום מיוחד להוצאת מעשר שני"
+       }
+      ]
+     }
+    ],
+    "why": "שתי הדרכים משנות במה בדיוק חולקים רבי שמעון וחכמים.",
+    "mishnah": 2,
+    "anchors": [
+     "רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין סָכִין שֶׁמֶן שֶׁל מַעֲשֵׂר שֵׁנִי"
+    ]
+   },
+   {
+    "title": "מדוע מביא מעות, ולא יקח סלע אחת?",
+    "pasuk": {
+     "text": "מֵבִיא בְּסֶלַע מָעוֹת",
+     "ref": "Mishnah Maaser Sheni 2:6",
+     "label": "משנה מעשר שני ב, ו"
+    },
+    "question": "כשסלע של מעשר שני מעורבת בסלע של חולין, מדוע מביא מעות כדי לחלל עליהן? מדוע לא יקח אחת משתי הסלעים ויאמר שאם זו של מעשר טוב, ואם לאו חברתה מחוללת עליה?",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Maaser Sheni 2:6:5",
+      "quote": "וְלָמָּה מֵבִיא בְסֶלַע מָעוֹת, יִקַּח",
+      "era": "rishon"
+     },
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:6:3",
+      "quote": "ותימה דמעיקרא נמי לישקול יפה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: חוששים שמא יקח אחת מהן בלי תנאי.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:6:5",
+        "quote": "חַיְשִׁינַן דִּלְמָא אָתֵי לְמִשְׁקָל חַד מִנַּיְהוּ בְּלֹא תְנַאי:"
+       }
+      ]
+     },
+     {
+      "text": "רש משנץ: ואף אם נצריך אותו להביא כסף אחר מבחוץ, עדיין גוזרים שמא יקח אחת בלי תנאי.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:6:3",
+        "quote": "ואי מצרכת ליה להביא כסף אחר מעלמא"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב: בשתי סלעים אין אחת חריפה מחברתה, ויש יותר לחשוש שישכח את התנאי.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:6:1",
+        "quote": "י\"ל דבשני סלעים מסתמא אין אחד חריף מהשני."
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה עד כמה הרחיקו חכמים כדי שלא ייקח כסף מעשר שני בלי חילול מפורש.",
+    "mishnah": 6,
+    "anchors": [
+     "מֵבִיא בְּסֶלַע מָעוֹת"
+    ]
+   },
+   {
+    "title": "איך אפשר להתנות כאן על המעות?",
+    "pasuk": {
+     "text": "מַה שֶּׁלִּקֵּט, לִקֵּט לְמַעֲשֵׂר שֵׁנִי",
+     "ref": "Mishnah Maaser Sheni 2:5",
+     "label": "משנה מעשר שני ב, ה"
+    },
+    "question": "במשנה בדמאי נאמר שמחללים כסף על כסף בדמאי, ומשמע שבוודאי לא. איך המשנה כאן מתירה לחלל כך מעשר שני ודאי?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:5:1",
+      "quote": "משמע דאילו ודאי לא.",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב: בהרבה מעות יש בהכרח חריפים יותר, ולכן מחלל על החריפים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:5:1",
+        "quote": "דמעות הרבה הוא ומסתמא יש ביניהם החריפים יותר מהאחרים"
+       }
+      ]
+     },
+     {
+      "text": "רש משנץ: דמאי שונה, כי כאן המעות נתערבו בוודאי ובאו לידי תקלה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:6:3",
+        "quote": "דמכסף על כסף לא מצי לאקשויי מדמאי אודאי דנתערבו שאני"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שחכמים חילקו בין דיני חילול של מעשר ודאי ושל מעשר ספק.",
+    "mishnah": 5,
+    "anchors": [
+     "מַה שֶּׁלִּקֵּט, לִקֵּט לְמַעֲשֵׂר שֵׁנִי"
+    ]
+   },
+   {
+    "title": "איזה מבית שמאי ובית הלל מיקל?",
+    "pasuk": {
+     "text": "בֵּית שַׁמַּאי אוֹמְרִים: כָּל הַסֶּלַע מָעוֹת; וּבֵית הִלֵּל אוֹמְרִים: שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת.",
+     "ref": "Mishnah Maaser Sheni 2:8",
+     "label": "משנה מעשר שני ב, ח"
+    },
+    "question": "לפי פירוש ברטנורא ורש\"י בית הלל הם המחמירים כאן. אם כן מדוע אין משנה זו נמנית בעדויות בין קולי בית שמאי וחומרי בית הלל?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:8:2",
+      "quote": "וקשה דהוה למיתנייהו בעדיות גבי",
+      "era": "rishon"
+     },
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:9:1",
+      "quote": "וקשיא דבעדיות פ\"ק תני לה בהדי הני",
+      "era": "acharon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 2:8:2",
+      "quote": "והקשו תוס' וגם ה\"ר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: בית הלל מצריכים לשאת פרוטות, כי אם יצטרכו כולם לשולחני הפרוטות יוקרו ומעשר שני ייפסד.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 2:8:3",
+        "quote": "וְאִם יָרוּצוּ הַכֹּל אֵצֶל שֻׁלְחָנִי לִפְרֹט יוֹקִירוּ הַפְּרוּטוֹת וְנִמְצָא"
+       }
+      ]
+     },
+     {
+      "text": "רש משנץ: בית שמאי סבורים שיחליף את כל הסלע במעות כדי שלא יעפשו.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 2:8:2",
+        "quote": "נראה דב\"ש סברי בכל הסלע מעות שלא יתעפשו"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב בשם הר\"ש: בית שמאי מחמירים כאן, כדי שלא יצטרך לקנות פעמיים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 2:9:1",
+        "quote": "והר\"ש מפרש דה\"נ ב\"ש לחומרא וסברי דדוקא יחליף בכל הסלע מעות"
+       }
+      ]
+     }
+    ],
+    "why": "היא קובעת מי המיקל ומי המחמיר, וכך משתנה הבנת המחלוקת כולה.",
+    "mishnah": 8,
+    "anchors": [
+     "בֵּית שַׁמַּאי אוֹמְרִים: כָּל הַסֶּלַע מָעוֹת; וּבֵית הִלֵּל אוֹמְרִים: שֶׁקֶל כֶּסֶף וְשֶׁקֶל מָעוֹת."
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות רבי עקיבא איגר",
+   "רמב\"ם",
+   "ברטנורא",
+   "בועז",
+   "רש\"ש",
+   "תוספות יום טוב",
+   "רש משנץ",
+   "מלאכת שלמה"
+  ]
+ }
 }
