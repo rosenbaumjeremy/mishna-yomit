@@ -1,55 +1,928 @@
 {
+ "date": "2026-12-09",
+ "hebrew_date": {
+  "hebrew": "כ״ט בכסלו תשפ״ז",
+  "english": "29 Kislev 5787"
+ },
  "masechet": "maaser-sheni",
  "perek": 4,
  "ref": "Mishnah Maaser Sheni 4",
  "mishnayot": [
   {
-   "he": "הַמּוֹלִיךְ פֵּרוֹת מַעֲשֵׂר שֵׁנִי מִמְּקוֹם הַיֹּקֶר לִמְקוֹם הַזּוֹל, אוֹ מִמְּקוֹם הַזּוֹל לִמְקוֹם הַיֹּקֶר, פּוֹדֵהוּ כְשַׁעַר מְקוֹמוֹ. הַמֵּבִיא פֵרוֹת מִן הַגֹּרֶן לָעִיר, וְכַדֵּי יַיִן מִן הַגַּת לָעִיר, הַשֶּׁבַח לַשֵּׁנִי וִיצִיאוֹת מִבֵּיתוֹ: \n",
+   "he": "הַמּוֹלִיךְ פֵּרוֹת מַעֲשֵׂר שֵׁנִי מִמְּקוֹם הַיֹּקֶר לִמְקוֹם הַזּוֹל, אוֹ מִמְּקוֹם הַזּוֹל לִמְקוֹם הַיֹּקֶר — פּוֹדֵהוּ כְּשַׁעַר מְקוֹמוֹ. הַמֵּבִיא פֵּרוֹת מִן הַגֹּרֶן לָעִיר, וְכַדֵּי יַיִן מִן הַגַּת לָעִיר — הַשְּׁבָח לַשֵּׁנִי וִיצִיאוֹת מִבֵּיתוֹ.",
    "en": "One who carries produce of maaser sheni from a place where it is expensive to a place where it is cheap, or from a place where it is cheap to a place where it is expensive, he redeems it according to the market price of the place [where he redeems it]. One who brings produce from the threshing-floor into the city, or jars of wine from the wine-press into the city, the increase in the price belongs to maaser sheni and the expenses [must be covered] from his household."
   },
   {
-   "he": "פּוֹדִין מַעֲשֵׂר שֵׁנִי בְּשַׁעַר הַזּוֹל, כְּמוֹת שֶׁהַחֶנְוָנִי לוֹקֵחַ, לֹא כְמוֹת שֶׁהוּא מוֹכֵר. כְּמוֹת שֶׁהַשֻּׁלְחָנִי פוֹרֵט, וְלֹא כְמוֹת שֶׁהוּא מְצָרֵף. וְאֵין פּוֹדִין מַעֲשֵׂר שֵׁנִי אַכְסָרָה. אֶת שֶׁדָּמָיו יְדוּעִים, יִפָּדֶה עַל פִּי עֵד אֶחָד. וְאֶת שֶׁאֵין דָּמָיו יְדוּעִים, יִפָּדֶה עַל פִּי שְׁלֹשָׁה, כְּגוֹן הַיַּיִן שֶׁקָּרַם וּפֵרוֹת שֶׁהִרְקִיבוּ וּמָעוֹת שֶׁהֶחֱלִיאוּ: \n",
+   "he": "פּוֹדִין מַעֲשֵׂר שֵׁנִי כְּשַׁעַר הַזּוֹל: כְּמוֹת שֶׁהַחֶנְוָנִי לוֹקֵחַ, לֹא כְּמוֹת שֶׁהוּא מוֹכֵר; כְּמוֹת שֶׁהַשֻּׁלְחָנִי פּוֹרֵט, וְלֹא כְּמוֹת שֶׁהוּא מְצָרֵף. וְאֵין פּוֹדִין מַעֲשֵׂר שֵׁנִי אַכְסָרָה. אֶת שֶׁדָּמָיו יְדוּעִים, יִפָּדֶה עַל פִּי (עֵד) אֶחָד; וְאֶת שֶׁאֵין דָּמָיו יְדוּעִים, יִפָּדֶה עַל פִּי שְׁלֹשָׁה, כְּגוֹן הַיַּיִן שֶׁקָּרַם, וּפֵרוֹת שֶׁהִרְקִיבוּ, וּמָעוֹת שֶׁהֶחֱלִיאוּ.",
    "en": "Maaser sheni may be redeemed at the lower market price: At the price at which the shopkeeper buys and not at which he sells. At the price at which the money-changer takes small change and not at the price at which he gives small change. Maaser sheni may not be redeemed in an estimated lump. If its value is known, it may be redeemed according to the evaluation of one. But if its value is not known, it must be redeemed according to the evaluation of three, as for instance in the case of wine which has formed a film, or produce which has begun to rot, or coins which have become rusty."
   },
   {
-   "he": "בַּעַל הַבַּיִת אוֹמֵר בְּסֶלַע וְאַחֵר אוֹמֵר בְּסֶלַע, בַּעַל הַבַּיִת קוֹדֵם, מִפְּנֵי שֶׁהוּא מוֹסִיף חֹמֶשׁ. בַּעַל הַבַּיִת אוֹמֵר בְּסֶלַע וְאַחֵר אוֹמֵר בְּסֶלַע וְאִסָּר, אֶת שֶׁל סֶלַע וְאִסָּר קוֹדֵם, מִפְּנֵי שֶׁהוּא מוֹסִיף עַל הַקֶּרֶן. הַפּוֹדֶה מַעֲשֵׂר שֵׁנִי שֶׁלּוֹ, מוֹסִיף עָלָיו חֲמִשִּׁית, בֵּין שֶׁהוּא שֶׁלּוֹ וּבֵין שֶׁנִּתַּן לוֹ בְּמַתָּנָה: \n",
+   "he": "בַּעַל הַבַּיִת אוֹמֵר: בְּסֶלַע, וְאַחֵר אוֹמֵר: בְּסֶלַע — בַּעַל הַבַּיִת קוֹדֵם, מִפְּנֵי שֶׁהוּא מוֹסִיף חֹמֶשׁ. בַּעַל הַבַּיִת אוֹמֵר: בְּסֶלַע, וְאַחֵר אוֹמֵר: בְּסֶלַע וְאִסָּר — אֶת שֶׁל סֶלַע וְאִסָּר קוֹדֵם, מִפְּנֵי שֶׁהוּא מוֹסִיף עַל הַקֶּרֶן. הַפּוֹדֶה מַעֲשֵׂר שֵׁנִי שֶׁלּוֹ, מוֹסִיף עָלָיו חֲמִישִׁית — בֵּין שֶׁהוּא שֶׁלּוֹ וּבֵין שֶׁנִּתַּן לוֹ בְּמַתָּנָה.",
    "en": "If the owner says, “With a sela [I will redeem this maaser sheni] and another person says “With a sela,” the owner has the first right, because he must add a fifth. If the owner says “With a sela” and another person says “With a sela and an issar,” the one who offered a sela and an issar has the first right, because he added to the principal. When one redeems his maaser sheni he must add a fifth, whether it is his own or it was given him as a gift."
   },
   {
-   "he": "מַעֲרִימִין עַל מַעֲשֵׂר שֵׁנִי. כֵּיצַד, אוֹמֵר אָדָם לִבְנוֹ וּלְבִתּוֹ הַגְּדוֹלִים, לְעַבְדּוֹ וּלְשִׁפְחָתוֹ הָעִבְרִים, הֵילָךְ מָעוֹת אֵלּוּ וּפְדֵה לָךְ מַעֲשֵׂר שֵׁנִי זֶה. אֲבָל לֹא יֹאמַר כֵּן לִבְנוֹ וּלְבִתּוֹ הַקְּטַנִּים, לְעַבְדּוֹ וּלְשִׁפְחָתוֹ הַכְּנַעֲנִים, מִפְּנֵי שֶׁיָּדָן כְּיָדוֹ: \n",
+   "he": "מַעֲרִימִין עַל מַעֲשֵׂר שֵׁנִי. כֵּיצַד? אוֹמֵר אָדָם לִבְנוֹ וּלְבִתּוֹ הַגְּדוֹלִים, לְעַבְדּוֹ וּלְשִׁפְחָתוֹ הָעִבְרִים: הֵילָךְ מָעוֹת אֵלּוּ וּפְדֵה לָךְ מַעֲשֵׂר שֵׁנִי זֶה. אֲבָל לֹא יֹאמַר כֵּן לִבְנוֹ וּלְבִתּוֹ הַקְּטַנִּים, לְעַבְדּוֹ וּלְשִׁפְחָתוֹ הַכְּנַעֲנִים, מִפְּנֵי שֶׁיָּדָן כְּיָדוֹ.",
    "en": "One may act in a deceptive manner when it comes to maaser sheni. How so? A man may say to his grown-up son or daughter, or to his Hebrew slave or female slave, “Take this money and redeem this maaser sheni for yourself.” But he may not say so to his son or daughter who are minors or to his Canaanite slave or female slave, because their hand is as his own hand."
   },
   {
-   "he": "הָיָה עוֹמֵד בַּגֹּרֶן וְאֵין בְּיָדוֹ מָעוֹת, אוֹמֵר לַחֲבֵרוֹ, הֲרֵי הַפֵּרוֹת הָאֵלּוּ נְתוּנִים לָךְ בְּמַתָּנָה. חוֹזֵר וְאוֹמֵר, הֲרֵי אֵלּוּ מְחֻלָּלִין עַל מָעוֹת שֶׁבַּבָּיִת: \n",
+   "he": "הָיָה עוֹמֵד בַּגֹּרֶן וְאֵין בְּיָדוֹ מָעוֹת, אוֹמֵר לַחֲבֵרוֹ: הֲרֵי הַפֵּרוֹת הָאֵלּוּ נְתוּנִים לָךְ בְּמַתָּנָה, חוֹזֵר וְאוֹמֵר: הֲרֵי אֵלּוּ מְחֻלָּלִין עַל מָעוֹת שֶׁבַּבַּיִת.",
    "en": "One who was standing at the threshing-floor and didn’t have any coins may say to his friend: “Behold, this produce is given to you as a gift,” and then he may say again, “Behold, let this produce be exchanged for money which I have in the house.”"
   },
   {
-   "he": "מָשַׁךְ מִמֶּנּוּ מַעֲשֵׂר בְּסֶלַע, וְלֹא הִסְפִּיק לִפְדּוֹתוֹ עַד שֶׁעָמַד בִּשְׁתַּיִם, נוֹתֵן לוֹ סֶלַע, וּמִשְׂתַּכֵּר בְּסֶלַע, וּמַעֲשֵׂר שֵׁנִי שֶׁלּוֹ. מָשַׁךְ מִמֶּנּוּ מַעֲשֵׂר בִּשְׁתַּיִם, וְלֹא הִסְפִּיק לִפְדּוֹתוֹ עַד שֶׁעָמַד בְּסֶלַע, נוֹתֵן לוֹ סֶלַע מֵחֻלִּין וְסֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי שֶׁלּוֹ. אִם הָיָה עַם הָאָרֶץ, נוֹתֵן לוֹ מִדְּמָאי: \n",
+   "he": "מָשַׁךְ מִמֶּנּוּ מַעֲשֵׂר בְּסֶלַע, וְלֹא הִסְפִּיק לִפְדּוֹתוֹ עַד שֶׁעָמַד בִּשְׁתַּיִם — נוֹתֵן לוֹ סֶלַע וּמִשְׂתַּכֵּר בְּסֶלַע, וּמַעֲשֵׂר שֵׁנִי שֶׁלּוֹ. מָשַׁךְ מִמֶּנּוּ מַעֲשֵׂר בִּשְׁתַּיִם, וְלֹא הִסְפִּיק לִפְדּוֹתוֹ עַד שֶׁעָמַד בְּסֶלַע — נוֹתֵן לוֹ סֶלַע מֵחֻלִּין, וְסֶלַע שֶׁל מַעֲשֵׂר שֵׁנִי שֶׁלּוֹ. אִם הָיָה עַם הָאָרֶץ, נוֹתֵן לוֹ מִדְּמַאי.",
    "en": "If one took possession from the owner of maaser sheni for a sela, but before he had time to redeem it, it stood at the price of two selas, he may give him one sela and make a profit of one sela and the maaser sheni remains his. If he took possession from the owner of maaser sheni for two selas, but before he had time to redeem it, it stood at the price of one sela, he may give him one sela out of hullin [money] and one sela of his maaser sheni money. If the owner was an am haaretz, he should give him out of [maaser sheni of] demai."
   },
   {
-   "he": "הַפּוֹדֶה מַעֲשֵׂר שֵׁנִי וְלֹא קָרָא שֵׁם, רַבִּי יוֹסֵי אוֹמֵר, דַּיּוֹ. רַבִּי יְהוּדָה אוֹמֵר, צָרִיךְ לְפָרֵשׁ. הָיָה מְדַבֵּר עִם הָאִשָּׁה עַל עִסְקֵי גִטָּהּ וְקִדּוּשֶׁיהָ, וְנָתַן לָהּ גִּטָּהּ וְקִדּוּשֶׁיהָ וְלֹא פֵרֵשׁ, רַבִּי יוֹסֵי אוֹמֵר, דַּיּוֹ. רַבִּי יְהוּדָה אוֹמֵר, צָרִיךְ לְפָרֵשׁ: \n",
+   "he": "הַפּוֹדֶה מַעֲשֵׂר שֵׁנִי וְלֹא קָרָא שֵׁם — רַבִּי יוֹסֵי אוֹמֵר: דַּיּוֹ; רַבִּי יְהוּדָה אוֹמֵר: צָרִיךְ לְפָרֵשׁ. הָיָה מְדַבֵּר עִם הָאִשָּׁה עַל עִסְקֵי גִטָּהּ וְקִדּוּשֶׁיהָ, וְנָתַן לָהּ גִּטָּהּ וְקִדּוּשֶׁיהָ וְלֹא פֵּרַשׁ — רַבִּי יוֹסֵי אוֹמֵר: דַּיּוֹ; רַבִּי יְהוּדָה אוֹמֵר: צָרִיךְ לְפָרֵשׁ.",
    "en": "If one redeemed maaser sheni but did not call it by its name: Rabbi Yose says: it is sufficient. But Rabbi Judah says: he must name it explicitly. If a man was speaking to a woman concerning her divorce or her betrothal, and gave her a get or betrothal money but did not state explicitly [what he was doing]: Rabbi Yose says: it is sufficient. But Rabbi Judah says: he must say it explicitly."
   },
   {
-   "he": "הַמַּנִּיחַ אִסָּר וְאָכַל עָלָיו חֶצְיוֹ, וְהָלַךְ לְמָקוֹם אַחֵר וַהֲרֵי הוּא יֹצֵא בְּפֻנְדְּיוֹן, אוֹכֵל עָלָיו עוֹד אִסָּר. הַמַּנִּיחַ פֻּנְדְּיוֹן וְאָכַל עָלָיו חֶצְיוֹ, וְהָלַךְ לְמָקוֹם אַחֵר וַהֲרֵי הוּא יוֹצֵא בְּאִסָּר, אֹכֵל עָלָיו עוֹד פְּלָג. הַמַּנִּיחַ אִסָּר שֶׁל מַעֲשֵׂר שֵׁנִי, אוֹכֵל עָלָיו אַחַד עָשָׂר בְּאִסָּר וְאֶחָד מִמֵּאָה בְּאִסָּר. בֵּית שַׁמַּאי אוֹמְרִים, הַכֹּל עֲשָׂרָה. וּבֵית הִלֵּל אוֹמְרִים, בַּוַּדַּאי אַחַד עָשָׂר, וּבַדְּמַאי עֲשָׂרָה: \n",
+   "he": "הַמַּנִּיחַ אִסָּר וְאָכַל עָלָיו חֶצְיוֹ, וְהָלַךְ לְמָקוֹם אַחֵר, וַהֲרֵי הוּא יוֹצֵא בְּפֻנְדְּיוֹן — אוֹכֵל עָלָיו עוֹד אִסָּר. הַמַּנִּיחַ פֻּנְדְּיוֹן וְאָכַל עָלָיו חֶצְיוֹ, וְהָלַךְ לְמָקוֹם אַחֵר וַהֲרֵי הוּא יוֹצֵא בְּאִסָּר — אוֹכֵל עָלָיו עוֹד פְּלָג. הַמַּנִּיחַ אִסָּר שֶׁל מַעֲשֵׂר שֵׁנִי, אוֹכֵל עָלָיו אַחַד עָשָׂר בְּאִסָּר וְאֶחָד מִמֵּאָה בְּאִסָּר. בֵּית שַׁמַּאי אוֹמְרִים: הַכֹּל עֲשָׂרָה. וּבֵית הִלֵּל אוֹמְרִים: בַּוַּדַּאי אַחַד עָשָׂר, וּבַדְּמַאי עֲשָׂרָה.",
    "en": "One who sets aside an issar [for the redemption of maaser sheni] and on its account he ate [the value of] half [an issar of maaser sheni] and then went to another place where [the issar] was worth a pondion, he may eat of [maaser sheni the value of] another issar. One who sets aside a pundion [for the redemption of maaser sheni] and on its account he ate [the value of] half [a pundion of maaser sheni] and then went to another place where [the pundion] was worth an issar, he may eat [maaser sheni the value of] another half [an issar]. One who sets aside an issar of maaser sheni [money] he should eat on its account eleven parts of the value of an issar, or [he should eat an additional] one hundredth of an issar. Bet Shammai say: in both cases one tenth part [of an issar]. But Bet Hillel says: in the case of certain [maaser sheni] an eleventh part, in the case of demai a tenth part."
   },
   {
-   "he": "כָּל הַמָּעוֹת הַנִּמְצָאִים, הֲרֵי אֵלּוּ חֻלִּין, אֲפִלּוּ דִּינַר זָהָב עִם הַכֶּסֶף וְעִם הַמָּעוֹת. מָצָא בְתוֹכָן חֶרֶשׂ וְכָתוּב עָלָיו מַעֲשֵׂר, הֲרֵי זֶה מַעֲשֵׂר: \n",
+   "he": "כָּל הַמָּעוֹת הַנִּמְצָאִים, הֲרֵי אֵלּוּ חֻלִּין, אֲפִלּוּ דִּינַר זָהָב עִם הַכֶּסֶף וְעִם הַמָּעוֹת. מָצָא בְּתוֹכָן חֶרֶשׂ וְכָתוּב עָלָיו: מַעֲשֵׂר, הֲרֵי זֶה מַעֲשֵׂר.",
    "en": "Any money found is considered hullin, even gold dinars with silver and with copper coins. If a potsherd was found with the money on which was written “tithe” this is considered maaser sheni [money]."
   },
   {
-   "he": "הַמּוֹצֵא כְלִי וְכָתוּב עָלָיו קָרְבָּן, רַבִּי יְהוּדָה אוֹמֵר, אִם הָיָה שֶׁל חֶרֶס, הוּא חֻלִּין וּמַה שֶּׁבְּתוֹכוֹ קָרְבָּן. וְאִם הָיָה שֶׁל מַתֶּכֶת, הוּא קָרְבָּן וּמַה שֶּׁבְּתוֹכוֹ חֻלִּין. אָמְרוּ לוֹ, אֵין דֶּרֶךְ בְּנֵי אָדָם לִהְיוֹת כּוֹנְסִין חֻלִּין לְקָרְבָּן: \n",
+   "he": "הַמּוֹצֵא כְּלִי וְכָתוּב עָלָיו: קָרְבָּן — רַבִּי יְהוּדָה אוֹמֵר: אִם הָיָה שֶׁל חֶרֶס, הוּא חֻלִּין, וּמַה שֶּׁבְּתוֹכוֹ קָרְבָּן. וְאִם הָיָה שֶׁל מַתֶּכֶת, הוּא קָרְבָּן, וּמַה שֶּׁבְּתוֹכוֹ חֻלִּין. אָמְרוּ לוֹ: אֵין דֶּרֶךְ בְּנֵי אָדָם לִהְיוֹת כּוֹנְסִין חֻלִּין לְקָרְבָּן.",
    "en": "One who finds a vessel one which was written “korban:” Rabbi Judah says: if it was of clay, it is itself hullin and what is in it is a korban (holy). But if it was of metal it is itself korban and what is in it is hullin. They said to him: it is not the custom of people to put what is common into what is korban."
   },
   {
-   "he": "הַמּוֹצֵא כְלִי וְכָתוּב עָלָיו קוּ\"ף, קָרְבָּן. מ', מַעֲשֵׂר. ד', דְּמַאי. ט', טֶבֶל. ת', תְּרוּמָה, שֶׁבִּשְׁעַת סַכָּנָה הָיוּ כוֹתְבִין ת' תַּחַת תְּרוּמָה. רַבִּי יוֹסֵי אוֹמֵר, כֻּלָּם שְׁמוֹת בְּנֵי אָדָם הֵם. אָמַר רַבִּי יוֹסֵי, אֲפִלּוּ מָצָא חָבִית וְהִיא מְלֵאָה פֵרוֹת וְכָתוּב עָלֶיהָ תְּרוּמָה, הֲרֵי אֵלּוּ חֻלִּין, שֶׁאֲנִי אוֹמֵר אֶשְׁתָּקַד הָיְתָה מְלֵאָה פֵרוֹת תְּרוּמָה, וּפִנָּהּ: \n",
+   "he": "הַמּוֹצֵא כְּלִי וְכָתוּב עָלָיו ק' — קָרְבָּן, מ' — מַעֲשֵׂר, ד' — דְּמַאי, ט' — טֶבֶל, ת' — תְּרוּמָה, שֶׁבְּשָׁעַת סַכָּנָה הָיוּ כּוֹתְבִין ת' תַּחַת תְּרוּמָה. רַבִּי יוֹסֵי אוֹמֵר: כֻּלָּם שְׁמוֹת בְּנֵי אָדָם הֵם. אָמַר רַבִּי יוֹסֵי: אֲפִלּוּ מָצָא חָבִית, וְהִיא מְלֵאָה פֵּרוֹת, וְכָתוּב עָלֶיהָ: תְּרוּמָה — הֲרֵי אֵלּוּ חֻלִּין, שֶׁאֲנִי אוֹמֵר: אֶשְׁתְּקַד הָיְתָה מְלֵאָה פֵּרוֹת תְּרוּמָה וּפִנָּהּ.",
    "en": "One who finds a vessel on which was written a kof, it is korban. If a mem, it is maaser. If a dalet, it is demai. If a tet, it is tevel (untithed produced). If a tav, it is terumah. For in the time of danger people would write a tav for terumah. Rabbi Yose says: they may all stand for the names of people. Rabbi Yose said: even if he finds a jar which was full of produce and on it was written ‘terumah’ it may yet be considered hullin, because I can say that last year it was full of produce of terumah and was afterwards emptied."
   },
   {
-   "he": "הָאוֹמֵר לִבְנוֹ, מַעֲשֵׂר שֵׁנִי בְּזָוִית זוֹ, וּמָצָא בְזָוִית אַחֶרֶת, הֲרֵי אֵלּוּ חֻלִּין. הָיָה שָׁם מָנֶה וּמָצָא מָאתַיִם, הַשְּׁאָר חֻלִּין. מָאתַיִם וּמָצָא מָנֶה, הַכֹּל מַעֲשֵׂר: \n",
+   "he": "הָאוֹמֵר לִבְנוֹ: מַעֲשֵׂר שֵׁנִי בְּזָוִית זוֹ, וּמָצָא בְּזָוִית אַחֶרֶת — הֲרֵי אֵלּוּ חֻלִּין. הָיָה שָׁם מָנֶה, וּמָצָא מָאתַיִם — הַשְּׁאָר חֻלִּין. מָאתַיִם, וּמָצָא מָנֶה — הַכֹּל מַעֲשֵׂר.",
    "en": "One who says to his son, “There is maaser sheni [produce] in this corner,” but the son found [produce] in another corner, this may be considered hullin. [If the father said] there was there a hundred [of maaser sheni] and the son found two hundred, the remainder is hullin. [If the father said there were there] two hundred and the son found one hundred, it is all maaser sheni."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1: One who carries maaser sheni produce between a dear place and a cheap one redeems at the rate of the place where he redeems; any increase belongs to maaser sheni and the expenses to him.\nMishnah 2: Redemption is at the lower rate, as the shopkeeper buys and the money-changer takes small change, not by estimate; a known price needs one assessor, an unknown one three.\nMishnah 3: The owner who adds a fifth has the first right, but a higher bid on the principal beats him.\nMishnah 4: One may use ha'arama through grown children and Hebrew slaves, not minors or Canaanite slaves.\nMishnah 5: With no coins at the threshing floor, one gives the produce as a gift, then redeems it with money at home.\nMishnayot 6–8: Price changes between taking possession and redeeming, naming the redemption (Rabbi Yose and Rabbi Yehudah), and eating against an issar or pundion, with Beit Shammai and Beit Hillel.\nMishnayot 9–12: Found coins are hullin; a potsherd marked maaser makes them maaser; letters on a vessel and a father's words about a corner, with Rabbi Yehudah and Rabbi Yose.",
+  "topics": [
+   {
+    "term": "Redeeming at the lower price",
+    "explanation": "Maaser sheni produce is redeemed for money, which then goes to Jerusalem. The mishnah fixes the rate: not the shopkeeper's selling price but what he pays when buying, and not the money-changer's rate when he gives change but when he takes small coins.",
+    "mishnah": 2,
+    "anchors": [
+     "כמות שהחנווני לוקח"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 4:2:1",
+     "quote": "אמרו בשער הזול הוא מה שפירש ואמר כמו שהחנוני לוקח"
+    }
+   },
+   {
+    "term": "The added fifth (chomesh)",
+    "explanation": "One who redeems his own maaser sheni adds a fifth of the value, which is a quarter of the principal. The mishnah uses this to decide who has the first right to redeem when two people bid.",
+    "mishnah": 3,
+    "anchors": [
+     "מוסיף חמש"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 4:3:1",
+     "quote": "עַל שֶׁלּוֹ מוֹסִיף חֹמֶשׁ וְלֹא עַל שֶׁל חֲבֵרו"
+    }
+   },
+   {
+    "term": "Ha'arama: redeeming without the fifth",
+    "explanation": "The mishnah permits arranging that the redemption is not done by the owner himself, so that no fifth is added. For example he gives money to his grown children or Hebrew slaves, who redeem for themselves.",
+    "mishnah": 4,
+    "anchors": [
+     "מערימין על מעשר שני"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Maaser Sheni 4:4:1",
+     "quote": "מערימין. לפדותו בלא חומש"
+    }
+   },
+   {
+    "term": "Taking possession before payment",
+    "explanation": "If the buyer took the maaser sheni but the price changed before he paid, the maaser sheni is not redeemed until money is given. So the new price decides how much must be given.",
+    "mishnah": 6,
+    "anchors": [
+     "משך ממנו מעשר בסלע"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 4:6:2",
+     "quote": "שֶׁהַמַּעֲשֵׂר לֹא יָצָא לְחֻלִּין עַד שֶׁיִּתֵּן דָּמָיו לַמּוֹכֵר"
+    }
+   },
+   {
+    "term": "Naming the redemption",
+    "explanation": "Rabbi Yose holds that if he did not say aloud that this is redemption of maaser sheni, it suffices, as in giving a get or kiddushin while speaking of it. Rabbi Yehudah requires explicit naming.",
+    "mishnah": 7,
+    "anchors": [
+     "ולא קרא שם"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 4:7:1",
+     "quote": "לא קרא שם. ענינו שלא אמר הרי זה פדיון מעשר שני"
+    }
+   },
+   {
+    "term": "Issar and pundion",
+    "explanation": "Small coins used when eating maaser sheni against a set-aside coin. The issar is a quarter of a ma'ah and the pundion is half, so moving to a place with a different rate changes how much more may be eaten.",
+    "mishnah": 8,
+    "anchors": [
+     "המניח איסר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 4:8:1",
+     "quote": "איסר רובע המעה ופונדיון חצי המעה"
+    }
+   },
+   {
+    "term": "Found money is hullin",
+    "explanation": "Coins found are treated as ordinary money, even gold mixed with silver and copper. A potsherd marked maaser among them makes them maaser.",
+    "mishnah": 9,
+    "anchors": [
+     "כל המעות הנמצאים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 4:9:2",
+     "quote": "וְאֵין חוֹשְׁשִׁין לָהֶם שֶׁמָּא מָעוֹת שֶׁל מַעֲשֵׂר שֵׁנִי הֵם"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why the lower price?",
+    "pasuk": {
+     "text": "פודין מעשר שני כשער הזול",
+     "ref": "Mishnah Maaser Sheni 4:2",
+     "label": "Mishnah Maaser Sheni 4:2"
+    },
+    "question": "Why does the mishnah let maaser sheni be redeemed at the lower rate, and is that the same reason as for ha'arama?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:2:1",
+      "quote": "בירושלמי מתני' ד' למה פודין אותו כשער הזול",
+      "era": "acharon"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Maaser Sheni 4:5:1",
+      "quote": "הרי מפורש דבמחלוקת היא שנויה דקאמרא אתפלגון, ומאן דס\"ל דמערימין הוא מטעם ברכה, אין טעם זה לפודין בזול, ומאן דס\"ל דזה הוא הטעם לפודין בזול, איננו למערימין, ואין ספק שכפי הטעם משתנה הדין בכמה עניינים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Because a blessing is written about it (Yerushalmi).",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:2:1",
+        "quote": "מפני שכתוב בו ברכה"
+       },
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:2:1",
+        "quote": "מִפְּנֵי שֶׁכָּתוּב בּוֹ בְּרָכָה"
+       }
+      ]
+     },
+     {
+      "text": "The Yerushalmi records a dispute: one says this reason for ha'arama, the other for the lower price, so the reason does not cover both and the law differs by the reason.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maaser Sheni 4:5:1",
+        "quote": "הרי מפורש דבמחלוקת היא שנויה דקאמרא אתפלגון, ומאן דס\"ל דמערימין הוא מטעם ברכה, אין טעם זה לפודין בזול, ומאן דס\"ל דזה הוא הטעם לפודין בזול, איננו למערימין, ואין ספק שכפי הטעם משתנה הדין בכמה עניינים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows two reasons the Yerushalmi gives, and whether they are one.",
+    "mishnah": 2,
+    "anchors": [
+     "פודין מעשר שני כשער הזול"
+    ]
+   },
+   {
+    "title": "Maaser sheni given as a gift",
+    "pasuk": {
+     "text": "ובין שנתן לו במתנה",
+     "ref": "Mishnah Maaser Sheni 4:3",
+     "label": "Mishnah Maaser Sheni 4:3"
+    },
+    "question": "How can maaser sheni be given as a gift, when it belongs to Hashem and the Rambam rules elsewhere that untaken gifts count as taken?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:3",
+      "quote": "וקשה על פסקם דלעיל משנה ו פ\"ג כת\"ק דלב\"ה מתנות שלא הורמו כמי שהורמו דמיין",
+      "era": "acharon"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:2",
+      "quote": "וְהִקְשָׁה הַכֶּסֶף מִשְׁנֶה דַּהֲרֵי לְעֵיל מִשְׁנָה ו'‏ פֶּרֶק ג'‏ פָּסְקוּ דְּמַתָּנוֹת שֶׁלֹּא הוּרְמוּ כְּמִי שֶׁהוּרְמוּ דַּמְיָן",
+      "era": "acharon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 4:3:5",
+      "quote": "פי' זה אינו נראה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Kesef Mishneh via Tosafot Yom Tov: only for this matter are they treated as not taken, since maaser sheni is Hashem's only once it has been taken.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:3",
+        "quote": "ותירץ הר\"י קורקוס ז\"ל שסובר רבינו דדוקא להאי מלתא אמרו לאו כמי שהורמו דמיין"
+       }
+      ]
+     },
+     {
+      "text": "The gift is of the tevel before he separates the maaser.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:3:4",
+        "quote": "הַטֶּבֶל, קֹדֶם שֶׁהִפְרִישׁוּ מִמֶּנּוּ מַעֲשֵׂר נִתַּן לוֹ בְּמַתָּנָה"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 4:3:1",
+        "quote": "כי מעשר שני ממון גבוה הוא ולפיכך לא תתקיים בו המתנה אלא בתנאי והוא שיתננו לו והוא טבל"
+       }
+      ]
+     }
+    ],
+    "why": "It decides when maaser sheni can be transferred.",
+    "mishnah": 3,
+    "anchors": [
+     "ובין שנתן לו במתנה"
+    ]
+   },
+   {
+    "title": "Why the sela and issar bid wins",
+    "pasuk": {
+     "text": "מפני שהוא מוסיף על הקרן",
+     "ref": "Mishnah Maaser Sheni 4:3",
+     "label": "Mishnah Maaser Sheni 4:3"
+    },
+    "question": "Why does adding to the principal outweigh the owner's fifth, if the fifth is worth more?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maaser Sheni 4:3:1-4",
+      "quote": "וצריך ביאור דמאי מהני שיכול להערים הא לא קמערים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The fifth can be avoided by ha'arama, so an addition to the principal is stronger.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:3:3",
+        "quote": "וְתוֹסֶפֶת כָּל שֶׁהוּא דְקֶרֶן עֲדִיפָא, מִפְּנֵי שֶׁעַל הַחֹמֶשׁ יָכוֹל לְהַעֲרִים"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 4:3:1",
+        "quote": "לפי שהוא יכול להערים על החומש"
+       }
+      ]
+     },
+     {
+      "text": "The Bavli: redeeming the principal is the main mitzvah of redemption.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:1",
+        "quote": "דִּפְדִיַּת הַקֶּרֶן עָדִיף שֶׁהִיא עִקַּר מִצְוַת פְּדִיָּה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the fifth and the principal are weighed.",
+    "mishnah": 3,
+    "anchors": [
+     "מפני שהוא מוסיף על הקרן"
+    ]
+   },
+   {
+    "title": "Paying maaser sheni money for a debt?",
+    "pasuk": {
+     "text": "וסלע של מעשר שני שלו",
+     "ref": "Mishnah Maaser Sheni 4:6",
+     "label": "Mishnah Maaser Sheni 4:6"
+    },
+    "question": "When the price fell, why does paying with maaser sheni money not count as repaying a debt?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:6:2",
+      "quote": "תימה דכלפי לייא. הא איפכא הוא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "It is now clear in retrospect that from the start he owed only maaser sheni money, since maaser is not redeemed by taking possession.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:6:2",
+        "quote": "ונראה לי דהכי פירושו דמהשתא איגלאי למפרע שמשעה הראשונה לא היה חייב אלא מעשר שני"
+       },
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:6:2",
+        "quote": "מֵהַשְׁתָּא אִגַּלַאי לְמַפְרֵעַ שֶׁמִּשָּׁעָה רִאשׁוֹנָה לֹא הָיָה חַיָּב אֶלָּא מַעֲשֵׂר שֵׁנִי"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura also says this is not like paying a debt from maaser sheni.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:6:3",
+        "quote": "וְאֵין זֶה כְּפוֹרֵעַ חוֹבוֹ מִמַּעֲשֵׂר שֵׁנִי"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies when the redemption takes effect.",
+    "mishnah": 6,
+    "anchors": [
+     "וסלע של מעשר שני שלו"
+    ]
+   },
+   {
+    "title": "Demai for an am haaretz",
+    "pasuk": {
+     "text": "נותן לו מדמאי",
+     "ref": "Mishnah Maaser Sheni 4:6",
+     "label": "Mishnah Maaser Sheni 4:6"
+    },
+    "question": "Why may he give the seller demai money, when Demai 1:2 says the demai must be eaten and not given?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maaser Sheni 4:6:1",
+      "quote": "וקשה לי דהא בפרק א' דדמאי משנה ב' תנן דיאכל כנגדו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "An am haaretz is most likely to stumble here, and he is presumed to use demai anyway, so demai money may be given.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 4:6:4",
+        "quote": "מותר לו שיתן לו הסלע השני מדמי מעשר שני של דמאי לפי שעם הארץ נופל ברוב בזה המכשול"
+       }
+      ]
+     },
+     {
+      "text": "One reading: maaser money is not handed to an am haaretz, but demai money is.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:6:4",
+        "quote": "דְּמוֹסְרִין דְּמֵי דְמַאי לְעַם הָאָרֶץ"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the difference between certain maaser and demai.",
+    "mishnah": 6,
+    "anchors": [
+     "נותן לו מדמאי"
+    ]
+   },
+   {
+    "title": "Eleven for Beit Hillel",
+    "pasuk": {
+     "text": "בודאי אחד עשר",
+     "ref": "Mishnah Maaser Sheni 4:8",
+     "label": "Mishnah Maaser Sheni 4:8"
+    },
+    "question": "What is the eleventh of Beit Hillel, when it seems the same as the first tanna's eleventh?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:8:4",
+      "quote": "ותמיה לי דאין י\"א דב\"ה כי\"א דת\"ק",
+      "era": "acharon"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Maaser Sheni 4:8:1",
+      "quote": "הוא זר מאד",
+      "era": "acharon"
+     },
+     {
+      "name": "Boaz",
+      "ref": "Boaz on Mishnah Maaser Sheni 4:1",
+      "quote": "מלתא בלא טעמא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "These are two tannaim, each speaking in his own words, as in Eduyot.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:8:4",
+        "quote": "וי\"ל דהא לעיל מ\"ו כתבתי שאין שלו השנוי בסיפא כמו שלו השנוי ברישא"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: the two elevenths are truly alike, and the Rambam's reading is most accepted.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maaser Sheni 4:8:1-8",
+        "quote": "וברור מאד שפירוש הרמב\"ם במשנתינו הוא המתקבל ביותר"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: if a tenth of the issar remains, he must eat one more.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:8:6",
+        "quote": "חַיָּב לֶאֱכֹל עָלָיו עוֹד"
+       }
+      ]
+     }
+    ],
+    "why": "It is the hardest passage of the perek.",
+    "mishnah": 8,
+    "anchors": [
+     "בודאי אחד עשר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Hon Ashir",
+   "Ikar Tosafot Yom Tov",
+   "Melekhet Shelomoh",
+   "Bartenura",
+   "Rambam",
+   "Lechem Shamayim",
+   "Rashash",
+   "Boaz",
+   "Rash MiShantz"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א: המוליך פירות מעשר שני בין מקום יקר לזול פודה כשער מקומו; השבח למעשר שני והיציאות מביתו.\nמשנה ב: פודין כשער הזול, כחנווני הלוקח וכשולחני הפורט, ולא אכסרה; דמיו ידועים על פי אחד, ואינם ידועים על פי שלושה.\nמשנה ג: בעל הבית שמוסיף חומש קודם, אבל מי שמוסיף על הקרן קודם לו.\nמשנה ד: מערימין על מעשר שני על ידי בנים ובנות גדולים ועבדים עברים, לא קטנים וכנענים.\nמשנה ה: מי שעומד בגורן בלי מעות נותן את הפירות במתנה וחוזר ומחללם על מעות שבבית.\nמשניות ו-ח: שינוי מחיר בין משיכה לפדיון, קריאת שם (רבי יוסי ורבי יהודה), ואכילה כנגד איסר או פונדיון עם בית שמאי ובית הלל.\nמשניות ט-יב: מעות שנמצאו חולין; חרס שכתוב עליו מעשר; אותיות על כלי ודברי אב על זווית, עם רבי יהודה ורבי יוסי.",
+  "topics": [
+   {
+    "term": "פדיון כשער הזול",
+    "explanation": "פירות מעשר שני נפדים בכסף, והכסף עולה לירושלים. המשנה קובעת את השער: לא כמה שהחנווני מוכר אלא כמה שהוא לוקח, ולא כמה שהשולחני נותן כשמצרף אלא כשהוא פורט.",
+    "mishnah": 2,
+    "anchors": [
+     "כמות שהחנווני לוקח"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 4:2:1",
+     "quote": "אמרו בשער הזול הוא מה שפירש ואמר כמו שהחנוני לוקח"
+    }
+   },
+   {
+    "term": "חומש",
+    "explanation": "מי שפודה את מעשר שני שלו מוסיף חומש, שהוא רבע מהקרן. המשנה משתמשת בכך כדי לקבוע מי קודם לפדות כששני אנשים מציעים מחיר.",
+    "mishnah": 3,
+    "anchors": [
+     "מוסיף חמש"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 4:3:1",
+     "quote": "עַל שֶׁלּוֹ מוֹסִיף חֹמֶשׁ וְלֹא עַל שֶׁל חֲבֵרו"
+    }
+   },
+   {
+    "term": "הערמה על מעשר שני",
+    "explanation": "המשנה מתירה לסדר שהפדיון לא ייעשה על ידי הבעלים עצמם, כדי שלא יוסיף חומש. למשל הוא נותן מעות לבניו ובנותיו הגדולים או לעבדיו העבריים, והם פודים לעצמם.",
+    "mishnah": 4,
+    "anchors": [
+     "מערימין על מעשר שני"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Maaser Sheni 4:4:1",
+     "quote": "מערימין. לפדותו בלא חומש"
+    }
+   },
+   {
+    "term": "משיכה לפני תשלום",
+    "explanation": "אם הלוקח משך את המעשר שני והמחיר השתנה לפני שנתן את הכסף, המעשר לא יצא לחולין עד שיינתן כסף. לכן המחיר החדש קובע כמה צריך לתת.",
+    "mishnah": 6,
+    "anchors": [
+     "משך ממנו מעשר בסלע"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 4:6:2",
+     "quote": "שֶׁהַמַּעֲשֵׂר לֹא יָצָא לְחֻלִּין עַד שֶׁיִּתֵּן דָּמָיו לַמּוֹכֵר"
+    }
+   },
+   {
+    "term": "קריאת שם בפדיון",
+    "explanation": "רבי יוסי סובר שאם לא אמר בפה שזהו פדיון מעשר שני, דיו, כמו בנתינת גט או קידושין תוך כדי דיבור בעניין. רבי יהודה מצריך לפרש.",
+    "mishnah": 7,
+    "anchors": [
+     "ולא קרא שם"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 4:7:1",
+     "quote": "לא קרא שם. ענינו שלא אמר הרי זה פדיון מעשר שני"
+    }
+   },
+   {
+    "term": "איסר ופונדיון",
+    "explanation": "מטבעות קטנים שמשתמשים בהם באכילת מעשר שני כנגד מטבע שהניח. האיסר הוא רבע מעה והפונדיון חצי, ולכן מעבר למקום עם שער אחר משנה כמה עוד אפשר לאכול.",
+    "mishnah": 8,
+    "anchors": [
+     "המניח איסר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 4:8:1",
+     "quote": "איסר רובע המעה ופונדיון חצי המעה"
+    }
+   },
+   {
+    "term": "מעות שנמצאו חולין",
+    "explanation": "מעות שנמצאו הן חולין, אפילו דינר זהב עם כסף ומעות. חרס שכתוב עליו מעשר בתוכן הופך אותן למעשר.",
+    "mishnah": 9,
+    "anchors": [
+     "כל המעות הנמצאים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 4:9:2",
+     "quote": "וְאֵין חוֹשְׁשִׁין לָהֶם שֶׁמָּא מָעוֹת שֶׁל מַעֲשֵׂר שֵׁנִי הֵם"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה בשער הזול?",
+    "pasuk": {
+     "text": "פודין מעשר שני כשער הזול",
+     "ref": "Mishnah Maaser Sheni 4:2",
+     "label": "משנה מעשר שני ד, 2"
+    },
+    "question": "למה המשנה מתירה לפדות מעשר שני כשער הזול, והאם זה אותו טעם כמו בהערמה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:2:1",
+      "quote": "בירושלמי מתני' ד' למה פודין אותו כשער הזול",
+      "era": "acharon"
+     },
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Maaser Sheni 4:5:1",
+      "quote": "הרי מפורש דבמחלוקת היא שנויה דקאמרא אתפלגון, ומאן דס\"ל דמערימין הוא מטעם ברכה, אין טעם זה לפודין בזול, ומאן דס\"ל דזה הוא הטעם לפודין בזול, איננו למערימין, ואין ספק שכפי הטעם משתנה הדין בכמה עניינים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מפני שכתוב בו ברכה (ירושלמי).",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:2:1",
+        "quote": "מפני שכתוב בו ברכה"
+       },
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:2:1",
+        "quote": "מִפְּנֵי שֶׁכָּתוּב בּוֹ בְּרָכָה"
+       }
+      ]
+     },
+     {
+      "text": "הירושלמי מביא מחלוקת: אחד אומר טעם זה להערמה והשני ללמה פודין בזול, ולכן אין זה טעם לשניהם והדין משתנה לפי הטעם.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maaser Sheni 4:5:1",
+        "quote": "הרי מפורש דבמחלוקת היא שנויה דקאמרא אתפלגון, ומאן דס\"ל דמערימין הוא מטעם ברכה, אין טעם זה לפודין בזול, ומאן דס\"ל דזה הוא הטעם לפודין בזול, איננו למערימין, ואין ספק שכפי הטעם משתנה הדין בכמה עניינים"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שני טעמים בירושלמי ואם הם אחד.",
+    "mishnah": 2,
+    "anchors": [
+     "פודין מעשר שני כשער הזול"
+    ]
+   },
+   {
+    "title": "מעשר שני שניתן במתנה",
+    "pasuk": {
+     "text": "ובין שנתן לו במתנה",
+     "ref": "Mishnah Maaser Sheni 4:3",
+     "label": "משנה מעשר שני ד, 3"
+    },
+    "question": "איך אפשר לתת מעשר שני במתנה, והרי הוא ממון גבוה והרמב\"ם פסק במקום אחר שמתנות שלא הורמו כמי שהורמו?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:3",
+      "quote": "וקשה על פסקם דלעיל משנה ו פ\"ג כת\"ק דלב\"ה מתנות שלא הורמו כמי שהורמו דמיין",
+      "era": "acharon"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:2",
+      "quote": "וְהִקְשָׁה הַכֶּסֶף מִשְׁנֶה דַּהֲרֵי לְעֵיל מִשְׁנָה ו'‏ פֶּרֶק ג'‏ פָּסְקוּ דְּמַתָּנוֹת שֶׁלֹּא הוּרְמוּ כְּמִי שֶׁהוּרְמוּ דַּמְיָן",
+      "era": "acharon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 4:3:5",
+      "quote": "פי' זה אינו נראה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הכסף משנה בשם תוספות יום טוב: רק לעניין זה אמרו שלא כמי שהורמו, שכן מעשר שני ממון גבוה רק לאחר שהורם.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:3",
+        "quote": "ותירץ הר\"י קורקוס ז\"ל שסובר רבינו דדוקא להאי מלתא אמרו לאו כמי שהורמו דמיין"
+       }
+      ]
+     },
+     {
+      "text": "המתנה היא של הטבל קודם שהפריש ממנו מעשר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:3:4",
+        "quote": "הַטֶּבֶל, קֹדֶם שֶׁהִפְרִישׁוּ מִמֶּנּוּ מַעֲשֵׂר נִתַּן לוֹ בְּמַתָּנָה"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 4:3:1",
+        "quote": "כי מעשר שני ממון גבוה הוא ולפיכך לא תתקיים בו המתנה אלא בתנאי והוא שיתננו לו והוא טבל"
+       }
+      ]
+     }
+    ],
+    "why": "קובע מתי אפשר להעביר מעשר שני.",
+    "mishnah": 3,
+    "anchors": [
+     "ובין שנתן לו במתנה"
+    ]
+   },
+   {
+    "title": "למה סלע ואיסר קודם",
+    "pasuk": {
+     "text": "מפני שהוא מוסיף על הקרן",
+     "ref": "Mishnah Maaser Sheni 4:3",
+     "label": "משנה מעשר שני ד, 3"
+    },
+    "question": "למה תוספת על הקרן עדיפה על חומש הבעלים, אם החומש שווה יותר?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maaser Sheni 4:3:1-4",
+      "quote": "וצריך ביאור דמאי מהני שיכול להערים הא לא קמערים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "על החומש אפשר להערים, ולכן תוספת על הקרן חזקה יותר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:3:3",
+        "quote": "וְתוֹסֶפֶת כָּל שֶׁהוּא דְקֶרֶן עֲדִיפָא, מִפְּנֵי שֶׁעַל הַחֹמֶשׁ יָכוֹל לְהַעֲרִים"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 4:3:1",
+        "quote": "לפי שהוא יכול להערים על החומש"
+       }
+      ]
+     },
+     {
+      "text": "הבבלי: פדיון הקרן הוא עיקר מצוות הפדיה.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:1",
+        "quote": "דִּפְדִיַּת הַקֶּרֶן עָדִיף שֶׁהִיא עִקַּר מִצְוַת פְּדִיָּה"
+       }
+      ]
+     }
+    ],
+    "why": "מראה איך שוקלים בין החומש לקרן.",
+    "mishnah": 3,
+    "anchors": [
+     "מפני שהוא מוסיף על הקרן"
+    ]
+   },
+   {
+    "title": "האם פורע חוב ממעות מעשר שני",
+    "pasuk": {
+     "text": "וסלע של מעשר שני שלו",
+     "ref": "Mishnah Maaser Sheni 4:6",
+     "label": "משנה מעשר שני ד, 6"
+    },
+    "question": "כשהמחיר ירד, למה נתינת מעות מעשר שני אינה נחשבת פירעון חוב?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:6:2",
+      "quote": "תימה דכלפי לייא. הא איפכא הוא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "עכשיו מתברר למפרע שמהתחלה לא היה חייב אלא מעשר שני, כי המעשר לא נתחלל במשיכה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:6:2",
+        "quote": "ונראה לי דהכי פירושו דמהשתא איגלאי למפרע שמשעה הראשונה לא היה חייב אלא מעשר שני"
+       },
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 4:6:2",
+        "quote": "מֵהַשְׁתָּא אִגַּלַאי לְמַפְרֵעַ שֶׁמִּשָּׁעָה רִאשׁוֹנָה לֹא הָיָה חַיָּב אֶלָּא מַעֲשֵׂר שֵׁנִי"
+       }
+      ]
+     },
+     {
+      "text": "גם הברטנורא אומר שאין זה כפורע חובו ממעשר שני.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:6:3",
+        "quote": "וְאֵין זֶה כְּפוֹרֵעַ חוֹבוֹ מִמַּעֲשֵׂר שֵׁנִי"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר מתי נכנס הפדיון לתוקף.",
+    "mishnah": 6,
+    "anchors": [
+     "וסלע של מעשר שני שלו"
+    ]
+   },
+   {
+    "title": "דמאי לעם הארץ",
+    "pasuk": {
+     "text": "נותן לו מדמאי",
+     "ref": "Mishnah Maaser Sheni 4:6",
+     "label": "משנה מעשר שני ד, 6"
+    },
+    "question": "למה מותר לתת למוכר מעות דמאי, והרי בדמאי א, ב נאמר שאוכל כנגדו?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maaser Sheni 4:6:1",
+      "quote": "וקשה לי דהא בפרק א' דדמאי משנה ב' תנן דיאכל כנגדו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "עם הארץ נכשל ברוב בזה, וחזקתו שהוא משתמש בדמאי, ולכן מותר לתת לו מעות דמאי.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 4:6:4",
+        "quote": "מותר לו שיתן לו הסלע השני מדמי מעשר שני של דמאי לפי שעם הארץ נופל ברוב בזה המכשול"
+       }
+      ]
+     },
+     {
+      "text": "גרסה אחת: דמי מעשר אין מוסרים לעם הארץ, אבל דמי דמאי מוסרים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:6:4",
+        "quote": "דְּמוֹסְרִין דְּמֵי דְמַאי לְעַם הָאָרֶץ"
+       }
+      ]
+     }
+    ],
+    "why": "מראה את ההבדל בין מעשר ודאי לדמאי.",
+    "mishnah": 6,
+    "anchors": [
+     "נותן לו מדמאי"
+    ]
+   },
+   {
+    "title": "אחד עשר לבית הלל",
+    "pasuk": {
+     "text": "בודאי אחד עשר",
+     "ref": "Mishnah Maaser Sheni 4:8",
+     "label": "משנה מעשר שני ד, 8"
+    },
+    "question": "מהו האחד עשר של בית הלל, כשנראה שהוא כמו האחד עשר של התנא הראשון?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:8:4",
+      "quote": "ותמיה לי דאין י\"א דב\"ה כי\"א דת\"ק",
+      "era": "acharon"
+     },
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Maaser Sheni 4:8:1",
+      "quote": "הוא זר מאד",
+      "era": "acharon"
+     },
+     {
+      "name": "בועז",
+      "ref": "Boaz on Mishnah Maaser Sheni 4:1",
+      "quote": "מלתא בלא טעמא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אלה דברי שני תנאים, וכל אחד מדבר בלשונו.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:8:4",
+        "quote": "וי\"ל דהא לעיל מ\"ו כתבתי שאין שלו השנוי בסיפא כמו שלו השנוי ברישא"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: שני האחד עשר שווים ממש, ופירוש הרמב\"ם הוא המתקבל ביותר.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maaser Sheni 4:8:1-8",
+        "quote": "וברור מאד שפירוש הרמב\"ם במשנתינו הוא המתקבל ביותר"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: אם נשאר עשירית האיסר חייב לאכול עוד.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 4:8:6",
+        "quote": "חַיָּב לֶאֱכֹל עָלָיו עוֹד"
+       }
+      ]
+     }
+    ],
+    "why": "זו הסוגיה הקשה ביותר בפרק.",
+    "mishnah": 8,
+    "anchors": [
+     "בודאי אחד עשר"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "הון עשיר",
+   "עיקר תוספות יום טוב",
+   "מלאכת שלמה",
+   "ברטנורא",
+   "רמב\"ם",
+   "לחם שמים",
+   "רש\"ש",
+   "בועז",
+   "רש משנץ"
+  ]
+ }
 }
