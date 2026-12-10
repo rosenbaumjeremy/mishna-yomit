@@ -34,6 +34,18 @@ const UI = {
     expand: "פתח הכל",
     collapse: "סגור הכל",
     translation: "תרגום (אנגלית)",
+    mefarshim: "מפרשים",
+    mefarshimN: (n) => `מפרשים (${n})`,
+    mefPick: "בחרו מפרשים שיופיעו ליד כל משנה. הפירושים נטענים מספריא.",
+    mefGroups: { rishon: "ראשונים", acharon: "אחרונים", modern: "בני זמננו" },
+    mefDone: "סגור",
+    mefClear: "נקה הכל",
+    showAllMef: "הצג את כל המפרשים",
+    hideAllMef: "הסתר את כל המפרשים",
+    mefNotOnBook: "אין בספריא על מסכת זו",
+    mefFailed: "לא ניתן היה לטעון (אין חיבור?)",
+    mefOn: (name, n) => `${name} על משנה ${HEB_NUM(n)}`,
+    mefCredit: "מפרשים: נטענים מספריא.",
     loading: "טוען…",
     failed: "לא ניתן היה לטעון את הפרק.",
     published: "פורסם",
@@ -109,6 +121,18 @@ const UI = {
     expand: "Expand all",
     collapse: "Collapse all",
     translation: "English translation",
+    mefarshim: "Mefarshim",
+    mefarshimN: (n) => `Mefarshim (${n})`,
+    mefPick: "Choose mefarshim to show beside each mishnah. They are loaded from Sefaria (in English where Sefaria has a translation).",
+    mefGroups: { rishon: "Rishonim", acharon: "Achronim", modern: "Modern" },
+    mefDone: "Close",
+    mefClear: "Clear all",
+    showAllMef: "Show all mefarshim",
+    hideAllMef: "Hide all mefarshim",
+    mefNotOnBook: "not on Sefaria for this masechet",
+    mefFailed: "couldn't load (offline?)",
+    mefOn: (name, n) => `${name} on mishnah ${n}`,
+    mefCredit: "Mefarshim: loaded from Sefaria.",
     loading: "Loading…",
     failed: "Couldn't load the perek.",
     published: "Published",
@@ -651,21 +675,35 @@ async function renderPerek() {
 function textColumn(data, items) {
   const textCol = node("div", "text-col");
   textCol.dataset.pdf = t().text;
+  // "Mishnah Berakhot 1" -> the masechet's Sefaria title and the perek, for the mefarshim
+  const where = (data.ref || "").match(/^(.+) (\d+)$/);
+  if (where) textCol.dataset.book = where[1];
+  const mef = mefarshimTools();
+  const bar = node("div", "toolbar mtoolbar");
+  bar.append(mef.open, mef.all, mef.picker);
+  textCol.append(bar);
   const card = node("div", "mishnah-card");
   data.mishnayot.forEach((mm, i) => {
     const n = i + 1;
     const p = node("div", "mishnah");
     p.id = `m${n}`;
-    p.append(node("span", "num", HEB_NUM(n)));
-    p.append(highlighted(mm.he, items.filter((x) => x.mishnah === n)));
+    // the mishnah, and beside it a button for each mefaresh the reader chose; their words open below
+    const main = node("div", "mbody");
+    main.append(node("span", "num", HEB_NUM(n)));
+    main.append(highlighted(mm.he, items.filter((x) => x.mishnah === n)));
     if (state.lang === "english" && mm.en) {
       const det = node("details", "en");
       det.append(node("summary", null, t().translation));
       const div = node("div");
       div.innerHTML = mm.en.replace(/<(?!\/?(b|i|br)\b)[^>]*>/gi, "");
       det.append(div);
-      p.append(det);
+      main.append(det);
     }
+    const side = node("div", "pbtns");
+    side.append(node("div", "mefbtns"));
+    p.append(main, side, node("div", "mefpanels"));
+    if (where) Object.assign(p.dataset, { book: where[1], chapter: where[2], mishnah: String(n) });
+    fillMefarshim(p);
     card.append(p);
   });
   card.addEventListener("click", (e) => {
@@ -678,8 +716,252 @@ function textColumn(data, items) {
     legend.append(node("span", "lq", t().legendQ), node("span", "lt", t().legendT));
     textCol.append(legend);
   }
+  textCol.append(node("p", "credit mefcredit", t().mefCredit));
   return textCol;
 }
+
+/* ---------- mefarshim on each mishnah, loaded live from Sefaria ---------- */
+
+// title: the Sefaria index of the commentary on that masechet ("Mishnah Berakhot", "Pirkei Avot");
+// linked: one arranged by its own sections, found through Sefaria's links from the perek
+const MEFARSHIM = [
+  { id: "rambam", group: "rishon", he: "רמב״ם", en: "Rambam", title: (m) => `Rambam on ${m}` },
+  { id: "rash", group: "rishon", he: "ר״ש משאנץ", en: "Rash MiShantz", title: (m) => `Rash MiShantz on ${m}` },
+  { id: "bartenura", group: "rishon", he: "ר״ע מברטנורא", en: "Bartenura", title: (m) => `Bartenura on ${m}` },
+  { id: "tyt", group: "acharon", he: "תוספות יום טוב", en: "Tosafot Yom Tov", title: (m) => `Tosafot Yom Tov on ${m}` },
+  { id: "ikar-tyt", group: "acharon", he: "עיקר תוספות יום טוב", en: "Ikar Tosafot Yom Tov", title: (m) => `Ikar Tosafot Yom Tov on ${m}` },
+  { id: "melekhet", group: "acharon", he: "מלאכת שלמה", en: "Melekhet Shelomoh", title: (m) => `Melekhet Shelomoh on ${m}` },
+  { id: "yachin", group: "acharon", he: "תפארת ישראל – יכין", en: "Tiferet Yisrael (Yachin)", linked: (m) => `Yachin on ${m}` },
+  { id: "rae", group: "acharon", he: "תוספות רבי עקיבא איגר", en: "Tosafot Rabbi Akiva Eiger", title: (m) => `Tosafot Rabbi Akiva Eiger on ${m}` },
+  { id: "lechem", group: "acharon", he: "לחם שמים", en: "Lechem Shamayim", title: (m) => `Lechem Shamayim on ${m}` },
+  { id: "rashash", group: "acharon", he: "רש״ש", en: "Rashash", title: (m) => `Rashash on ${m}` },
+  { id: "hon", group: "acharon", he: "הון עשיר", en: "Hon Ashir", title: (m) => `Hon Ashir on ${m}` },
+  { id: "kehati", group: "modern", he: "קהתי", en: "Kehati", title: (m) => `Kehati on ${m}` },
+  { id: "mey", group: "modern", he: "משנת ארץ ישראל", en: "Mishnat Eretz Yisrael", title: (m) => `Mishnat Eretz Yisrael on ${m}` },
+  { id: "english", group: "modern", he: "ביאור באנגלית", en: "English Explanation", title: (m) => `English Explanation of ${m}` },
+];
+const MEF_KEY = "mishna-mefarshim";
+let mefChosen = [];
+try { mefChosen = JSON.parse(localStorage.getItem(MEF_KEY) || "[]").filter((id) => MEFARSHIM.some((m) => m.id === id)); } catch (err) { mefChosen = []; }
+const chosenMefarshim = () => MEFARSHIM.filter((m) => mefChosen.includes(m.id));
+const mefName = (m) => (state.lang === "hebrew" ? m.he : m.en);
+
+// "ramban|Genesis|41" -> promise of {he: [[comment, ..] per pasuk], en: [..]}; rejects with "missing" (not on Sefaria) or "failed"
+const mefTexts = new Map();
+const mefStatus = new Map();  // "ramban|Genesis" -> "missing" | "failed"
+/** Sefaria's links from a chapter (one download, shared by every mefaresh found through them). */
+const chapterLinks = new Map();
+function loadLinks(book, chapter) {
+  const key = `${book}.${chapter}`;
+  if (!chapterLinks.has(key)) {
+    chapterLinks.set(key, fetch(`https://www.sefaria.org/api/links/${encodeURIComponent(key)}?with_text=0`)
+      .then((r) => { if (!r.ok) throw new Error("failed"); return r.json(); })
+      .catch((error) => { chapterLinks.delete(key); throw new Error(error.message === "missing" ? "missing" : "failed"); }));
+  }
+  return chapterLinks.get(key);
+}
+
+/** A mefaresh arranged by its own sections (e.g. by parasha): its comments linked to each pasuk of the chapter. */
+async function loadLinked(m, book, chapter) {
+  const links = (await loadLinks(book, chapter)).filter((l) => l.index_title === m.linked(book) && l.type === "commentary");
+  if (!links.length) throw new Error("missing");
+  const sections = new Map();  // "Meshekh Chokhmah, Miketz" -> promise of its comments
+  const out = { he: [], en: [] };
+  await Promise.all(links.map(async (l) => {
+    // "Yachin on Mishnah Berakhot 1:2:3" -> the section "Yachin on Mishnah Berakhot 1", then [2, 3] inside it
+    const at = (l.anchorRef || "").match(/:(\d+)/), where = (l.ref || "").match(/^(.+?) (\d+)((?::\d+)*)$/);
+    if (!at || !where) return;
+    const deeper = where[3].split(":").filter(Boolean).map(Number);
+    const section = deeper.length ? `${where[1]} ${where[2]}` : where[1];
+    const path = deeper.length ? deeper : [Number(where[2])];
+    if (!sections.has(section)) {
+      sections.set(section, fetch(`https://www.sefaria.org/api/v3/texts/${encodeURIComponent(section)}?version=hebrew`)
+        .then((r) => { if (!r.ok) throw new Error("failed"); return r.json(); })
+        .then((data) => ((data.versions || [])[0] || {}).text || []));
+    }
+    let text = await sections.get(section);
+    for (const k of path) text = Array.isArray(text) ? text[k - 1] : undefined;
+    const i = Number(at[1]) - 1;
+    const order = path.reduce((acc, k) => acc * 1000 + k, 0);
+    (Array.isArray(text) ? text.flat(Infinity) : [text]).filter((c) => typeof c === "string" && c.trim())
+      .forEach((c) => { (out.he[i] = out.he[i] || []).push({ n: order, c }); });
+  }));
+  // in the mefaresh's own order within each pasuk
+  out.he = Array.from(out.he, (list) => (list || []).sort((a, b) => a.n - b.n).map((x) => x.c));
+  return out;
+}
+
+function loadMefaresh(m, book, chapter) {
+  const key = `${m.id}|${book}|${chapter}`;
+  if (!mefTexts.has(key) && m.linked) {
+    mefTexts.set(key, loadLinked(m, book, chapter)
+      .then((out) => { mefStatus.delete(`${m.id}|${book}`); return out; })
+      .catch((error) => {
+        // no comment on this chapter is not "missing from the sefer": just nothing to show here
+        if (error.message === "missing") return { he: [], en: [] };
+        mefStatus.set(`${m.id}|${book}`, "failed");
+        mefTexts.delete(key);
+        document.querySelectorAll(`.mefpicker [data-status="${m.id}"]`).forEach(updateMefStatus);
+        throw error;
+      }));
+  }
+  if (!mefTexts.has(key)) {
+    const url = `https://www.sefaria.org/api/v3/texts/${encodeURIComponent(`${m.title(book)} ${chapter}`)}?version=hebrew&version=english`;
+    const perPasuk = (text) => (Array.isArray(text) ? text : []).map((v) =>
+      (Array.isArray(v) ? v.flat(Infinity) : [v]).filter((c) => typeof c === "string" && c.trim()));
+    mefTexts.set(key, fetch(url)
+      .catch(() => { throw new Error("failed"); })
+      .then((r) => { if (!r.ok) throw new Error(r.status === 404 || r.status === 400 ? "missing" : "failed"); return r.json(); })
+      .then((data) => {
+        if (data.error) throw new Error("missing");
+        const out = { he: [], en: [] };
+        for (const v of data.versions || []) if (out[v.language] && !out[v.language].length) out[v.language] = perPasuk(v.text);
+        mefStatus.delete(`${m.id}|${book}`);
+        return out;
+      })
+      .catch((error) => {
+        const why = error.message === "missing" ? "missing" : "failed";
+        mefStatus.set(`${m.id}|${book}`, why);
+        if (why === "failed") mefTexts.delete(key);  // try again next time
+        document.querySelectorAll(`.mefpicker [data-status="${m.id}"]`).forEach(updateMefStatus);
+        throw error;
+      }));
+  }
+  return mefTexts.get(key);
+}
+
+/** Sefaria's HTML, keeping only bold and italics and dropping footnotes; parsed inertly, copied as text. */
+function sefariaHtml(html) {
+  const out = document.createDocumentFragment();
+  const doc = new DOMParser().parseFromString(`<div>${html}</div>`, "text/html");
+  const keep = { b: "b", strong: "b", i: "i", em: "i" };
+  const walk = (from, to) => {
+    for (const n of from.childNodes) {
+      if (n.nodeType === Node.TEXT_NODE) { to.appendChild(document.createTextNode(n.nodeValue)); continue; }
+      if (n.nodeType !== Node.ELEMENT_NODE) continue;
+      const tag = n.tagName.toLowerCase();
+      if (tag === "sup" || (tag === "i" && n.classList.contains("footnote")) || tag === "script" || tag === "style") continue;
+      if (tag === "br") { to.appendChild(document.createTextNode(" ")); continue; }
+      if (keep[tag]) { const e = document.createElement(keep[tag]); walk(n, e); to.appendChild(e); } else walk(n, to);
+    }
+  };
+  if (doc.body.firstChild) walk(doc.body.firstChild, out);
+  return out;
+}
+
+/** (Re)build a pasuk's buttons and panels for the chosen mefarshim, keeping open the ones that were open. */
+function fillMefarshim(line, lang = state.lang) {
+  const chips = line.querySelector(".mefbtns"), panels = line.querySelector(".mefpanels");
+  if (!chips || !line.dataset.book) return;
+  const wasOpen = new Set([...panels.querySelectorAll(".mefpanel:not([hidden])")].map((p) => p.dataset.mef));
+  chips.textContent = "";
+  panels.textContent = "";
+  const { book, chapter } = line.dataset, i = Number(line.dataset.mishnah) - 1;
+  for (const m of chosenMefarshim()) {
+    const chipSlot = node("span"), panelSlot = node("div");
+    chipSlot.hidden = panelSlot.hidden = true;
+    chips.appendChild(chipSlot);
+    panels.appendChild(panelSlot);
+    loadMefaresh(m, book, chapter).then((text) => {
+      const hasEn = (text.en[i] || []).length > 0, hasHe = (text.he[i] || []).length > 0;
+      const en = hasEn && (lang === "english" || !hasHe);  // the other language when this one has none
+      const comments = (en ? text.en[i] : text.he[i]) || [];
+      if (!comments.length) return;
+      const toggle = node("button", "mefbtn", mefName(m));
+      toggle.type = "button";
+      toggle.title = t().mefOn(mefName(m), i + 1);
+      const panel = node("div", "mefpanel");
+      panel.dataset.mef = m.id;
+      panel.dir = en ? "ltr" : "rtl";
+      panel.lang = en ? "en" : "he";
+      panel.appendChild(node("div", "label", mefName(m)));
+      comments.forEach((c) => { const p = node("p"); p.appendChild(sefariaHtml(c)); panel.appendChild(p); });
+      panel.hidden = !wasOpen.has(m.id);
+      toggle.setAttribute("aria-expanded", String(!panel.hidden));
+      toggle.onclick = () => {
+        panel.hidden = !panel.hidden;
+        toggle.setAttribute("aria-expanded", String(!panel.hidden));
+      };
+      chipSlot.replaceWith(toggle);
+      panelSlot.replaceWith(panel);
+    }).catch(() => {});
+  }
+}
+
+function updateMefStatus(span) {
+  const box = span.closest(".text-col");
+  const book = box && box.dataset.book;
+  const why = book && mefStatus.get(`${span.dataset.status}|${book}`);
+  span.textContent = why ? ` — ${why === "missing" ? t().mefNotOnBook : t().mefFailed}` : "";
+}
+
+/** The text box's "more mefarshim" button, its checklist, and the button that opens them all. */
+function mefarshimTools() {
+  const open = node("button", "mefopen");
+  open.type = "button";
+  open.setAttribute("aria-expanded", "false");
+  const all = node("button", "allmef", t().showAllMef);
+  all.type = "button";
+  const picker = node("div", "mefpicker");
+  picker.hidden = true;
+  const label = () => {
+    open.textContent = mefChosen.length ? t().mefarshimN(mefChosen.length) : `＋ ${t().mefarshim}`;
+    all.hidden = !mefChosen.length;
+    all.textContent = t().showAllMef;
+  };
+  open.onclick = () => {
+    picker.hidden = !picker.hidden;
+    open.setAttribute("aria-expanded", String(!picker.hidden));
+  };
+  all.onclick = () => {
+    const body = all.closest(".text-col");
+    const shown = [...body.querySelectorAll(".mefpanel")];
+    const show = shown.some((p) => p.hidden);
+    shown.forEach((p) => { p.hidden = !show; });
+    body.querySelectorAll(".mefbtn").forEach((b) => b.setAttribute("aria-expanded", String(show)));
+    all.textContent = show ? t().hideAllMef : t().showAllMef;
+  };
+
+  picker.appendChild(node("p", "mefhint", t().mefPick));
+  const boxes = [];
+  for (const group of ["rishon", "acharon", "modern"]) {
+    const set = node("fieldset", "mefgroup");
+    set.appendChild(node("legend", null, t().mefGroups[group]));
+    for (const m of MEFARSHIM.filter((x) => x.group === group)) {
+      const item = node("label", "mefitem");
+      const box = document.createElement("input");
+      box.type = "checkbox";
+      box.value = m.id;
+      box.checked = mefChosen.includes(m.id);
+      boxes.push(box);
+      const status = node("span", "mefstatus");
+      status.dataset.status = m.id;
+      item.append(box, ` ${mefName(m)}`, status);
+      set.appendChild(item);
+    }
+    picker.appendChild(set);
+  }
+  const changed = () => {
+    mefChosen = boxes.filter((b) => b.checked).map((b) => b.value);
+    try { localStorage.setItem(MEF_KEY, JSON.stringify(mefChosen)); } catch (err) { /* private mode */ }
+    document.querySelectorAll(".mefopen").forEach((b) => { if (b !== open) b.textContent = mefChosen.length ? t().mefarshimN(mefChosen.length) : `＋ ${t().mefarshim}`; });
+    label();
+    document.querySelectorAll(".mishnah[data-book]").forEach((l) => fillMefarshim(l));
+  };
+  boxes.forEach((b) => { b.onchange = changed; });
+  const actions = node("div", "mefactions");
+  const clear = node("button", null, t().mefClear), done = node("button", null, t().mefDone);
+  clear.type = done.type = "button";
+  clear.onclick = () => { boxes.forEach((b) => { b.checked = false; }); changed(); };
+  done.onclick = () => { picker.hidden = true; open.setAttribute("aria-expanded", "false"); };
+  actions.append(clear, done);
+  picker.appendChild(actions);
+  // once the box is on the page, show which ones Sefaria has no text of for this sefer
+  requestAnimationFrame(() => picker.querySelectorAll(".mefstatus").forEach(updateMefStatus));
+  label();
+  return { open, all, picker };
+}
+
 
 /* ---------- quiz: multiple-choice questions on a perek, or a whole masechet (scripts/quiz.py) ----------
    The same game as the parasha quizzes on aliyah-yomit: a perek is a parasha, a masechet a sefer. */
