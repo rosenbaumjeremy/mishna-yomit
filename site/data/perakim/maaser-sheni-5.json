@@ -1,67 +1,1146 @@
 {
+ "date": "2026-12-10",
+ "hebrew_date": {
+  "hebrew": "ל׳ בְּכִסְלֵו תשפ״ז",
+  "english": "30 Kislev 5787"
+ },
  "masechet": "maaser-sheni",
  "perek": 5,
  "ref": "Mishnah Maaser Sheni 5",
  "mishnayot": [
   {
-   "he": "כֶּרֶם רְבָעִי, מְצַיְּנִין אוֹתוֹ בְּקוֹזְזוֹת אֲדָמָה, וְשֶׁל עָרְלָה בְּחַרְסִית, וְשֶׁל קְבָרוֹת בְּסִיד, וּמְמַחֶה וְשׁוֹפֵךְ. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל, בַּמֶּה דְבָרִים אֲמוּרִים, בַּשְּׁבִיעִית. וְהַצְּנוּעִים מַנִּיחִין אֶת הַמָּעוֹת וְאוֹמְרִים, כָּל הַנִּלְקָט מִזֶּה, יְהֵא מְחֻלָּל עַל הַמָּעוֹת הָאֵלּוּ:  ",
+   "he": "כֶּרֶם רְבָעִי, מְצַיְּנִין אוֹתוֹ בְּקוֹזְזוֹת אֲדָמָה, וְשֶׁל עָרְלָה בְּחַרְסִית, וְשֶׁל קְבָרוֹת בְּסִיד, וּמַמְחֶה וְשׁוֹפֵךְ. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: בַּמֶּה דְּבָרִים אֲמוּרִים? בַּשְּׁבִיעִית. וְהַצְּנוּעִים מַנִּיחִין אֶת הַמָּעוֹת, וְאוֹמְרִים: כָּל הַנִּלְקָט מִזֶּה, יְהֵא מְחֻלָּל עַל הַמָּעוֹת הָאֵלּוּ.",
    "en": "A vineyard in its fourth year, they mark it with clods of earth, and of orlah with potter's clay, and graves with lime which is dissolved and poured on. Rabban Shimon ben Gamaliel said: When does this apply? In the seventh year. The conscientious used to put down money and say: any fruit gathered from this vineyard may be exchanged for this money."
   },
   {
-   "he": "כֶּרֶם רְבָעִי הָיָה עוֹלֶה לִירוּשָׁלַיִם מַהֲלַךְ יוֹם אֶחָד לְכָל צָד. וְאֵיזוֹ הִיא תְחוּמָהּ, אֵילַת מִן הַדָּרוֹם וְעַקְרַבַּת מִן הַצָּפוֹן, לוֹד מִן הַמַּעֲרָב וְהַיַּרְדֵּן מִן הַמִּזְרָח. וּמִשֶּׁרַבּוּ הַפֵּרוֹת, הִתְקִינוּ שֶׁיְּהֵא נִפְדֶּה סָמוּךְ לַחוֹמָה. וּתְנַאי הָיָה הַדָּבָר, שֶׁאֵימָתַי שֶׁיִּרְצוּ, יַחֲזֹר הַדָּבָר לִכְמוֹת שֶׁהָיָה. רַבִּי יוֹסֵי אוֹמֵר, מִשֶּׁחָרַב בֵּית הַמִּקְדָּשׁ, הָיָה הַתְּנַאי הַזֶּה. וּתְנַאי הָיָה, אֵימָתַי שֶׁיִּבָּנֶה בֵּית הַמִּקְדָּשׁ, יַחֲזֹר הַדָּבָר לִכְמוֹת שֶׁהָיָה:  ",
+   "he": "כֶּרֶם רְבָעִי הָיָה עוֹלֶה לִירוּשָׁלַיִם מַהֲלַךְ יוֹם אֶחָד לְכָל צַד. וְאֵי זוֹ הִיא תְּחוּמָהּ? אֵילַת מִן הַדָּרוֹם, וְעַקְרְבַת מִן הַצָּפוֹן, לוּד מִן הַמַּעֲרָב, וְהַיַּרְדֵּן מִן הַמִּזְרָח. וּמִשֶּׁרַבּוּ הַפֵּרוֹת, הִתְקִינוּ שֶׁיְּהֵא נִפְדֶּה סָמוּךְ לַחוֹמָה. וּתְנַאי הָיָה הַדָּבָר, שֶׁאֵימָתַי שֶׁיִּרְצוּ, יַחֲזֹר הַדָּבָר לִכְמוֹת שֶׁהָיָה. רַבִּי יוֹסֵי אוֹמֵר: מִשֶּׁחָרַב בֵּית הַמִּקְדָּשׁ הָיָה הַתְּנַאי הַזֶּה, וּתְנַאי הָיָה, אֵימָתַי שֶׁיִּבָּנֶה בֵּית הַמִּקְדָּשׁ, יַחֲזֹר הַדָּבָר לִכְמוֹת שֶׁהָיָה.",
    "en": "[The produce of] a vineyard in its fourth year was brought up to Jerusalem within a distance of one day’s journey on each side. And what is the border [of a day’s journey on each side]? Eilat to the south, Akrabat on the north, Lod to the west, and the Jordan [river] to the east. When produce increased, it was decreed that it can be redeemed even if the vineyard was close to the wall. And there was a stipulation on this matter, that whenever it was so desired, the arrangement would be restored as it had been before. Rabbi Yose says: this was the stipulation after the Temple was destroyed, and the stipulation was that when the Temple should be rebuilt the arrangement would be restored as it had been before."
   },
   {
-   "he": "כֶּרֶם רְבָעִי, בֵּית שַׁמַּאי אוֹמְרִים, אֵין לוֹ חֹמֶשׁ וְאֵין לוֹ בִעוּר. וּבֵית הִלֵּל אוֹמְרִים, יֶשׁ לוֹ. בֵּית שַׁמַּאי אוֹמְרִים, יֶשׁ לוֹ פֶרֶט וְיֶשׁ לוֹ עוֹלְלוֹת, וְהָעֲנִיִּים פּוֹדִין לְעַצְמָן. וּבֵית הִלֵּל אוֹמְרִים, כֻּלּוֹ לַגָּת:  ",
+   "he": "כֶּרֶם רְבָעִי — בֵּית שַׁמַּאי אוֹמְרִים: אֵין לוֹ חֹמֶשׁ, וְאֵין לוֹ בִּעוּר; וּבֵית הִלֵּל אוֹמְרִים: יֶשׁ לוֹ. בֵּית שַׁמַּאי אוֹמְרִים: יֶשׁ לוֹ פֶּרֶט וְיֶשׁ לוֹ עוֹלֵלוֹת, וְהָעֲנִיִּים פּוֹדִין לְעַצְמָן; וּבֵית הִלֵּל אוֹמְרִים: כֻּלּוֹ לַגַּת.",
    "en": "[The grapes of] a vineyard in its fourth year:Bet Shammai says: the laws of the added fifth and removal do not apply to them; But Bet Hillel says: they do. Bet Shammai says: the laws of peret and the defective clusters apply to them, and the poor can redeem the grapes for themselves. But Bet Hillel says: all [of them] go to the wine-press."
   },
   {
-   "he": "כֵּיצַד פּוֹדִין נֶטַע רְבָעִי, מַנִּיחַ אֶת הַסַּל עַל פִּי שְׁלֹשָׁה, וְאוֹמֵר, כַּמָּה אָדָם רוֹצֶה לִפְדּוֹת לוֹ בְסֶלַע עַל מְנָת לְהוֹצִיא יְצִיאוֹת מִבֵּיתוֹ. וּמַנִּיחַ אֶת הַמָּעוֹת, וְאוֹמֵר, כָּל הַנִּלְקָט מִזֶּה, מְחֻלָּל עַל הַמָּעוֹת הָאֵלּוּ בְּכָךְ וְכָךְ סַלִּים בְּסָלַע:  ",
+   "he": "כֵּיצַד פּוֹדִין נֶטַע רְבָעִי? מַנִּיחַ אֶת הַסַּל עַל פִּי שְׁלֹשָׁה, וְאוֹמֵר: כַּמָּה אָדָם רוֹצֶה לִפְדּוֹת לוֹ בְּסֶלַע, עַל מְנָת לְהוֹצִיא יְצִיאוֹת מִבֵּיתוֹ? וּמַנִּיחַ אֶת הַמָּעוֹת, וְאוֹמֵר: כָּל הַנִּלְקָט מִזֶּה מְחֻלָּל עַל הַמָּעוֹת הָאֵלּוּ, בְּכָךְ וְכָךְ סַלִּים בְּסֶלַע.",
    "en": "How does one redeem the fruit of a plant in its fourth year? The owner puts down a basket in the presence of three [people] and says: “How many such baskets would a man wish to redeem for himself for a sela on condition that the costs [to produce the fruit] shall be on his house? And then he puts down the money and says: “Whatever shall be picked from this plant may it be exchanged for this money at the price of so many baskets for a sela.”"
   },
   {
-   "he": "וּבַשְּׁבִיעִית, פּוֹדֵהוּ בְשָׁוְיוֹ. וְאִם הָיָה הַכֹּל מֻפְקָר, אֵין לוֹ אֶלָּא שְׂכַר לְקִיטָה. הַפּוֹדֶה נֶטַע רְבָעִי שֶׁלּוֹ, מוֹסִיף עָלָיו חֲמִשִּׁיתוֹ, בֵּין שֶׁהוּא שֶׁלּוֹ וּבֵין שֶׁנִּתַּן לוֹ בְּמַתָּנָה:  ",
+   "he": "וּבַשְּׁבִיעִית פּוֹדֵהוּ בְּשָׁוְיוֹ. וְאִם הָיָה הַכֹּל מֻפְקָר, אֵין לוֹ אֶלָּא שְׂכַר לְקִיטָה. הַפּוֹדֶה נֶטַע רְבָעִי שֶׁלּוֹ, מוֹסִיף עָלָיו חֲמִישִׁיתוֹ, בֵּין שֶׁהוּא שֶׁלּוֹ וּבֵין שֶׁנִּתַּן לוֹ בְּמַתָּנָה.",
    "en": "But in the seventh year he must redeem it for its full value. If [in other years] it had all been made ownerless property, the person [who redeems it] can only claim the cost of picking it. One who redeems his own plant in its fourth year, he must add a fifth of its value, whether the fruit was his own or was given him as a gift."
   },
   {
-   "he": "עֶרֶב יוֹם טוֹב הָרִאשׁוֹן שֶׁל פֶּסַח שֶׁל רְבִיעִית וְשֶׁל שְׁבִיעִית, הָיָה בִעוּר. כֵּיצַד הָיָה בִעוּר, נוֹתְנִין תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר לַבְּעָלִים, וּמַעֲשֵׂר רִאשׁוֹן לִבְעָלָיו, וּמַעֲשַׂר עָנִי לִבְעָלָיו. וּמַעֲשֵׂר שֵׁנִי וְהַבִּכּוּרִים מִתְבַּעֲרִים בְּכָל מָקוֹם. רַבִּי שִׁמְעוֹן אוֹמֵר, הַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים כַּתְּרוּמָה. הַתַּבְשִׁיל, בֵּית שַׁמַּאי אוֹמְרִים, צָרִיךְ לְבַעֵר. וּבֵית הִלֵּל אוֹמְרִים, הֲרֵי הוּא כִּמְבֹעָר:  ",
+   "he": "עֶרֶב יוֹם טוֹב הָרִאשׁוֹן שֶׁל פֶּסַח, שֶׁל רְבִיעִית וְשֶׁל שְׁבִיעִית, הָיָה בִּעוּר. כֵּיצַד הָיָה בִּעוּר? נוֹתְנִין תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר לַבְּעָלִים, וּמַעֲשֵׂר רִאשׁוֹן לִבְעָלָיו, וּמַעֲשַׂר עָנִי לִבְעָלָיו. וּמַעֲשֵׂר שֵׁנִי וְהַבִּכּוּרִים מִתְבַּעֲרִים בְּכָל מָקוֹם. רַבִּי שִׁמְעוֹן אוֹמֵר: הַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים כַּתְּרוּמָה. הַתַּבְשִׁיל — בֵּית שַׁמַּאי אוֹמְרִים: צָרִיךְ לְבַעֵר; וּבֵית הִלֵּל אוֹמְרִים: הֲרֵי הוּא כִּמְבֹעָר.",
    "en": "On the eve of the first [others read “last”] festival-day of Pesah in the fourth and in the seventh [years of the sabbatical cycle] the removal was performed. Terumah and the terumah of tithe were given to their owners, the first tithe was given to its owner, the tithe of the poor to its owner, and maaser sheni and first-fruits were removed in every place. Rabbi Shimon says: first-fruits were given to the priests like terumah. As for a cooked dish [with maaser sheni in it]: Bet Shammai says: it must be removed. But Bet Hillel say: lo, it may be considered as already removed."
   },
   {
-   "he": "מִי שֶׁהָיוּ לוֹ פֵרוֹת בַּזְּמָן הַזֶּה וְהִגִּיעָה שְׁעַת הַבִּעוּר, בֵּית שַׁמַּאי אוֹמְרִים, צָרִיךְ לְחַלְּלָן עַל הַכֶּסֶף. וּבֵית הִלֵּל אוֹמְרִים, אֶחָד שֶׁהֵן כֶּסֶף וְאֶחָד שֶׁהֵן פֵּרוֹת:  ",
+   "he": "מִי שֶׁהָיוּ לוֹ פֵּרוֹת בַּזְּמַן הַזֶּה, וְהִגִּיעָה שָׁעַת הַבִּעוּר — בֵּית שַׁמַּאי אוֹמְרִים: צָרִיךְ לְחַלְּלָן עַל הַכֶּסֶף; וּבֵית הִלֵּל אוֹמְרִים: אֶחָד שֶׁהֵן כֶּסֶף וְאֶחָד שֶׁהֵן פֵּרוֹת.",
    "en": "One who had produce at this time and the time of removal arrived:Bet Shammai says: he must exchange it for money. But Bet Hillel says: it is all the same whether it becomes money or it remains fruit."
   },
   {
-   "he": "אָמַר רַבִּי יְהוּדָה, בָּרִאשׁוֹנָה הָיוּ שׁוֹלְחִין אֵצֶל בַּעֲלֵי בָתִּים שֶׁבַּמְּדִינוֹת, מַהֲרוּ וְהַתְקִינוּ אֶת פֵּרוֹתֵיכֶם עַד שֶׁלֹּא תַגִּיעַ שְׁעַת הַבִּעוּר. עַד שֶׁבָּא רַבִּי עֲקִיבָא וְלִמֵּד, שֶׁכָּל הַפֵּרוֹת שֶׁלֹּא בָאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, פְּטוּרִים מִן הַבִּעוּר:  ",
+   "he": "אָמַר רַבִּי יְהוּדָה: בָּרִאשׁוֹנָה הָיוּ שׁוֹלְחִין אֵצֶל בַּעֲלֵי בָתִּים שֶׁבַּמְּדִינוֹת: מַהֲרוּ וְהַתְקִינוּ אֶת פֵּרוֹתֵיכֶם, עַד שֶׁלֹּא תַּגִּיעַ שָׁעַת הַבִּעוּר. עַד שֶׁבָּא רַבִּי עֲקִיבָא וְלִמֵּד: שֶׁכָּל הַפֵּרוֹת שֶׁלֹּא בָּאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, פְּטוּרִים מִן הַבִּעוּר.",
    "en": "Rabbi Judah said: in early times they used to send to householders in the provinces [saying:] “Hasten to set right your produce before the time of removal arrives,” until Rabbi Akiva came and taught that all produce which has not reached the time of tithing is exempt from the removal."
   },
   {
-   "he": "מִי שֶׁהָיוּ פֵרוֹתָיו רְחוֹקִים מִמֶּנּוּ, צָרִיךְ לִקְרוֹא לָהֶם שֵׁם. מַעֲשֶׂה בְרַבָּן גַּמְלִיאֵל וְהַזְּקֵנִים שֶׁהָיוּ בָאִין בִּסְפִינָה, אָמַר רַבָּן גַּמְלִיאֵל, עִשּׂוּר שֶׁאֲנִי עָתִיד לָמוֹד, נָתוּן לִיהוֹשֻׁעַ, וּמְקוֹמוֹ מֻשְׂכָּר לוֹ. עִשּׂוּר אַחֵר שֶׁאֲנִי עָתִיד לָמֹד, נָתוּן לַעֲקִיבָא בֶן יוֹסֵף שֶׁיִּזְכֶּה בוֹ לָעֲנִיִּים, וּמְקוֹמוֹ מֻשְׂכָּר לוֹ. אָמַר רַבִּי יְהוֹשֻׁעַ, עִשּׂוּר שֶׁאֲנִי עָתִיד לָמוֹד נָתוּן לְאֶלְעָזָר בֶּן עֲזַרְיָה, וּמְקוֹמוֹ מֻשְׂכָּר לוֹ. וְנִתְקַבְּלוּ זֶה מִזֶּה שָׂכָר:  ",
+   "he": "מִי שֶׁהָיוּ פֵּרוֹתָיו רְחוֹקִים מִמֶּנּוּ, צָרִיךְ לִקְרוֹא לָהֶם שֵׁם. מַעֲשֶׂה בְּרַבָּן גַּמְלִיאֵל וְהַזְּקֵנִים שֶׁהָיוּ בָּאִין בִּסְפִינָה, אָמַר רַבָּן גַּמְלִיאֵל: עִשּׂוּר שֶׁאֲנִי עָתִיד לָמֹד נָתוּן לִיהוֹשֻׁעַ, וּמְקוֹמוֹ מֻשְׂכָּר לוֹ; עִשּׂוּר אַחֵר שֶׁאֲנִי עָתִיד לָמֹד, נָתוּן לַעֲקִיבָא בֶּן יוֹסֵף שֶׁיִּזְכֶּה בּוֹ לָעֲנִיִּים, וּמְקוֹמוֹ מֻשְׂכָּר לוֹ. אָמַר רַבִּי יְהוֹשֻׁעַ: עִשּׂוּר שֶׁאֲנִי עָתִיד לָמֹד נָתוּן לְאֶלְעָזָר בֶּן עֲזַרְיָה, וּמְקוֹמוֹ מֻשְׂכָּר לוֹ. וְנִתְקַבְּלוּ זֶה מִזֶּה שָׂכָר.",
    "en": "One whose produce was far away from him, he must call it by name. Once it happened that Rabban Gamaliel and the elders were traveling by ship, and Rabban Gamaliel said: “The tithe which I shall measure out in the future is given to Joshua, and the place which it is in is leased to him. The other tithe which I shall measure out in the future is given to Akiva ben Joseph that he may hold it for the poor, and the place which it is in is leased to him.” Rabbi Joshua said: “The tithe [taken from terumah] which I shall measure out is given to Elazar ben Azariah, and the place which it is in is leased to him,” and they each received rent one from another."
   },
   {
-   "he": "בַּמִּנְחָה בְיוֹם טוֹב הָאַחֲרוֹן הָיוּ מִתְוַדִּין. כֵּיצַד הָיָה הַוִּדּוּי, בִּעַרְתִּי הַקֹּדֶשׁ מִן הַבַּיִת (דברים כו), זֶה מַעֲשֵׂר שֵׁנִי וְנֶטַע רְבָעִי. נְתַתִּיו לַלֵּוִי, זֶה מַעְשַׂר לֵוִי. וְגַם נְתַתִּיו, זוֹ תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר. לַגֵּר לַיָּתוֹם וְלָאַלְמָנָה, זֶה מַעֲשַׂר עָנִי, הַלֶּקֶט וְהַשִּׁכְחָה וְהַפֵּאָה, אַף עַל פִּי שֶׁאֵינָן מְעַכְּבִין אֶת הַוִּדּוּי. מִן הַבַּיִת, זוֹ חַלָּה:  ",
+   "he": "בַּמִּנְחָה בְּיוֹם טוֹב הָאַחֲרוֹן הָיוּ מִתְוַדִּין. כֵּיצַד הָיָה הַוִּדּוּי? \"בִּעַרְתִּי הַקֹּדֶשׁ מִן־הַבַּיִת\" (דברים כו, יג) — זֶה מַעֲשֵׂר שֵׁנִי וְנֶטַע רְבָעִי. \"נְתַתִּיו לַלֵּוִי\" — זֶה מַעֲשַׂר לֵוִי. \"וְגַם נְתַתִּיו\" — זוֹ תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר. \"לַגֵּר לַיָּתוֹם וְלָאַלְמָנָה\" — זֶה מַעֲשַׂר עָנִי, הַלֶּקֶט וְהַשִּׁכְחָה וְהַפֵּאָה, אַף עַל פִּי שֶׁאֵינָן מְעַכְּבִין אֶת הַוִּדּוּי. \"מִן־הַבַּיִת\" — זוֹ חַלָּה.",
    "en": "At minhah on the last festival day they would make the confession. How was the confession made? “I have cleared out the holy portion from the house” this refers to maaser sheni and the fruit of plants in their fourth year. “I have given them to the Levite” this refers to the tithe of the levites. “And also I have given them” this refers to terumah and the terumah of tithe. “To the stranger, to the orphans, and to the widow” this refers to the tithe of the poor, gleanings, forgotten sheaves, and the corners of the field, even though these do not prevent [one from making] the confession. “Out of the house” this refers to hallah."
   },
   {
-   "he": "כְּכָל מִצְוָתְךָ אֲשֶׁר צִוִּיתָנִי (שם), הָא אִם הִקְדִּים מַעֲשֵׂר שֵׁנִי לָרִאשׁוֹן, אֵינוֹ יָכוֹל לְהִתְוַדּוֹת. לֹא עָבַרְתִּי מִמִּצְוֹתֶיךָ, לֹא הִפְרַשְׁתִּי מִמִּין עַל שֶׁאֵינוֹ מִינוֹ, וְלֹא מִן הַתָּלוּשׁ עַל הַמְחֻבָּר, וְלֹא מִן הַמְחֻבָּר עַל הַתָּלוּשׁ, וְלֹא מִן הֶחָדָשׁ עַל הַיָּשָׁן, וְלֹא מִן הַיָּשָׁן עַל הֶחָדָשׁ. וְלֹא שָׁכָחְתִּי, לֹא שָׁכַחְתִּי מִלְּבָרֶכְךָ וּמִלְּהַזְכִּיר שִׁמְךָ עָלָיו:  ",
+   "he": "\"כְּכָל־מִצְוָתְךָ אֲשֶׁר צִוִּיתָנִי\" (דברים כו, יג) — הָא אִם הִקְדִּים מַעֲשֵׂר שֵׁנִי לָרִאשׁוֹן, אֵינוֹ יָכוֹל לְהִתְוַדּוֹת. \"לֹא־עָבַרְתִּי מִמִּצְוֹתֶיךָ\" — לֹא הִפְרַשְׁתִּי מִמִּין עַל שֶׁאֵינוֹ מִינוֹ, וְלֹא מִן הַתָּלוּשׁ עַל הַמְחֻבָּר, וְלֹא מִן הַמְחֻבָּר עַל הַתָּלוּשׁ, וְלֹא מִן הֶחָדָשׁ עַל הַיָּשָׁן, וְלֹא מִן הַיָּשָׁן עַל הֶחָדָשׁ. \"וְלֹא שָׁכָחְתִּי\" — לֹא שָׁכַחְתִּי מִלְּבָרֶכְךָ וּמִלְּהַזְכִּיר שִׁמְךָ עָלָיו.",
    "en": "“According to all Your commandments which You have commanded me,” thus, if he took out maaser sheni before the first tithe he cannot make the confession. “I have not transgressed any of Your commandments” I have not set apart [tithes] from one kind for a different kind, nor from plucked [produce] for [produce still] joined [to the soil], nor from new [produce] for old [produce], nor from old [produce] for new. “Neither have I forgotten” I have not forgotten to bless You, nor to make mention of Your name over it."
   },
   {
-   "he": "לֹא אָכַלְתִּי בְאֹנִי מִמֶּנּוּ (שם), הָא אִם אֲכָלוֹ בַאֲנִינָה אֵינוֹ יָכוֹל לְהִתְוַדּוֹת. וְלֹא בִעַרְתִּי מִמֶּנּוּ בְּטָמֵא, הָא אִם הִפְרִישׁוֹ בְטֻמְאָה אֵינוֹ יָכוֹל לְהִתְוַדּוֹת. וְלֹא נָתַתִּי מִמֶּנּוּ לְמֵת, לֹא לָקַחְתִּי מִמֶּנּוּ אָרוֹן וְתַכְרִיכִים לְמֵת, וְלֹא נְתַתִּיו לְאוֹנְנִים אֲחֵרִים. שָׁמַעְתִּי בְקוֹל ה' אֱלֹהָי, הֲבֵאתִיו לְבֵית הַבְּחִירָה. עָשִׂיתִי כְּכֹל אֲשֶׁר צִוִּיתָנִי, שָׂמַחְתִּי וְשִׂמַּחְתִּי בוֹ:  ",
+   "he": "\"לֹא־אָכַלְתִּי בְאֹנִי מִמֶּנּוּ\" (שם שם, יד) — הָא אִם אֲכָלוֹ בַּאֲנִינָה, אֵינוֹ יָכוֹל לְהִתְוַדּוֹת. \"וְלֹא־בִעַרְתִּי מִמֶּנּוּ בְּטָמֵא\" — הָא אִם הִפְרִישׁוֹ בְּטֻמְאָה, אֵינוֹ יָכוֹל לְהִתְוַדּוֹת. \"וְלֹא־נָתַתִּי מִמֶּנּוּ לְמֵת\" — לֹא לָקַחְתִּי מִמֶּנּוּ אָרוֹן וְתַכְרִיכִים לְמֵת, וְלֹא נְתַתִּיו לְאוֹנְנִים אֲחֵרִים. \"שָׁמַעְתִּי בְּקוֹל ה' אֱלֹהָי\" — הֲבֵאתִיו לְבֵית הַבְּחִירָה. \"עָשִׂיתִי כְּכֹל אֲשֶׁר צִוִּיתָנִי\" — שָׂמַחְתִּי וְשִׂמַּחְתִּי בּוֹ.",
    "en": "“I have not eaten from it in my mourning” thus, if he had eaten it in his mourning (aninut), he cannot make the confession. “Neither have I removed any of it when unclean” thus, if he had removed it in uncleanness he cannot make the confession. “And I have not given any of it to the dead” I have not used any of it for a coffin or shrouds for the dead, and I have not given any of it to other mourners. “I have listened to the voice of the Lord my God” I have brought it to the chosen house. “I have done just as you commanded me I have rejoiced and made others rejoice."
   },
   {
-   "he": "הַשְׁקִיפָה מִמְּעוֹן קָדְשְׁךָ מִן הַשָּׁמַיִם (דברים כו, טו), עָשִׂינוּ מַה שֶׁגָּזַרְתָּ עָלֵינוּ, אַף אַתָּה עֲשֵׂה מַה שֶׁהִבְטַחְתָּנוּ, הַשְׁקִיפָה מִמְּעוֹן קָדְשְׁךָ מִן הַשָּׁמַיִם וּבָרֵךְ אֶת עַמְּךָ אֶת יִשְׂרָאֵל בְּבָנִים וּבְבָנוֹת. וְאֵת הָאֲדָמָה אֲשֶׁר נָתַתָּה לָנוּ, בְּטַל וּבְמָטָר וּבְוַלְדוֹת בְּהֵמָה. כַּאֲשֶׁר נִשְׁבַּעְתָּ לַאֲבוֹתֵינוּ אֶרֶץ זָבַת חָלָב וּדְבָשׁ, כְּדֵי שֶׁתִּתֵּן טַעַם בַּפֵּרוֹת:  ",
+   "he": "\"הַשְׁקִיפָה מִמְּעוֹן קָדְשְׁךָ מִן־הַשָּׁמַיִם\" (שם שם, טו) — עָשִׂינוּ מַה שֶּׁגָּזַרְתָּ עָלֵינוּ, אַף אַתָּה עֲשֵׂה מַה שֶּׁהִבְטַחְתָּנוּ: \"הַשְׁקִיפָה מִמְּעוֹן קָדְשְׁךָ מִן־הַשָּׁמַיִם וּבָרֵךְ אֶת־עַמְּךָ אֶת־יִשְׂרָאֵל\" — בְּבָנִים וּבְבָנוֹת. \"וְאֵת הָאֲדָמָה אֲשֶׁר נָתַתָּה לָנוּ\" — בְּטַל וּבְמָטָר וּבְוַלְדוֹת בְּהֵמָה. \"כַּאֲשֶׁר נִשְׁבַּעְתָּ לַאֲבוֹתֵינוּ אֶרֶץ זָבַת חָלָב וּדְבָשׁ\" — כְּדֵי שֶׁתִּתֵּן טַעַם בַּפֵּרוֹת.",
    "en": "“Look down from Your holy abode, from heaven” We have done what You decreed upon us, You too do what You have promised us. “Look down from Your holy abode, from heaven, and bless Your people Israel” with sons and daughters. “And the land which You have given us” with dew and rain and with offspring of cattle. “As You swore to our fathers, a land flowing with milk and honey” that You may give a good taste to the produce."
   },
   {
-   "he": "מִכָּאן אָמְרוּ, יִשְׂרָאֵל וּמַמְזֵרִים מִתְוַדִּים, אֲבָל לֹא גֵרִים וְלֹא עֲבָדִים מְשֻׁחְרָרִים, שֶׁאֵין לָהֶם חֵלֶק בָּאָרֶץ. רַבִּי מֵאִיר אוֹמֵר, אַף לֹא כֹהֲנִים וּלְוִיִּם, שֶׁלֹּא נָטְלוּ חֵלֶק בָּאָרֶץ. רַבִּי יוֹסֵי אוֹמֵר, יֵשׁ לָהֶם עָרֵי מִגְרָשׁ:  ",
+   "he": "מִכָּאן אָמְרוּ: יִשְׂרָאֵל וּמַמְזֵרִים מִתְוַדִּים, אֲבָל לֹא גֵּרִים וְלֹא עֲבָדִים מְשֻׁחְרָרִים, שֶׁאֵין לָהֶם חֵלֶק בָּאָרֶץ. רַבִּי מֵאִיר אוֹמֵר: אַף לֹא כֹּהֲנִים וּלְוִיִּם, שֶׁלֹּא נָטְלוּ חֵלֶק בָּאָרֶץ. רַבִּי יוֹסֵי אוֹמֵר: יֵשׁ לָהֶם עָרֵי מִגְרָשׁ.",
    "en": "From here they said that Israelites and mamzerim may make the confession, but not converts, nor freed slaves, since they have no inheritance in the land. Rabbi Meir says: neither do priests and Levites since they did not take a share of the land. Rabbi Yose says: they have the Levitical cities."
   },
   {
-   "he": "יוֹחָנָן כֹּהֵן גָּדוֹל הֶעֱבִיר הוֹדָיוֹת הַמַּעֲשֵׂר. אַף הוּא בִּטֵּל אֶת הַמְעוֹרְרִים, וְאֶת הַנּוֹקְפִים. וְעַד יָמָיו הָיָה פַטִּישׁ מַכֶּה בִירוּשָׁלָיִם, וּבְיָמָיו אֵין אָדָם צָרִיךְ לִשְׁאוֹל עַל הַדְּמָאי:  ",
+   "he": "יוֹחָנָן כֹּהֵן גָּדוֹל הֶעֱבִיר הוֹדָיוֹת הַמַּעֲשֵׂר. אַף הוּא בִּטֵּל אֶת הַמְעוֹרְרִים, וְאֶת הַנּוֹקְפִים. וְעַד יָמָיו הָיָה פַּטִּישׁ מַכֶּה בִּירוּשָׁלַיִם. וּבְיָמָיו אֵין אָדָם צָרִיךְ לִשְׁאוֹל עַל הַדְּמַאי.",
    "en": "Yohanan the high priest stopped [the recitation] of the confession of the tithes. He also abolished the “wakers” and the “strikers.” Until his days the hammer used to beat in Jerusalem. And in his days one did not have to ask about demai."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1: Fourth-year and orlah fruit are marked with earth, clay or lime on graves; Rabban Shimon ben Gamliel limits this to the seventh year, and the scrupulous place coins in advance.\nMishnah 2: Fourth-year fruit was brought up to Jerusalem from a day's distance, then redeemed even by the wall, on condition, with Rabbi Yose on the timing.\nMishnah 3: Beit Shammai and Beit Hillel dispute chomesh, biur, perat and olelot in fourth-year fruit.\nMishnayot 4–5: Fourth-year fruit is redeemed by assessment of three and by a declaration over coins; in the seventh year at its value, and the redeemer adds a fifth.\nMishnayot 6–9: The biur on the eve of Pesach, the cooked dish, redemption at the present time, Rabbi Akiva on produce not yet at the time of tithing, and Rabban Gamliel's naming of the tithes on the ship.\nMishnayot 10–15: The declaration of the tithe at minchah on the last festival day, its conditions, who may recite it, and the enactments of Yochanan the High Priest.",
+  "topics": [
+   {
+    "term": "Kerem revai (fourth-year fruit)",
+    "explanation": "Fruit of a tree in its fourth year after planting is holy, like second tithe: the owner eats it in Jerusalem, or redeems it and brings the money up to Jerusalem. The mishnah opens with the rule for marking such a vineyard so no one eats from it unredeemed.",
+    "mishnah": 1,
+    "anchors": [
+     "כרם רבעי"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:1:1",
+     "quote": "ודינו שיאכלוהו בעליו בירושלים כמו מעשר שני"
+    }
+   },
+   {
+    "term": "Marking orlah and graves (tziyun)",
+    "explanation": "Each prohibition is marked by a different sign: fourth-year fruit with clods of earth, orlah with potter's clay, graves with lime that is dissolved in water and poured over the grave. Bartenura explains the sign by the nature of the prohibition: fourth-year fruit may be enjoyed after redemption, like earth that gives produce, while orlah may not, like clay that grows nothing.",
+    "mishnah": 1,
+    "anchors": [
+     "ושל קברות בסיד"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:1:3",
+     "quote": "סִימָנָא כְּחַרְסִית זוֹ דְּלֵית בָּהּ הֲנָאָה דִּכְשֶׁזּוֹרְעִים בָּהּ אֵינָהּ מוֹצִיאָה כְדֵי נְפִילָה, אַף זוֹ אֵין בָּהּ הֲנָאָה"
+    }
+   },
+   {
+    "term": "Hatzenu'im (the scrupulous) and the redemption in advance",
+    "explanation": "Rabban Shimon ben Gamliel limits the need for markings to the seventh year, when everything is ownerless and anyone may take. The scrupulous would place coins first and declare that whatever is picked is redeemed on them. Bartenura explains that these are people who are careful with themselves.",
+    "mishnah": 1,
+    "anchors": [
+     "והצנועים מניחין את המעות"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:1:9",
+     "quote": "הַמְדַקְדְּקִים עַל עַצְמָם, כְּשֶׁהָיָה לָהֶם כֶּרֶם רְבָעִי בַּשְּׁבִיעִית הָיוּ מַנִּיחִין הַמָּעוֹת קֹדֶם לְקִיטָה, וְאוֹמְרִים כָּל הַנִּלְקָט לִכְשֶׁיִּהְיֶה נִלְקַט יְהֵא מְחֻלָּל עַל זֶה"
+    }
+   },
+   {
+    "term": "Bringing it up versus redeeming near the wall",
+    "explanation": "Originally the fruit itself had to be brought to Jerusalem from within a day's walk, to adorn its markets with fruit. When fruit became plentiful, the Sages allowed redemption even next to the wall, with a condition that the law could revert.",
+    "mishnah": 2,
+    "anchors": [
+     "הִתְקִינוּ שֶׁיְּהֵא נִפְדֶּה סָמוּךְ לַחוֹמָה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:2:1",
+     "quote": "מה שנתחייב להעלות מכרם רבעי לירושלים הוא מה שהוא קרוב לירושלים מהלך יום או פחות כדי לעטר שוקי ירושלים בפירות"
+    }
+   },
+   {
+    "term": "The dispute of Beit Shammai and Beit Hillel on fourth-year fruit",
+    "explanation": "Beit Hillel learn fourth-year fruit from second tithe by the same word 'kodesh', so it takes a fifth and has biur, and treat it as God's property, so the whole crop goes to the winepress. Beit Shammai treat it as the owner's property, so perat and olelot are left for the poor, who redeem for themselves.",
+    "mishnah": 3,
+    "anchors": [
+     "אֵין לוֹ חֹמֶשׁ"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:3:1",
+     "quote": "ב\"ה דרשי קדש קדש ואומרים כמו שמי שפדה מע\"ש שלו יוסיף חומש וחייב בביעור כמו שיתבאר בזה הפרק כמו כן הדין בכרם רבעי וב\"ש לא דרשי קדש קדש אבל אומרים כיון שלא נתבאר בתורה זה הדין לא נחייב אותו בו. וכמו כן אומרים ב\"ה מעשר ממון גבוה הוא"
+    }
+   },
+   {
+    "term": "Biur of the tithes",
+    "explanation": "On the eve of the first day of Pesach of the fourth and seventh years, one removes the holy gifts from the house: terumah and tithes are given to their owners, while second tithe and first fruits are destroyed. Rambam explains that biur means the produce is to be given out or destroyed so that none remains.",
+    "mishnah": 6,
+    "anchors": [
+     "הָיָה בִּעוּר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:6:1",
+     "quote": "וענין מתבערים שיתבערו ויאבדו אותן הפירו' עד שלא ימצא מהם אצלו וברשותו כלל"
+    }
+   },
+   {
+    "term": "The vidui ma'aser (the declaration)",
+    "explanation": "At minchah on the last day of the festival one made the declaration of Devarim 26. The mishnah reads each phrase as one of the gifts. Bartenura notes that it was not made on the first day immediately after the biur, so that one would have something to eat on the festival.",
+    "mishnah": 10,
+    "anchors": [
+     "בַּמִּנְחָה בְּיוֹם טוֹב הָאַחֲרוֹן הָיוּ מִתְוַדִּין"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:10:1",
+     "quote": "כְּדֵי שֶׁיִּהְיֶה לוֹ מַה יֹּאכַל בָּרֶגֶל"
+    }
+   },
+   {
+    "term": "Yochanan Kohen Gadol's reforms",
+    "explanation": "Yochanan the High Priest abolished the declaration of the tithe and the me'orerim and nokefim. Bartenura explains that Ezra penalised the Levites by having the tithe given to the kohanim, so one could no longer say 'and also I gave it to the Levite'.",
+    "mishnah": 15,
+    "anchors": [
+     "הֶעֱבִיר הוֹדָיוֹת הַמַּעֲשֵׂר"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:15:2",
+     "quote": "לְפִי שֶׁעֶזְרָא קָנַס אֶת הַלְּוִיִּם שֶׁלֹּא יִתְּנוּ לָהֶם מַעֲשֵׂר, כְּשֶׁעָלָה מִן הַגּוֹלָה וּבְנֵי לֵוִי לֹא עָלוּ עִמּוֹ, וְצִוָּה שֶׁיִּתְּנוּ הַמַּעֲשֵׂר לַכֹּהֲנִים. וְיוֹחָנָן כֹּהֵן גָּדוֹל בִּטֵּל הַוִּדּוּי, כֵּיוָן שֶׁאֵינוֹ יָכוֹל לוֹמַר וְגַם נְתַתִּיו לַלֵּוִי"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why is orlah mentioned after revai?",
+    "pasuk": {
+     "text": "ושל ערלה בחרסית",
+     "ref": "Mishnah Maaser Sheni 5:1",
+     "label": "Mishnah Maaser Sheni 5:1"
+    },
+    "question": "Orlah comes earlier in time than fourth-year fruit, and its prohibition is stricter. Why does the mishnah, in a chapter on fourth-year fruit, list the marking of orlah second?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:1:2",
+      "quote": "קצת קשה דלא נקט ערלה תחלה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Because this chapter is primarily about fourth-year fruit, and orlah appears only incidentally, together with the marking.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:1:2",
+        "quote": "הואיל ולא נשנה בכאן אלא אגב"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing R. Shlomo Sirilio, gives the same reason: the main subject of the chapter is fourth-year fruit.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:1:1",
+        "quote": "דעיקר פירקין הוא כרם רבעי ואגב תני נמי ציון דערלה"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir, from the Yerushalmi: the signs go in order of duration, since the marking of fourth-year fruit lasts only for the moment, orlah's longer, and a grave's the longest.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Maaser Sheni 5:1:1",
+        "quote": "של ערלה בחרסית, בחוורא, שהוא יותר מכן (פי' שהוא לשלשה שנים). ושל קברות בסיד, דהוא יותר מכן (פי' שהוא לעולם). ובזה מובן הטעם שלא הקדים ערלה לרבעי"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why the mishnah is ordered as it is.",
+    "mishnah": 1,
+    "anchors": [
+     "ושל ערלה בחרסית"
+    ]
+   },
+   {
+    "title": "How can the scrupulous redeem ownerless fruit?",
+    "pasuk": {
+     "text": "והצנועים מניחין את המעות",
+     "ref": "Mishnah Maaser Sheni 5:1",
+     "label": "Mishnah Maaser Sheni 5:1"
+    },
+    "question": "In the seventh year the fruit is ownerless. Whoever takes it acquires it from the hefker, so how can the scrupulous redeem it by placing coins in advance? Tosafot concluded from this that the clause cannot be speaking of the seventh year.",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:1:1",
+      "quote": "הוכיחו דע\"כ לא מיירי בשביעית דאי בשביעית כיון שזכו מן ההפקר לא היו יכולין לחלל",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "R. Akiva Eiger: the clause applies in the seventh year too, and since the redemption is a benefit to the finders, it works as acting on behalf of someone in his absence.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:1:1",
+        "quote": "ולע\"ד י\"ל דהצנועים קאי בין אשביעית בין בשאר שני שבוע ובשביעית אף דזכה מן ההפקר מ\"מ הוא זכות להם שיתחלל"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura reads it simply as the seventh year: when they had fourth-year fruit in the seventh year they placed the coins before the picking.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:1:9",
+        "quote": "כְּשֶׁהָיָה לָהֶם כֶּרֶם רְבָעִי בַּשְּׁבִיעִית הָיוּ מַנִּיחִין הַמָּעוֹת קֹדֶם לְקִיטָה"
+       }
+      ]
+     },
+     {
+      "text": "Rambam likewise: they do this in the shemitah year, when the fourth-year vineyard is in their possession.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 5:1:5",
+        "quote": "ענינו בשנת השמטה הם עושין זה כשיהיה ברשותם כרם רבעי"
+       }
+      ]
+     }
+    ],
+    "why": "It decides which years the practice applies to.",
+    "mishnah": 1,
+    "anchors": [
+     "והצנועים מניחין את המעות"
+    ]
+   },
+   {
+    "title": "Why a condition at all?",
+    "pasuk": {
+     "text": "ותנאי היה הדבר",
+     "ref": "Mishnah Maaser Sheni 5:2",
+     "label": "Mishnah Maaser Sheni 5:2"
+    },
+    "question": "Why did the enactors need to set a condition that the law could revert, and why was it not enough that the reason for the prohibition lapse?",
+    "asked_by": [
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:2:2",
+      "quote": "וְצָרִיךְ הָיָה לִתְנַאי בַדָּבָר, וְלֹא סַגִּי בְּבִטּוּל סִבַּת הָאִסּוּר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: a court cannot cancel another court's ruling unless it is greater, so the enactors themselves set the condition.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:2:2",
+        "quote": "לפיכך המתקנים עצמן הטילו תנאי בדבר להחזיר לכמות שהיה לכשיתבטל הטעם"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim disagrees: the condition was not needed to avoid cancelling a court's words.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maaser Sheni 5:2:2-13",
+        "quote": "על כן מכל זה פשוט אצלי שלא הוצרך ענין התנאי שבמשנתינו. כדי שלא יחשב חזרת הדבר לביטול דברי ב\"ד הקודם"
+       }
+      ]
+     }
+    ],
+    "why": "It is a dispute about the power of a later court.",
+    "mishnah": 2,
+    "anchors": [
+     "ותנאי היה הדבר"
+    ]
+   },
+   {
+    "title": "Why the verse 'hillulim' if there is a gezerah shavah?",
+    "pasuk": {
+     "text": "בית שמאי אומרים: אין לו חמש",
+     "ref": "Mishnah Maaser Sheni 5:3",
+     "label": "Mishnah Maaser Sheni 5:3"
+    },
+    "question": "Beit Hillel derive the law from the gezerah shavah of 'kodesh' with second tithe. Why then is the verse 'kodesh hillulim' needed to teach that it is redeemed and then eaten?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:3:2",
+      "quote": "וא\"ת למה לן הלולים למשמע דאחלינהו והדר אכלינהו תיפוק לי מהך ג\"ש",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Without the verse we would not know that redemption of fourth-year fruit applies other than in the years of second tithe.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:3:2",
+        "quote": "וי\"ל דאי מג\"ש לא הוה ידעינן דפדיון רבעי נוהג אלא בזמן שמעשר שני נוהג"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: even Beit Shammai agree that there is redemption, learned from 'hillulim'.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:3:2",
+        "quote": "וּמִיהוּ מוֹדוּ בֵית שַׁמַּאי דְפִדְיוֹן מִיהָא אִית לֵיהּ, וְאַף עַל גַּב דְּלֹא נֶאֱמַר פִּדְיוֹן בַּמִּקְרָא בְּכֶרֶם רְבָעִי, דְּיַלְפֵי לֵיהּ מִדִּכְתִיב (ויקרא יט) קֹדֶשׁ הִלּוּלִים, קָרֵי בֵיהּ חִלּוּלִים, אַחְלֵיהּ וְהָדָר אָכְלֵיהּ"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz: Beit Shammai do not apply the gezerah shavah but admit redemption from 'kodesh hillulim'.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 5:3:1",
+        "quote": "ואע\"ג דבית שמאי לא ילפי קדש קדש ממעשר"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies the source of each side's position.",
+    "mishnah": 3,
+    "anchors": [
+     "בית שמאי אומרים: אין לו חמש"
+    ]
+   },
+   {
+    "title": "Always three assessors?",
+    "pasuk": {
+     "text": "מניח את הסל על פי שלשה",
+     "ref": "Mishnah Maaser Sheni 5:4",
+     "label": "Mishnah Maaser Sheni 5:4"
+    },
+    "question": "Here the mishnah says that fourth-year fruit is always assessed by three, yet elsewhere the need arises only when the price is unknown.",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:4:4",
+      "quote": "ואיכא למידק דהכא משמע דבכרם רבעי לעולם בעי שלשה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Fourth-year fruit is always of unknown price, since the costs must be deducted.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:4:4",
+        "quote": "משום דכוליה הוי אין דמיו ידועין שצריך לפחות היציאה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, citing the Rash, gives the same.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:4:1",
+        "quote": "מִשּׁוּם דִּלְעוֹלָם אֵין דָּמָיו יְדוּעִים, דְּמַצְרִיךְ לִפְחֹת הַיְצִיאָה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the price of plain fourth-year fruit is unknown, since the costs must be reckoned.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:4:1",
+        "quote": "דִּסְתָם נֶטַע רְבָעִי אֵין דָּמָיו יְדוּעִים"
+       }
+      ]
+     }
+    ],
+    "why": "It reconciles the mishnah with Sanhedrin.",
+    "mishnah": 4,
+    "anchors": [
+     "מניח את הסל על פי שלשה"
+    ]
+   },
+   {
+    "title": "No picking fee in the seventh year?",
+    "pasuk": {
+     "text": "ואם היה הכל מפקר, אין לו אלא שכר לקיטה",
+     "ref": "Mishnah Maaser Sheni 5:5",
+     "label": "Mishnah Maaser Sheni 5:5"
+    },
+    "question": "Tosafot Yom Tov is not at ease with the explanation that in the seventh year no picking fee is deducted, since it implies that in other years it is.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:5:1",
+      "quote": "ומיהו אכתי לא ניחא לי דמשמע מדבריהם דבשאר שני שבוע מנכים שכר לקיטה נמי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ikar Tosafot Yom Tov: not everyone knows the laws of the seventh year, and money paid for picking would take on its holiness.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:5:1",
+        "quote": "דְּאֵין הַכֹּל בְּקִיאִין בְּדִינֵי שְׁבִיעִית, וּכְשֶׁיֹּאמַר הֵא לָךְ אִסָּר וּלְקֹט לִי בּוֹ, הַדָּמִים נִתְפָּסִים בִּקְדֻשַּׁת שְׁבִיעִית, אֶלָּא צָרִיךְ שֶׁיֹּאמַר לְקֹט לִי, כְּדִתְנַן בְּפֶרֶק ח'‏ דִּשְׁבִיעִית. וְהִלְכָּךְ נִמְנָעִים בְּנֵי אָדָם מִלִּלְקֹט בְּשָׂכָר"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: this is not done in the shemitah year since everyone picks for himself.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 5:5:1",
+        "quote": "ולא נעשה כן בשנת השמטה לפי שכל אחד מלקט לעצמו"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura likewise.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:5:2",
+        "quote": "וּבַשְּׁבִיעִית אֵינוֹ מְנַכֶּה שְׂכַר לְקִיטָה, שֶׁכָּל אָדָם מְלַקֵּט לְעַצְמוֹ"
+       }
+      ]
+     }
+    ],
+    "why": "It decides how the cost is reckoned in each year.",
+    "mishnah": 5,
+    "anchors": [
+     "ואם היה הכל מפקר, אין לו אלא שכר לקיטה"
+    ]
+   },
+   {
+    "title": "What has the seventh year to do with the cooked dish?",
+    "pasuk": {
+     "text": "התבשיל — בית שמאי אומרים: צריך לבער",
+     "ref": "Mishnah Maaser Sheni 5:6",
+     "label": "Mishnah Maaser Sheni 5:6"
+    },
+    "question": "Bartenura explains 'the cooked dish' as one containing fruit of the seventh year or second tithe. Tosafot Yom Tov and Ikar Tosafot Yom Tov ask what the seventh year has to do with this biur.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:6:5",
+      "quote": "וצ\"ע מה ענין שביעית לכאן",
+      "era": "acharon"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:6:3",
+      "quote": "וְצָרִיךְ עִיּוּן, מַה עִנְיַן שְׁבִיעִית לְכָאן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam speaks only of a cooked dish of second tithe.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Maaser Sheni 5:6:1",
+        "quote": "ואם היה אצלו תבשיל ממעשר שני"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura includes the seventh year.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:6:7",
+        "quote": "שֶׁיֵּשׁ בּוֹ מִפֵּרוֹת שְׁבִיעִית אוֹ מַעֲשֵׂר שֵׁנִי"
+       }
+      ]
+     }
+    ],
+    "why": "It decides what kind of cooked dish the dispute covers.",
+    "mishnah": 6,
+    "anchors": [
+     "התבשיל — בית שמאי אומרים: צריך לבער"
+    ]
+   },
+   {
+    "title": "Whom did one no longer need to ask about demai?",
+    "pasuk": {
+     "text": "ובימיו אין אדם צריך לשאול על הדמאי",
+     "ref": "Mishnah Maaser Sheni 5:15",
+     "label": "Mishnah Maaser Sheni 5:15"
+    },
+    "question": "Lechem Shamayim finds it astonishing to explain, as Bartenura does, that a buyer from the market no longer needed to ask if the produce was tithed, since the buyer takes from an am ha'aretz. Rashash says the commentators' explanation is strained.",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Maaser Sheni 5:15:5",
+      "quote": "הנה תפס לו דרך הר\"מ ז\"ל. והדבר מתמיה מאד",
+      "era": "acharon"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Maaser Sheni 5:12:2",
+      "quote": "פי' המפרשים בזה דחוק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim, citing the Rash: no one needed to ask a haver who bought from an am ha'aretz whether he had tithed it again.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Maaser Sheni 5:15:5",
+        "quote": "ולשון הר\"ש ז\"ל ולא היה אדם צריך לשאול את חברו. חבר. שלקח מע\"ה. אם חזר ותקנן. והוא הנכון"
+       }
+      ]
+     },
+     {
+      "text": "Rashash: until his days one who bought grain from an am ha'aretz needed a sage's guidance; he made a fixed enactment.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Maaser Sheni 5:12:2",
+        "quote": "דעד ימיו כ\"א שלקח תבואה מע\"ה היה צריך שאלת חכם"
+       }
+      ]
+     }
+    ],
+    "why": "It decides what Yochanan's enactment changed.",
+    "mishnah": 15,
+    "anchors": [
+     "ובימיו אין אדם צריך לשאול על הדמאי"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Melekhet Shelomoh",
+   "Hon Ashir",
+   "Tosafot Rabbi Akiva Eiger",
+   "Bartenura",
+   "Rambam",
+   "Ikar Tosafot Yom Tov",
+   "Lechem Shamayim",
+   "Rash MiShantz",
+   "Rashash"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א: כרם רבעי, ערלה וקברות מסומנים באדמה, בחרסית ובסיד; רבן שמעון בן גמליאל מגביל לשביעית, והצנועים מניחים מעות מראש.\nמשנה ב: כרם רבעי היה עולה לירושלים ממרחק יום, ואחר כך נפדה אפילו סמוך לחומה, בתנאי, ורבי יוסי בזמן התנאי.\nמשנה ג: בית שמאי ובית הלל חלוקים בחומש, ביעור, פרט ועוללות ברבעי.\nמשניות ד-ה: פודים רבעי על ידי שלושה ובהנחת מעות; בשביעית בשוויו, והפודה מוסיף חומש.\nמשניות ו-ט: ביעור בערב פסח, התבשיל, חילול בזמן הזה, רבי עקיבא בפירות שלא הגיעו לעונת המעשרות, ורבן גמליאל בספינה.\nמשניות י-טו: וידוי המעשר במנחה ביום טוב האחרון, תנאיו, מי מתוודה, ותקנות יוחנן כהן גדול.",
+  "topics": [
+   {
+    "term": "כרם רבעי",
+    "explanation": "פירות האילן בשנה הרביעית לנטיעתו קדושים כמעשר שני: בעליו אוכלם בירושלים, או פודה אותם ומעלה את הדמים. המשנה פותחת בדין סימון הכרם כדי שלא יאכלו ממנו בלי פדיון.",
+    "mishnah": 1,
+    "anchors": [
+     "כרם רבעי"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:1:1",
+     "quote": "ודינו שיאכלוהו בעליו בירושלים כמו מעשר שני"
+    }
+   },
+   {
+    "term": "ציון ערלה וקברות",
+    "explanation": "לכל איסור סימן אחר: כרם רבעי בגושי אדמה, ערלה בחרסית, וקברות בסיד הממוחה ונשפך על הקבר. ברטנורא מסביר את הסימן לפי טבע האיסור: רבעי מותר בהנאה אחרי פדיון כאדמה המצמיחה, וערלה אסורה כחרסית שאינה מצמיחה.",
+    "mishnah": 1,
+    "anchors": [
+     "ושל קברות בסיד"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:1:3",
+     "quote": "סִימָנָא כְּחַרְסִית זוֹ דְּלֵית בָּהּ הֲנָאָה דִּכְשֶׁזּוֹרְעִים בָּהּ אֵינָהּ מוֹצִיאָה כְדֵי נְפִילָה, אַף זוֹ אֵין בָּהּ הֲנָאָה"
+    }
+   },
+   {
+    "term": "הצנועים והחילול מראש",
+    "explanation": "רבן שמעון בן גמליאל מצמצם את הצורך בסימון לשביעית, שבה הכל הפקר ונוטלים בהיתר. הצנועים היו מניחים מעות ואומרים שכל הנלקט מחולל עליהן. ברטנורא מבאר שהצנועים הם המדקדקים על עצמם.",
+    "mishnah": 1,
+    "anchors": [
+     "והצנועים מניחין את המעות"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:1:9",
+     "quote": "הַמְדַקְדְּקִים עַל עַצְמָם, כְּשֶׁהָיָה לָהֶם כֶּרֶם רְבָעִי בַּשְּׁבִיעִית הָיוּ מַנִּיחִין הַמָּעוֹת קֹדֶם לְקִיטָה, וְאוֹמְרִים כָּל הַנִּלְקָט לִכְשֶׁיִּהְיֶה נִלְקַט יְהֵא מְחֻלָּל עַל זֶה"
+    }
+   },
+   {
+    "term": "העלאה לירושלים ופדיון סמוך לחומה",
+    "explanation": "בתחילה היו מעלים את הפירות עצמם לירושלים ממרחק יום, כדי לעטר את שווקיה. משרבו הפירות התירו לפדות אפילו סמוך לחומה, בתנאי שהדין יחזור.",
+    "mishnah": 2,
+    "anchors": [
+     "הִתְקִינוּ שֶׁיְּהֵא נִפְדֶּה סָמוּךְ לַחוֹמָה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:2:1",
+     "quote": "מה שנתחייב להעלות מכרם רבעי לירושלים הוא מה שהוא קרוב לירושלים מהלך יום או פחות כדי לעטר שוקי ירושלים בפירות"
+    }
+   },
+   {
+    "term": "מחלוקת בית שמאי ובית הלל ברבעי",
+    "explanation": "בית הלל לומדים רבעי ממעשר שני בגזרה שווה 'קדש', ולכן יש לו חומש וביעור, והוא ממון גבוה ולכן כולו לגת. בית שמאי סוברים שהוא ממון בעלים, ולכן יש לו פרט ועוללות והעניים פודים לעצמם.",
+    "mishnah": 3,
+    "anchors": [
+     "אֵין לוֹ חֹמֶשׁ"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:3:1",
+     "quote": "ב\"ה דרשי קדש קדש ואומרים כמו שמי שפדה מע\"ש שלו יוסיף חומש וחייב בביעור כמו שיתבאר בזה הפרק כמו כן הדין בכרם רבעי וב\"ש לא דרשי קדש קדש אבל אומרים כיון שלא נתבאר בתורה זה הדין לא נחייב אותו בו. וכמו כן אומרים ב\"ה מעשר ממון גבוה הוא"
+    }
+   },
+   {
+    "term": "ביעור מעשרות",
+    "explanation": "בערב יום טוב ראשון של פסח של השנה הרביעית והשביעית מוציאים את המתנות מהבית: תרומה ומעשרות ניתנים לבעליהם, ומעשר שני ובכורים מתבערים. הרמב\"ם מסביר שענין ההתבערות הוא שיתבערו ויאבדו הפירות עד שלא ימצא מהם דבר ברשותו.",
+    "mishnah": 6,
+    "anchors": [
+     "הָיָה בִּעוּר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Maaser Sheni 5:6:1",
+     "quote": "וענין מתבערים שיתבערו ויאבדו אותן הפירו' עד שלא ימצא מהם אצלו וברשותו כלל"
+    }
+   },
+   {
+    "term": "וידוי מעשר",
+    "explanation": "במנחה ביום טוב האחרון היו מתוודים את וידוי הפרשה בדברים כ\"ו, והמשנה דורשת כל ביטוי כמתנה אחרת. ברטנורא מסביר שלא התוודו ביום טוב ראשון מיד אחרי הביעור, כדי שיהיה לו מה לאכול ברגל.",
+    "mishnah": 10,
+    "anchors": [
+     "בַּמִּנְחָה בְּיוֹם טוֹב הָאַחֲרוֹן הָיוּ מִתְוַדִּין"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:10:1",
+     "quote": "כְּדֵי שֶׁיִּהְיֶה לוֹ מַה יֹּאכַל בָּרֶגֶל"
+    }
+   },
+   {
+    "term": "תקנות יוחנן כהן גדול",
+    "explanation": "יוחנן כהן גדול ביטל את וידוי המעשר, את המעוררים ואת הנוקפים. ברטנורא מסביר שעזרא קנס את הלוויים ונתנו את המעשר לכהנים, ולכן אי אפשר היה לומר 'וגם נתתיו ללוי'.",
+    "mishnah": 15,
+    "anchors": [
+     "הֶעֱבִיר הוֹדָיוֹת הַמַּעֲשֵׂר"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Maaser Sheni 5:15:2",
+     "quote": "לְפִי שֶׁעֶזְרָא קָנַס אֶת הַלְּוִיִּם שֶׁלֹּא יִתְּנוּ לָהֶם מַעֲשֵׂר, כְּשֶׁעָלָה מִן הַגּוֹלָה וּבְנֵי לֵוִי לֹא עָלוּ עִמּוֹ, וְצִוָּה שֶׁיִּתְּנוּ הַמַּעֲשֵׂר לַכֹּהֲנִים. וְיוֹחָנָן כֹּהֵן גָּדוֹל בִּטֵּל הַוִּדּוּי, כֵּיוָן שֶׁאֵינוֹ יָכוֹל לוֹמַר וְגַם נְתַתִּיו לַלֵּוִי"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה נזכרת ערלה אחרי רבעי?",
+    "pasuk": {
+     "text": "ושל ערלה בחרסית",
+     "ref": "Mishnah Maaser Sheni 5:1",
+     "label": "משנה מעשר שני ה, 1"
+    },
+    "question": "ערלה קודמת בזמן לרבעי ואיסורה חמור יותר. מדוע המשנה, בפרק העוסק ברבעי, מונה את סימון הערלה אחריו?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:1:2",
+      "quote": "קצת קשה דלא נקט ערלה תחלה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "כי עיקר הפרק בדיני רבעי, וערלה נשנית רק אגב סימון.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:1:2",
+        "quote": "הואיל ולא נשנה בכאן אלא אגב"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם ר' שלמה סירילי\"ו, נותן אותו טעם: עיקר הפרק הוא כרם רבעי.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:1:1",
+        "quote": "דעיקר פירקין הוא כרם רבעי ואגב תני נמי ציון דערלה"
+       }
+      ]
+     },
+     {
+      "text": "הון עשיר, מהירושלמי: הסימנים לפי סדר משך האיסור, ולכן ערלה אינה קודמת לרבעי.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Maaser Sheni 5:1:1",
+        "quote": "של ערלה בחרסית, בחוורא, שהוא יותר מכן (פי' שהוא לשלשה שנים). ושל קברות בסיד, דהוא יותר מכן (פי' שהוא לעולם). ובזה מובן הטעם שלא הקדים ערלה לרבעי"
+       }
+      ]
+     }
+    ],
+    "why": "מראה את סדר המשנה.",
+    "mishnah": 1,
+    "anchors": [
+     "ושל ערלה בחרסית"
+    ]
+   },
+   {
+    "title": "איך הצנועים מחללים פירות הפקר?",
+    "pasuk": {
+     "text": "והצנועים מניחין את המעות",
+     "ref": "Mishnah Maaser Sheni 5:1",
+     "label": "משנה מעשר שני ה, 1"
+    },
+    "question": "בשביעית הפירות הפקר, והלוקח זוכה בהם מן ההפקר. איך אפשר שהצנועים יחללו אותם בהנחת מעות מראש? התוספות הסיקו מכאן שאין הצנועים מדברים בשביעית.",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:1:1",
+      "quote": "הוכיחו דע\"כ לא מיירי בשביעית דאי בשביעית כיון שזכו מן ההפקר לא היו יכולין לחלל",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי עקיבא איגר: הצנועים קאי גם בשביעית, ובשביעית החילול הוא זכות להם.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 5:1:1",
+        "quote": "ולע\"ד י\"ל דהצנועים קאי בין אשביעית בין בשאר שני שבוע ובשביעית אף דזכה מן ההפקר מ\"מ הוא זכות להם שיתחלל"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא מפרש בפשטות בשביעית: כשהיה להם כרם רבעי בשביעית הניחו המעות קודם לקיטה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:1:9",
+        "quote": "כְּשֶׁהָיָה לָהֶם כֶּרֶם רְבָעִי בַּשְּׁבִיעִית הָיוּ מַנִּיחִין הַמָּעוֹת קֹדֶם לְקִיטָה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם כן: הם עושים זאת בשנת השמיטה כשהכרם ברשותם.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 5:1:5",
+        "quote": "ענינו בשנת השמטה הם עושין זה כשיהיה ברשותם כרם רבעי"
+       }
+      ]
+     }
+    ],
+    "why": "קובע באילו שנים נוהג הדין.",
+    "mishnah": 1,
+    "anchors": [
+     "והצנועים מניחין את המעות"
+    ]
+   },
+   {
+    "title": "למה היה צורך בתנאי?",
+    "pasuk": {
+     "text": "ותנאי היה הדבר",
+     "ref": "Mishnah Maaser Sheni 5:2",
+     "label": "משנה מעשר שני ה, 2"
+    },
+    "question": "מדוע הוצרכו המתקנים להתנות שהדבר יחזור, ולא הספיק שיתבטל טעם האיסור?",
+    "asked_by": [
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:2:2",
+      "quote": "וְצָרִיךְ הָיָה לִתְנַאי בַדָּבָר, וְלֹא סַגִּי בְּבִטּוּל סִבַּת הָאִסּוּר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב: אין בית דין מבטל דברי חברו אלא אם גדול ממנו, ולכן המתקנים עצמם התנו.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:2:2",
+        "quote": "לפיכך המתקנים עצמן הטילו תנאי בדבר להחזיר לכמות שהיה לכשיתבטל הטעם"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים חולק: לא הוצרך התנאי כדי שלא יחשב ביטול דברי בית דין קודם.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maaser Sheni 5:2:2-13",
+        "quote": "על כן מכל זה פשוט אצלי שלא הוצרך ענין התנאי שבמשנתינו. כדי שלא יחשב חזרת הדבר לביטול דברי ב\"ד הקודם"
+       }
+      ]
+     }
+    ],
+    "why": "מחלוקת על כוחו של בית דין מאוחר.",
+    "mishnah": 2,
+    "anchors": [
+     "ותנאי היה הדבר"
+    ]
+   },
+   {
+    "title": "למה צריך 'הלולים' אם יש גזרה שווה?",
+    "pasuk": {
+     "text": "בית שמאי אומרים: אין לו חמש",
+     "ref": "Mishnah Maaser Sheni 5:3",
+     "label": "משנה מעשר שני ה, 3"
+    },
+    "question": "בית הלל לומדים בגזרה שווה 'קדש' ממעשר שני. אם כן, למה צריך הפסוק 'קדש הלולים' ללמד שמחללים ואוכלים?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:3:2",
+      "quote": "וא\"ת למה לן הלולים למשמע דאחלינהו והדר אכלינהו תיפוק לי מהך ג\"ש",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בלי הפסוק לא היינו יודעים שפדיון רבעי נוהג שלא בשנים שנוהג בהן מעשר שני.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:3:2",
+        "quote": "וי\"ל דאי מג\"ש לא הוה ידעינן דפדיון רבעי נוהג אלא בזמן שמעשר שני נוהג"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: אף בית שמאי מודים שיש פדיון, שנלמד מ'הלולים'.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:3:2",
+        "quote": "וּמִיהוּ מוֹדוּ בֵית שַׁמַּאי דְפִדְיוֹן מִיהָא אִית לֵיהּ, וְאַף עַל גַּב דְּלֹא נֶאֱמַר פִּדְיוֹן בַּמִּקְרָא בְּכֶרֶם רְבָעִי, דְּיַלְפֵי לֵיהּ מִדִּכְתִיב (ויקרא יט) קֹדֶשׁ הִלּוּלִים, קָרֵי בֵיהּ חִלּוּלִים, אַחְלֵיהּ וְהָדָר אָכְלֵיהּ"
+       }
+      ]
+     },
+     {
+      "text": "רש משנץ: בית שמאי אינם דורשים גזרה שווה, אך מודים שיש פדיון מ'קדש הלולים'.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Maaser Sheni 5:3:1",
+        "quote": "ואע\"ג דבית שמאי לא ילפי קדש קדש ממעשר"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר את מקור שיטת כל צד.",
+    "mishnah": 3,
+    "anchors": [
+     "בית שמאי אומרים: אין לו חמש"
+    ]
+   },
+   {
+    "title": "האם תמיד נדרשים שלושה?",
+    "pasuk": {
+     "text": "מניח את הסל על פי שלשה",
+     "ref": "Mishnah Maaser Sheni 5:4",
+     "label": "משנה מעשר שני ה, 4"
+    },
+    "question": "כאן משמע שברבעי תמיד צריך שלושה, ובמקום אחר רק כשאין דמיו ידועין.",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:4:4",
+      "quote": "ואיכא למידק דהכא משמע דבכרם רבעי לעולם בעי שלשה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבעי תמיד אין דמיו ידועין, שצריך לפחות היציאות.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Maaser Sheni 5:4:4",
+        "quote": "משום דכוליה הוי אין דמיו ידועין שצריך לפחות היציאה"
+       }
+      ]
+     },
+     {
+      "text": "עיקר תוספות יום טוב, בשם הר\"ש, כן.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:4:1",
+        "quote": "מִשּׁוּם דִּלְעוֹלָם אֵין דָּמָיו יְדוּעִים, דְּמַצְרִיךְ לִפְחֹת הַיְצִיאָה"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: סתם נטע רבעי אין דמיו ידועים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:4:1",
+        "quote": "דִּסְתָם נֶטַע רְבָעִי אֵין דָּמָיו יְדוּעִים"
+       }
+      ]
+     }
+    ],
+    "why": "מיישב את המשנה עם סנהדרין.",
+    "mishnah": 4,
+    "anchors": [
+     "מניח את הסל על פי שלשה"
+    ]
+   },
+   {
+    "title": "למה בשביעית אין שכר לקיטה?",
+    "pasuk": {
+     "text": "ואם היה הכל מפקר, אין לו אלא שכר לקיטה",
+     "ref": "Mishnah Maaser Sheni 5:5",
+     "label": "משנה מעשר שני ה, 5"
+    },
+    "question": "תוספות יום טוב אינו מיושב בהסבר שבשביעית אין מנכים שכר לקיטה, שהרי משמע שבשאר השנים מנכים.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:5:1",
+      "quote": "ומיהו אכתי לא ניחא לי דמשמע מדבריהם דבשאר שני שבוע מנכים שכר לקיטה נמי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "עיקר תוספות יום טוב: לא כולם בקיאים בדיני שביעית, ולכן נמנעים מללקט בשכר.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:5:1",
+        "quote": "דְּאֵין הַכֹּל בְּקִיאִין בְּדִינֵי שְׁבִיעִית, וּכְשֶׁיֹּאמַר הֵא לָךְ אִסָּר וּלְקֹט לִי בּוֹ, הַדָּמִים נִתְפָּסִים בִּקְדֻשַּׁת שְׁבִיעִית, אֶלָּא צָרִיךְ שֶׁיֹּאמַר לְקֹט לִי, כְּדִתְנַן בְּפֶרֶק ח'‏ דִּשְׁבִיעִית. וְהִלְכָּךְ נִמְנָעִים בְּנֵי אָדָם מִלִּלְקֹט בְּשָׂכָר"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: לא נעשה כן בשמיטה, שכל אחד מלקט לעצמו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 5:5:1",
+        "quote": "ולא נעשה כן בשנת השמטה לפי שכל אחד מלקט לעצמו"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא כן.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:5:2",
+        "quote": "וּבַשְּׁבִיעִית אֵינוֹ מְנַכֶּה שְׂכַר לְקִיטָה, שֶׁכָּל אָדָם מְלַקֵּט לְעַצְמוֹ"
+       }
+      ]
+     }
+    ],
+    "why": "קובע כיצד מחשבים את ההוצאה בכל שנה.",
+    "mishnah": 5,
+    "anchors": [
+     "ואם היה הכל מפקר, אין לו אלא שכר לקיטה"
+    ]
+   },
+   {
+    "title": "מה ענין שביעית לתבשיל?",
+    "pasuk": {
+     "text": "התבשיל — בית שמאי אומרים: צריך לבער",
+     "ref": "Mishnah Maaser Sheni 5:6",
+     "label": "משנה מעשר שני ה, 6"
+    },
+    "question": "ברטנורא מסביר 'התבשיל' כתבשיל של פירות שביעית או מעשר שני. תוספות יום טוב ועיקר תוספות יום טוב שואלים מה ענין שביעית לכאן.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 5:6:5",
+      "quote": "וצ\"ע מה ענין שביעית לכאן",
+      "era": "acharon"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Maaser Sheni 5:6:3",
+      "quote": "וְצָרִיךְ עִיּוּן, מַה עִנְיַן שְׁבִיעִית לְכָאן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם מדבר רק בתבשיל של מעשר שני.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Maaser Sheni 5:6:1",
+        "quote": "ואם היה אצלו תבשיל ממעשר שני"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא כולל גם שביעית.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Maaser Sheni 5:6:7",
+        "quote": "שֶׁיֵּשׁ בּוֹ מִפֵּרוֹת שְׁבִיעִית אוֹ מַעֲשֵׂר שֵׁנִי"
+       }
+      ]
+     }
+    ],
+    "why": "קובע לאיזה תבשיל מתייחסת המחלוקת.",
+    "mishnah": 6,
+    "anchors": [
+     "התבשיל — בית שמאי אומרים: צריך לבער"
+    ]
+   },
+   {
+    "title": "את מי לא היו צריכים לשאול על הדמאי?",
+    "pasuk": {
+     "text": "ובימיו אין אדם צריך לשאול על הדמאי",
+     "ref": "Mishnah Maaser Sheni 5:15",
+     "label": "משנה מעשר שני ה, 15"
+    },
+    "question": "לחם שמים מוצא תמוה את ההסבר שהלוקח מן השוק לא היה צריך לשאול אם הפירות מתוקנים. הרש\"ש אומר שפירוש המפרשים דחוק.",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Maaser Sheni 5:15:5",
+      "quote": "הנה תפס לו דרך הר\"מ ז\"ל. והדבר מתמיה מאד",
+      "era": "acharon"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Maaser Sheni 5:12:2",
+      "quote": "פי' המפרשים בזה דחוק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים, בשם הר\"ש: לא היה אדם צריך לשאול את חברו שלקח מעם הארץ אם תיקן.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Maaser Sheni 5:15:5",
+        "quote": "ולשון הר\"ש ז\"ל ולא היה אדם צריך לשאול את חברו. חבר. שלקח מע\"ה. אם חזר ותקנן. והוא הנכון"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש: עד ימיו היה צריך שאלת חכם, והוא תיקן תקנה קבועה.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Maaser Sheni 5:12:2",
+        "quote": "דעד ימיו כ\"א שלקח תבואה מע\"ה היה צריך שאלת חכם"
+       }
+      ]
+     }
+    ],
+    "why": "קובע מה שינתה תקנת יוחנן.",
+    "mishnah": 15,
+    "anchors": [
+     "ובימיו אין אדם צריך לשאול על הדמאי"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "מלאכת שלמה",
+   "הון עשיר",
+   "תוספות רבי עקיבא איגר",
+   "ברטנורא",
+   "רמב\"ם",
+   "עיקר תוספות יום טוב",
+   "לחם שמים",
+   "רש משנץ",
+   "רש\"ש"
+  ]
+ }
 }
