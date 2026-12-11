@@ -1,43 +1,1060 @@
 {
+ "date": "2026-12-11",
+ "hebrew_date": {
+  "hebrew": "א׳ בְּטֵבֵת תשפ״ז",
+  "english": "1 Tevet 5787"
+ },
  "masechet": "challah",
  "perek": 1,
  "ref": "Mishnah Challah 1",
  "mishnayot": [
   {
-   "he": "חֲמִשָּׁה דְבָרִים חַיָּבִים בַּחַלָּה, הַחִטִּים וְהַשְּׂעוֹרִים וְהַכֻּסְּמִין וְשִׁבֹּלֶת שׁוּעָל וְשִׁיפוֹן. הֲרֵי אֵלּוּ חַיָּבִין בַּחַלָּה, וּמִצְטָרְפִין זֶה עִם זֶה, וַאֲסוּרִין בֶּחָדָשׁ מִלִּפְנֵי הַפֶּסַח, וּמִלִּקְצֹר מִלִּפְנֵי הָעֹמֶר. וְאִם הִשְׁרִישׁוּ קֹדֶם לָעֹמֶר, הָעֹמֶר מַתִּירָן. וְאִם לָאו, אֲסוּרִין עַד שֶׁיָּבֹא הָעֹמֶר הַבָּא: \n",
+   "he": "חֲמִשָּׁה דְּבָרִים חַיָּבִים בַּחַלָּה: הַחִטִּים, וְהַשְּׂעוֹרִים, וְהַכֻּסְּמִין, וְשִׁבֹּלֶת שׁוּעָל, וְהַשִּׁיפוֹן. הֲרֵי אֵלּוּ חַיָּבִין בַּחַלָּה, וּמִצְטָרְפִין זֶה עִם זֶה; וַאֲסוּרִין בֶּחָדָשׁ מִלִּפְנֵי הַפֶּסַח, וּמִלִּקְצוֹר מִלִּפְנֵי הָעֹמֶר. וְאִם הִשְׁרִישׁוּ קֹדֶם לָעֹמֶר — הָעֹמֶר מַתִּירָן; וְאִם לָאו — אֲסוּרִין עַד שֶׁיָּבֹא הָעֹמֶר הַבָּא.",
    "en": "Five species [of grains] are subject to [the law of] hallah: wheat, barley, spelt, oats and rye. These are subject to hallah, and [dough made from different types of these grains] are accounted together one with another [as one quantity]. And their “new” [harvest] is prohibited prior to Pesah, and [they are subject] to [the prohibition of] reaping prior to the Omer. If they took root prior to the Omer, the omer permits them. If not, they are prohibited until the next Omer has come."
   },
   {
-   "he": "הָאוֹכֵל מֵהֶם כַּזַּיִת מַצָּה בְּפֶסַח, יָצָא יְדֵי חוֹבָתוֹ. כַּזַּיִת חָמֵץ, חַיָּב בְּהִכָּרֵת. נִתְעָרֵב אֶחָד מֵהֶם בְּכָל הַמִּינִים, הֲרֵי זֶה עוֹבֵר בְּפֶסַח. הַנּוֹדֵר מִן הַפַּת וּמִן הַתְּבוּאָה, אָסוּר בָּהֶם, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים, הַנּוֹדֵר מִן הַדָּגָן אֵינוֹ אָסוּר אֶלָּא מֵהֶן. וְחַיָּבִין בַּחַלָּה וּבַמַּעַשְׂרוֹת: \n",
+   "he": "הָאוֹכֵל מֵהֶם כַּזַּיִת מַצָּה בַּפֶּסַח, יָצָא יְדֵי חוֹבָתוֹ; כַּזַּיִת חָמֵץ — חַיָּב בְּהִכָּרֵת. נִתְעָרַב אֶחָד מֵהֶם בְּכָל הַמִּינִים, הֲרֵי זֶה עוֹבֵר בַּפֶּסַח. הַנּוֹדֵר מִן הַפַּת וּמִן הַתְּבוּאָה, אָסוּר בָּהֶם; דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: הַנּוֹדֵר מִן הַדָּגָן אֵינוֹ אָסוּר אֶלָּא מֵהֶן. וְחַיָּבִין בַּחַלָּה וּבַמַּעַשְׂרוֹת.",
    "en": "If one has eaten of [these five] on Pesah an olive-size piece of matzah, he has fulfilled his obligation. [If he ate on Pesah] an olive-size of piece of hametz [made of these grains], he is liable for karet. If one of these [grains, having become leavened,] became mixed with any other species, one must remove it on Pesah. If one has vowed [to abstain] from [consuming] bread and tevuah (produce), he is prohibited from consuming these [five species] the words of Rabbi Meir. The sages say: if one has vowed [to abstain] from [consuming] dagan, is prohibited only from [consuming] these [species] only. They are subject to hallah and tithes."
   },
   {
-   "he": "אֵלּוּ חַיָּבִין בַּחַלָּה וּפְטוּרִים מִן הַמַּעַשְׂרוֹת. הַלֶּקֶט, וְהַשִּׁכְחָה, וְהַפֵּאָה, וְהַהֶפְקֵר, וּמַעֲשֵׂר רִאשׁוֹן שֶׁנִּטְּלָה תְרוּמָתוֹ, וּמַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּפְדּוּ, וּמוֹתַר הָעֹמֶר, וּתְבוּאָה שֶׁלֹּא הֵבִיאָה שְׁלִישׁ. רַבִּי אֱלִיעֶזֶר אוֹמֵר, תְּבוּאָה שֶׁלֹּא הֵבִיאָה שְׁלִישׁ, פְּטוּרָה מִן הַחַלָּה: \n",
+   "he": "אֵלּוּ חַיָּבִין בַּחַלָּה וּפְטוּרִים מִן הַמַּעַשְׂרוֹת: הַלֶּקֶט, וְהַשִּׁכְחָה, וְהַפֵּאָה, וְהַהֶפְקֵר, וּמַעֲשֵׂר רִאשׁוֹן שֶׁנִּטְּלָה תְּרוּמָתוֹ, וּמַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּפְדּוּ, וּמוֹתַר הָעֹמֶר, וּתְבוּאָה שֶׁלֹּא הֵבִיאָה שְׁלִישׁ. רַבִּי אֱלִיעֶזֶר אוֹמֵר: תְּבוּאָה שֶׁלֹּא הֵבִיאָה שְׁלִישׁ, פְּטוּרָה מִן הַחַלָּה.",
    "en": "The following are subject to hallah, but exempt from tithes: gleanings, from the forgotten sheaf, from peah or from ownerless produce and the first tithe from which terumah has been removed, second tithe and consecrated [produce] which has been redeemed, and that which remains over from the omer, and grain which has not grown one-third [ripe]. Rabbi Eliezer says: grain which has not grown one-third [ripe] is exempt [also] from hallah."
   },
   {
-   "he": "אֵלּוּ חַיָּבִין בַּמַּעַשְׂרוֹת וּפְטוּרִים מִן הַחַלָּה, הָאֹרֶז, וְהַדֹּחַן, וְהַפְּרָגִים, וְהַשֻּׁמְשְׁמִין, וְהַקִּטְנִיּוֹת, וּפָחוֹת מֵחֲמֵשֶׁת רְבָעִים בַּתְּבוּאָה. הַסֻּפְגָּנִין, וְהַדֻּבְשָׁנִין, וְהָאִסְקְרִיטִין, וְחַלַּת הַמַּשְׂרֵת, וְהַמְדֻמָּע, פְּטוּרִין מִן הַחַלָּה: \n",
+   "he": "אֵלּוּ חַיָּבִין בַּמַּעַשְׂרוֹת וּפְטוּרִים מִן הַחַלָּה: הָאֹרֶז, וְהַדֹּחַן, וְהַפְּרָגִים, וְהַשֻּׁמְשְׁמִין, וְהַקִּטְנִיּוֹת, וּפָחוֹת מֵחֲמֵשֶׁת רְבָעִים בַּתְּבוּאָה. הַסֻּפְגָּנִין, וְהַדֻּבְשָׁנִין, וְהָאֶסְקְרִיטִין, וְחַלַּת הַמַּשְׂרֵת וְהַמְדֻמָּע — פְּטוּרִין מִן הַחַלָּה.",
    "en": "The following are liable for tithes, but exempt from hallah: rice, millet, poppy-seed, sesame seeds, pulse, and less than five-fourths [of a kab] of [the five kinds of] grain, sponge-cakes, honey-cakes, dumplings, a cake [cooked] in a pan and medumma are exempt from hallah."
   },
   {
-   "he": "עִסָּה שֶׁתְּחִלָּתָהּ סֻפְגָּנִין וְסוֹפָהּ סֻפְגָּנִין, פְּטוּרָה מִן הַחַלָּה. תְּחִלָּתָהּ עִסָּה וְסוֹפָהּ סֻפְגָּנִין, תְּחִלָּתָהּ סֻפְגָּנִין וְסוֹפָהּ עִסָּה, חַיָּבִין בַּחַלָּה. וְכֵן הַקְּנוּבְקָאוֹת חַיָּבוֹת: \n",
+   "he": "עִסָּה שֶׁתְּחִלָּתָהּ סֻפְגָּנִין וְסוֹפָה סֻפְגָּנִין, פְּטוּרָה מִן הַחַלָּה. תְּחִלָּתָהּ עִסָּה וְסוֹפָהּ סֻפְגָּנִין, תְּחִלָּתָהּ סֻפְגָּנִין וְסוֹפָהּ עִסָּה — חַיֶּבֶת בַּחַלָּה. וְכֵן הַקְּנוּבְקָאוֹת חַיָּבוֹת.",
    "en": "Dough which was originally [intended for] sponge-cakes, and in the end is [cooked as] sponge-cake, is exempt from hallah. [If it was] originally [ordinary] dough, but in the end [cooked as] sponge-cakes, [or if it was] originally [intended for] sponge-cakes, but finally [cooked as ordinary] dough, it is subject to hallah. Similarly, bread crumbs (kenuvkaot) are subject [to hallah]."
   },
   {
-   "he": "הַמְּעִסָּה, בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין. הַחֲלִיטָה, בֵּית שַׁמַּאי מְחַיְּבִין, וּבֵית הִלֵּל פּוֹטְרִין. חַלּוֹת תּוֹדָה וּרְקִיקֵי נָזִיר, עֲשָׂאָן לְעַצְמוֹ, פָּטוּר. לִמְכֹּר בַּשּׁוּק, חַיָּב: \n",
+   "he": "הַמְּעִסָּה — בֵּית שַׁמַּאי פּוֹטְרִין, וּבֵית הִלֵּל מְחַיְּבִין. הַחֲלִיטָה — בֵּית שַׁמַּאי מְחַיְּבִין, וּבֵית הִלֵּל פּוֹטְרִין. חַלּוֹת תּוֹדָה וּרְקִיקֵי נָזִיר — עֲשָׂאָן לְעַצְמוֹ, פָּטוּר; לִמְכּוֹר בַּשּׁוּק, חַיָּב.",
    "en": "Meisah: Bet Shammai exempts [from hallah], And Bet Hillel makes liable [for hallah]. Halita: Bet Shammai makes liable, And Bet Hillel exempts. The loaves of the thanksgiving sacrifice and the wafers of a nazirite: if one made them for oneself, they are exempt [from hallah]. [If one made them] to sell in the market, they are subject [to hallah]."
   },
   {
-   "he": "נַחְתּוֹם שֶׁעָשָׂה שְׂאֹר לְחַלֵּק, חַיָּב בַּחַלָּה. נָשִׁים שֶׁנָּתְנוּ לְנַחְתּוֹם לַעֲשׂוֹת לָהֶן שְׂאֹר, אִם אֵין בְּשֶׁל אַחַת מֵהֶן כַּשִּׁעוּר, פְּטוּרָה מִן הַחַלָּה: \n",
+   "he": "נַחְתּוֹם שֶׁעָשָׂה שְׂאוֹר לְחַלֵּק, חַיָּב בַּחַלָּה. נָשִׁים שֶׁנָּתְנוּ לַנַּחְתּוֹם לַעֲשׂוֹת לָהֶן שְׂאוֹר — אִם אֵין בְּשֶׁל אַחַת מֵהֶן כַּשִּׁעוּר, פְּטוּרָה מִן הַחַלָּה.",
    "en": "A baker who made dough to divide it up into pieces, it is subject to hallah. Women who gave [flour] to a baker to make for them dough, if there is not in any one of them a [minimum] measure, it is exempt from hallah."
   },
   {
-   "he": "עִסַּת הַכְּלָבִים, בִּזְמַן שֶׁהָרוֹעִים אוֹכְלִין מִמֶּנָּה, חַיֶּבֶת בַּחַלָּה, וּמְעָרְבִין בָּהּ, וּמִשְׁתַּתְּפִין בָּהּ, וּמְבָרְכִין עָלֶיהָ, וּמְזַמְּנִין עָלֶיהָ, וְנַעֲשֵׂית בְּיוֹם טוֹב, וְיוֹצֵא בָהּ אָדָם יְדֵי חוֹבָתוֹ בְּפֶסַח. אִם אֵין הָרוֹעִים אוֹכְלִין מִמֶּנָּה, אֵינָהּ חַיֶּבֶת בַּחַלָּה, וְאֵין מְעָרְבִין בָּהּ, וְאֵין מִשְׁתַּתְּפִין בָּהּ, וְאֵין מְבָרְכִין עָלֶיהָ, וְאֵין מְזַמְּנִין עָלֶיהָ, וְאֵינָהּ נַעֲשֵׂית בְּיוֹם טוֹב, וְאֵין אָדָם יוֹצֵא בָהּ יְדֵי חוֹבָתוֹ בְּפֶסַח. בֵּין כָּךְ וּבֵין כָּךְ, מִטַּמְּאָה טֻמְאַת אֳכָלִין: \n",
+   "he": "עִסַּת הַכְּלָבִים — בִּזְמַן שֶׁהָרוֹעִים אוֹכְלִין מִמֶּנָּה, חַיֶּבֶת בַּחַלָּה; וּמְעָרְבִין בָּהּ, וּמִשְׁתַּתְּפִין בָּהּ, וּמְבָרְכִין עָלֶיהָ, וּמְזַמְּנִין עָלֶיהָ, וְנַעֲשֵׂית בְּיוֹם טוֹב, וְיוֹצֵא בָּהּ אָדָם יְדֵי חוֹבָתוֹ בַּפֶּסַח. אִם אֵין הָרוֹעִים אוֹכְלִין מִמֶּנָּה, אֵינָהּ חַיֶּבֶת בַּחַלָּה; וְאֵין מְעָרְבִין בָּהּ, וְאֵין מִשְׁתַּתְּפִין בָּהּ, וְאֵין מְבָרְכִין עָלֶיהָ, וְאֵין מְזַמְּנִין עָלֶיהָ, וְאֵינָהּ נַעֲשֵׂית בְּיוֹם טוֹב, וְאֵין אָדָם יוֹצֵא בָּהּ יְדֵי חוֹבָתוֹ בַּפֶּסַח. בֵּין כָּךְ וּבֵין כָּךְ מִטַּמְּאָה טֻמְאַת אֹכָלִין.",
    "en": "Dough for dogs:If shepherds eat it: it is subject to hallah, and one may use it to make an eruv or a shittuf; and one should say the blessings over it, and one should make an invitation for birkat hamazon over it; and it may be made on a festival; and one fulfills his obligation with it on Pesah. But if shepherds do not eat it: it is not subject to hallah; and one may not use it to make an eruv, or a shittuf; and one does not say the blessings over it, and one does not make an invitation for birkat hamazon over it; and it may not be made on a festival; and one does not fulfill his obligation with it on Pesah. In either case it is susceptible to ritual defilement affecting food."
   },
   {
-   "he": "הַחַלָּה וְהַתְּרוּמָה, חַיָּבִין עָלֶיהָ מִיתָה וְחֹמֶשׁ, וַאֲסוּרִים לְזָרִים, וְהֵם נִכְסֵי כֹהֵן, וְעוֹלִין בְּאֶחָד וּמֵאָה, וּטְעוּנִין רְחִיצַת יָדַיִם וְהַעֲרֵב שֶׁמֶשׁ, וְאֵין נִטָּלִין מִן הַטָּהוֹר עַל הַטָּמֵא, אֶלָּא מִן הַמֻּקָּף וּמִן הַדָּבָר הַגָּמוּר. הָאוֹמֵר, כָּל גָּרְנִי תְרוּמָה וְכָל עִסָּתִי חַלָּה, לֹא אָמַר כְּלוּם, עַד שֶׁיְּשַׁיֵּר מִקְצָת: \n",
+   "he": "הַחַלָּה וְהַתְּרוּמָה — חַיָּבִין עֲלֵיהֶן מִיתָה וָחֹמֶשׁ, וַאֲסוּרִים לַזָּרִים, וְהֵם נִכְסֵי כֹהֵן, וְעוֹלִין בְּאֶחָד וּמֵאָה, וּטְעוּנִין רְחִיצַת יָדַיִם וְהַעֲרֵב שֶׁמֶשׁ, וְאֵין נִטָּלִין מִן הַטָּהוֹר עַל הַטָּמֵא, אֶלָּא מִן הַמֻּקָּף וּמִן הַדָּבָר הַגָּמוּר. הָאוֹמֵר: כָּל גָּרְנִי תְּרוּמָה וְכָל עִסָּתִי חַלָּה — לֹא אָמַר כְּלוּם, עַד שֶׁיְּשַׁיֵּר מִקְצָת.",
    "en": "In the case of hallah and terumah:One is liable for death on account of [having eaten] them death [intentionally], or to [repay] an added fifth [if unwittingly]; They are forbidden to non-priests; They are the property of the priest; They are nullified [in a mixture of] one-hundred-and-one [parts, the rest being non-sacred dough or produce]; They require washing of one’s hands; And [waiting until] the setting of the sun [prior to eating them]; They may not be separated from pure [stuff] for impure; But rather from that which is close, And from that [in a] finished [state]. If one said: “All my threshing-floor is terumah, or all my dough is hallah,” he has not said anything, unless he has left some over."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 Wheat, barley, spelt, oats and rye are obligated in challah and combine with one another; they are forbidden as new grain before Pesach and before the Omer. Mishnah 2 One who eats a k'zayit of matzah of these on Pesach fulfills his obligation, and a k'zayit of chametz carries karet; Rabbi Meir and the sages dispute a vow on dagan. Mishnayot 3–4 list what is obligated in challah but exempt from tithes, and the reverse. Mishnah 5 distinguishes dough that begins and ends as sponge-cake from the rest. Mishnah 6 brings the dispute of Beit Shammai and Beit Hillel about meisah and chalitah, and the loaves of thanksgiving made for oneself or to sell. Mishnah 7 a baker and women who give him flour; Mishnah 8 dough for dogs; Mishnah 9 the laws shared by challah and terumah.",
+  "topics": [
+   {
+    "term": "The five grains and why only they take challah",
+    "mishnah": 1,
+    "anchors": [
+     "חמשה דברים חיבים בחלה"
+    ],
+    "explanation": "Challah is the portion of dough given to the kohen. Only dough made from wheat, barley, spelt, oats and rye is obligated. The reason given is a comparison: the word 'bread' used for Pesach matzah and the word 'bread' used for challah teach that challah applies to what can become leavened, and only these five grains do.",
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 1:1:1",
+     "quote": "מה לחם האמור בפסח דבר הבא לידי חמוץ אף לחם האמור בחלה דבר הבא לידי חמוץ"
+    }
+   },
+   {
+    "term": "Chadash and the Omer",
+    "mishnah": 1,
+    "anchors": [
+     "ומלקצור מלפני העמר"
+    ],
+    "explanation": "New grain of the five species is forbidden until the Omer offering is brought on the sixteenth of Nisan, and reaping them is forbidden before the Omer is cut. If the grain took root before the Omer, the Omer permits it; if it took root later, it stays forbidden until the following year's Omer.",
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 1:1:4",
+     "quote": "ראשית קצירכם שתהא תחלה לכל הנקצרים"
+    }
+   },
+   {
+    "term": "Leket, shichechah and peah: exempt from tithes",
+    "mishnah": 3,
+    "anchors": [
+     "הלקט, והשכחה, והפאה"
+    ],
+    "explanation": "The gleanings, the forgotten sheaf and the corner of the field are given to the poor, and ownerless produce belongs to no one. They need no tithes, yet dough made from them is still subject to challah.",
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 1:3:1",
+     "quote": "ובא הלוי כי אין לו חלק ונחלה עמך"
+    }
+   },
+   {
+    "term": "Sufganin, dvashanin and askritin",
+    "mishnah": 4,
+    "anchors": [
+     "הספגנין, והדבשנין, והאסקריטין"
+    ],
+    "explanation": "These are kinds of baked goods made differently from ordinary bread: with honey or oil, or fried, or cooked in a pan. The mishnah exempts them from challah even though they are made from the five grains.",
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 1:4:3",
+     "quote": "הם מיני פת אלא שמתחלת לישתן עושין בהם מלאכה אחרת"
+    }
+   },
+   {
+    "term": "Meisah and chalitah",
+    "mishnah": 6,
+    "anchors": [
+     "החליטה"
+    ],
+    "explanation": "Chalitah is dough made by pouring boiling water over flour; meisah is the reverse, placing flour on boiling water. Beit Shammai and Beit Hillel dispute whether each is obligated in challah, and the Gemara explains that two tannaim each taught one case and extended it to the other.",
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 1:6:2",
+     "quote": "מים רותחים על גבי קמח"
+    }
+   },
+   {
+    "term": "Selling in the market (limkor bashuk)",
+    "mishnah": 6,
+    "anchors": [
+     "למכור בשוק"
+    ],
+    "explanation": "Loaves of a thank-offering made for oneself are exempt from challah because they are consecrated. If one makes them to sell, they are obligated, because one has not decided to use them for the offering.",
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 1:6:6",
+     "quote": "דכל לשוק אימלוכי ממליך"
+    }
+   },
+   {
+    "term": "Dough for dogs",
+    "mishnah": 8,
+    "anchors": [
+     "עסת הכלבים"
+    ],
+    "explanation": "Dough kneaded as animal feed is not treated as bread for people. The mishnah gives two cases, depending on whether shepherds would eat it, and lists the consequences for challah, eruv, blessings and Pesach.",
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 1:8:1",
+     "quote": "הוא שלשין אותה במורסנה ודומה לו ומתכוין להאכילה לכלבים"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why 'five things' and not 'five species'?",
+    "pasuk": {
+     "text": "חמשה דברים חיבים בחלה",
+     "ref": "Mishnah Challah 1:1",
+     "label": "Mishnah Challah 1:1"
+    },
+    "question": "Why does the mishnah say 'five things' and not 'five species', and why does it state a number here, when the parallel mishnah in Menachot lists them without one?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 1:1:1",
+      "era": "acharon",
+      "quote": "אמאי לא תני חמשת המינים כי אורחי' דכולי' תלמודא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Yerushalmi explains that they are five 'things' because barley and oats are one species, and spelt and rye are one species, so they are not five species.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:1:1",
+        "quote": "דחמשה דברים הן ולא חמשה מינין דהא שעורים ושבלת שועל מין אחד וכוסמין ושיפון מין אחד"
+       }
+      ]
+     },
+     {
+      "text": "In Menachot the grains are mentioned only in passing, because of the Omer and chadash, so no number is given there; here the number is stated.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:1:1",
+        "quote": "ואיכא למימר דהתם אגב גררא נקטי' משום עומר וחדש דמשתעי בי' ומש\"ה תני הכא מניינא והתם לא תנא מניינא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the mishnah counts the grains and why the wording differs from the parallel passage.",
+    "mishnah": 1,
+    "anchors": [
+     "חמשה דברים חיבים בחלה"
+    ]
+   },
+   {
+    "title": "What is the dispute of Rabbi Meir about dagan?",
+    "pasuk": {
+     "text": "הנודר מן הפת ומן התבואה",
+     "ref": "Mishnah Challah 1:2",
+     "label": "Mishnah Challah 1:2"
+    },
+    "question": "What exactly does Rabbi Meir say about one who vows off dagan? Tosafot Yom Tov asks why the Rambam had to cite the Nedarim mishnah, if the mishnah here already says it outright.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:2:3",
+      "era": "acharon",
+      "quote": "ואי איתא דגרסי' לה הכא בהדיא מה היה צורך לראיה ממס' נדרים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "In Rabbi Meir's view, dagan includes every kind of grain and seed, so one who vows off dagan is forbidden them all.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 1:2:4",
+        "quote": "דדגן כל דמדגן משמע וקטנית וזרעים מידי דמדגן הוא"
+       }
+      ]
+     },
+     {
+      "text": "The sages hold that dagan and tevuah are the same, and the halachah follows the sages.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 1:2:5",
+        "quote": "דדגן ותבואה אחד הוא"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 1:1:6",
+        "quote": "וחולק רבי מאיר לחכמים בנודר מן הדגן שחכמים אומרים אינו אסור אלא בה' המינין בלבד"
+       }
+      ]
+     }
+    ],
+    "why": "It decides how far a vow on grain extends.",
+    "mishnah": 2,
+    "anchors": [
+     "הנודר מן הפת ומן התבואה"
+    ]
+   },
+   {
+    "title": "Why does the mishnah mention what is left of the Omer, but not the Shtei HaLechem?",
+    "pasuk": {
+     "text": "ומעשר שני והקדש שנפדו, ומותר העמר",
+     "ref": "Mishnah Challah 1:3",
+     "label": "Mishnah Challah 1:3"
+    },
+    "question": "Why does the mishnah name what remains of the Omer, and not also the two loaves of Shavuot?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Challah 1:3:1",
+      "era": "acharon",
+      "quote": "הא דל\"ת נמי שתי הלחם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Omer is the more surprising case: even when it is kneaded, it still carries the prohibition of chadash, and one might think it is not 'your dough'.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Challah 1:3:1",
+        "quote": "דבעומר רבותא טפי דאע\"ג דבשעת גלגולה רכוב עלה עדיין איסור חדש"
+       }
+      ]
+     },
+     {
+      "text": "The two loaves and the showbread also take challah and are exempt from tithes, once they are redeemed.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 1:3:1",
+        "quote": "ומותר שתי הלחם ולחם הפנים כשיפדו חייבים בחלה ופטורים ממעשרות"
+       }
+      ]
+     },
+     {
+      "text": "The Omer is exempt from tithes because at the time of the threshing it was consecrated.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 1:3:2",
+        "quote": "לפי שבשעת מרוח היה של הקדש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the limits of what the mishnah lists and why.",
+    "mishnah": 3,
+    "anchors": [
+     "ומעשר שני והקדש שנפדו, ומותר העמר"
+    ]
+   },
+   {
+    "title": "Why is medumma exempt from challah?",
+    "pasuk": {
+     "text": "וחלת המשרת והמדמע",
+     "ref": "Mishnah Challah 1:4",
+     "label": "Mishnah Challah 1:4"
+    },
+    "question": "The mishnah exempts medumma from challah, yet a later mishnah says that dough mixed with terumah before it is kneaded is exempt but after kneading is obligated. Which is it?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Challah 1:4:2",
+      "era": "acharon",
+      "quote": "וק\"ל דהא תנן לקמן פ\"ג מ\"ב נדמעה עיסתה עד שלא גלגלה פטורה ומשגלגלה חייבת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbi Akiva Eiger, citing the Rash: the exemption applies only when the regular flour is less than five quarters, because once the terumah is removed there is not enough left.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 1:4:1",
+        "quote": "היינו כשאין מן החולין ה' רבעים דאם נתערב סאה תרומה בצ\"ט של חולין"
+       },
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 1:4:1",
+        "quote": "נשתיירו עדיין ה' רבעים לפי חשבון תרומה שנתערבה נתחייבה בחלה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura gives the reason for the exemption: the verse says 'raise up terumah', and not something already raised.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 1:4:7",
+        "quote": "תרימו תרומה, ולא שכבר נתרמה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows when a mixture counts as already separated.",
+    "mishnah": 4,
+    "anchors": [
+     "וחלת המשרת והמדמע"
+    ]
+   },
+   {
+    "title": "Why 'challot' for the thank-offering and 'rekikin' for the nazir?",
+    "pasuk": {
+     "text": "חלות תודה ורקיקי נזיר",
+     "ref": "Mishnah Challah 1:6",
+     "label": "Mishnah Challah 1:6"
+    },
+    "question": "Both the thank-offering and the nazir bring challot and rekikin. Why does the mishnah assign the first to one and the second to the other?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:6:1",
+      "era": "acharon",
+      "quote": "ולא ידעתי טעם לדבר למה קרי לשל תודה חלות ולשל נזיר רקיקים"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 1:6:4",
+      "era": "acharon",
+      "quote": "קשה לי למה תלה החלות בתודה והרקיקי' בנזיר"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Challah 1:6:1",
+      "era": "acharon",
+      "quote": "לא נחה דעתי בתרוצים אלו לישב לשון המשנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The verses show both are written for both, so the mishnah taught one and meant the other.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 1:6:1",
+        "quote": "דהא קראי מוכחי דכתיבי חלות ורקיקים בתרווייהו"
+       }
+      ]
+     },
+     {
+      "text": "It can be explained by a hermeneutic rule: what is said about one is also said about its neighbor.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Challah 1:6:1",
+        "quote": "אבל מתפרש יפה עפ\"י מדה י\"ט מל\"ב מדות"
+       }
+      ]
+     },
+     {
+      "text": "The thank-offering has two kinds of loaves, so the mishnah names challot there.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:6:4",
+        "quote": "משום דאיכא גבי תודה שני מיני חלות"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir: the mishnah had to teach both because there is a practical difference.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Challah 1:6:1",
+        "quote": "דהוצרך לשנות בדבורו על כי יש נפקותא בדבריו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how four mefarshim read the mishnah's wording.",
+    "mishnah": 6,
+    "anchors": [
+     "חלות תודה ורקיקי נזיר"
+    ]
+   },
+   {
+    "title": "Which eruv is made with dough for dogs?",
+    "pasuk": {
+     "text": "ומערבין בה, ומשתתפין בה",
+     "ref": "Mishnah Challah 1:8",
+     "label": "Mishnah Challah 1:8"
+    },
+    "question": "The Rambam understands the eruv of the mishnah as the techum eruv, which seems to leave out the eruv of courtyards, which needs real bread. Why is that not so?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:8:1",
+      "era": "acharon",
+      "quote": "ומשמע לכאורה דדוקא עירובי תחומין"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Challah 1:8:1",
+      "era": "acharon",
+      "quote": "ומשמע לכאורה דאתי למעט ערובי חצרות שאין מערבין אלא בפת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam says that such eruvin are made only from things that the owners intend to eat.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 1:8:3",
+        "quote": "אלו הערובין אינן נעשין אלא מן הדברים שהכונה בהם שיאכלום בעליהן"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura explains the mishnah as the eruv of courtyards.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 1:8:4",
+        "quote": "ערובי חצרות, להוציא מן הבתים לחצר"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: on close examination the inference fails, because the reason in all cases is that the shepherds eat it and it is bread.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 1:8:1",
+        "quote": "אבל כי דייקת בה ליתא דהא טעמא דכולהו משום דכשהרועים אוכלים ממנה הוי פת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Rambam and Bartenura differ on which eruv the mishnah means.",
+    "mishnah": 8,
+    "anchors": [
+     "ומערבין בה, ומשתתפין בה"
+    ]
+   },
+   {
+    "title": "Why does the mishnah say challah is 'forbidden to non-kohanim'?",
+    "pasuk": {
+     "text": "ואסורים לזרים, והם נכסי כהן",
+     "ref": "Mishnah Challah 1:9",
+     "label": "Mishnah Challah 1:9"
+    },
+    "question": "If a non-kohen who eats challah is liable to death or to a fifth, it is obvious that it is forbidden to non-kohanim. Why does the mishnah say it?",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Challah 1:9:3",
+      "era": "acharon",
+      "quote": "בחנם היא שנויה"
+     },
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:9:2",
+      "era": "acharon",
+      "quote": "וקשה לי דהא אף למאן דאמר דחצי שיעור דרבנן לא בחנם היא שנויה"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 1:9:1",
+      "era": "acharon",
+      "quote": "קשיא לי' דמהיכא תיסק אדעתין דחלה שריא לזרים דאיצטריך למיתני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "According to Rabbi Yochanan, half a shiur is forbidden by the Torah, so the mishnah teaches the prohibition for a half-shiur, which has no death and no fifth.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 1:9:3",
+        "quote": "מצינן למימר דתנא אסורים לזרים לחצי שעור"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: one might have thought that since it is called challah, it is ordinary food and permitted to non-kohanim.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:9:1",
+        "quote": "דסד\"א כיון דכתיב חלה חולין הוא ומותר לגלגל עיסתו בה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov suggests the Yerushalmi text has a scribal error.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 1:9:2",
+        "quote": "ונראה בעיני שטעות סופר יש וצ\"ל מתני' פליגא לר\"י"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how three mefarshim read a seemingly redundant line.",
+    "mishnah": 9,
+    "anchors": [
+     "ואסורים לזרים, והם נכסי כהן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Melekhet Shelomoh",
+   "Tosafot Yom Tov",
+   "Bartenura",
+   "Rambam",
+   "Rashash",
+   "Tosafot Rabbi Akiva Eiger",
+   "Hon Ashir",
+   "Ikar Tosafot Yom Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א חמשת המינים חייבים בחלה ומצטרפים זה לזה, ואסורים בחדש לפני הבאת העומר. משנה ב מי שאכל מהם כזית מצה בפסח יצא ידי חובתו, וכזית חמץ חייב כרת; רבי מאיר וחכמים חלוקים בנודר מן הדגן. משניות ג-ד מפרטות מה חייב בחלה ופטור ממעשרות ולהפך. משנה ה מבחינה בין עיסה שתחלתה וסופה ספגנין לבין מה שאינו. משנה ו מביאה מחלוקת בית שמאי ובית הלל במעסה ובחליטה, וחלות תודה שנעשו לעצמו או למכור. משנה ז נחתום ושאור. משנה ח עסת הכלבים. משנה ט דיני חלה ותרומה.",
+  "topics": [
+   {
+    "term": "חמשת המינים ולמה רק הם חייבים בחלה",
+    "mishnah": 1,
+    "anchors": [
+     "חמשה דברים חיבים בחלה"
+    ],
+    "explanation": "חלה היא החלק מן העיסה הניתן לכהן. חייבת בה רק עיסה מחיטים, שעורים, כוסמין, שבולת שועל ושיפון. הטעם הוא גזירה שווה: 'לחם' האמור במצת פסח ו'לחם' האמור בחלה מלמדים שחלה חלה על מה שבא לידי חימוץ, ורק חמשת המינים האלה באים לידי חימוץ.",
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 1:1:1",
+     "quote": "מה לחם האמור בפסח דבר הבא לידי חמוץ אף לחם האמור בחלה דבר הבא לידי חמוץ"
+    }
+   },
+   {
+    "term": "חדש ועומר",
+    "mishnah": 1,
+    "anchors": [
+     "ומלקצור מלפני העמר"
+    ],
+    "explanation": "תבואה חדשה מן החמשת המינים אסורה עד הבאת העומר בט\"ז בניסן, ואסור לקצור אותם לפני קצירת העומר. אם השרישו לפני העומר, העומר מתירם; ואם השרישו אחריו, הם אסורים עד העומר של השנה הבאה.",
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 1:1:4",
+     "quote": "ראשית קצירכם שתהא תחלה לכל הנקצרים"
+    }
+   },
+   {
+    "term": "לקט שכחה ופאה: פטורים מן המעשרות",
+    "mishnah": 3,
+    "anchors": [
+     "הלקט, והשכחה, והפאה"
+    ],
+    "explanation": "הלקט, השכחה והפאה ניתנים לעניים, וההפקר אינו של איש. אינם טעונים מעשרות, אך עיסה העשויה מהם חייבת בחלה.",
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 1:3:1",
+     "quote": "ובא הלוי כי אין לו חלק ונחלה עמך"
+    }
+   },
+   {
+    "term": "ספגנין, דבשנין ואסקריטין",
+    "mishnah": 4,
+    "anchors": [
+     "הספגנין, והדבשנין, והאסקריטין"
+    ],
+    "explanation": "אלו מיני מאפה העשויים שלא כדרך הלחם הרגיל: בדבש או בשמן, בטיגון או במחבת. המשנה פוטרת אותם מן החלה אף שהם מחמשת המינים.",
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 1:4:3",
+     "quote": "הם מיני פת אלא שמתחלת לישתן עושין בהם מלאכה אחרת"
+    }
+   },
+   {
+    "term": "מעסה וחליטה",
+    "mishnah": 6,
+    "anchors": [
+     "החליטה"
+    ],
+    "explanation": "חליטה היא עיסה שמים רותחים נותנים על הקמח; מעסה הפוכה, קמח על גבי מים רותחים. בית שמאי ובית הלל חלוקים אם כל אחת מהן חייבת בחלה, והגמרא מסבירה ששני תנאים שנו, כל אחד מקרה אחד והשווה אליו את השני.",
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 1:6:2",
+     "quote": "מים רותחים על גבי קמח"
+    }
+   },
+   {
+    "term": "למכור בשוק",
+    "mishnah": 6,
+    "anchors": [
+     "למכור בשוק"
+    ],
+    "explanation": "חלות תודה שעשאן לעצמו פטורות מן החלה כי הוקדשו. אם עשאן למכור, הן חייבות, כי לא גמר בדעתו להשתמש בהן לקרבן.",
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 1:6:6",
+     "quote": "דכל לשוק אימלוכי ממליך"
+    }
+   },
+   {
+    "term": "עסת הכלבים",
+    "mishnah": 8,
+    "anchors": [
+     "עסת הכלבים"
+    ],
+    "explanation": "עיסה שלשה כמאכל לבהמה אינה נחשבת לחם לבני אדם. המשנה מבחינה בין אם הרועים אוכלים ממנה ובין אם לא, ומפרטת את הדינים: חלה, ערוב, ברכה ופסח.",
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 1:8:1",
+     "quote": "הוא שלשין אותה במורסנה ודומה לו ומתכוין להאכילה לכלבים"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה 'חמשה דברים' ולא 'חמשת המינים'?",
+    "pasuk": {
+     "text": "חמשה דברים חיבים בחלה",
+     "ref": "Mishnah Challah 1:1",
+     "label": "משנה חלה א, א"
+    },
+    "question": "מדוע אומרת המשנה 'חמשה דברים' ולא 'חמשת מינים', ומדוע נאמר כאן מספר, כשהמשנה המקבילה במנחות מונה אותם בלא מספר?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 1:1:1",
+      "era": "acharon",
+      "quote": "אמאי לא תני חמשת המינים כי אורחי' דכולי' תלמודא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הירושלמי מסביר שהם 'חמשה דברים' ולא חמשה מינים, כי שעורים ושבולת שועל מין אחד, וכוסמין ושיפון מין אחד.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:1:1",
+        "quote": "דחמשה דברים הן ולא חמשה מינין דהא שעורים ושבלת שועל מין אחד וכוסמין ושיפון מין אחד"
+       }
+      ]
+     },
+     {
+      "text": "במנחות הזכירו את התבואות דרך אגב, בגלל העומר והחדש, ולכן שם לא נאמר מספר; כאן נאמר המספר.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:1:1",
+        "quote": "ואיכא למימר דהתם אגב גררא נקטי' משום עומר וחדש דמשתעי בי' ומש\"ה תני הכא מניינא והתם לא תנא מניינא"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד המשנה סופרת את המינים ומדוע לשונה שונה מן המקבילה.",
+    "mishnah": 1,
+    "anchors": [
+     "חמשה דברים חיבים בחלה"
+    ]
+   },
+   {
+    "title": "מה חולק רבי מאיר בנודר מן הדגן?",
+    "pasuk": {
+     "text": "הנודר מן הפת ומן התבואה",
+     "ref": "Mishnah Challah 1:2",
+     "label": "משנה חלה א, ב"
+    },
+    "question": "מה בדיוק אומר רבי מאיר בנודר מן הדגן? התוספות יום טוב שואל: אם המשנה כאן אומרת זאת במפורש, מה היה צורך ברמב\"ם להביא ראיה ממסכת נדרים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:2:3",
+      "era": "acharon",
+      "quote": "ואי איתא דגרסי' לה הכא בהדיא מה היה צורך לראיה ממס' נדרים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לדעת רבי מאיר, דגן כולל כל מיני תבואה וזרעים, ולכן הנודר מן הדגן אסור בכולם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 1:2:4",
+        "quote": "דדגן כל דמדגן משמע וקטנית וזרעים מידי דמדגן הוא"
+       }
+      ]
+     },
+     {
+      "text": "לדעת חכמים דגן ותבואה אחד הם, וההלכה כחכמים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 1:2:5",
+        "quote": "דדגן ותבואה אחד הוא"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 1:1:6",
+        "quote": "וחולק רבי מאיר לחכמים בנודר מן הדגן שחכמים אומרים אינו אסור אלא בה' המינין בלבד"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע עד היכן נדר על דגן מתפשט.",
+    "mishnah": 2,
+    "anchors": [
+     "הנודר מן הפת ומן התבואה"
+    ]
+   },
+   {
+    "title": "למה נזכר מותר העומר ולא שתי הלחם?",
+    "pasuk": {
+     "text": "ומעשר שני והקדש שנפדו, ומותר העמר",
+     "ref": "Mishnah Challah 1:3",
+     "label": "משנה חלה א, ג"
+    },
+    "question": "מדוע נזכר במשנה מותר העומר, ולא נזכרו גם שתי הלחם?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Challah 1:3:1",
+      "era": "acharon",
+      "quote": "הא דל\"ת נמי שתי הלחם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בעומר החידוש גדול יותר: אף בשעת הגלגול עדיין חל עליו איסור חדש, ואפשר לחשוב שאינו 'עריסותיכם'.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Challah 1:3:1",
+        "quote": "דבעומר רבותא טפי דאע\"ג דבשעת גלגולה רכוב עלה עדיין איסור חדש"
+       }
+      ]
+     },
+     {
+      "text": "גם שתי הלחם ולחם הפנים חייבים בחלה ופטורים ממעשרות כשנפדו.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 1:3:1",
+        "quote": "ומותר שתי הלחם ולחם הפנים כשיפדו חייבים בחלה ופטורים ממעשרות"
+       }
+      ]
+     },
+     {
+      "text": "העומר פטור ממעשר כי בשעת המירוח היה של הקדש.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 1:3:2",
+        "quote": "לפי שבשעת מרוח היה של הקדש"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את גבולות רשימת המשנה ומדוע.",
+    "mishnah": 3,
+    "anchors": [
+     "ומעשר שני והקדש שנפדו, ומותר העמר"
+    ]
+   },
+   {
+    "title": "מדוע המדומע פטור מן החלה?",
+    "pasuk": {
+     "text": "וחלת המשרת והמדמע",
+     "ref": "Mishnah Challah 1:4",
+     "label": "משנה חלה א, ד"
+    },
+    "question": "המשנה פוטרת מדומע מן החלה, ואילו משנה בהמשך אומרת שעיסה שנדמעה עד שלא גלגלה פטורה ומשגלגלה חייבת. איך זה מסתדר?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Challah 1:4:2",
+      "era": "acharon",
+      "quote": "וק\"ל דהא תנן לקמן פ\"ג מ\"ב נדמעה עיסתה עד שלא גלגלה פטורה ומשגלגלה חייבת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי עקיבא איגר, בשם הרש\"ש: הפטור חל רק כשאין בחולין חמשה רבעים, כי לאחר שמסירים את התרומה לא נשאר שיעור.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 1:4:1",
+        "quote": "היינו כשאין מן החולין ה' רבעים דאם נתערב סאה תרומה בצ\"ט של חולין"
+       },
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 1:4:1",
+        "quote": "נשתיירו עדיין ה' רבעים לפי חשבון תרומה שנתערבה נתחייבה בחלה"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא נותן את הטעם לפטור: נאמר 'תרימו תרומה', ולא דבר שכבר נתרם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 1:4:7",
+        "quote": "תרימו תרומה, ולא שכבר נתרמה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מתי תערובת נחשבת כמופרשת.",
+    "mishnah": 4,
+    "anchors": [
+     "וחלת המשרת והמדמע"
+    ]
+   },
+   {
+    "title": "למה 'חלות' לתודה ו'רקיקים' לנזיר?",
+    "pasuk": {
+     "text": "חלות תודה ורקיקי נזיר",
+     "ref": "Mishnah Challah 1:6",
+     "label": "משנה חלה א, ו"
+    },
+    "question": "גם התודה וגם הנזיר מביאים חלות ורקיקים. מדוע המשנה מייחסת את הראשונים לזה ואת האחרונים לזה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:6:1",
+      "era": "acharon",
+      "quote": "ולא ידעתי טעם לדבר למה קרי לשל תודה חלות ולשל נזיר רקיקים"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 1:6:4",
+      "era": "acharon",
+      "quote": "קשה לי למה תלה החלות בתודה והרקיקי' בנזיר"
+     },
+     {
+      "name": "חון עשיר",
+      "ref": "Hon Ashir on Mishnah Challah 1:6:1",
+      "era": "acharon",
+      "quote": "לא נחה דעתי בתרוצים אלו לישב לשון המשנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הפסוקים מוכיחים ששניהם כתובים בשניהם, ולכן שנה המשנה אחד וכוונתה לשני.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 1:6:1",
+        "quote": "דהא קראי מוכחי דכתיבי חלות ורקיקים בתרווייהו"
+       }
+      ]
+     },
+     {
+      "text": "אפשר לפרש לפי מידה ממידות הדרש: מה שנאמר בזה נאמר גם בחברו.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Challah 1:6:1",
+        "quote": "אבל מתפרש יפה עפ\"י מדה י\"ט מל\"ב מדות"
+       }
+      ]
+     },
+     {
+      "text": "בתודה יש שני מיני חלות, ולכן נזכרו החלות שם.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:6:4",
+        "quote": "משום דאיכא גבי תודה שני מיני חלות"
+       }
+      ]
+     },
+     {
+      "text": "החון עשיר: המשנה הוצרכה לשנות את שניהם כי יש נפקותא בדבר.",
+      "sources": [
+       {
+        "name": "חון עשיר",
+        "ref": "Hon Ashir on Mishnah Challah 1:6:1",
+        "quote": "דהוצרך לשנות בדבורו על כי יש נפקותא בדבריו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך ארבעה מפרשים קוראים את לשון המשנה.",
+    "mishnah": 6,
+    "anchors": [
+     "חלות תודה ורקיקי נזיר"
+    ]
+   },
+   {
+    "title": "באיזה עירוב מערבין בעיסת הכלבים?",
+    "pasuk": {
+     "text": "ומערבין בה, ומשתתפין בה",
+     "ref": "Mishnah Challah 1:8",
+     "label": "משנה חלה א, ח"
+    },
+    "question": "הרמב\"ם מפרש את העירוב שבמשנה כעירוב תחומין, ונראה שזה מוציא עירובי חצרות, שצריכים פת ממש. מדוע אין כך?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:8:1",
+      "era": "acharon",
+      "quote": "ומשמע לכאורה דדוקא עירובי תחומין"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Challah 1:8:1",
+      "era": "acharon",
+      "quote": "ומשמע לכאורה דאתי למעט ערובי חצרות שאין מערבין אלא בפת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: עירובים אלה נעשים רק מדברים שבעליהם מתכוונים לאכול אותם.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 1:8:3",
+        "quote": "אלו הערובין אינן נעשין אלא מן הדברים שהכונה בהם שיאכלום בעליהן"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא מפרש את המשנה כעירובי חצרות.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 1:8:4",
+        "quote": "ערובי חצרות, להוציא מן הבתים לחצר"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב: כשמדייקים, אין הוכחה, כי הטעם בכולם הוא שהרועים אוכלים ממנה והיא פת.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 1:8:1",
+        "quote": "אבל כי דייקת בה ליתא דהא טעמא דכולהו משום דכשהרועים אוכלים ממנה הוי פת"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה במה נבדלים הרמב\"ם והברטנורא בעירוב שהמשנה מתכוונת אליו.",
+    "mishnah": 8,
+    "anchors": [
+     "ומערבין בה, ומשתתפין בה"
+    ]
+   },
+   {
+    "title": "מדוע נאמר 'ואסורים לזרים'?",
+    "pasuk": {
+     "text": "ואסורים לזרים, והם נכסי כהן",
+     "ref": "Mishnah Challah 1:9",
+     "label": "משנה חלה א, ט"
+    },
+    "question": "אם הזר האוכל חלה חייב מיתה וחומש, פשוט שהיא אסורה לזרים. מדוע המשנה אומרת זאת?",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Challah 1:9:3",
+      "era": "acharon",
+      "quote": "בחנם היא שנויה"
+     },
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 1:9:2",
+      "era": "acharon",
+      "quote": "וקשה לי דהא אף למאן דאמר דחצי שיעור דרבנן לא בחנם היא שנויה"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 1:9:1",
+      "era": "acharon",
+      "quote": "קשיא לי' דמהיכא תיסק אדעתין דחלה שריא לזרים דאיצטריך למיתני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לדעת רבי יוחנן חצי שיעור אסור מן התורה, ולכן המשנה שונה את האיסור לחצי שיעור שאין בו מיתה ולא חומש.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 1:9:3",
+        "quote": "מצינן למימר דתנא אסורים לזרים לחצי שעור"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: היה אפשר לחשוב שמאחר שנקראת חלה היא חולין ומותרת לזרים.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 1:9:1",
+        "quote": "דסד\"א כיון דכתיב חלה חולין הוא ומותר לגלגל עיסתו בה"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מציע שיש טעות סופר בנוסח הירושלמי.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 1:9:2",
+        "quote": "ונראה בעיני שטעות סופר יש וצ\"ל מתני' פליגא לר\"י"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך שלושה מפרשים קוראים שורה שנראית מיותרת.",
+    "mishnah": 9,
+    "anchors": [
+     "ואסורים לזרים, והם נכסי כהן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "מלאכת שלמה",
+   "תוספות יום טוב",
+   "ברטנורא",
+   "רמב\"ם",
+   "רש\"ש",
+   "תוספות רבי עקיבא איגר",
+   "חון עשיר",
+   "עיקר תוספות יום טוב"
+  ]
+ }
 }
