@@ -1,39 +1,994 @@
 {
+ "date": "2026-12-12",
+ "hebrew_date": {
+  "hebrew": "ב׳ בְּטֵבֵת תשפ״ז",
+  "english": "2 Tevet 5787"
+ },
  "masechet": "challah",
  "perek": 2,
  "ref": "Mishnah Challah 2",
  "mishnayot": [
   {
-   "he": "פֵּרוֹת חוּצָה לָאָרֶץ שֶׁנִּכְנְסוּ לָאָרֶץ, חַיָּבִים בַּחַלָּה. יָצְאוּ מִכָּאן לְשָׁם, רַבִּי אֱלִיעֶזֶר מְחַיֵּב, וְרַבִּי עֲקִיבָא פּוֹטֵר:  ",
+   "he": "פֵּרוֹת חוּצָה לָאָרֶץ שֶׁנִּכְנְסוּ לָאָרֶץ, חַיָּבִים בַּחַלָּה. יָצְאוּ מִכָּאן לְשָׁם — רַבִּי אֱלִיעֶזֶר מְחַיֵּב, וְרַבִּי עֲקִיבָא פּוֹטֵר.",
    "en": "Produce [grown] outside the land [of Israel] that came into the land is subject to Hallah. [If it] went out from here to there: Rabbi Eliezer makes it liable, But Rabbi Akiva makes it exempt."
   },
   {
-   "he": "עֲפַר חוּצָה לָאָרֶץ שֶׁבָּא בִסְפִינָה לָאָרֶץ, חַיֶּבֶת בַּמַּעַשְׂרוֹת וּבַשְּׁבִיעִית. אָמַר רַבִּי יְהוּדָה, אֵימָתַי, בִּזְמַן שֶׁהַסְּפִינָה גוֹשֶׁשֶׁת. עִסָּה שֶׁנִּלּוֹשָׁה בְמֵי פֵרוֹת, חַיֶּבֶת בַּחַלָּה, וְנֶאֱכֶלֶת בְּיָדַיִם מְסוֹאָבוֹת:  ",
+   "he": "עֲפַר חוּצָה לָאָרֶץ שֶׁבָּא בַּסְּפִינָה לָאָרֶץ, חַיָּב בַּמַּעַשְׂרוֹת וּבַשְּׁבִיעִית. אָמַר רַבִּי יְהוּדָה: אֵימָתַי? בִּזְמַן שֶׁהַסְּפִינָה גּוֹשֶׁשֶׁת. עִסָּה שֶׁנִּלּוֹשָׁה בְּמֵי פֵרוֹת, חַיֶּבֶת בַּחַלָּה, וְנֶאֱכֶלֶת בְּיָדַיִם מְסֹאָבוֹת.",
    "en": "Earth from outside the land has come to the land [of Israel] in a boat, [the produce grown in it] is subject to tithes and to the [law relating to] the seventh year. Rabbi Judah: when does this apply? When the boat touches [the ground]. Dough which has been kneaded with fruit-juice is subject to hallah, and may be eaten with unclean hands."
   },
   {
-   "he": "הָאִשָּׁה יוֹשֶׁבֶת וְקוֹצָה חַלָּתָהּ עֲרֻמָּה, מִפְּנֵי שֶׁהִיא יְכוֹלָה לְכַסּוֹת עַצְמָהּ, אֲבָל לֹא הָאִישׁ. מִי שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִסָּתוֹ בְטָהֳרָה, יַעֲשֶׂנָּה קַבִּין, וְאַל יַעֲשֶׂנָּה בְטֻמְאָה. וְרַבִּי עֲקִיבָא אוֹמֵר, יַעֲשֶׂנָּה בְטֻמְאָה וְאַל יַעֲשֶׂנָּה קַבִּים, שֶׁכְּשֵׁם שֶׁהוּא קוֹרֵא לַטְּהוֹרָה, כָּךְ הוּא קוֹרֵא לַטְּמֵאָה, לְזוֹ קוֹרֵא חַלָּה בַשֵּׁם וּלְזוֹ קוֹרֵא חַלָּה בַשֵּׁם, אֲבָל קַבִּים אֵין לָהֶם חֵלֶק בַּשֵּׁם:  ",
+   "he": "הָאִשָּׁה יוֹשֶׁבֶת וְקוֹצָה חַלָּתָהּ עֲרֻמָּה, מִפְּנֵי שֶׁהִיא יְכוֹלָה לְכַסּוֹת עַצְמָהּ; אֲבָל לֹא הָאִישׁ. מִי שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִסָּתוֹ בְּטַהֲרָה, יַעֲשֶׂנָּה קַבִּין, וְאַל יַעֲשֶׂנָּה בְּטֻמְאָה. וְרַבִּי עֲקִיבָא אוֹמֵר: יַעֲשֶׂנָּה בְּטֻמְאָה, וְאַל יַעֲשֶׂנָּה קַבִּים; שֶׁכְּשֵׁם שֶׁהוּא קוֹרֵא לַטְּהוֹרָה, כָּךְ הוּא קוֹרֵא לַטְּמֵאָה: לָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם וְלָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם, אֲבָל קַבִּים אֵין לָהֶם חֵלֶק בַּשֵּׁם.",
    "en": "A woman may sit and separate hallah while she is naked, since she can cover herself but a man may not. If one is not able to make one's dough in cleanness he should make it [in separate] kavs, rather than make it in uncleanness. But Rabbi Akiva says: let him make it in uncleanness rather than make it [in separate] kavs, just as he calls the clean, so too he calls the unclean; this one he cals hallah with the Name, and the other he also calls hallah with the Name, but [separate] kavs have no portion [devoted] to the Name."
   },
   {
-   "he": "הָעוֹשֶׂה עִסָּתוֹ קַבִּים וְנָגְעוּ זֶה בָזֶה, פְּטוּרִים מִן הַחַלָּה עַד שֶׁיִּשּׁוֹכוּ. רַבִּי אֱלִיעֶזֶר אוֹמֵר, אַף הָרוֹדֶה וְנוֹתֵן לַסַּל, הַסַּל מְצָרְפָן לַחַלָּה:  ",
+   "he": "הָעוֹשֶׂה עִסָּתוֹ קַבִּים וְנָגְעוּ זֶה בָּזֶה, פְּטוּרִים מִן הַחַלָּה עַד שֶׁיִּשֹּׁכוּ. רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַף הָרוֹדֶה וְנוֹתֵן לַסַּל, הַסַּל מְצָרְפָן לַחַלָּה.",
    "en": "One who makes his dough [in separate] kavs, and they touch one another, they are exempt from hallah unless they stick together. Rabbi Eliezer says: also if one takes out [loaves from an oven] and puts [them] into a basket, the basket joins them together for [the purposes of] hallah."
   },
   {
-   "he": "הַמַּפְרִישׁ חַלָּתוֹ קֶמַח, אֵינָהּ חַלָּה, וְגָזֵל בְּיַד כֹּהֵן. הָעִסָּה עַצְמָהּ, חַיֶּבֶת בַּחַלָּה. וְהַקֶּמַח, אִם יֶשׁ בּוֹ כַשִּׁעוּר, חַיֶּבֶת בַּחַלָּה, וַאֲסוּרָה לְזָרִים, דִּבְרֵי רַבִּי יְהוֹשֻׁעַ. אָמְרוּ לוֹ, מַעֲשֶׂה וּקְפָשָׁהּ זָקֵן זָר. אָמַר לָהֶם, אַף הוּא קִלְקֵל לְעַצְמוֹ וְתִקֵּן לַאֲחֵרִים:  ",
+   "he": "הַמַּפְרִישׁ חַלָּתוֹ קֶמַח, אֵינָהּ חַלָּה, וְגָזֵל בְּיַד כֹּהֵן; הָעִסָּה עַצְמָהּ, חַיֶּבֶת בַּחַלָּה; וְהַקֶּמַח, אִם יֶשׁ בּוֹ כַּשִּׁעוּר — חַיֶּבֶת בַּחַלָּה, וַאֲסוּרָה לַזָּרִים; דִּבְרֵי רַבִּי יְהוֹשֻׁעַ. אָמְרוּ לוֹ: מַעֲשֶׂה וּקְפָשָׁהּ זָקֵן זָר. אָמַר לָהֶם: אַף הוּא קִלְקֵל לְעַצְמוֹ וְתִקֵּן לַאֲחֵרִים.",
    "en": "If one separates his hallah [while it is still] flour, it is not hallah, and in the hand of a priest it is considered stolen property. The dough is still subject to hallah; And the flour, if there is the minimum quantity, it [also is] subject to hallah. And it is prohibited to non-priests, the words of Rabbi Joshua. They said to him: It happened that a non-priest sage seized it [for himself]. He said to them: He did something damaging to himself, but he benefited others."
   },
   {
-   "he": "חֲמֵשֶׁת רְבָעִים קֶמַח, חַיָּבִים בַּחַלָּה. הֵם וּשְׂאֹרָן וְסֻבָּן וּמֻרְסָנָן חֲמֵשֶׁת רְבָעִים, חַיָּבִין. נִטַּל מֻרְסָנָן מִתּוֹכָן וְחָזַר לְתוֹכָן, הֲרֵי אֵלּוּ פְטוּרִין:  ",
+   "he": "חֲמֵשֶׁת רְבָעִים קֶמַח חַיָּבִים בַּחַלָּה. הֵם וּשְׂאוֹרָן וְסֻבָּן וּמֻרְסָנָן, חֲמֵשֶׁת רְבָעִים — חַיָּבִין. נִטַּל מֻרְסָנָן מִתּוֹכָן, וְחָזַר לְתוֹכָן — הֲרֵי אֵלּוּ פְּטוּרִין.",
    "en": "Five-fourths [of a kav] of flour are subject to hallah. If their leaven, their light bran and their coarse bran [make up the] five-fourths, they are subject. If their coarse bran had been removed from them and returned to them, they are exempt."
   },
   {
-   "he": "שִׁעוּר הַחַלָּה, אֶחָד מֵעֶשְׂרִים וְאַרְבָּעָה. הָעוֹשֶׂה עִסָּה לְעַצְמוֹ, וְהָעוֹשֶׂה לְמִשְׁתֵּה בְנוֹ, אֶחָד מֵעֶשְׂרִים וְאַרְבָּעָה. נַחְתּוֹם שֶׁהוּא עוֹשֶׂה לִמְכֹּר בַּשּׁוּק, וְכֵן הָאִשָּׁה שֶׁהִיא עוֹשָׂה לִמְכֹּר בַּשּׁוּק, אֶחָד מֵאַרְבָּעִים וּשְׁמֹנָה. נִטְמֵאת עִסָּתָהּ שׁוֹגֶגֶת אוֹ אֲנוּסָה, אֶחָד מֵאַרְבָּעִים וּשְׁמֹנָה. נִטְמֵאת מְזִידָה, אֶחָד מֵעֶשְׂרִים וְאַרְבָּעָה, כְּדֵי שֶׁלֹּא יְהֵא חוֹטֵא נִשְׂכָּר:  ",
+   "he": "שִׁעוּר הַחַלָּה, אֶחָד מֵעֶשְׂרִים וְאַרְבָּעָה. הָעוֹשֶׂה עִסָּה לְעַצְמוֹ, וְהָעוֹשֶׂה לְמִשְׁתֵּה בְנוֹ — אֶחָד מֵעֶשְׂרִים וְאַרְבָּעָה. נַחְתּוֹם שֶׁהוּא עוֹשֶׂה לִמְכּוֹר בַּשּׁוּק, וְכֵן הָאִשָּׁה שֶׁהִיא עוֹשָׂה לִמְכּוֹר בַּשּׁוּק — אֶחָד מֵאַרְבָּעִים וּשְׁמוֹנָה. נִטְמֵאת עִסָּתָהּ שׁוֹגֶגֶת אוֹ אֲנוּסָה — אֶחָד מֵאַרְבָּעִים וּשְׁמוֹנָה. נִטְמֵאת מְזִידָה — אֶחָד מֵעֶשְׂרִים וְאַרְבָּעָה, כְּדֵי שֶׁלֹּא יְהֵא חוֹטֵא נִשְׂכָּר.",
    "en": "The [minimum] measure of hallah is one twenty-fourth [part of the dough]. If he makes dough for himself, or if he makes it for his son’s [wedding] banquet, it is one twenty-fourth. If a baker makes to sell in the market, and so [also] if a woman makes to sell in the market, it is one forty-eighth. If dough is made unclean either unwittingly or by an unforeseeable circumstance, it is one forty-eighth. If it was made unclean intentionally, it is one twenty-fourth, in order that a sinner should not profit."
   },
   {
-   "he": "רַבִּי אֱלִיעֶזֶר אוֹמֵר, נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא. כֵּיצַד, עִסָּה טְהוֹרָה וְעִסָּה טְמֵאָה, נוֹטֵל כְּדֵי חַלָּה מֵעִסָּה שֶׁלֹּא הוּרָם חַלָּתָהּ, וְנוֹתֵן פָּחוֹת מִכַּבֵּיצָה בָּאֶמְצַע, כְּדֵי שֶׁיִּטֹּל מִן הַמֻּקָּף. וַחֲכָמִים אוֹסְרִין:  ",
+   "he": "רַבִּי אֱלִיעֶזֶר אוֹמֵר: נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא. כֵּיצַד? עִסָּה טְהוֹרָה וְעִסָּה טְמֵאָה — נוֹטֵל כְּדֵי חַלָּה מֵעִסָּה שֶׁלֹּא הוּרְמָה חַלָּתָהּ וְנוֹתֵן פָּחוֹת מִכַּבֵּיצָה בָּאֶמְצַע, כְּדֵי שֶׁיִּטֹּל מִן הַמֻּקָּף; וַחֲכָמִים אוֹסְרִין.",
    "en": "Rabbi Eliezer says: Hallah may be taken from [dough] that is clean, [in order to exempt] that which is unclean. How [may this be done]? [If one has] clean dough and unclean dough, he takes sufficient hallah out of the [clean] dough whose hallah has not yet been taken, and puts [dough] less than the size of an egg in the middle, in order that he may take off [the hallah] from what is close together. But the sages prohibit."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 Produce from outside the land that entered it is liable for hallah, and for produce that left, Rabbi Eliezer obligates while Rabbi Akiva exempts. Mishnah 2 Soil from outside the land that came by boat is liable for tithes and the seventh year, with Rabbi Yehuda saying this holds only when the boat touches the ground, and dough kneaded in fruit juice is liable for hallah and may be eaten with impure hands. Mishnayot 3–4 A woman may separate hallah while naked but a man may not; one who cannot make dough in purity makes it in kavs, while Rabbi Akiva says to make it in impurity, and kavs that merely touch are exempt until they stick, while Rabbi Eliezer adds that a basket joins them. Mishnah 5 Hallah separated from flour is not hallah and is stolen in a priest's hand, and Rabbi Yehoshua rules on the dough and the flour. Mishnayot 6–7 Five quarter-kavs of flour are liable for hallah, together with their leaven and bran, and the measure is one twenty-fourth, or one forty-eighth for a baker or an unwitting impurity. Mishnah 8 Rabbi Eliezer allows hallah to be taken from clean dough for unclean dough with a piece smaller than an egg in the middle, but the sages forbid it.",
+  "topics": [
+   {
+    "term": "Fruit juice (mei peirot)",
+    "explanation": "Fruit juices are not among the seven liquids that make food receptive to impurity, so dough kneaded only in them is still liable for hallah and, since it never became receptive to impurity, may be eaten with impure hands.",
+    "mishnah": 2,
+    "anchors": [
+     "שנלושה במי פירות"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 2:2:5",
+     "quote": "אֵין אֹכֶל מֻכְשָׁר לְקַבֵּל טֻמְאָה עַד שֶׁיָּבֹאוּ עָלָיו מַיִם אוֹ אֶחָד מִשִּׁבְעָה מַשְׁקִין"
+    }
+   },
+   {
+    "term": "Hallah separated from flour",
+    "explanation": "Hallah is taken from dough, because the verse speaks of the first of your dough. Flour separated as hallah therefore does not count as hallah.",
+    "mishnah": 5,
+    "anchors": [
+     "אינה חלה"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Challah 2:5:1",
+     "quote": "דראשית עריסותיכם כתיב"
+    }
+   },
+   {
+    "term": "The measure of five quarter-kavs",
+    "explanation": "Dough is liable for hallah only if it is made from at least five quarter-kavs of flour. The Bartenura derives this from the dough of the wilderness, an omer for each person, which he converts into kavs and eggs.",
+    "mishnah": 6,
+    "anchors": [
+     "חמשת רבעים קמח"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 2:6:1",
+     "quote": "חֲמֵשֶׁת רְבָעִים. שֶׁל קַב חַיָּבִין בַּחַלָּה, דִּכְתִיב (במדבר טו) רֵאשִׁית עֲרִיסוֹתֵיכֶם, וְעִסַּת מִדְבָּר הָיְתָה עֹמֶר לַגֻּלְגֹּלֶת"
+    }
+   },
+   {
+    "term": "Sova and morsan (fine and coarse bran)",
+    "explanation": "The fine bran (sova) and the coarse bran (morsan) that normally remain in dough are counted together with the flour toward the measure. Once the morsan is removed it no longer counts when put back.",
+    "mishnah": 6,
+    "anchors": [
+     "וסבן ומרסנן"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Challah 2:6:3",
+     "quote": "מצטרפין עם הקמח לה' רבעים ובסוף כלל גדול מפרש טעמא שכן עני אוכל פתו מעיסה בלוסה"
+    }
+   },
+   {
+    "term": "The measure of hallah: one twenty-fourth and one forty-eighth",
+    "explanation": "The portion separated is one twenty-fourth for a householder and one forty-eighth for a baker or one who makes dough to sell. The Rambam explains that the portion must be enough to give to a priest.",
+    "mishnah": 7,
+    "anchors": [
+     "אחד מעשרים וארבעה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 2:7:1",
+     "quote": "תתנו שיהא בו כדי נתינה"
+    }
+   },
+   {
+    "term": "Taking from the enclosed (mukaf)",
+    "explanation": "To separate hallah for two doughs one should take from dough that is joined to them. Rabbi Eliezer places a piece smaller than an egg between the clean and the unclean dough so they count as joined.",
+    "mishnah": 8,
+    "anchors": [
+     "כדי שיטול מן המקף"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 2:8:4",
+     "quote": "שֶׁתִּהְיֶה הַטְּמֵאָה מְחֻבֶּרֶת לַטְּהוֹרָה עַל יְדֵי אוֹתוֹ פָּחוֹת מִכַּבֵּיצָה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Produce that left the land after it became liable",
+    "pasuk": {
+     "text": "יָצְאוּ מִכָּאן לְשָׁם — רַבִּי אֱלִיעֶזֶר מְחַיֵּב, וְרַבִּי עֲקִיבָא פּוֹטֵר.",
+     "ref": "Mishnah Challah 2:1",
+     "label": "Mishnah Challah 2:1"
+    },
+    "question": "R. Akiva exempts produce that went out of the land. Does the mishnah mean even produce that was already liable (kneaded or processed in Israel) before leaving, or only produce whose obligation would have arisen outside the land?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Challah 2:1:1",
+      "quote": "צל\"ע אי מיירי נמי ביצאו אחר שנתחייבו. מי גרע ממוכר פירותיו לגוי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim himself reads the mishnah's \"went out\" as produce that left on its own, without the knowledge of the Israelite, not as a deliberate removal.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Challah 2:1:1",
+        "quote": "יצאו קתני מאליהן. שלא לדעת ישראל"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Rabbi Akiva Eiger, citing the Mishneh LaMelech: R. Akiva exempts only when the obligation arose outside the land; if the dough was kneaded or the grain heaped in Israel, it stays liable by Torah law even after leaving.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 2:1:1",
+        "quote": "אבל אם גלגל העיסה ומירח הכרי בא\"י בזה פשיטא אף שיצאו חו\"ל חייב בחלה ומעשר מה\"ת"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh explains that the dispute turns on when liability is fixed: one view follows the kneading, the other follows the crust forming in the oven; either way the case is produce whose processing happened abroad.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 2:1:1",
+        "quote": "יצאו מכאן לשם מן הארץ לח\"ל למר גלגולן בח\"ל ולמר קרמו פני' בח\"ל"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes what R. Akiva's exemption actually covers.",
+    "mishnah": 1,
+    "anchors": [
+     "יָצְאוּ מִכָּאן לְשָׁם — רַבִּי אֱלִיעֶזֶר מְחַיֵּב, וְרַבִּי עֲקִיבָא פּוֹטֵר."
+    ]
+   },
+   {
+    "title": "Does Rabbi Yehuda's \"when?\" explain or dispute?",
+    "pasuk": {
+     "text": "אָמַר רַבִּי יְהוּדָה: אֵימָתַי? בִּזְמַן שֶׁהַסְּפִינָה גּוֹשֶׁשֶׁת.",
+     "ref": "Mishnah Challah 2:2",
+     "label": "Mishnah Challah 2:2"
+    },
+    "question": "Rabbi Yehuda says \"When? When the boat touches the ground.\" Is he clarifying the first view, or disagreeing with it?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 2:2:2",
+      "quote": "כתב הרמב\"ם וכבר בארנו כי בכל מקום שאמר רבי יהודה אימתי שהוא מבאר למי שקדם לו ואינו חולק עליו. ע\"כ. והר\"ש כתב דבפ\"ק דגיטין מוכח דפליגי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam holds that wherever Rabbi Yehuda says \"when?\", he explains what came before and does not disagree.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 2:2:1",
+        "quote": "בכל מקום שאמר ר' יהודה אימתי שהוא מבאר למי שקדם לו ואינו חולק עליו"
+       }
+      ]
+     },
+     {
+      "text": "The Rash says this \"when?\" is not an explanation, as the first chapter of Gittin proves that they disagree.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 2:2:2",
+        "quote": "האי אימתי דר' יהודה לאו לפרש היא כדמוכח בפ\"ק דגיטין דפליגי"
+       }
+      ]
+     },
+     {
+      "text": "The Yachin reconciles them: \"when?\" disputes in a baraita but explains in a mishnah.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Challah 2:7:1",
+        "quote": "כל אימתי בברייתא לחלוק ובמתניתי' לפרש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators read a recurring formula.",
+    "mishnah": 2,
+    "anchors": [
+     "אָמַר רַבִּי יְהוּדָה: אֵימָתַי? בִּזְמַן שֶׁהַסְּפִינָה גּוֹשֶׁשֶׁת."
+    ]
+   },
+   {
+    "title": "Dough kneaded in fruit juice",
+    "pasuk": {
+     "text": "עִסָּה שֶׁנִּלּוֹשָׁה בְּמֵי פֵרוֹת, חַיֶּבֶת בַּחַלָּה, וְנֶאֱכֶלֶת בְּיָדַיִם מְסֹאָבוֹת.",
+     "ref": "Mishnah Challah 2:2",
+     "label": "Mishnah Challah 2:2"
+    },
+    "question": "The mishnah says dough kneaded in fruit juice is liable for hallah. How does this fit with Rabbi Akiva's ruling elsewhere that fruit juice does not join things together for impurity?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 2:2:1",
+      "quote": "אתיא כר\"א בר יהודה איש ברתותא משום ר\"י (פ\"ג מ\"ד) דטבול יום אבל למה דקי\"ל כרע\"ק שם אין מי פירות מחברן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rash cites the Yerushalmi: even Rabbi Akiva agrees that fruit juice joins for hallah though not for impurity.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 2:2:4",
+        "quote": "רבי חייא בשם ר' יוחנן אמר דברי הכל היא אע\"ג דר\"ע אמר תמן אין מי פירות מחברין לטומאה מודה הכא שמי פירות מחברין לחלה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Rashba: the derivation from Pesach only applies to species that can leaven, so fruit juice is not excluded here.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 2:2:4",
+        "quote": "תירץ הרשב\"א ז\"ל דלא למדו אלא לגבי מינין הבאין לידי חמוץ"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura takes another path: the Yerushalmi suggests the halakhah is not like this unattributed mishnah, so one should not knead with fruit juice alone.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 2:2:4",
+        "quote": "בַּיְרוּשַׁלְמִי מוֹכִיחַ קְצָת שֶׁאֵין הֲלָכָה כִּסְתָם מִשְׁנָה זו"
+       }
+      ]
+     }
+    ],
+    "why": "It affects how a bread dough may be made and when hallah applies.",
+    "mishnah": 2,
+    "anchors": [
+     "עִסָּה שֶׁנִּלּוֹשָׁה בְּמֵי פֵרוֹת, חַיֶּבֶת בַּחַלָּה, וְנֶאֱכֶלֶת בְּיָדַיִם מְסֹאָבוֹת."
+    ]
+   },
+   {
+    "title": "How far must one go to find water to immerse?",
+    "pasuk": {
+     "text": "מִי שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִסָּתוֹ בְּטַהֲרָה, יַעֲשֶׂנָּה קַבִּין",
+     "ref": "Mishnah Challah 2:3",
+     "label": "Mishnah Challah 2:3"
+    },
+    "question": "A person who cannot make dough in purity should make it in kavs. How far away must the water be for this to apply, and does it matter whether it is ahead of him or behind him?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Challah 2:3:2",
+      "quote": "תמוה דהא בפסחים ובחולין אמרינן דבפחות ממיל חוזר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Ikar Tosafot Yom Tov, citing the Rambam's commentary: only ahead of him; behind him he is not burdened at all.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Challah 2:3:1",
+        "quote": "וְכָתַב דְּהַיְנוּ דַּוְקָא לְפָנָיו, אֲבָל לְאַחֲרָיו אֵין מַטְרִיחִין אוֹתוֹ כְּלָל"
+       }
+      ]
+     },
+     {
+      "text": "The Rash, citing the Yerushalmi: up to four mil he must make the effort; beyond that he need not.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 2:3:2",
+        "quote": "עד ד' מילין יש לו לטרוח הגבל להפריש חלה בטהרה טפי לא"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: if the water is four mil ahead or less, he may not knead in impurity.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 2:3:2",
+        "quote": "אבל אם היה בינו ובין המים ושהיו המים לפניו ארבע מילין או פחות אסור לו ללוש בטומאה"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the limit of the effort the law demands.",
+    "mishnah": 3,
+    "anchors": [
+     "מִי שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִסָּתוֹ בְּטַהֲרָה, יַעֲשֶׂנָּה קַבִּין"
+    ]
+   },
+   {
+    "title": "Why would R. Akiva prefer impurity to kavs?",
+    "pasuk": {
+     "text": "וְרַבִּי עֲקִיבָא אוֹמֵר: יַעֲשֶׂנָּה בְּטֻמְאָה, וְאַל יַעֲשֶׂנָּה קַבִּים; שֶׁכְּשֵׁם שֶׁהוּא קוֹרֵא לַטְּהוֹרָה, כָּךְ הוּא קוֹרֵא לַטְּמֵאָה: לָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם וְלָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם, אֲבָל קַבִּים אֵין לָהֶם חֵלֶק בַּשֵּׁם.",
+     "ref": "Mishnah Challah 2:3",
+     "label": "Mishnah Challah 2:3"
+    },
+    "question": "Elsewhere Rabbi Akiva says hallah may be taken even from kavs. How can he say here that kavs have no share in the Name?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 2:3:4",
+      "quote": "ובירושלמי פריך תמן בפ' בתרא תנן הנוטל חלה מן הקב ר' עקיבא אומר חלה והיכי אמר הכא דקבין אין בהן חלק לשם",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Melekhet Shelomoh, citing the Yerushalmi: there it is after the fact; here it is the preferred way from the outset.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 2:3:4",
+        "quote": "ומשני תמן בדיעבד ברם הכא לכתחלה"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura explains his reasoning: better to separate in impurity than to exempt the dough with no share for the Name.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 2:3:4",
+        "quote": "דְּהָכִי עָדִיף טְפֵי מִמַּה שֶּׁיִּפְטֹר עִסָּתוֹ מִן הַחַלָּה וְלֹא יִהְיֶה בָהּ חֵלֶק לַשֵּׁם"
+       }
+      ]
+     },
+     {
+      "text": "The Rash: he calls the name hallah on impure dough as on pure, but exempt dough has no share for Heaven.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 2:3:4",
+        "quote": "דקורא שם חלה לטמאה כמו לטהורה אבל עיסה פטורה אין לשמים חלק בה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the principle behind the dispute.",
+    "mishnah": 3,
+    "anchors": [
+     "וְרַבִּי עֲקִיבָא אוֹמֵר: יַעֲשֶׂנָּה בְּטֻמְאָה, וְאַל יַעֲשֶׂנָּה קַבִּים; שֶׁכְּשֵׁם שֶׁהוּא קוֹרֵא לַטְּהוֹרָה, כָּךְ הוּא קוֹרֵא לַטְּמֵאָה: לָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם וְלָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם, אֲבָל קַבִּים אֵין לָהֶם חֵלֶק בַּשֵּׁם."
+    ]
+   },
+   {
+    "title": "Does the basket join loaves after baking?",
+    "pasuk": {
+     "text": "רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַף הָרוֹדֶה וְנוֹתֵן לַסַּל, הַסַּל מְצָרְפָן לַחַלָּה.",
+     "ref": "Mishnah Challah 2:4",
+     "label": "Mishnah Challah 2:4"
+    },
+    "question": "Rabbi Eliezer says the basket joins loaves for hallah. But hallah is determined by kneading, so how can a basket after baking create an obligation? Is touching also required?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Challah 2:4:1",
+      "quote": "ואני תמה מאד איך אפשר להעלות על הדעת דצירוף סל דבתר אפייה מהני לחייב בחלה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam: even loaves that do not touch each other are joined by the basket and he must separate hallah afterwards.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 2:4:1",
+        "quote": "ונתקבצו כולן בסל אחד אע\"פ שאין נוגעות זו בזו חייב להוציא מהן החלה"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura distinguishes: for joining two doughs a bite is needed, but for taking from the \"enclosed\" no touching is required.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 2:4:5",
+        "quote": "אֲבָל לְעִנְיַן לִתְרֹם [מִן] הַמֻּקָּף אַף נְגִיעָה לֹא בָעֵי"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Rabbi Akiva Eiger: the Rash holds no touching is required, since the mishnah says the basket \"joins\" and not \"attaches\".",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 2:4:1",
+        "quote": "אבל דעת הר\"ש דלא בעי נגיעה מדקתני הסל מצרפן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators fit the baking stage with the rule that kneading decides.",
+    "mishnah": 4,
+    "anchors": [
+     "רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַף הָרוֹדֶה וְנוֹתֵן לַסַּל, הַסַּל מְצָרְפָן לַחַלָּה."
+    ]
+   },
+   {
+    "title": "Hallah taken from flour is \"stolen\" in the priest's hand",
+    "pasuk": {
+     "text": "וְגָזֵל בְּיַד כֹּהֵן;",
+     "ref": "Mishnah Challah 2:5",
+     "label": "Mishnah Challah 2:5"
+    },
+    "question": "Why is flour set aside as hallah called \"stolen\" in the priest's hand? Lechem Shamayim asks how this differs from a ruling in Bekhorot.",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Challah 2:5:1-2",
+      "quote": "צ\"ע מאי שנא מהא דתנן התם בבכורות",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim answers that in Bekhorot we do not worry about this, since once he pays, the son is redeemed by Torah law.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Challah 2:5:1-2",
+        "quote": "וי\"ל דהתם לא חיישינן להכי כיון דכי משלם לו מן התורה בנו פדוי"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura: it must be returned to the owner, since if it stayed with the priest the owner would think his dough is exempt.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 2:5:2",
+        "quote": "שֶׁאִם תִּשָּׁאֵר בְּיָדוֹ יִהְיֶה סָבוּר שֶׁעִסָּתוֹ פְטוּרָה"
+       }
+      ]
+     },
+     {
+      "text": "The Rash: the Israelite gave it on the condition that his dough be exempt from hallah, and it is not exempt.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 2:5:2",
+        "quote": "שעל מנת כן נתנה ישראל שתהא עיסתו פטורה מן החלה והרי אינה פטורה"
+       }
+      ]
+     }
+    ],
+    "why": "It explains why the flour does not count as hallah.",
+    "mishnah": 5,
+    "anchors": [
+     "וְגָזֵל בְּיַד כֹּהֵן;"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Lechem Shamayim",
+   "Tosafot Rabbi Akiva Eiger",
+   "Melekhet Shelomoh",
+   "Tosafot Yom Tov",
+   "Rambam",
+   "Rash MiShantz",
+   "Yachin",
+   "Bartenura",
+   "Rashash",
+   "Ikar Tosafot Yom Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א פירות חוץ לארץ שנכנסו לארץ חייבים בחלה, ובפירות שיצאו רבי אליעזר מחייב ורבי עקיבא פוטר. משנה ב עפר חוץ לארץ שבא בספינה חייב במעשרות ובשביעית, ורבי יהודה אומר שזה רק כשהספינה גוששת, ועיסה שנילושה במי פירות חייבת בחלה ונאכלת בידיים מסואבות. משניות ג-ד אישה קוצה חלתה ערומה אבל לא האיש; מי שאינו יכול לעשות עיסתו בטהרה יעשנה קבין, ורבי עקיבא אומר יעשנה בטומאה, וקבים שנגעו זה בזה פטורים עד שישוכו, ורבי אליעזר מוסיף שהסל מצרפן. משנה ה המפריש חלתו קמח אינה חלה והיא גזל ביד כהן, ורבי יהושע פוסק בעיסה ובקמח. משניות ו-ז חמשת רבעים קמח חייבים בחלה עם שאורן וסובן ומורסנן, ושיעור החלה אחד מעשרים וארבעה, ולנחתום או לנטמאה בשוגג אחד מארבעים ושמונה. משנה ח רבי אליעזר אומר שנוטלים מן הטהור על הטמא בפחות מכביצה באמצע, וחכמים אוסרין.",
+  "topics": [
+   {
+    "term": "מי פירות",
+    "explanation": "מי פירות אינם בין שבעת המשקים המכשירים אוכל לקבל טומאה, ולכן עיסה שנילושה בהם בלבד עדיין חייבת בחלה, ומאחר שלא הוכשרה לטומאה אפשר לאכלה בידיים מסואבות.",
+    "mishnah": 2,
+    "anchors": [
+     "שנלושה במי פירות"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 2:2:5",
+     "quote": "אֵין אֹכֶל מֻכְשָׁר לְקַבֵּל טֻמְאָה עַד שֶׁיָּבֹאוּ עָלָיו מַיִם אוֹ אֶחָד מִשִּׁבְעָה מַשְׁקִין"
+    }
+   },
+   {
+    "term": "חלה שהופרשה מקמח",
+    "explanation": "חלה מפרישים מן העיסה, שהרי הכתוב אומר ראשית עריסותיכם. לכן קמח שהופרש כחלה אינו חלה.",
+    "mishnah": 5,
+    "anchors": [
+     "אינה חלה"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Challah 2:5:1",
+     "quote": "דראשית עריסותיכם כתיב"
+    }
+   },
+   {
+    "term": "שיעור חמשת רבעים",
+    "explanation": "עיסה חייבת בחלה רק אם נעשתה מחמשת רבעים קמח לפחות. הרב ברטנורא לומד זאת מעיסת המדבר, עומר לגולגולת, ומחשב אותו בקבים ובביצים.",
+    "mishnah": 6,
+    "anchors": [
+     "חמשת רבעים קמח"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 2:6:1",
+     "quote": "חֲמֵשֶׁת רְבָעִים. שֶׁל קַב חַיָּבִין בַּחַלָּה, דִּכְתִיב (במדבר טו) רֵאשִׁית עֲרִיסוֹתֵיכֶם, וְעִסַּת מִדְבָּר הָיְתָה עֹמֶר לַגֻּלְגֹּלֶת"
+    }
+   },
+   {
+    "term": "סובן ומורסן",
+    "explanation": "הסובין הדק והמורסן הגס שדרכם להישאר בעיסה מצטרפים לקמח לשיעור. אחרי שהמורסן הוסר, החזרתו אינה מצרפת.",
+    "mishnah": 6,
+    "anchors": [
+     "וסבן ומרסנן"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Challah 2:6:3",
+     "quote": "מצטרפין עם הקמח לה' רבעים ובסוף כלל גדול מפרש טעמא שכן עני אוכל פתו מעיסה בלוסה"
+    }
+   },
+   {
+    "term": "שיעור החלה: אחד מעשרים וארבעה ואחד מארבעים ושמונה",
+    "explanation": "השיעור שמפרישים הוא אחד מעשרים וארבעה לבעל הבית ואחד מארבעים ושמונה לנחתום או לעושה למכור. הרמב\"ם מבאר שהשיעור צריך להיות מספיק כדי לתת לכהן.",
+    "mishnah": 7,
+    "anchors": [
+     "אחד מעשרים וארבעה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 2:7:1",
+     "quote": "תתנו שיהא בו כדי נתינה"
+    }
+   },
+   {
+    "term": "לתרום מן המוקף",
+    "explanation": "כדי להפריש חלה על שתי עיסות צריך ליטול מעיסה המחוברת אליהן. רבי אליעזר מניח פחות מכביצה באמצע בין הטהורה לטמאה כדי שיחשבו מחוברות.",
+    "mishnah": 8,
+    "anchors": [
+     "כדי שיטול מן המקף"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 2:8:4",
+     "quote": "שֶׁתִּהְיֶה הַטְּמֵאָה מְחֻבֶּרֶת לַטְּהוֹרָה עַל יְדֵי אוֹתוֹ פָּחוֹת מִכַּבֵּיצָה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "פירות שיצאו מן הארץ אחר שנתחייבו",
+    "pasuk": {
+     "text": "יָצְאוּ מִכָּאן לְשָׁם — רַבִּי אֱלִיעֶזֶר מְחַיֵּב, וְרַבִּי עֲקִיבָא פּוֹטֵר.",
+     "ref": "Mishnah Challah 2:1",
+     "label": "משנה חלה ב, א"
+    },
+    "question": "רבי עקיבא פוטר פירות שיצאו מן הארץ. האם המשנה מדברת גם בפירות שכבר נתחייבו (נילושו או נגמרו בארץ) לפני שיצאו, או רק כשהחיוב היה אמור לחול בחוץ לארץ?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Challah 2:1:1",
+      "quote": "צל\"ע אי מיירי נמי ביצאו אחר שנתחייבו. מי גרע ממוכר פירותיו לגוי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הלחם שמים עצמו קורא את \"יצאו\" כפירות שיצאו מאליהם, שלא לדעת ישראל, ולא כהוצאה מכוונת.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Challah 2:1:1",
+        "quote": "יצאו קתני מאליהן. שלא לדעת ישראל"
+       }
+      ]
+     },
+     {
+      "text": "תוספות רבי עקיבא איגר, בשם המשנה למלך: רבי עקיבא פוטר רק כשהחיוב נוצר בחוץ לארץ; אם גלגל את העיסה או מירח את הכרי בארץ ישראל, חייב מן התורה גם אחרי שיצאו.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 2:1:1",
+        "quote": "אבל אם גלגל העיסה ומירח הכרי בא\"י בזה פשיטא אף שיצאו חו\"ל חייב בחלה ומעשר מה\"ת"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מבאר שהמחלוקת תלויה במועד קביעת החיוב: לדעה אחת הולכים אחר הגלגול ולדעה אחרת אחר הקרימה בתנור; ובשני הדעות עוסקים בפירות שהעיבוד שלהם היה בחוץ לארץ.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 2:1:1",
+        "quote": "יצאו מכאן לשם מן הארץ לח\"ל למר גלגולן בח\"ל ולמר קרמו פני' בח\"ל"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מה בדיוק פוטר רבי עקיבא.",
+    "mishnah": 1,
+    "anchors": [
+     "יָצְאוּ מִכָּאן לְשָׁם — רַבִּי אֱלִיעֶזֶר מְחַיֵּב, וְרַבִּי עֲקִיבָא פּוֹטֵר."
+    ]
+   },
+   {
+    "title": "האם \"אימתי\" של רבי יהודה מפרש או חולק?",
+    "pasuk": {
+     "text": "אָמַר רַבִּי יְהוּדָה: אֵימָתַי? בִּזְמַן שֶׁהַסְּפִינָה גּוֹשֶׁשֶׁת.",
+     "ref": "Mishnah Challah 2:2",
+     "label": "משנה חלה ב, ב"
+    },
+    "question": "רבי יהודה אומר \"אימתי? בזמן שהספינה גוששת\". האם הוא מפרש את דברי התנא הקודם או חולק עליהם?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 2:2:2",
+      "quote": "כתב הרמב\"ם וכבר בארנו כי בכל מקום שאמר רבי יהודה אימתי שהוא מבאר למי שקדם לו ואינו חולק עליו. ע\"כ. והר\"ש כתב דבפ\"ק דגיטין מוכח דפליגי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם סבור שבכל מקום שרבי יהודה אומר \"אימתי\" הוא מבאר את דברי הקודם לו ואינו חולק עליו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 2:2:1",
+        "quote": "בכל מקום שאמר ר' יהודה אימתי שהוא מבאר למי שקדם לו ואינו חולק עליו"
+       }
+      ]
+     },
+     {
+      "text": "הרש אומר ש\"אימתי\" זה אינו לפרש, כפי שמוכח בפרק א של גיטין שהם חולקים.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 2:2:2",
+        "quote": "האי אימתי דר' יהודה לאו לפרש היא כדמוכח בפ\"ק דגיטין דפליגי"
+       }
+      ]
+     },
+     {
+      "text": "היכין מיישב: \"אימתי\" בברייתא בא לחלוק, ובמשנה בא לפרש.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Challah 2:7:1",
+        "quote": "כל אימתי בברייתא לחלוק ובמתניתי' לפרש"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד המפרשים קוראים נוסח החוזר במשנה.",
+    "mishnah": 2,
+    "anchors": [
+     "אָמַר רַבִּי יְהוּדָה: אֵימָתַי? בִּזְמַן שֶׁהַסְּפִינָה גּוֹשֶׁשֶׁת."
+    ]
+   },
+   {
+    "title": "עיסה שנילושה במי פירות",
+    "pasuk": {
+     "text": "עִסָּה שֶׁנִּלּוֹשָׁה בְּמֵי פֵרוֹת, חַיֶּבֶת בַּחַלָּה, וְנֶאֱכֶלֶת בְּיָדַיִם מְסֹאָבוֹת.",
+     "ref": "Mishnah Challah 2:2",
+     "label": "משנה חלה ב, ב"
+    },
+    "question": "המשנה אומרת שעיסה שנילושה במי פירות חייבת בחלה. כיצד זה מסתדר עם הכלל של רבי עקיבא במקום אחר שמי פירות אינם מחברים לענין טומאה?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 2:2:1",
+      "quote": "אתיא כר\"א בר יהודה איש ברתותא משום ר\"י (פ\"ג מ\"ד) דטבול יום אבל למה דקי\"ל כרע\"ק שם אין מי פירות מחברן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש מביא מהירושלמי שגם רבי עקיבא מודה שמי פירות מחברים לחלה אף שלא לטומאה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 2:2:4",
+        "quote": "רבי חייא בשם ר' יוחנן אמר דברי הכל היא אע\"ג דר\"ע אמר תמן אין מי פירות מחברין לטומאה מודה הכא שמי פירות מחברין לחלה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם הרשב\"א: הלימוד מפסח נאמר רק במינים הבאים לידי חימוץ, ולכן מי פירות אינם נפסלים כאן.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 2:2:4",
+        "quote": "תירץ הרשב\"א ז\"ל דלא למדו אלא לגבי מינין הבאין לידי חמוץ"
+       }
+      ]
+     },
+     {
+      "text": "הרב ברטנורא הולך בדרך אחרת: מהירושלמי מוכח קצת שאין הלכה כמשנה זו, ולכן אין ללוש במי פירות בלבד.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 2:2:4",
+        "quote": "בַּיְרוּשַׁלְמִי מוֹכִיחַ קְצָת שֶׁאֵין הֲלָכָה כִּסְתָם מִשְׁנָה זו"
+       }
+      ]
+     }
+    ],
+    "why": "זה משפיע על אופן עשיית העיסה ועל חיוב החלה.",
+    "mishnah": 2,
+    "anchors": [
+     "עִסָּה שֶׁנִּלּוֹשָׁה בְּמֵי פֵרוֹת, חַיֶּבֶת בַּחַלָּה, וְנֶאֱכֶלֶת בְּיָדַיִם מְסֹאָבוֹת."
+    ]
+   },
+   {
+    "title": "כמה צריך להטריח לטבילה?",
+    "pasuk": {
+     "text": "מִי שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִסָּתוֹ בְּטַהֲרָה, יַעֲשֶׂנָּה קַבִּין",
+     "ref": "Mishnah Challah 2:3",
+     "label": "משנה חלה ב, ג"
+    },
+    "question": "מי שאינו יכול לעשות עיסתו בטהרה יעשנה קבין. באיזה מרחק מן המים זה נאמר, והאם יש הבדל בין מים לפניו או לאחריו?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Challah 2:3:2",
+      "quote": "תמוה דהא בפסחים ובחולין אמרינן דבפחות ממיל חוזר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "עיקר תוספות יום טוב בשם פירוש הרמב\"ם: דוקא לפניו; אבל לאחריו אין מטריחים אותו כלל.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Challah 2:3:1",
+        "quote": "וְכָתַב דְּהַיְנוּ דַּוְקָא לְפָנָיו, אֲבָל לְאַחֲרָיו אֵין מַטְרִיחִין אוֹתוֹ כְּלָל"
+       }
+      ]
+     },
+     {
+      "text": "הרש בשם הירושלמי: עד ארבעה מילין עליו לטרוח; יותר מכך לא.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 2:3:2",
+        "quote": "עד ד' מילין יש לו לטרוח הגבל להפריש חלה בטהרה טפי לא"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: אם המים לפניו בארבעה מילין או פחות, אסור לו ללוש בטומאה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 2:3:2",
+        "quote": "אבל אם היה בינו ובין המים ושהיו המים לפניו ארבע מילין או פחות אסור לו ללוש בטומאה"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע את גבול ההשתדלות שהדין מצריך.",
+    "mishnah": 3,
+    "anchors": [
+     "מִי שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִסָּתוֹ בְּטַהֲרָה, יַעֲשֶׂנָּה קַבִּין"
+    ]
+   },
+   {
+    "title": "מדוע רבי עקיבא מעדיף טומאה על קבין?",
+    "pasuk": {
+     "text": "וְרַבִּי עֲקִיבָא אוֹמֵר: יַעֲשֶׂנָּה בְּטֻמְאָה, וְאַל יַעֲשֶׂנָּה קַבִּים; שֶׁכְּשֵׁם שֶׁהוּא קוֹרֵא לַטְּהוֹרָה, כָּךְ הוּא קוֹרֵא לַטְּמֵאָה: לָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם וְלָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם, אֲבָל קַבִּים אֵין לָהֶם חֵלֶק בַּשֵּׁם.",
+     "ref": "Mishnah Challah 2:3",
+     "label": "משנה חלה ב, ג"
+    },
+    "question": "במקום אחר אומר רבי עקיבא שנוטלים חלה גם מקבין. איך הוא אומר כאן שקבין אין להם חלק בשם?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 2:3:4",
+      "quote": "ובירושלמי פריך תמן בפ' בתרא תנן הנוטל חלה מן הקב ר' עקיבא אומר חלה והיכי אמר הכא דקבין אין בהן חלק לשם",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלאכת שלמה בשם הירושלמי: שם בדיעבד, וכאן לכתחילה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 2:3:4",
+        "quote": "ומשני תמן בדיעבד ברם הכא לכתחלה"
+       }
+      ]
+     },
+     {
+      "text": "הרב ברטנורא מסביר את טעמו: עדיף לעשות בטומאה מאשר לפטור את העיסה בלי חלק לשם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 2:3:4",
+        "quote": "דְּהָכִי עָדִיף טְפֵי מִמַּה שֶּׁיִּפְטֹר עִסָּתוֹ מִן הַחַלָּה וְלֹא יִהְיֶה בָהּ חֵלֶק לַשֵּׁם"
+       }
+      ]
+     },
+     {
+      "text": "הרש: קורא שם חלה על הטמאה כמו על הטהורה, אבל עיסה פטורה אין לשמים חלק בה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 2:3:4",
+        "quote": "דקורא שם חלה לטמאה כמו לטהורה אבל עיסה פטורה אין לשמים חלק בה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגלה את העיקרון שבבסיס המחלוקת.",
+    "mishnah": 3,
+    "anchors": [
+     "וְרַבִּי עֲקִיבָא אוֹמֵר: יַעֲשֶׂנָּה בְּטֻמְאָה, וְאַל יַעֲשֶׂנָּה קַבִּים; שֶׁכְּשֵׁם שֶׁהוּא קוֹרֵא לַטְּהוֹרָה, כָּךְ הוּא קוֹרֵא לַטְּמֵאָה: לָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם וְלָזוֹ קוֹרֵא חַלָּה בַּשֵּׁם, אֲבָל קַבִּים אֵין לָהֶם חֵלֶק בַּשֵּׁם."
+    ]
+   },
+   {
+    "title": "האם הסל מצרף כיכרות אחרי האפייה?",
+    "pasuk": {
+     "text": "רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַף הָרוֹדֶה וְנוֹתֵן לַסַּל, הַסַּל מְצָרְפָן לַחַלָּה.",
+     "ref": "Mishnah Challah 2:4",
+     "label": "משנה חלה ב, ד"
+    },
+    "question": "רבי אליעזר אומר שהסל מצרף לחלה. אבל החיוב נקבע בגלגול, אז איך סל אחרי האפייה יוצר חיוב? והאם צריך גם נגיעה?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Challah 2:4:1",
+      "quote": "ואני תמה מאד איך אפשר להעלות על הדעת דצירוף סל דבתר אפייה מהני לחייב בחלה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: אפילו כיכרות שאינן נוגעות זו בזו, הסל מצרפן וחייב להפריש מהן חלה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 2:4:1",
+        "quote": "ונתקבצו כולן בסל אחד אע\"פ שאין נוגעות זו בזו חייב להוציא מהן החלה"
+       }
+      ]
+     },
+     {
+      "text": "הרב ברטנורא מחלק: לצרף שתי עיסות צריך נשיכה, אבל לתרום מן המוקף אין צריך אף נגיעה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 2:4:5",
+        "quote": "אֲבָל לְעִנְיַן לִתְרֹם [מִן] הַמֻּקָּף אַף נְגִיעָה לֹא בָעֵי"
+       }
+      ]
+     },
+     {
+      "text": "תוספות רבי עקיבא איגר: דעת הר\"ש שאין צריך נגיעה, מדקתני \"הסל מצרפן\" ולא \"מחברן\".",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 2:4:1",
+        "quote": "אבל דעת הר\"ש דלא בעי נגיעה מדקתני הסל מצרפן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד המפרשים מיישבים את שלב האפייה עם הכלל שהגלגול קובע.",
+    "mishnah": 4,
+    "anchors": [
+     "רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַף הָרוֹדֶה וְנוֹתֵן לַסַּל, הַסַּל מְצָרְפָן לַחַלָּה."
+    ]
+   },
+   {
+    "title": "חלה מקמח היא \"גזל ביד כהן\"",
+    "pasuk": {
+     "text": "וְגָזֵל בְּיַד כֹּהֵן;",
+     "ref": "Mishnah Challah 2:5",
+     "label": "משנה חלה ב, ה"
+    },
+    "question": "מדוע קמח שהופרש כחלה נקרא \"גזל ביד כהן\"? הלחם שמים שואל במה זה שונה ממה ששנינו בבכורות.",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Challah 2:5:1-2",
+      "quote": "צ\"ע מאי שנא מהא דתנן התם בבכורות",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הלחם שמים מתרץ שבבכורות לא חוששים לכך, כי כשמשלם בנו פדוי מן התורה.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Challah 2:5:1-2",
+        "quote": "וי\"ל דהתם לא חיישינן להכי כיון דכי משלם לו מן התורה בנו פדוי"
+       }
+      ]
+     },
+     {
+      "text": "הרב ברטנורא: צריך להחזירה לבעלים, שאם תישאר בידו יהיה סבור שעיסתו פטורה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 2:5:2",
+        "quote": "שֶׁאִם תִּשָּׁאֵר בְּיָדוֹ יִהְיֶה סָבוּר שֶׁעִסָּתוֹ פְטוּרָה"
+       }
+      ]
+     },
+     {
+      "text": "הרש: הישראל נתנה על מנת שתהא עיסתו פטורה מן החלה, והרי אינה פטורה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 2:5:2",
+        "quote": "שעל מנת כן נתנה ישראל שתהא עיסתו פטורה מן החלה והרי אינה פטורה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר מדוע הקמח אינו נחשב חלה.",
+    "mishnah": 5,
+    "anchors": [
+     "וְגָזֵל בְּיַד כֹּהֵן;"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "לחם שמים",
+   "תוספות רבי עקיבא איגר",
+   "מלאכת שלמה",
+   "תוספות יום טוב",
+   "רמב\"ם",
+   "רש משנץ",
+   "תפארת ישראל (יכין)",
+   "ברטנורא",
+   "רש\"ש",
+   "עיקר תוספות יום טוב"
+  ]
+ }
 }
