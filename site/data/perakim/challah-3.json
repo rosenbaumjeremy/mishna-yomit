@@ -1,47 +1,950 @@
 {
+ "date": "2026-12-13",
+ "hebrew_date": {
+  "hebrew": "ג׳ בְּטֵבֵת תשפ״ז",
+  "english": "3 Tevet 5787"
+ },
  "masechet": "challah",
  "perek": 3,
  "ref": "Mishnah Challah 3",
  "mishnayot": [
   {
-   "he": "אוֹכְלִין עֲרַאי מִן הָעִסָּה, עַד שֶׁתִּתְגַּלְגֵּל בַּחִטִּים וְתִטַּמְטֵם בַּשְּׂעוֹרִים. גִּלְגְּלָהּ בַּחִטִּים וְטִמְטְמָהּ בַּשְּׂעוֹרִים, הָאוֹכֵל מִמֶּנָּה חַיָּב מִיתָה. כֵּיוָן שֶׁהִיא נוֹתֶנֶת אֶת הַמַּיִם, מַגְבַּהַת חַלָּתָהּ, וּבִלְבַד שֶׁלֹּא יְהֵא שָׁם חֲמִשָּׁה רִבְעֵי קֶמַח: \n",
+   "he": "אוֹכְלִין עֲרַאי מִן הָעִסָּה, עַד שֶׁתִּתְגַּלְגֵּל בַּחִטִּים וְתִטַּמְטֵם בַּשְּׂעוֹרִים. גִּלְגְּלָה בַּחִטִּים וְטִמְטְמָה בַּשְּׂעוֹרִים, הָאוֹכֵל מִמֶּנָּה חַיָּב מִיתָה. כֵּיוָן שֶׁהִיא נוֹתֶנֶת אֶת הַמַּיִם, מַגְבַּהַת חַלָּתָהּ, וּבִלְבַד שֶׁלֹּא יְהֵא שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח.",
    "en": "One may snack from dough, until it is rolled, in [the case of] wheat [flour], or before it is made into a solid mass, in [the case of] barley [flour]. [Once] one has rolled it [in the case of] wheat [flour], or made it into a solid mass, in [the case of] barley [flour], one who eats it is liable for death [at the hands of heaven]. As soon as she puts in the water she should lift out the hallah, provided that there are not five-fourths [of a kav] of flour left there."
   },
   {
-   "he": "נִדְמְעָה עִסָּתָהּ עַד שֶׁלֹּא גִלְגְּלָה, פְּטוּרָה, שֶׁהַמְּדֻמָּע פָּטוּר. וּמִשֶּׁגִּלְגְּלָה, חַיֶּבֶת. נוֹלַד לָהּ סְפֵק טֻמְאָה עַד שֶׁלֹּא גִלְגְּלָה, תֵּעָשֶׂה בְטֻמְאָה, וּמִשֶּׁגִּלְגְּלָה, תֵּעָשֶׂה בְטָהֳרָה: \n",
+   "he": "נִדַּמְּעָה עִסָּתָהּ עַד שֶׁלֹּא גִּלְגְּלָה, פְּטוּרָה, שֶׁהַמְדֻמָּע פָּטוּר; וּמִשֶּׁגִּלְגְּלָה, חַיֶּבֶת. נוֹלַד לָהּ סְפֵק טֻמְאָה עַד שֶׁלֹּא גִּלְגְּלָה, תֵּעָשֶׂה בְּטֻמְאָה; וּמִשֶּׁגִּלְגְּלָה, תֵּעָשֶׂה בְּטַהֲרָה.",
    "en": "Dough which became medumma before she had rolled it, it is exempt [from hallah]. If after she had rolled it, it is subject [to hallah]. If there occurred to her some doubtful uncleanness before she had rolled it, it may be completed in uncleanness. If after she had rolled it, it should be completed in cleanness."
   },
   {
-   "he": "הִקְדִּישָׁה עִסָּתָהּ עַד שֶׁלֹּא גִלְגְּלָה, וּפְדָאַתָּהּ, חַיֶּבֶת. מִשֶּׁגִּלְגְּלָה, וּפְדָאַתָּה, חַיֶּבֶת. הִקְדִּישַׁתָּהּ עַד שֶׁלֹּא גִלְגְּלָה, וְגִלְגְּלָהּ הַגִּזְבָּר, וְאַחַר כָּךְ פְּדָאַתָּהּ, פְּטוּרָה, שֶׁבִּשְׁעַת חוֹבָתָהּ הָיְתָה פְטוּרָה: \n",
+   "he": "הִקְדִּישָׁה עִסָּתָהּ עַד שֶׁלֹּא גִּלְגְּלָה, וּפְדָאַתָּה, חַיֶּבֶת. מִשֶּׁגִּלְגְּלָה, וּפְדָאַתָּה, חַיֶּבֶת. הִקְדִּישַׁתָּה עַד שֶׁלֹּא גִּלְגְּלָה, וְגִלְגְלָהּ הַגִּזְבָּר, וְאַחַר כָּךְ פְּדָאַתָּה — פְּטוּרָה, שֶׁבְּשָׁעַת חוֹבָתָהּ הָיְתָה פְּטוּרָה.",
    "en": "[If] she dedicated her dough [to the Temple] before rolling it, and then redeemed it, it is subject [to hallah]. [If she dedicated it] after rolling it, and redeemed it, it is subject [to hallah]. [But if] she dedicated it before rolling it, and the Temple treasurer rolled it, and after that she redeemed it, it is exempt, since at the time of its obligation it was exempt."
   },
   {
-   "he": "כַּיּוֹצֵא בוֹ, הַמַּקְדִּישׁ פֵּרוֹתָיו עַד שֶׁלֹּא בָאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, וּפְדָאָן, חַיָּבִין. וּמִשֶּׁבָּאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, וּפְדָאָן, חַיָּבִין. הִקְדִּישָׁן עַד שֶׁלֹּא נִגְמְרוּ, וּגְמָרָן הַגִּזְבָּר, וְאַחַר כָּךְ פְּדָאָן, פְּטוּרִין, שֶׁבִּשְׁעַת חוֹבָתָן הָיוּ פְטוּרִין: \n",
+   "he": "כַּיּוֹצֵא בוֹ: הַמַּקְדִּישׁ פֵּרוֹתָיו עַד שֶׁלֹּא בָּאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, וּפְדָאָן, חַיָּבִין; וּמִשֶּׁבָּאוּ לְעוֹנַת הַמַּעַשְׂרוֹת, וּפְדָאָן, חַיָּבִין. הִקְדִּישָׁן עַד שֶׁלֹּא נִגְמְרוּ, וּגְמָרָן הַגִּזְבָּר, וְאַחַר כָּךְ פְּדָאָן — פְּטוּרִין, שֶׁבְּשָׁעַת חוֹבָתָן הָיוּ פְּטוּרִין.",
    "en": "Similarly one who dedicates his produce prior to the stage when they are subject to tithes and then redeemed them, they are liable [to be tithed]. If [he dedicated them] when they had already become subject to tithes and then redeemed them, they are liable [to be tithed]. If he dedicated them before they had ripened, and they became ripe while in the possession of the [Temple] treasurer, and he then redeemed them, they are exempt, since at the time when they would have been liable, they were exempt."
   },
   {
-   "he": "נָכְרִי שֶׁנָּתַן לְיִשְׂרָאֵל לַעֲשׂוֹת לוֹ עִסָּה, פְּטוּרָה מִן הַחַלָּה. נְתָנָהּ לוֹ מַתָּנָה, עַד שֶׁלֹּא גִלְגֵּל, חַיָּב, וּמִשֶּׁגִּלְגֵּל, פָּטוּר. הָעוֹשֶׂה עִסָּה עִם הַנָּכְרִי, אִם אֵין בְּשֶׁל יִשְׂרָאֵל כְּשִׁעוּר חַלָּה, פְּטוּרָה מִן הַחַלָּה: \n",
+   "he": "נָכְרִי שֶׁנָּתַן לְיִשְׂרָאֵל לַעֲשׂוֹת לוֹ עִסָּה — פְּטוּרָה מִן הַחַלָּה. נְתָנָהּ לוֹ מַתָּנָה — עַד שֶׁלֹּא גִּלְגֵּל, חַיָּב; וּמִשֶּׁגִּלְגֵּל, פָּטוּר. הָעוֹשֶׂה עִסָּה עִם הַנָּכְרִי — אִם אֵין בְּשֶׁל יִשְׂרָאֵל כְּשִׁעוּר חַלָּה, פְּטוּרָה מִן הַחַלָּה.",
    "en": "If a Gentile gave [flour] to an Israelite to make for him dough, it is exempt from hallah. If the Gentile gave it to him as a gift, before rolling it, he is liable. If after rolling it, he is exempt. If one makes dough together with a Gentile, then if there is not in [the portion] of the Israelite the minimum measure subject to hallah, it is exempt from hallah."
   },
   {
-   "he": "גֵּר שֶׁנִּתְגַּיֵּר וְהָיְתָה לוֹ עִסָּה, נַעֲשֵׂית עַד שֶׁלֹּא נִתְגַּיֵּר, פָּטוּר, וּמִשֶּׁנִּתְגַיֵּר, חַיָּב. וְאִם סָפֵק, חַיָּב, וְאֵין חַיָּבִין עָלֶיהָ חֹמֶשׁ. רַבִּי עֲקִיבָא אוֹמֵר, הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַתַּנּוּר: \n",
+   "he": "גֵּר שֶׁנִּתְגַּיַּר, וְהָיְתָה לוֹ עִסָּה, נַעֲשָׂת עַד שֶׁלֹּא נִתְגַּיַּר — פָּטוּר; וּמִשֶּׁנִּתְגַּיַּר, חַיָּב. וְאִם סָפֵק, חַיָּב; וְאֵין חַיָּבִין עָלֶיהָ חֹמֶשׁ. רַבִּי עֲקִיבָא אוֹמֵר: הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר.",
    "en": "A convert who converted and had dough: if it was made before he became a convert, he is exempt [from hallah]. After he converted, he is liable. And if there is doubt, he is liable, but [a non-priest who has unwittingly eaten of such hallah] is not liable for the additional one-fifth. Rabbi Akiva said: it all depends on the [time of the] formation of the light crust in the oven."
   },
   {
-   "he": "הָעוֹשֶׂה עִסָּה מִן הַחִטִּים וּמִן הָאֹרֶז, אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה, וְיוֹצֵא בָהּ אָדָם יְדֵי חוֹבָתוֹ בְּפֶסַח. וְאִם אֵין בָּהּ טַעַם דָּגָן, אֵינָהּ חַיֶּבֶת בַּחַלָּה, וְאֵין אָדָם יוֹצֵא בָהּ יְדֵי חוֹבָתוֹ בְּפֶסַח: \n",
+   "he": "הָעוֹשֶׂה עִסָּה מִן הַחִטִּים וּמִן הָאֹרֶז — אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה, וְיוֹצֵא בָּהּ אָדָם יְדֵי חוֹבָתוֹ בַּפֶּסַח; וְאִם אֵין בָּהּ טַעַם דָּגָן, אֵינָהּ חַיֶּבֶת בַּחַלָּה, וְאֵין אָדָם יוֹצֵא בָּהּ יְדֵי חוֹבָתוֹ בַּפֶּסַח.",
    "en": "One who makes dough from wheat [flour] and from rice [flour] if it has a taste of grain, it is subject to hallah, and one can fulfill one’s obligation with it on Pesah. But if it does not have the taste of grain, it is not subject to hallah, and one cannot fulfill with it one’s obligation on Pesah."
   },
   {
-   "he": "הַנּוֹטֵל שְׂאֹר מֵעִסָּה שֶׁלֹּא הוּרְמָה חַלָּתָהּ וְנוֹתֵן לְתוֹךְ עִסָּה שֶׁהוּרְמָה חַלָּתָהּ, אִם יֶשׁ לוֹ פַרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן. וְאִם לָאו, מוֹצִיא חַלָּה אַחַת עַל הַכֹּל: \n",
+   "he": "הַנּוֹטֵל שְׂאוֹר מֵעִסָּה שֶׁלֹּא הוּרְמָה חַלָּתָהּ וְנוֹתֵן לְתוֹךְ עִסָּה שֶׁהוּרְמָה חַלָּתָהּ — אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן; וְאִם לָאו, מוֹצִיא חַלָּה אַחַת עַל הַכֹּל.",
    "en": "One who takes leaven out of dough from which hallah had not been taken and puts it into dough from which hallah had been taken:If he has a supply from another place, he can take out [hallah] in accordance with the precise amount. But if does not, he takes out one [portion of] hallah for the whole [dough]."
   },
   {
-   "he": "כַּיּוֹצֵא בוֹ, זֵיתֵי מָסִיק שֶׁנִּתְעָרְבוּ עִם זֵיתֵי נִקּוּף, עִנְּבֵי בָצִיר עִם עִנְּבֵי עוֹלְלוֹת, אִם יֶשׁ לוֹ פַרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן. וְאִם לָאו, מוֹצִיא תְרוּמָה וּתְרוּמַת מַעֲשֵׂר לַכֹּל, וְהַשְּׁאָר מַעֲשֵׂר וּמַעֲשֵׂר שֵׁנִי לְפִי חֶשְׁבּוֹן: \n",
+   "he": "כַּיּוֹצֵא בוֹ: זֵיתֵי מָסִיק שֶׁנִּתְעָרְבוּ עִם זֵיתֵי נִקּוּף, עִנְּבֵי בָצִיר עִם עִנְּבֵי עוֹלֵלוֹת — אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן; וְאִם לָאו, מוֹצִיא תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר לַכֹּל, וְהַשְּׁאָר מַעֲשֵׂר וּמַעֲשֵׂר שֵׁנִי לְפִי חֶשְׁבּוֹן.",
    "en": "Similarly, if olives of [regular] picking became mixed with olives [left over] for striking-off [by the poor], or grapes of [regular] picking, with grapes [left over] for gleaning [by the poor]:If he has a supply from another place, he can take out [terumah and tithes] in accordance with the precise amount. But if does not, he takes out one terumah and terumat maaser for all of the grapes. And as for the rest, [he takes out] tithe and the second tithe in accordance with the precise amount."
   },
   {
-   "he": "הַנּוֹטֵל שְׂאֹר מֵעִסַּת חִטִּים וְנוֹתֵן לְתוֹךְ עִסַּת אֹרֶז, אִם יֶשׁ בָּהּ טַעַם דָּגָן חַיֶּבֶת בַּחַלָּה. וְאִם לָאו, פְּטוּרָה. אִם כֵּן, לָמָּה אָמְרוּ הַטֶּבֶל אוֹסֵר כָּל שֶׁהוּא, מִין בְּמִינוֹ. וְשֶׁלֹּא בְמִינוֹ, בְּנוֹתֵן טָעַם: \n",
+   "he": "הַנּוֹטֵל שְׂאוֹר מֵעִסַּת חִטִּים וְנוֹתֵן לְתוֹךְ עִסַּת אֹרֶז — אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה; וְאִם לָאו, פְּטוּרָה. אִם כֵּן לָמָּה אָמְרוּ: הַטֶּבֶל אוֹסֵר כָּל שֶׁהוּא? מִין בְּמִינוֹ; וְשֶׁלֹּא בְּמִינוֹ — בְּנוֹתֵן טַעַם.",
    "en": "One who takes leaven from a dough of wheat [flour] and puts [it] into dough of rice [flour], [then] if it has the taste of grain, it is subject to hallah, [but] if not, it is exempt. If so, why did they say: “Untithed produce of any amount renders food prohibited”? That is [with regard to a mixture of] a species with its own species, but [with regard to a mixture of a species] not with its own species, only when it imparts taste."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 One may snack from dough until it is rolled (wheat) or becomes one mass (barley); after that it is liable, and she may lift out the hallah as soon as she adds the water. Mishnah 2 Dough that became medumma before rolling is exempt, and doubtful impurity before rolling means it may be made in impurity. Mishnayot 3–4 Hekdesh and redemption follow the time of obligation; produce follows the same principle for tithes. Mishnah 5 A gentile's dough is exempt, with details of gifts and partnership. Mishnah 6 A convert is liable only if the dough was made after conversion; Rabbi Akiva says it follows the crust in the oven. Mishnayot 7–10 Dough of wheat and rice depends on the taste of grain, and mixing leaven or produce leads to the rules of 'another supply' and 'untithed produce renders prohibited'.",
+  "topics": [
+   {
+    "term": "Snacking on dough before it is rolled",
+    "explanation": "The mishnah allows casual eating from dough only until it is rolled together (wheat) or formed into one mass (barley). Once that stage is reached, the dough is subject to hallah, and eating from it before hallah is separated carries liability. Before that stage the mixture is not yet called 'dough'.",
+    "mishnah": 1,
+    "anchors": [
+     "אוֹכְלִין עֲרַאי מִן הָעִסָּה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 3:1:1",
+     "quote": "לְפִי שֶׁאֵין שֵׁם עִסָּה עָלֶיהָ קֹדֶם גִּלְגּוּל"
+    }
+   },
+   {
+    "term": "The five quarters (shiur hallah)",
+    "explanation": "Dough is subject to hallah only if it contains five quarter-kavs of flour. The mishnah says that when she pours in the water she may already lift out the hallah, provided that five quarters of flour have not been left over that are not yet part of the dough.",
+    "mishnah": 1,
+    "anchors": [
+     "חֲמֵשֶׁת רְבָעִים קֶמַח"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 3:1:4",
+     "quote": "שיעור חמשה רבעים שהוא שיעור חלה"
+    }
+   },
+   {
+    "term": "Medumma – dough mixed with terumah",
+    "explanation": "A dough into which terumah has become mixed (a medumma) is exempt from hallah if this happened before it was rolled. If the mixing happened after it was rolled, the obligation had already taken hold and it stays subject to hallah.",
+    "mishnah": 2,
+    "anchors": [
+     "נִדַּמְּעָה עִסָּתָה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 3:2:1",
+     "quote": "פירוש שנתערבה בה התרומה וכבר בארנו (תרומות פ\"ח מ\"ה ולעיל פ\"א מ\"ד) כי המדומע פטור מן החלה"
+    }
+   },
+   {
+    "term": "Hekdesh and the moment of obligation",
+    "explanation": "The mishnah rules by the time of obligation: dough that was consecrated before rolling and then rolled by the Temple treasurer is exempt, since at the time of its obligation it was exempt. If it was redeemed before the treasurer rolled it, or rolled by her first, it is subject to hallah.",
+    "mishnah": 3,
+    "anchors": [
+     "שֶׁבְּשָׁעַת חוֹבָתָהּ הָיְתָה פְּטוּרָה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 3:3:2",
+     "quote": "דְּגִלְגּוּל הֶקְדֵּשׁ פּוֹטֵר, דִּכְתִיב עֲרִיסוֹתֵיכֶם"
+    }
+   },
+   {
+    "term": "Doubt about conversion and the added fifth",
+    "explanation": "If it is uncertain whether the dough was made before or after the convert converted, the dough is subject to hallah as a stringency. A non-priest who unwittingly eats such hallah does not owe the additional fifth, because the status is only doubtful.",
+    "mishnah": 6,
+    "anchors": [
+     "וְאִם סָפֵק, חַיָּב",
+     "וְאֵין חַיָּבִין עָלֶיהָ חֹמֶש"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 3:6:2",
+     "quote": "והאוכל אותה חלה בשוגג אינו חייב חומש לפי שהוא ספק"
+    }
+   },
+   {
+    "term": "Krimah batanur – the crust forming in the oven",
+    "explanation": "Rabbi Akiva holds that everything follows the formation of the crust in the oven, so a convert who converted before that moment is subject to hallah. The crust is the hard skin that forms on the surface of the bread.",
+    "mishnah": 6,
+    "anchors": [
+     "הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 3:6:3",
+     "quote": "וקרימה הוא שיקפה פני הפת ויהיה לו כמין קליפה"
+    }
+   },
+   {
+    "term": "Rice and the taste of grain (ta'am dagan)",
+    "explanation": "Dough made from wheat and rice is subject to hallah if it has the taste of grain, and then one can fulfill the Pesach obligation with it. Without the taste of grain it is not subject to hallah and cannot be used for the Pesach obligation. Rice itself is not one of the five grains.",
+    "mishnah": 7,
+    "anchors": [
+     "אִם יֶשׁ בָּהּ טַעַם דָּגָן"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 3:7:1",
+     "quote": "החלה אינה חייבת אלא מחמשת המינין"
+    }
+   },
+   {
+    "term": "A supply from another place (parnasah mimakom acher)",
+    "explanation": "If one has other flour or dough, he can take hallah in accordance with the precise amount. If he has none, the mishnah rules that he takes out one hallah for the whole dough.",
+    "mishnah": 8,
+    "anchors": [
+     "אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 3:8:1",
+     "quote": "אִם יֶשׁ לוֹ קֶמַח אַחֵר חוּץ מֵעִסָּה זו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why 'titamtem' for barley?",
+    "pasuk": {
+     "text": "עַד שֶׁתִּתְגַּלְגֵּל בַּחִטִּים וְתִטַּמְטֵם בַּשְּׂעוֹרִים",
+     "ref": "Mishnah Challah 3:1",
+     "label": "Mishnah Challah 3:1"
+    },
+    "question": "Why does the mishnah use a different word, 'titamtem', for barley dough instead of the same word used for wheat?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 3:1:2",
+      "quote": "ואכתי ט' שניה למה באה",
+      "era": "acharon"
+     },
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Challah 3:1:1",
+      "quote": "לא הבנתי מ\"ש התי\"ט",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Barley dough does not cohere well, so it is shaped by hand.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 3:1:2",
+        "quote": "לְפִי שֶׁעִסַּת הַשְּׂעוֹרִים מִתְפָּרֶדֶת וְאֵינָהּ מִתְעָרֶבֶת יָפֶה כְּעִסָּה שֶׁל חִטִּים, אֶלָּא מְטַמְטֵם בַּיָּד"
+       }
+      ]
+     },
+     {
+      "text": "It means the parts stick to each other until they become one body.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 3:1:2",
+        "quote": "פי' שידבקו חלקם קצתם בקצתם עד שיהיו גוף אחד"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, citing the Rosh, says barley dough does not stick well, hence its kneading is called 'tiTum'.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 3:1:2",
+        "quote": "לפי שאין עיסת השעורים נדבקת יפה לפיכך נקראת לישתה טמטום"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes the stage at which snacking from the dough stops being allowed.",
+    "mishnah": 1,
+    "anchors": [
+     "עַד שֶׁתִּתְגַּלְגֵּל בַּחִטִּים וְתִטַּמְטֵם בַּשְּׂעוֹרִים"
+    ]
+   },
+   {
+    "title": "Which text: 'shelo yihyeh' or 'sheyihyeh'?",
+    "pasuk": {
+     "text": "וּבִלְבַד שֶׁלֹּא יְהֵא שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח",
+     "ref": "Mishnah Challah 3:1",
+     "label": "Mishnah Challah 3:1"
+    },
+    "question": "If the text read 'provided that there will be five quarters of flour' it would repeat what an earlier mishnah already teaches; and if it reads 'provided that there will not be', how can a condition made at the start of kneading take effect on flour that is added afterward?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 3:1:5",
+      "quote": "למאן דגרס ובלבד שיהא שם קשה דהא תנינא לה חדא זימנא",
+      "era": "acharon"
+     },
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Challah 3:1:6",
+      "quote": "וקצת תימה היאך מתנה על קמח המתגלגל אחרי כן הא לא הוי מוקף",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz reads 'shelo yihyeh', referring to flour that has not touched the water, and brings the Yerushalmi for it.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 3:1:6",
+        "quote": "ובמשנה דייקני' גרסי' ובלבד שלא יהא וקאי הקמח שלא נגע במים"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura records both versions and explains what each means.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 3:1:5",
+        "quote": "וְאִית סְפָרִים דְּגָרְסֵי וּבִלְבָד שֶׁלֹּא יִהְיֶה שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz suggests that we are not concerned, since the main part of the dough was already hallah-liable.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 3:1:6",
+        "quote": "ושמא לא חיישינן מאחר דעיקר היתה מן המוקף"
+       }
+      ]
+     }
+    ],
+    "why": "It decides what the condition in the mishnah actually requires.",
+    "mishnah": 1,
+    "anchors": [
+     "וּבִלְבַד שֶׁלֹּא יְהֵא שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח"
+    ]
+   },
+   {
+    "title": "Does Rabbi Akiva argue with everything above?",
+    "pasuk": {
+     "text": "הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר",
+     "ref": "Mishnah Challah 3:6",
+     "label": "Mishnah Challah 3:6"
+    },
+    "question": "Rabbi Akiva says everything follows the crust in the oven. Does he disagree with all the earlier rulings that follow the rolling, or only about a convert?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 3:6:3",
+      "quote": "לכאורה דוקא הכא פליג",
+      "era": "acharon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 3:6:4",
+      "quote": "וצ\"ע דאמרי' בירושלמי מודה ר' עקיבא לחכמים בעיסת הדיוט שגלגולה טובלה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: Rabbi Akiva holds hallah is separated once the crust forms, and that this is the time of taking hallah.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 3:6:3",
+        "quote": "לפי שר' עקיבא סובר כי החלה מוציאין משיקרמו פני הפת"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the work of hallah is not finished until the crust forms, and the halakhah is not like Rabbi Akiva.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 3:6:3",
+        "quote": "אֵין גְּמַר מְלַאכְתָּהּ שֶׁל חַלָּה עַד שֶׁיִּקְרְמוּ פְנֵי הַפַּת בַּתַּנּוּר, וְזוֹ הִיא עוֹנָתָהּ לַחַלָּה, הִלְכָּךְ אִם נִתְגַּיֵּר קֹדֶם שֶׁיִּקְרְמוּ פְנֵי הַפַּת בַּתַּנּוּר, חַיָּב בַּחַלָּה. וְאֵין הֲלָכָה כְּרַבִּי עֲקִיבָא"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov brings the Rambam's Sifre, which implies Rabbi Akiva speaks of all hallah.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 3:6:3",
+        "quote": "אבל הרמב\"ם הביא ספרי אין מפרישין עד שתגמר מלאכתה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Rabbi Akiva argues on one case or on the whole chapter's rule.",
+    "mishnah": 6,
+    "anchors": [
+     "הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר"
+    ]
+   },
+   {
+    "title": "Separating from exempt on liable",
+    "pasuk": {
+     "text": "אִם אֵין בְּשֶׁל יִשְׂרָאֵל כְּשִׁעוּר חַלָּה",
+     "ref": "Mishnah Challah 3:5",
+     "label": "Mishnah Challah 3:5"
+    },
+    "question": "When a Jew and a gentile make dough together and the Jew's share is large enough, how can the Jew separate hallah, given that he may be separating from exempt dough on liable dough?",
+    "asked_by": [
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Challah 3:16:1",
+      "quote": "ק' כיון דאפ\"ה חייב הישראל להפריש הרי יש לחוש דיפריש מפטור על החיוב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Yachin answers that hallah in Eretz Yisrael is only rabbinic nowadays, and for a rabbinic rule there is bererah.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Challah 3:16:1",
+        "quote": "וי\"ל דהכא בזה\"ז מיירי דחלה בארץ ישראל גם בזמן בית שני הוא רק מדרבנן [כנדה ד' מ\"ו ב']. ובאמת בזמן בית ראשון א\"א לתקן עיסתו רק ע\"י שיפריש מעיסה אחרת שוודאי חייבת על חלקו שבעיסה זו [ועי' פירושינו חגיגה פ\"ג סי' ל\"ג די\"ל עוד בתי' אחר]. ולפ\"ז רשאי להפריש ג\"כ מינה ובה דהרי בדרבנן יש ברירה"
+       }
+      ]
+     }
+    ],
+    "why": "It tests whether the rule 'there is no bererah' applies when hallah is separated.",
+    "mishnah": 5,
+    "anchors": [
+     "אִם אֵין בְּשֶׁל יִשְׂרָאֵל כְּשִׁעוּר חַלָּה"
+    ]
+   },
+   {
+    "title": "Why teach the second half of the rice case?",
+    "pasuk": {
+     "text": "וְאִם אֵין בָּהּ טַעַם דָּגָן, אֵינָהּ חַיֶּבֶת בַּחַלָּה",
+     "ref": "Mishnah Challah 3:7",
+     "label": "Mishnah Challah 3:7"
+    },
+    "question": "Why did the mishnah need to teach that dough without the taste of grain is exempt, when this follows from the first half?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 3:7:2",
+      "quote": "צ\"ע אמאי אצטריך למתני האי סיפא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Melekhet Shelomoh suggests that without the second half one might have followed the stringency.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 3:7:2",
+        "quote": "ושמא דאי לאו דתנא האי סיפא ה\"א דאזלינן לחומרא"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies what the mishnah teaches beyond the obvious.",
+    "mishnah": 7,
+    "anchors": [
+     "וְאִם אֵין בָּהּ טַעַם דָּגָן, אֵינָהּ חַיֶּבֶת בַּחַלָּה"
+    ]
+   },
+   {
+    "title": "Is taste-imparting in a majority Torah law?",
+    "pasuk": {
+     "text": "אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה",
+     "ref": "Mishnah Challah 3:7",
+     "label": "Mishnah Challah 3:7"
+    },
+    "question": "If the Mishnah's rule rests on wheat dragging rice along, how does Rava in Zevachim derive from it that taste-imparting in a majority is from the Torah?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Challah 3:7:1",
+      "quote": "וק\"ל דלפ\"ז היכי דייק רבא מזה בזבחים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Melekhet Shelomoh, quoting Rabbenu Shimshon of Sens, says the Yerushalmi reasons that the rabbis know that wheat drags rice along.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 3:7:2",
+        "quote": "דקים להו לרבנן דהחטים גוררין האורז עמם"
+       }
+      ]
+     }
+    ],
+    "why": "It links this mishnah to the Torah-level status of a taste-giving mixture.",
+    "mishnah": 7,
+    "anchors": [
+     "אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה"
+    ]
+   },
+   {
+    "title": "How can there be 'another supply' for untithed produce?",
+    "pasuk": {
+     "text": "אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן",
+     "ref": "Mishnah Challah 3:9",
+     "label": "Mishnah Challah 3:9"
+    },
+    "question": "How can the mishnah speak of 'a supply from another place', when the Gemara in Menachot shows a case where one is told to buy from the market?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Challah 3:9:1",
+      "quote": "ואם תאמר היכי משכחת פרנסה ממקום אחר",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz: there the case was untithed produce from which great terumah had been taken, but here none was taken at all.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Challah 3:9:1",
+        "quote": "אבל הכא בשלא הורם מהן כלל איירי"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger quotes the Rash: the Tevel is the majority, or he first separates great terumah and then buys from the market.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 3:8:1",
+        "quote": "או דמפריש תחלה מיני' תרומה גדולה ואח\"כ קונה מן השוק"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the 'other supply' of the mishnah works in practice.",
+    "mishnah": 9,
+    "anchors": [
+     "אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Lechem Shamayim",
+   "Bartenura",
+   "Rambam",
+   "Melekhet Shelomoh",
+   "Rash MiShantz",
+   "Yachin",
+   "Rashash",
+   "Tosafot Rabbi Akiva Eiger"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א אוכלים עראי מן העיסה עד שתתגלגל בחיטים או תטמטם בשעורים; משם והלאה חייבת, ומגבהת חלתה משנותנת את המים. משנה ב עיסה שנדמעה קודם גלגול פטורה, וספק טומאה קודם גלגול נעשית בטומאה. משניות ג-ד הקדש ופדיון הולכים אחר שעת החיוב, וכן בפירות לענין מעשרות. משנה ה עיסת נכרי פטורה, עם פרטי מתנה ושותפות. משנה ו גר חייב רק אם נעשתה אחר הגיור; רבי עקיבא אומר הכל הולך אחר הקרימה בתנור. משניות ז-י עיסת חיטים ואורז תלויה בטעם דגן, ובתערובת שאור או פירות נאמר דין 'פרנסה ממקום אחר' ו'הטבל אוסר כל שהוא'.",
+  "topics": [
+   {
+    "term": "אכילת עראי מן העיסה",
+    "explanation": "המשנה מתירה אכילת עראי מן העיסה רק עד שתתגלגל (בחיטים) או תטמטם (בשעורים). משעה שהגיעה לשלב זה היא חייבת בחלה, והאוכל ממנה לפני הפרשת החלה חייב. קודם לכן עדיין אין עליה שם עיסה.",
+    "mishnah": 1,
+    "anchors": [
+     "אוֹכְלִין עֲרַאי מִן הָעִסָּה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 3:1:1",
+     "quote": "לְפִי שֶׁאֵין שֵׁם עִסָּה עָלֶיהָ קֹדֶם גִּלְגּוּל"
+    }
+   },
+   {
+    "term": "שיעור חלה: חמשת רבעים קמח",
+    "explanation": "עיסה חייבת בחלה רק אם יש בה חמשת רבעי קמח. המשנה אומרת שכשהיא נותנת את המים היא מגבהת את חלתה, ובלבד שלא נשאר שם קמח בשיעור חמשת רבעים שלא נילוש עדיין.",
+    "mishnah": 1,
+    "anchors": [
+     "חֲמֵשֶׁת רְבָעִים קֶמַח"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 3:1:4",
+     "quote": "שיעור חמשה רבעים שהוא שיעור חלה"
+    }
+   },
+   {
+    "term": "עיסה מדומעת",
+    "explanation": "עיסה שנתערבה בה תרומה (מדומע) פטורה מן החלה אם נדמעה קודם גלגול. אם נדמעה לאחר הגלגול כבר חלה עליה חובת החלה והיא נשארת חייבת.",
+    "mishnah": 2,
+    "anchors": [
+     "נִדַּמְּעָה עִסָּתָה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 3:2:1",
+     "quote": "פירוש שנתערבה בה התרומה וכבר בארנו (תרומות פ\"ח מ\"ה ולעיל פ\"א מ\"ד) כי המדומע פטור מן החלה"
+    }
+   },
+   {
+    "term": "הקדש ושעת החיוב",
+    "explanation": "המשנה פוסקת לפי שעת החיוב: עיסה שהוקדשה לפני הגלגול וגלגלה הגזבר, ואחר כך נפדתה, פטורה, שבשעת חובתה היתה פטורה. אם נפדתה קודם שגלגלה הגזבר, או שהיא גלגלה אותה, חייבת בחלה.",
+    "mishnah": 3,
+    "anchors": [
+     "שֶׁבְּשָׁעַת חוֹבָתָהּ הָיְתָה פְּטוּרָה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 3:3:2",
+     "quote": "דְּגִלְגּוּל הֶקְדֵּשׁ פּוֹטֵר, דִּכְתִיב עֲרִיסוֹתֵיכֶם"
+    }
+   },
+   {
+    "term": "גר, ספק וחומש",
+    "explanation": "אם יש ספק אם נעשתה העיסה קודם הגיור או לאחריו, היא חייבת בחלה לחומרא. זר שאכל חלה כזו בשוגג אינו משלם חומש, מפני שהחיוב ספק בלבד.",
+    "mishnah": 6,
+    "anchors": [
+     "וְאִם סָפֵק, חַיָּב",
+     "וְאֵין חַיָּבִין עָלֶיהָ חֹמֶש"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 3:6:2",
+     "quote": "והאוכל אותה חלה בשוגג אינו חייב חומש לפי שהוא ספק"
+    }
+   },
+   {
+    "term": "קרימה בתנור",
+    "explanation": "לדעת רבי עקיבא הכל הולך אחר הקרימה בתנור, ולכן גר שנתגייר קודם שנקרמו פני הפת חייב בחלה. הקרימה היא הקליפה הקשה שנוצרת על פני הפת.",
+    "mishnah": 6,
+    "anchors": [
+     "הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 3:6:3",
+     "quote": "וקרימה הוא שיקפה פני הפת ויהיה לו כמין קליפה"
+    }
+   },
+   {
+    "term": "טעם דגן ועיסת אורז",
+    "explanation": "עיסה מחיטים ומאורז חייבת בחלה אם יש בה טעם דגן, ויוצאים בה ידי חובה בפסח. אם אין בה טעם דגן היא פטורה ואין יוצאים בה. האורז עצמו אינו מחמשת מיני דגן.",
+    "mishnah": 7,
+    "anchors": [
+     "אִם יֶשׁ בָּהּ טַעַם דָּגָן"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 3:7:1",
+     "quote": "החלה אינה חייבת אלא מחמשת המינין"
+    }
+   },
+   {
+    "term": "פרנסה ממקום אחר",
+    "explanation": "אם יש לו קמח או עיסה אחרת הוא מפריש חלה לפי חשבון. אם אין לו, מפריש חלה אחת על הכל.",
+    "mishnah": 8,
+    "anchors": [
+     "אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 3:8:1",
+     "quote": "אִם יֶשׁ לוֹ קֶמַח אַחֵר חוּץ מֵעִסָּה זו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מדוע 'ותטמטם' בשעורים",
+    "pasuk": {
+     "text": "עַד שֶׁתִּתְגַּלְגֵּל בַּחִטִּים וְתִטַּמְטֵם בַּשְּׂעוֹרִים",
+     "ref": "Mishnah Challah 3:1",
+     "label": "משנה חלה ג, 1"
+    },
+    "question": "מדוע המשנה משתמשת בלשון 'תטמטם' בשעורים ולא באותו לשון של 'תתגלגל' שבחיטים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 3:1:2",
+      "quote": "ואכתי ט' שניה למה באה",
+      "era": "acharon"
+     },
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Challah 3:1:1",
+      "quote": "לא הבנתי מ\"ש התי\"ט",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "עיסת השעורים אינה מתערבת יפה ולכן מטמטמים אותה ביד.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 3:1:2",
+        "quote": "לְפִי שֶׁעִסַּת הַשְּׂעוֹרִים מִתְפָּרֶדֶת וְאֵינָהּ מִתְעָרֶבֶת יָפֶה כְּעִסָּה שֶׁל חִטִּים, אֶלָּא מְטַמְטֵם בַּיָּד"
+       }
+      ]
+     },
+     {
+      "text": "פירושו שהחלקים דבקים זה בזה עד שנעשים גוף אחד.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 3:1:2",
+        "quote": "פי' שידבקו חלקם קצתם בקצתם עד שיהיו גוף אחד"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מביא מהרא\"ש שעיסת שעורים אינה נדבקת יפה ולכן נקראת לישתה טמטום.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 3:1:2",
+        "quote": "לפי שאין עיסת השעורים נדבקת יפה לפיכך נקראת לישתה טמטום"
+       }
+      ]
+     }
+    ],
+    "why": "כך נקבע השלב שבו נאסרת אכילת עראי מן העיסה.",
+    "mishnah": 1,
+    "anchors": [
+     "עַד שֶׁתִּתְגַּלְגֵּל בַּחִטִּים וְתִטַּמְטֵם בַּשְּׂעוֹרִים"
+    ]
+   },
+   {
+    "title": "הגרסה: 'שלא יהא' או 'שיהא'",
+    "pasuk": {
+     "text": "וּבִלְבַד שֶׁלֹּא יְהֵא שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח",
+     "ref": "Mishnah Challah 3:1",
+     "label": "משנה חלה ג, 1"
+    },
+    "question": "אם הגרסה 'ובלבד שיהא שם חמשת רבעים' הרי זה כבר שנוי במשנה קודם; ואם הגרסה 'שלא יהא', כיצד מועיל תנאי בתחילת הלישה על קמח שנתערב אחר כך?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 3:1:5",
+      "quote": "למאן דגרס ובלבד שיהא שם קשה דהא תנינא לה חדא זימנא",
+      "era": "acharon"
+     },
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Challah 3:1:6",
+      "quote": "וקצת תימה היאך מתנה על קמח המתגלגל אחרי כן הא לא הוי מוקף",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש משנץ גורס 'שלא יהא' והכוונה לקמח שלא נגע במים, ומביא לכך ראיה מן הירושלמי.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 3:1:6",
+        "quote": "ובמשנה דייקני' גרסי' ובלבד שלא יהא וקאי הקמח שלא נגע במים"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא מביא את שתי הגרסאות ומבאר כל אחת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 3:1:5",
+        "quote": "וְאִית סְפָרִים דְּגָרְסֵי וּבִלְבָד שֶׁלֹּא יִהְיֶה שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח"
+       }
+      ]
+     },
+     {
+      "text": "הרש משנץ מציע שלא חוששים, מאחר שעיקר העיסה היה מוקף.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 3:1:6",
+        "quote": "ושמא לא חיישינן מאחר דעיקר היתה מן המוקף"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מה בדיוק המשנה דורשת בתנאי.",
+    "mishnah": 1,
+    "anchors": [
+     "וּבִלְבַד שֶׁלֹּא יְהֵא שָׁם חֲמֵשֶׁת רְבָעִים קֶמַח"
+    ]
+   },
+   {
+    "title": "האם רבי עקיבא חולק על כל הנאמר למעלה",
+    "pasuk": {
+     "text": "הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר",
+     "ref": "Mishnah Challah 3:6",
+     "label": "משנה חלה ג, 6"
+    },
+    "question": "רבי עקיבא אומר הכל הולך אחר הקרימה בתנור. האם הוא חולק על כל הדינים הקודמים התלויים בגלגול, או רק בענין גר?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 3:6:3",
+      "quote": "לכאורה דוקא הכא פליג",
+      "era": "acharon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 3:6:4",
+      "quote": "וצ\"ע דאמרי' בירושלמי מודה ר' עקיבא לחכמים בעיסת הדיוט שגלגולה טובלה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: רבי עקיבא סובר שמוציאים חלה משיקרמו פני הפת, וזו שעת הוצאת החלה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 3:6:3",
+        "quote": "לפי שר' עקיבא סובר כי החלה מוציאין משיקרמו פני הפת"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: אין גמר מלאכת החלה עד שיקרמו פני הפת, ואין הלכה כרבי עקיבא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 3:6:3",
+        "quote": "אֵין גְּמַר מְלַאכְתָּהּ שֶׁל חַלָּה עַד שֶׁיִּקְרְמוּ פְנֵי הַפַּת בַּתַּנּוּר, וְזוֹ הִיא עוֹנָתָהּ לַחַלָּה, הִלְכָּךְ אִם נִתְגַּיֵּר קֹדֶם שֶׁיִּקְרְמוּ פְנֵי הַפַּת בַּתַּנּוּר, חַיָּב בַּחַלָּה. וְאֵין הֲלָכָה כְּרַבִּי עֲקִיבָא"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מביא את הספרי שהביא הרמב\"ם, ממנו משמע שרבי עקיבא מדבר בכל חלה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 3:6:3",
+        "quote": "אבל הרמב\"ם הביא ספרי אין מפרישין עד שתגמר מלאכתה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה אם מחלוקתו של רבי עקיבא בענין אחד או בכלל של הפרק.",
+    "mishnah": 6,
+    "anchors": [
+     "הַכֹּל הוֹלֵךְ אַחַר הַקְּרִימָה בַּתַּנּוּר"
+    ]
+   },
+   {
+    "title": "מפריש מן הפטור על החיוב",
+    "pasuk": {
+     "text": "אִם אֵין בְּשֶׁל יִשְׂרָאֵל כְּשִׁעוּר חַלָּה",
+     "ref": "Mishnah Challah 3:5",
+     "label": "משנה חלה ג, 5"
+    },
+    "question": "כשישראל ונכרי עושים עיסה יחד וחלק הישראל כשיעור, כיצד מפריש הישראל חלה, והרי חושש שמא מפריש מן הפטור על החיוב?",
+    "asked_by": [
+     {
+      "name": "תפארת ישראל (יכין)",
+      "ref": "Yachin on Mishnah Challah 3:16:1",
+      "quote": "ק' כיון דאפ\"ה חייב הישראל להפריש הרי יש לחוש דיפריש מפטור על החיוב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "היכין משיב שחלה בזמן הזה היא מדרבנן, ובדרבנן יש ברירה.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Challah 3:16:1",
+        "quote": "וי\"ל דהכא בזה\"ז מיירי דחלה בארץ ישראל גם בזמן בית שני הוא רק מדרבנן [כנדה ד' מ\"ו ב']. ובאמת בזמן בית ראשון א\"א לתקן עיסתו רק ע\"י שיפריש מעיסה אחרת שוודאי חייבת על חלקו שבעיסה זו [ועי' פירושינו חגיגה פ\"ג סי' ל\"ג די\"ל עוד בתי' אחר]. ולפ\"ז רשאי להפריש ג\"כ מינה ובה דהרי בדרבנן יש ברירה"
+       }
+      ]
+     }
+    ],
+    "why": "זה בוחן אם הכלל 'אין ברירה' חל בהפרשת חלה.",
+    "mishnah": 5,
+    "anchors": [
+     "אִם אֵין בְּשֶׁל יִשְׂרָאֵל כְּשִׁעוּר חַלָּה"
+    ]
+   },
+   {
+    "title": "מדוע שנה את סיפא של עיסת אורז",
+    "pasuk": {
+     "text": "וְאִם אֵין בָּהּ טַעַם דָּגָן, אֵינָהּ חַיֶּבֶת בַּחַלָּה",
+     "ref": "Mishnah Challah 3:7",
+     "label": "משנה חלה ג, 7"
+    },
+    "question": "מדוע הוצרכה המשנה לשנות שעיסה שאין בה טעם דגן פטורה, והרי זה נלמד מהרישא?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 3:7:2",
+      "quote": "צ\"ע אמאי אצטריך למתני האי סיפא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "המלאכת שלמה מציע שבלי הסיפא היה אפשר לומר שהולכים לחומרא.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 3:7:2",
+        "quote": "ושמא דאי לאו דתנא האי סיפא ה\"א דאזלינן לחומרא"
+       }
+      ]
+     }
+    ],
+    "why": "זה מבהיר מה המשנה מחדשת מעבר למובן מאליו.",
+    "mishnah": 7,
+    "anchors": [
+     "וְאִם אֵין בָּהּ טַעַם דָּגָן, אֵינָהּ חַיֶּבֶת בַּחַלָּה"
+    ]
+   },
+   {
+    "title": "נותן טעם ברוב דאורייתא",
+    "pasuk": {
+     "text": "אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה",
+     "ref": "Mishnah Challah 3:7",
+     "label": "משנה חלה ג, 7"
+    },
+    "question": "אם דין המשנה מבוסס על כך שהחיטים גוררות את האורז, כיצד מסיק רבא בזבחים מכאן שנותן טעם ברוב הוא דאורייתא?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Challah 3:7:1",
+      "quote": "וק\"ל דלפ\"ז היכי דייק רבא מזה בזבחים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "המלאכת שלמה מביא בשם ר\"ש משנץ שבירושלמי הטעם הוא שקים להם לרבנן שהחיטים גוררין את האורז.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 3:7:2",
+        "quote": "דקים להו לרבנן דהחטים גוררין האורז עמם"
+       }
+      ]
+     }
+    ],
+    "why": "זה קושר את המשנה למעמד הדאורייתא של תערובת הנותנת טעם.",
+    "mishnah": 7,
+    "anchors": [
+     "אִם יֶשׁ בָּהּ טַעַם דָּגָן, חַיֶּבֶת בַּחַלָּה"
+    ]
+   },
+   {
+    "title": "פרנסה ממקום אחר בטבל",
+    "pasuk": {
+     "text": "אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן",
+     "ref": "Mishnah Challah 3:9",
+     "label": "משנה חלה ג, 9"
+    },
+    "question": "היאך מצינו 'פרנסה ממקום אחר' בטבל, והרי בגמרא במנחות נאמר לך קח מן השוק?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Challah 3:9:1",
+      "quote": "ואם תאמר היכי משכחת פרנסה ממקום אחר",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש משנץ: שם מדובר בטבל שהורמה ממנו תרומה גדולה, אבל כאן לא הורם כלל.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Challah 3:9:1",
+        "quote": "אבל הכא בשלא הורם מהן כלל איירי"
+       }
+      ]
+     },
+     {
+      "text": "תוספות רבי עקיבא איגר מביא מהרש: שהטבל הרוב, או שמפריש תחילה תרומה גדולה ואחר כך קונה מן השוק.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Challah 3:8:1",
+        "quote": "או דמפריש תחלה מיני' תרומה גדולה ואח\"כ קונה מן השוק"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד מתקיימת בפועל ה'פרנסה' שבמשנה.",
+    "mishnah": 9,
+    "anchors": [
+     "אִם יֶשׁ לוֹ פַּרְנָסָה מִמָּקוֹם אַחֵר, מוֹצִיא לְפִי חֶשְׁבּוֹן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "לחם שמים",
+   "ברטנורא",
+   "רמב\"ם",
+   "מלאכת שלמה",
+   "רש משנץ",
+   "תפארת ישראל (יכין)",
+   "רש\"ש",
+   "תוספות רבי עקיבא איגר"
+  ]
+ }
 }
