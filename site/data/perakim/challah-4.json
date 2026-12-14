@@ -1,51 +1,890 @@
 {
+ "date": "2026-12-14",
+ "hebrew_date": {
+  "hebrew": "ד׳ בְּטֵבֵת תשפ״ז",
+  "english": "4 Tevet 5787"
+ },
  "masechet": "challah",
  "perek": 4,
  "ref": "Mishnah Challah 4",
  "mishnayot": [
   {
-   "he": "שְׁתֵּי נָשִׁים שֶׁעָשׂוּ שְׁנֵי קַבִּין, וְנָגְעוּ זֶה בָזֶה, אֲפִלּוּ הֵם מִמִּין אֶחָד, פְּטוּרִים. וּבִזְמַן שֶׁהֵם שֶׁל אִשָּׁה אַחַת, מִין בְּמִינוֹ, חַיָּב. וְשֶׁלֹּא בְמִינוֹ, פָּטוּר:  ",
+   "he": "שְׁתֵּי נָשִׁים שֶׁעָשׂוּ שְׁנֵי קַבִּין, וְנָגְעוּ זֶה בָּזֶה, אֲפִלּוּ הֵם מִמִּין אֶחָד — פְּטוּרִים. וּבִזְמַן שֶׁהֵם שֶׁל אִשָּׁה אַחַת — מִין בְּמִינוֹ חַיָּב, וְשֶׁלֹּא בְּמִינוֹ פָּטוּר.",
    "en": "Two women who made [separate doughs] from two [separate] kavs, and these [doughs] touched one another, even if they are of the same species, they are exempt [from hallah]. When they belong to one woman: If one species [comes into contact] with the same species, they are subject [to hallah]. If different species, they are exempt."
   },
   {
-   "he": "אֵיזֶה הוּא מִין בְּמִינוֹ, הַחִטִּים אֵינָן מִצְטָרְפוֹת עִם הַכֹּל, אֶלָּא עִם הַכֻּסְּמִין. הַשְּׂעוֹרִים מִצְטָרְפוֹת עִם הַכֹּל, חוּץ מִן הַחִטִּים. רַבִּי יוֹחָנָן בֶּן נוּרִי אוֹמֵר, שְׁאָר הַמִּינִים מִצְטָרְפִין זֶה עִם זֶה:  ",
+   "he": "אֵיזֶה הוּא מִין בְּמִינוֹ? הַחִטִּים אֵינָן מִצְטָרְפוֹת עִם הַכֹּל, אֶלָּא עִם הַכֻּסְּמִין. הַשְּׂעוֹרִים מִצְטָרְפוֹת עִם הַכֹּל, חוּץ מִן הַחִטִּים. רַבִּי יוֹחָנָן בֶּן נוּרִי אוֹמֵר: שְׁאָר הַמִּינִים מִצְטָרְפִין זֶה עִם זֶה.",
    "en": "What counts as a species with its same species?Wheat is not reckoned together with any [species] other than with spelt; Barley is reckoned together with all [species] except wheat. Rabbi Yohanan ben Nuri says: the rest of the species are reckoned together one with another."
   },
   {
-   "he": "שְׁנֵי קַבִּים, וְקַב אֹרֶז אוֹ קַב תְּרוּמָה בָּאֶמְצַע, אֵינָן מִצְטָרְפִין. דָּבָר שֶׁנִּטְּלָה חַלָּתוֹ בָּאֶמְצַע, מִצְטָרְפִין, שֶׁכְּבָר נִתְחַיֵּב בַּחַלָּה:  ",
+   "he": "שְׁנֵי קַבִּים וְקַב אֹרֶז אוֹ קַב תְּרוּמָה בָּאֶמְצַע, אֵינָן מִצְטָרְפִין. דָּבָר שֶׁנִּטְּלָה חַלָּתוֹ בָּאֶמְצַע — מִצְטָרְפִין, שֶׁכְּבָר נִתְחַיַּב בַּחַלָּה.",
    "en": "[If there are two doughs from] two [separate] kavs, and a kav of rice [dough] or a kav of terumah dough [lying] between, they are not reckoned together. [If there was] dough from which hallah had already been taken [lying] between, they are reckoned together, since it had once been subject to hallah."
   },
   {
-   "he": "קַב חָדָשׁ וְקַב יָשָׁן שֶׁנָּשְׁכוּ זֶה בָזֶה, רַבִּי יִשְׁמָעֵאל אוֹמֵר, יִטֹּל מִן הָאֶמְצַע, וַחֲכָמִים אוֹסְרִים. הַנּוֹטֵל חַלָּה מִן הַקַּב, רַבִּי עֲקִיבָא אוֹמֵר, חַלָּה. וַחֲכָמִים אוֹמְרִים, אֵינָהּ חַלָּה:  ",
+   "he": "קַב חָדָשׁ וְקַב יָשָׁן שֶׁנָּשְׁכוּ זֶה בָּזֶה — רַבִּי יִשְׁמָעֵאל אוֹמֵר: יִטֹּל מִן הָאֶמְצַע; וַחֲכָמִים אוֹסְרִים. הַנּוֹטֵל חַלָּה מִן הַקַּב — רַבִּי עֲקִיבָא אוֹמֵר: חַלָּה; וַחֲכָמִים אוֹמְרִים: אֵינָהּ חַלָּה.",
    "en": "A kav of [dough made from] new grain and a kav of [dough from] old grain which are stuck together: Rabbi Ishmael says: let him take [hallah] from the middle; But the sages prohibit. One who has taken hallah from [dough made out of] one kav: Rabbi Akiva says: it is hallah; But the sages say: it is not hallah."
   },
   {
-   "he": "שְׁנֵי קַבִּין שֶׁנִּטְּלָה חַלָּתוֹ שֶׁל זֶה בִּפְנֵי עַצְמוֹ וְשֶׁל זֶה בִּפְנֵי עַצְמוֹ, חָזַר וַעֲשָׂאוֹ עִסָּה אַחַת, רַבִּי עֲקִיבָא פוֹטֵר, וַחֲכָמִים מְחַיְּבִין. נִמְצָא חֻמְרוֹ קֻלּוֹ:  ",
+   "he": "שְׁנֵי קַבִּין, שֶׁנִּטְּלָה חַלָּתוֹ שֶׁל זֶה בִּפְנֵי עַצְמוֹ וְשֶׁל זֶה בִּפְנֵי עַצְמוֹ, חָזַר וַעֲשָׂאָן עִסָּה אַחַת — רַבִּי עֲקִיבָא פּוֹטֵר; וַחֲכָמִים מְחַיְּבִין. נִמְצָא חֻמְרוֹ קֻלּוֹ.",
    "en": "Two [separate] kavs [of dough], this one had its hallah removed on its own, and this one had its hallah removed on its own, and then he went back and made of them one dough: Rabbi Akiva exempts; But the sages make it liable. It turns out that the stringency of his [first] ruling leads to the leniency of his other ruling."
   },
   {
-   "he": "נוֹטֵל אָדָם כְּדֵי חַלָּה מֵעִסָּה שֶׁלֹּא הוּרְמָה חַלָּתָהּ, לַעֲשׂוֹתָה בְּטָהֳרָה, לִהְיוֹת מַפְרִישׁ עָלֶיהָ וְהוֹלֵךְ חַלַּת דְּמַאי עַד שֶׁתִּסָּרֵחַ. שֶׁחַלַּת דְּמַאי נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא, וְשֶׁלֹּא מִן הַמֻּקָּף:  ",
+   "he": "נוֹטֵל אָדָם כְּדֵי חַלָּה מֵעִסָּה שֶׁלֹּא הוּרְמָה חַלָּתָהּ לַעֲשׂוֹתָהּ בְּטַהֲרָה, לִהְיוֹת מַפְרִישׁ עָלֶיהָ וְהוֹלֵךְ חַלַּת דְּמַאי, עַד שֶׁתִּסָּרַח; שֶׁחַלַּת דְּמַאי נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא, וְשֶׁלֹּא מִן הַמֻּקָּף.",
    "en": "A man may take the requisite amount for hallah out of [clean] dough from which hallah has not [previously] been removed in order to remove it in a state of cleanness in order to go on separating [hallah] from it for [unclean] demai, until it becomes putrid, since hallah for demai may be taken from clean [dough] for unclean [dough], and from [one dough for another dough] which is not in close proximity."
   },
   {
-   "he": "יִשְׂרָאֵל שֶׁהָיוּ אֲרִיסִין לְנָכְרִים בְּסוּרְיָא, רַבִּי אֱלִיעֶזֶר מְחַיֵּב פֵּרוֹתֵיהֶם בַּמַּעַשְׂרוֹת וּבַשְּׁבִיעִית, וְרַבָּן גַּמְלִיאֵל פּוֹטֵר. רַבָּן גַּמְלִיאֵל אוֹמֵר, שְׁתֵּי חַלּוֹת בְּסוּרְיָא. וְרַבִּי אֱלִיעֶזֶר אוֹמֵר, חַלָּה אֶחָת. אָחֲזוּ קֻלּוֹ שֶׁל רַבָּן גַּמְלִיאֵל וְקֻלּוֹ שֶׁל רַבִּי אֱלִיעֶזֶר. חָזְרוּ לִנְהוֹג כְּדִבְרֵי רַבָּן גַּמְלִיאֵל בִּשְׁתֵּי דְרָכִים:  ",
+   "he": "יִשְׂרָאֵל שֶׁהָיוּ אֲרִיסִין לַגּוֹיִם בְּסוּרְיָא — רַבִּי אֱלִיעֶזֶר מְחַיֵּב פֵּרוֹתֵיהֶם בַּמַּעַשְׂרוֹת וּבַשְּׁבִיעִית; וְרַבָּן גַּמְלִיאֵל פּוֹטֵר. רַבָּן גַּמְלִיאֵל אוֹמֵר: שְׁתֵּי חַלּוֹת בְּסוּרְיָא; וְרַבִּי אֱלִיעֶזֶר אוֹמֵר: חַלָּה אַחַת. אָחֲזוּ קֻלּוֹ שֶׁל רַבָּן גַּמְלִיאֵל וְקֻלּוֹ שֶׁל רַבִּי אֱלִיעֶזֶר. חָזְרוּ לִנְהוֹג כְּדִבְרֵי רַבָּן גַּמְלִיאֵל בִּשְׁתֵּי דְרָכִים.",
    "en": "An Israelite who was a tenant of a non-Jew in Syria: Rabbi Eliezer makes their produce liable to tithes and to [the law of] the sabbatical year; But Rabban Gamaliel makes [it] exempt. Rabban Gamaliel says: [one is to give] two hallah-portions in Syria; But Rabbi Eliezer says: [only] one hallah-portion. They adopted the lenient ruling of Rabban Gamaliel and the lenient ruling of Rabbi Eliezer. Eventually they went back and acted in accordance with Rabban Gamaliel in both respects."
   },
   {
-   "he": "רַבָּן גַּמְלִיאֵל אוֹמֵר, שָׁלֹשׁ אֲרָצוֹת לַחַלָּה. מֵאֶרֶץ יִשְׂרָאֵל וְעַד כְּזִיב, חַלָּה אֶחָת. מִכְּזִיב וְעַד הַנָּהָר וְעַד אֲמָנָה, שְׁתֵּי חַלּוֹת, אַחַת לָאוּר וְאַחַת לַכֹּהֵן. שֶׁל אוּר יֶשׁ לָהּ שִׁעוּר, וְשֶׁל כֹּהֵן אֵין לָהּ שִׁעוּר. מִן הַנָּהָר וְעַד אֲמָנָה וְלִפְנִים, שְׁתֵּי חַלּוֹת, אַחַת לָאוּר וְאַחַת לַכֹּהֵן. שֶׁל אוּר אֵין לָהּ שִׁעוּר, וְשֶׁל כֹּהֵן יֶשׁ לָהּ שִׁעוּר. וּטְבוּל יוֹם אוֹכְלָהּ. רַבִּי יוֹסֵי אוֹמֵר, אֵינוֹ צָרִיךְ טְבִילָה. וַאֲסוּרָה לַזָּבִים וְלַזָּבוֹת לַנִּדָּה וְלַיּוֹלְדוֹת, וְנֶאֱכֶלֶת עִם הַזָּר עַל הַשֻּׁלְחָן, וְנִתֶּנֶת לְכָל כֹּהֵן:  ",
+   "he": "רַבָּן גַּמְלִיאֵל אוֹמֵר: שָׁלֹשׁ אֲרָצוֹת לַחַלָּה: מֵאֶרֶץ יִשְׂרָאֵל וְעַד כְּזִיב חַלָּה אַחַת. מִכְּזִיב וְעַד הַנָּהָר וְעַד אֲמָנָה שְׁתֵּי חַלּוֹת — אַחַת לָאוּר וְאַחַת לַכֹּהֵן; שֶׁל אוּר יֶשׁ לָהּ שִׁעוּר, וְשֶׁל כֹּהֵן אֵין לָהּ שִׁעוּר. מִן הַנָּהָר וּמִן אֲמָנָה וְלִפְנִים שְׁתֵּי חַלּוֹת — אַחַת לָאוּר וְאַחַת לַכֹּהֵן. שֶׁל אוּר אֵין לָהּ שִׁעוּר, וְשֶׁל כֹּהֵן יֶשׁ לָהּ שִׁעוּר; וּטְבוּל יוֹם אוֹכְלָהּ. רַבִּי יוֹסֵי אוֹמֵר: אֵינוֹ צָרִיךְ טְבִילָה. וַאֲסוּרָה לַזָּבִים וְלַזָּבוֹת, לַנִּדּוֹת וְלַיּוֹלְדוֹת. וְנֶאֱכֶלֶת עִם הַזָּר עַל הַשֻּׁלְחָן, וְנִתֶּנֶת לְכָל כֹּהֵן.",
    "en": "Rabban Gamaliel says: there are three territories with regard to [liability to] hallah:From the land of Israel to Chezib: one hallah-portion. From Chezib to the river and to Amanah: two hallah-portions. One for the fire and one for the priest. The one for the fire has a minimum measure, and the one for the priest does not have a minimum measure. From the river and from Amanah and inward: two hallah-portions. One for the fire and one for the priest. The one for the fire has no minimum measure, and the one for the priest has a minimum measure. And [a priest] who has immersed himself during the day [and has not waited till sunset for his purification to be complete] may eat it. Rabbi Yose says: he does not require immersion. But it is forbidden to zavim and zavot, to menstruants, and to women after childbirth; It may be eaten with a non-priest at the [same] table; And it may be given to any priest."
   },
   {
-   "he": "וְאֵלּוּ נִתָּנִין לְכָל כֹּהֵן, הַחֲרָמִים, וְהַבְּכוֹרוֹת, וּפִדְיוֹן הַבֵּן, וּפִדְיוֹן פֶּטֶר חֲמוֹר, וְהַזְּרוֹעַ, וְהַלְּחָיַיִם, וְהַקֵּבָה, וְרֵאשִׁית הַגֵּז, וְשֶׁמֶן שְׂרֵפָה, וְקָדְשֵׁי הַמִּקְדָּשׁ, וְהַבִּכּוּרִים. רַבִּי יְהוּדָה אוֹסֵר בַּבִּכּוּרִים. כַּרְשִׁינֵי תְרוּמָה, רַבִּי עֲקִיבָא מַתִּיר וַחֲכָמִים אוֹסְרִים:  ",
+   "he": "וְאֵלּוּ נִתָּנִין לְכָל כֹּהֵן: הַחֲרָמִים, וְהַבְּכוֹרוֹת, וּפִדְיוֹן הַבֵּן, וּפִדְיוֹן פֶּטֶר חֲמוֹר, וְהַזְּרוֹעַ, וְהַלְּחָיַיִם, וְהַקֵּבָה, וְרֵאשִׁית הַגֵּז, וְשֶׁמֶן שְׂרֵפָה, וְקָדְשֵׁי הַמִּקְדָּשׁ, וְהַבִּכּוּרִים. רַבִּי יְהוּדָה אוֹסֵר בַּבִּכּוּרִים. כַּרְשִׁינֵי תְרוּמָה — רַבִּי עֲקִיבָא מַתִּיר, וַחֲכָמִים אוֹסְרִים.",
    "en": "These may be given to any priest:Devoted things (haramim); Firstlings; The redemption of the first born; The [lamb substituted as] ransom for the firstling of a donkey; The shoulder, the two cheeks and the maw; The first of the fleece; Oil [fit only] for burning; Consecrated food [which must be eaten] within the Temple; And bikkurim. Rabbi Judah prohibits bikkurim. Vetches of terumah: Rabbi Akiva permits, But the sages prohibit."
   },
   {
-   "he": "נִתַּאי אִישׁ תְּקוֹעַ הֵבִיא חַלּוֹת מִבֵּיתָר, וְלֹא קִבְּלוּ מִמֶּנּוּ. אַנְשֵׁי אֲלֶכְּסַנְדְּרִיָּא הֵבִיאוּ חַלּוֹתֵיהֶן מֵאֲלֶכְּסַנְדְּרִיָּא, וְלֹא קִבְּלוּ מֵהֶם. אַנְשֵׁי הַר צְבוֹעִים הֵבִיאוּ בִכּוּרֵיהֶם קֹדֶם עֲצֶרֶת, וְלֹא קִבְּלוּ מֵהֶם, מִפְּנֵי הַכָּתוּב שֶׁבַּתּוֹרָה (שמות כג), וְחַג הַקָּצִיר בִּכּוּרֵי מַעֲשֶׂיךָ אֲשֶׁר תִּזְרַע בַּשָּׂדֶה:  ",
+   "he": "נִתַּאי אִישׁ תְּקוֹעַ הֵבִיא חַלּוֹת מִבֵּיתָר, וְלֹא קִבְּלוּ מִמֶּנּוּ. אַנְשֵׁי אֲלֶכְּסַנְדְּרִיָּא הֵבִיאוּ חַלּוֹתֵיהֶן מֵאֲלֶכְּסַנְדְּרִיָּא, וְלֹא קִבְּלוּ מֵהֶם. אַנְשֵׁי הַר צְבוֹעִים הֵבִיאוּ בִּכּוּרֵיהֶם קֹדֶם לָעֲצֶרֶת, וְלֹא קִבְּלוּ מֵהֶם, מִפְּנֵי הַכָּתוּב שֶׁבַּתּוֹרָה (שמות כג, טז): \"וְחַג הַקָּצִיר בִּכּוּרֵי מַעֲשֶׂיךָ אֲשֶׁר תִּזְרַע בַּשָּׂדֶה\".",
    "en": "Nittai of Tekoa brought hallah-portions from Be-Yitur, but they did not accept from him. The people of Alexandria brought hallah, but they did not accept from them. The people from Mt. Zevoim brought bikkurim prior to Atzeret (Shavuot), but they did not accept from them, on for it is written in the Torah: “And the festival of the harvest, the first-fruits of your labors, which you have sown in the field” (Exodus 23:16)."
   },
   {
-   "he": "בֶּן אַנְטִינוֹס הֶעֱלָה בְכוֹרוֹת מִבָּבֶל, וְלֹא קִבְּלוּ מִמֶּנּוּ. יוֹסֵף הַכֹּהֵן הֵבִיא בִכּוּרֵי יַיִן וְשֶׁמֶן, וְלֹא קִבְּלוּ מִמֶּנּוּ. אַף הוּא הֶעֱלָה אֶת בָּנָיו וּבְנֵי בֵיתוֹ לַעֲשׂוֹת פֶּסַח קָטָן בִּירוּשָׁלַיִם, וְהֶחֱזִירוּהוּ, שֶׁלֹּא יִקָּבַע הַדָּבָר חוֹבָה. אֲרִיסְטוֹן הֵבִיא בִכּוּרָיו מֵאַפַּמְיָא, וְקִבְּלוּ מִמֶּנּוּ, מִפְּנֵי שֶׁאָמְרוּ, הַקּוֹנֶה בְסוּרְיָא, כְּקוֹנֶה בְּפַרְוָר שֶׁבִּירוּשָׁלָיִם:  ",
+   "he": "בֶּן אַנְטִינוֹס הֶעֱלָה בְּכוֹרוֹת מִבָּבֶל, וְלֹא קִבְּלוּ מִמֶּנּוּ. יוֹסֵף הַכֹּהֵן הֵבִיא בִּכּוּרֵי יַיִן וְשֶׁמֶן, וְלֹא קִבְּלוּ מִמֶּנּוּ. אַף הוּא הֶעֱלָה אֶת בָּנָיו וְאֶת בְּנֵי בֵיתוֹ לַעֲשׂוֹת פֶּסַח קָטָן בִּירוּשָׁלַיִם, וְהֶחֱזִירוּהוּ, שֶׁלֹּא יִקָּבַע הַדָּבָר חוֹבָה. אֲרִיסְטוֹן הֵבִיא בִּכּוּרָיו מֵאַפַּמְיָא, וְקִבְּלוּ מִמֶּנּוּ, מִפְּנֵי שֶׁאָמְרוּ: הַקּוֹנֶה בְּסוּרְיָא, כְּקוֹנֶה בְּפַרְוָר שֶׁבִּירוּשָׁלַיִם.",
    "en": "Ben Antigonus brought up firstlings from Babylon, but they did not accept from him. Joseph the priest brought first fruits of wine and oil, but they did not accept from him. He also brought up his sons and members of his household to celebrate Pesah katan in Jerusalem, but they turned him back, so that the thing should not become firmly fixed as an obligation. Ariston brought his first fruits from Apamea and they accepted from him, because they said, one who buys [a field] in Syria is as one who buys [a field] in the outskirts of Jerusalem."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 Two women's doughs that touch do not join, but one woman's doughs of the same species do.\nMishnah 2 Wheat joins only with spelt, barley joins with all but wheat, and Rabbi Yochanan ben Nuri says the rest join with each other.\nMishnayot 3–5 An intervening dough of rice or terumah blocks joining, but one already separated does not; the Sages and Rabbi Ishmael and Rabbi Akiva dispute new and old dough and challah taken from a single kav.\nMishnah 6 A person may set aside a measure of clean dough to keep taking demai challah from it until it spoils.\nMishnah 7 For a Jew tenant of a non-Jew in Syria, Rabbi Eliezer and Rabban Gamliel dispute tithes and the number of challah portions, and the practice follows Rabban Gamliel.\nMishnayot 8–9 Rabban Gamliel divides the lands into three for challah, and the mishnah lists what is given to any priest.\nMishnayot 10–11 The mishnah tells of challah and bikkurim that were brought and not accepted, and of Ariston's, which was.",
+  "topics": [
+   {
+    "term": "Joining of doughs (nishuch)",
+    "explanation": "A dough becomes liable to challah only when it holds the required amount of flour. Two doughs that are too small can be joined for the count if they touch, one biting into the other, and belong to one owner. When two women each made their own dough and are particular about keeping them apart, touching does not join them, even if they are the same species.",
+    "mishnah": 1,
+    "anchors": [
+     "נגעו זה בזה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 4:1:1",
+     "quote": "ואין נשיכה וצרוף סל מצרפן, כיון שמקפידות"
+    }
+   },
+   {
+    "term": "New and old grain (chadash and yashan)",
+    "explanation": "Grain of the new crop and grain of the old crop are two separate categories for separating terumah and challah. Rabbi Ishmael allows taking from the middle where the two doughs touch, while the Sages forbid it, because separating from one on behalf of the other is not allowed.",
+    "mishnah": 4,
+    "anchors": [
+     "קב חדש וקב ישן"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 4:4:1",
+     "quote": "אין מפרישין מן החדש על הישן ומן הישן על החדש"
+    }
+   },
+   {
+    "term": "Challah of demai",
+    "explanation": "Demai is produce that probably, but not certainly, had its gifts separated. The Rabbis eased the rules for taking challah from it: it may be taken from clean dough on behalf of unclean dough, and from dough that is not next to it. The mishnah lets a person set aside a measure of clean dough and keep separating demai challah from it until it spoils.",
+    "mishnah": 6,
+    "anchors": [
+     "חלת דמאי"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 4:6:1",
+     "quote": "חלת דמאי ניטלת מן הטהור על הטמא ושלא מן המוקף"
+    }
+   },
+   {
+    "term": "Syria (Suriya)",
+    "explanation": "Syria here means the lands King David conquered outside the Land of Israel proper. Its status is in between: it is not fully the Land of Israel and not fully outside it. That is why Rabbi Eliezer and Rabban Gamliel argue over whether its produce is subject to tithes and over how many challah portions are taken there.",
+    "mishnah": 7,
+    "anchors": [
+     "בסוריא"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Challah 4:7:1",
+     "quote": "סוריא הם הארצות שכבש דוד שלא מארץ ישראל"
+    }
+   },
+   {
+    "term": "Two challah portions: one for the fire, one for the priest",
+    "explanation": "In the territories where the land is not fully the Land of Israel, two challah portions are separated. One is burned, because it is considered impure. The other is eaten by a priest. The second portion is taken so that people who see the first one burned will not conclude that pure terumah is burned.",
+    "mishnah": 8,
+    "anchors": [
+     "אחת לאור ואחת לכהן"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 4:8:5",
+     "quote": "ואם לא היו מפרישין חלה שניה הנאכלת יאמרו תרומה טהורה נשרפת"
+    }
+   },
+   {
+    "term": "Tevul yom and the baal keri",
+    "explanation": "A tevul yom is someone who has immersed but must wait for nightfall to be fully pure. Bartenura reads the tevul yom of this mishnah as a priest who immersed after a seminal emission. Such a priest may eat the challah of outside the land, which is a lesser level of impurity, while one whose impurity comes from his own body may not.",
+    "mishnah": 8,
+    "anchors": [
+     "וטבול יום אוכלה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Challah 4:8:12",
+     "quote": "וטבול יום דקאמר הכא הוא כהן שטבל לקריו"
+    }
+   },
+   {
+    "term": "The outskirts of Jerusalem (parvar)",
+    "explanation": "Ariston's first fruits were accepted because the sages ruled that buying land in Syria is like buying land in the outskirts of Jerusalem. The outskirts means the open land and villages around the city. The rule treats Syrian land bought by a Jew as if it were next to Jerusalem, which is why bikkurim from it were accepted.",
+    "mishnah": 11,
+    "anchors": [
+     "הקונה בסוריא כקונה בפרור שבירושלים"
+    ],
+    "source": {
+     "name": "Hon Ashir",
+     "ref": "Hon Ashir on Mishnah Challah 4:11:1",
+     "quote": "פי' הר\"ב במגרשי ירושלם וכפרים שסביבותיה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Barley with everything, despite kilayim",
+    "pasuk": {
+     "text": "השעורים מצטרפות עם הכל",
+     "ref": "Mishnah Challah 4:2",
+     "label": "Mishnah Challah 4:2"
+    },
+    "question": "The mishnah says barley joins with all other species. But barley and the other grains are kilayim with one another, and the rule is that one may not separate terumah from one kind on behalf of a different kind that is kilayim with it. How can they join for challah?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 4:2:1",
+      "era": "acharon",
+      "quote": "וא\"ת כיון דהנך מינים כלאים זה בזה היאך מצטרפים הא תנן בס\"פ שני דתרומות כל שהוא כלאים בחברו לא יתרום מזה על זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash (as brought by Melekhet Shelomoh): for challah the reason depends on the doughs looking alike.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:2:1",
+        "quote": "דגבי חלה הטעם תלוי לפי שעיסותיהן דומות זו לזו"
+       }
+      ]
+     },
+     {
+      "text": "A second answer: when each dough is already liable to challah by itself, one does not separate from one kind on behalf of a different kind.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:2:1",
+        "quote": "דכשיש בכל אחת חיוב חלה בפני עצמו אין תורמין ממין על שאינו מינו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the rules of joining doughs fit with the rules of kilayim.",
+    "mishnah": 2,
+    "anchors": [
+     "השעורים מצטרפות עם הכל"
+    ]
+   },
+   {
+    "title": "What is challah of demai?",
+    "pasuk": {
+     "text": "נוטל אדם כדי חלה מעסה שלא הורמה חלתה",
+     "ref": "Mishnah Challah 4:6",
+     "label": "Mishnah Challah 4:6"
+    },
+    "question": "Bartenura explains that challah of demai is taken from grain bought from an am haaretz. Tosafot Yom Tov and Rash MiShantz find this astonishing: the am haaretz was never suspected on challah, and the grain was not yet liable to challah while it was in his hands, so what doubt is there? What then is the mishnah's case?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:6:1",
+      "era": "acharon",
+      "quote": "ותימה על הר\"ב דמסיים ואומר וחלת דמאי היינו הלוקח תבואה מעם הארץ"
+     },
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Challah 4:6:3",
+      "era": "rishon",
+      "quote": "ותימה מה היא חלת דמאי אי בלוקח עיסה או לחם מעם הארץ"
+     },
+     {
+      "name": "Boaz",
+      "ref": "Boaz on Mishnah Challah 4:1",
+      "era": "acharon",
+      "quote": "ותמוה הרי הע\"ה לא נחשד על החלה כמו שלא נחשד על ת\"ג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: a person sets aside a measure of clean dough to be the challah for other doughs of demai, even unclean ones.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 4:6:1",
+        "quote": "לוקח אדם שיעור מן העיסה והוא טהור ומצניעו להיות חלה על עיסות אחרות שילוש מן הדמאי"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: it is one who buys grain from an am haaretz and feeds it to the poor and to guests.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 4:6:2",
+        "quote": "וחלת דמאי הינו הלוקח תבואה מעם הארץ ומאכילה לעניים ולאכסניא"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Yosef (brought by Melekhet Shelomoh): it is one who buys bread from a baker who is not trusted to separate challah.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:6:2",
+        "quote": "חלת דמאי היינו הנוטל עיסה מן הנחתום שאינו נאמן להפריש חלה ומעשרו'"
+       }
+      ]
+     }
+    ],
+    "why": "The mishnah's case depends on it, so the mefarshim disagree about what is being allowed.",
+    "mishnah": 6,
+    "anchors": [
+     "נוטל אדם כדי חלה מעסה שלא הורמה חלתה"
+    ]
+   },
+   {
+    "title": "Why are zavim and zavot forbidden?",
+    "pasuk": {
+     "text": "אסורה לזבים ולזבות",
+     "ref": "Mishnah Challah 4:8",
+     "label": "Mishnah Challah 4:8"
+    },
+    "question": "The mishnah says a tevul yom may eat this challah, and it also says it is forbidden to zavim and zavot. If a baal keri who has not yet immersed is forbidden, a zav is surely forbidden, so why teach it? If they mean zavim who have immersed, why are they treated more strictly than a baal keri, who also needs nightfall?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:8:6",
+      "era": "acharon",
+      "quote": "ויש לדקדק הך איסורא דזבים וזבות במאי מוקים לה אי בדלא טבלי פשיטא"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Challah 4:8:1",
+      "era": "acharon",
+      "quote": "ולי קשה גם לחכמים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim: it is easy to answer. We might have thought zavim are better off, since immersion does not help them. So the mishnah teaches that they are forbidden.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Challah 4:8:1-2",
+        "quote": "נקל לתרץ דהוה אמינא אדרבה זבין"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov himself suggests: because their impurity is severe, they were made stricter, and they may not eat even this challah until nightfall.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 4:8:6",
+        "quote": "ושמא יש לומר הואיל וטומאתן חמורה החמירו לאכול אפילו חלת חוצה לארץ הראשונה עד שיעריב שמשן"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies who may eat the challah of the fire and who may not.",
+    "mishnah": 8,
+    "anchors": [
+     "אסורה לזבים ולזבות"
+    ]
+   },
+   {
+    "title": "What is the amount of the challah for the fire?",
+    "pasuk": {
+     "text": "של אור יש לה שעור",
+     "ref": "Mishnah Challah 4:8",
+     "label": "Mishnah Challah 4:8"
+    },
+    "question": "The mishnah says the portion for the fire has a minimum measure. The Rambam and Bartenura give one twenty-fourth or one forty-eighth, as for unclean dough. Tosafot Yom Tov finds this puzzling: why does this territory differ from the third territory, where the measure is one forty-eighth, and why borrow the measure of unclean dough?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:8:5",
+      "era": "acharon",
+      "quote": "ודבר תמוה דמאי שנא מדין השלישי דכתבו בו אחד ממ\"ח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: the portion is one twenty-fourth or one forty-eighth, since the land was conquered by those who left Egypt but not sanctified in Ezra's time.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 4:8:2",
+        "quote": "ולפיכך צריך להוציא חלה כשיעור שזכרנו והוא חלק מכ\"ד או חלק מארבעים ושמונה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the measure is one forty-eighth, like any dough that became impure by accident, because the impurity of the lands of the nations is an accident.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 4:8:12",
+        "quote": "אחד מארבעים ושמנה, כדין כל עסה שנטמאה באנס"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the measures of challah are tied to the status of each territory.",
+    "mishnah": 8,
+    "anchors": [
+     "של אור יש לה שעור"
+    ]
+   },
+   {
+    "title": "Why was challah from outside the land refused?",
+    "pasuk": {
+     "text": "ולא קבלו ממנו",
+     "ref": "Mishnah Challah 4:10",
+     "label": "Mishnah Challah 4:10"
+    },
+    "question": "The mishnah says they did not accept the challah of Nittai and the people of Alexandria. Bartenura says it could not be eaten, burned or returned. Tosafot Yom Tov finds Alexandria hard, since it is very far from the land. And Rashash finds it astonishing that it could not be eaten, when it may be eaten by a priest who is a tevul yom. So what was the problem?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:10:1",
+      "era": "acharon",
+      "quote": "אבל באלכסנדריא קשיא לפי שהיא לערך תשעים פרסאות"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Challah 4:10:1",
+      "era": "acharon",
+      "quote": "ולכאורה תמוה דהרי נאכלת שמה לטבו\"י ולטמאי מגע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: it cannot be eaten, because it became impure in the land of the nations. It cannot be burned, because that impurity is not publicly known, and it cannot be returned. So it is kept until the eve of Pesach and burned.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Challah 4:10:2",
+        "quote": "ולשרפן אי אפשר לפי שאין טמאה זו ידועה, שמא יאמרו ראינו תרומה טהורה נשרפת"
+       }
+      ]
+     },
+     {
+      "text": "Rashash: the Yerushalmi means that this applies when it comes into the land, and we forbid it there lest it be confused with the challah of the land itself.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Challah 4:10:1",
+        "quote": "דוקא. דגזרינן שמה אטו חלת א\"י עצמה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: even though it counts as known impurity in the land of the nations, once it is brought into the land people do not know where it came from.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 4:10:1",
+        "quote": "וצ\"ל דאע\"ג דכשהיא בארץ העמים הויא טומאה ידועה ונשרפת מ\"מ כשהובאה לארץ ישראל מיקרי אינה ידועה"
+       }
+      ]
+     }
+    ],
+    "why": "It explains why a gift brought from outside the land has to be held until Pesach.",
+    "mishnah": 10,
+    "anchors": [
+     "ולא קבלו ממנו"
+    ]
+   },
+   {
+    "title": "Are bikkurim of wine and oil accepted?",
+    "pasuk": {
+     "text": "הביא בכורי יין ושמן ולא קבלו ממנו",
+     "ref": "Mishnah Challah 4:11",
+     "label": "Mishnah Challah 4:11"
+    },
+    "question": "Joseph the priest brought first fruits of wine and oil and they did not accept them. But a mishnah in Terumot seems to say otherwise. How do we reconcile the two mishnayot?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:11:2",
+      "era": "acharon",
+      "quote": "דלא תקשה אדתנן בפרק בתרא דתרומות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: the view in Terumot that bikkurim of drinks are brought is the view of Rabbi Yehudah alone, and what our mishnah says is the true reasoning.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Challah 4:11:1",
+        "quote": "היא הסברא האמתית"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: the Rambam says the Terumot mishnah is really Rabbi Yehoshua, and the text that says Rabbi Yehudah is an error.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:11:1",
+        "quote": "תירץ הרמב\"ם ז\"ל דההיא דתרומות ר' יהושע היא"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether liquids may be brought as bikkurim.",
+    "mishnah": 11,
+    "anchors": [
+     "הביא בכורי יין ושמן ולא קבלו ממנו"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Melekhet Shelomoh",
+   "Tosafot Yom Tov",
+   "Rash MiShantz",
+   "Boaz",
+   "Rambam",
+   "Bartenura",
+   "Rashash",
+   "Lechem Shamayim",
+   "Hon Ashir"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א שתי עיסות של שתי נשים שנוגעות אינן מצטרפות, אך עיסות של אשה אחת מאותו מין מצטרפות.\nמשנה ב חיטים מצטרפות רק עם כוסמין, שעורים עם הכל חוץ מחיטים, ורבי יוחנן בן נורי אומר ששאר המינים מצטרפים.\nמשניות ג-ה קב אורז או תרומה באמצע מונעים צירוף, אך דבר שנטלה חלתו מצטרף; רבי ישמעאל, רבי עקיבא וחכמים חלוקים בחדש וישן ובחלה שנטלה מקב אחד.\nמשנה ו אדם נוטל שיעור חלה מעיסה טהורה כדי להפריש ממנו חלת דמאי עד שיסריח.\nמשנה ז רבי אליעזר ורבן גמליאל חלוקים בישראל אריס לגוי בסוריא במעשרות ובמספר החלות, וחזרו לנהוג כרבן גמליאל.\nמשניות ח-ט רבן גמליאל מחלק את הארצות לשלוש לענין חלה, והמשנה מונה מה נותנים לכל כהן.\nמשניות י-יא המשנה מספרת על חלות וביכורים שהובאו ולא נתקבלו, ועל אלו של אריסטון שנתקבלו.",
+  "topics": [
+   {
+    "term": "צירוף עיסות (נשיכה)",
+    "explanation": "עיסה חייבת בחלה רק כשיש בה שיעור. שתי עיסות קטנות שנוגעות זו בזו ושייכות לאדם אחד מצטרפות להשלים את השיעור. אבל כששתי נשים עשו כל אחת עיסה משלה והן מקפידות להפריד ביניהן, הנגיעה אינה מצרפת, אפילו הן מאותו מין.",
+    "mishnah": 1,
+    "anchors": [
+     "נגעו זה בזה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 4:1:1",
+     "quote": "ואין נשיכה וצרוף סל מצרפן, כיון שמקפידות"
+    }
+   },
+   {
+    "term": "חדש וישן",
+    "explanation": "תבואה חדשה ותבואה ישנה הן שתי קבוצות נפרדות להפרשת תרומה וחלה. רבי ישמעאל מתיר ליטול מן האמצע במקום שהעיסות נוגעות, וחכמים אוסרים, כי אין מפרישים מזו על זו.",
+    "mishnah": 4,
+    "anchors": [
+     "קב חדש וקב ישן"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 4:4:1",
+     "quote": "אין מפרישין מן החדש על הישן ומן הישן על החדש"
+    }
+   },
+   {
+    "term": "חלת דמאי",
+    "explanation": "דמאי הוא תבואה שיש ספק אם הופרשו ממנה המתנות. חכמים הקלו בהפרשת חלה ממנה: אפשר ליטול מעיסה טהורה על עיסה טמאה, ושלא מן המוקף. המשנה מתירה להניח שיעור חלה מעיסה טהורה ולהמשיך להפריש ממנו חלת דמאי עד שיסריח.",
+    "mishnah": 6,
+    "anchors": [
+     "חלת דמאי"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 4:6:1",
+     "quote": "חלת דמאי ניטלת מן הטהור על הטמא ושלא מן המוקף"
+    }
+   },
+   {
+    "term": "סוריא",
+    "explanation": "סוריא היא הארצות שכבש דוד מחוץ לארץ ישראל עצמה. מעמדה באמצע: אינה ארץ ישראל גמורה ואינה חוץ לארץ גמור. לכן נחלקו רבי אליעזר ורבן גמליאל אם פירותיה חייבים במעשרות ובכמה חלות מפרישים שם.",
+    "mishnah": 7,
+    "anchors": [
+     "בסוריא"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Challah 4:7:1",
+     "quote": "סוריא הם הארצות שכבש דוד שלא מארץ ישראל"
+    }
+   },
+   {
+    "term": "שתי חלות: אחת לאור ואחת לכהן",
+    "explanation": "בארצות שאינן ארץ ישראל גמורה מפרישים שתי חלות. אחת נשרפת, כי היא נחשבת טמאה, והשנייה נאכלת לכהן. החלה השנייה נלקחת כדי שהרואים שורפים את הראשונה לא יסיקו שתרומה טהורה נשרפת.",
+    "mishnah": 8,
+    "anchors": [
+     "אחת לאור ואחת לכהן"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 4:8:5",
+     "quote": "ואם לא היו מפרישין חלה שניה הנאכלת יאמרו תרומה טהורה נשרפת"
+    }
+   },
+   {
+    "term": "טבול יום ובעל קרי",
+    "explanation": "טבול יום הוא מי שטבל וממתין לערב להיטהר לגמרי. ברטנורא מפרש שהטבול יום במשנה הוא כהן שטבל לקריו. כהן כזה רשאי לאכול חלת חוצה לארץ, שטומאתה קלה, ואילו מי שטומאה יוצאה עליו מגופו אינו רשאי.",
+    "mishnah": 8,
+    "anchors": [
+     "וטבול יום אוכלה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Challah 4:8:12",
+     "quote": "וטבול יום דקאמר הכא הוא כהן שטבל לקריו"
+    }
+   },
+   {
+    "term": "פרוור שבירושלים",
+    "explanation": "ביכורי אריסטון התקבלו כי חכמים אמרו שהקונה בסוריא כקונה בפרור שבירושלים. פרוור הוא השטחים הפתוחים והכפרים שסביב העיר. הדין מתייחס לקרקע בסוריא שקנה יהודי כאילו היא סמוכה לירושלים, ולכן ביכורים ממנה התקבלו.",
+    "mishnah": 11,
+    "anchors": [
+     "הקונה בסוריא כקונה בפרור שבירושלים"
+    ],
+    "source": {
+     "name": "הון עשיר",
+     "ref": "Hon Ashir on Mishnah Challah 4:11:1",
+     "quote": "פי' הר\"ב במגרשי ירושלם וכפרים שסביבותיה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "שעורים מצטרפות עם הכל, אף שהן כלאיים",
+    "pasuk": {
+     "text": "השעורים מצטרפות עם הכל",
+     "ref": "Mishnah Challah 4:2",
+     "label": "משנה חלה ד, 2"
+    },
+    "question": "המשנה אומרת ששעורים מצטרפות עם הכל. אבל שעורים ושאר המינים כלאיים זה בזה, וכלל הוא שאין תורמים ממין על מין שהוא כלאיים בו. איך הם מצטרפים לחלה?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Challah 4:2:1",
+      "era": "acharon",
+      "quote": "וא\"ת כיון דהנך מינים כלאים זה בזה היאך מצטרפים הא תנן בס\"פ שני דתרומות כל שהוא כלאים בחברו לא יתרום מזה על זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש (כפי שמובא במלאכת שלמה): בחלה הטעם תלוי בכך שהעיסות דומות זו לזו.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:2:1",
+        "quote": "דגבי חלה הטעם תלוי לפי שעיסותיהן דומות זו לזו"
+       }
+      ]
+     },
+     {
+      "text": "תירוץ נוסף: כשבכל עיסה יש חיוב חלה בפני עצמו, אין תורמים ממין על שאינו מינו.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:2:1",
+        "quote": "דכשיש בכל אחת חיוב חלה בפני עצמו אין תורמין ממין על שאינו מינו"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה איך דיני הצירוף מתיישבים עם דיני כלאיים.",
+    "mishnah": 2,
+    "anchors": [
+     "השעורים מצטרפות עם הכל"
+    ]
+   },
+   {
+    "title": "מהי חלת דמאי?",
+    "pasuk": {
+     "text": "נוטל אדם כדי חלה מעסה שלא הורמה חלתה",
+     "ref": "Mishnah Challah 4:6",
+     "label": "משנה חלה ד, 6"
+    },
+    "question": "ברטנורא מפרש שחלת דמאי היא מתבואה שנקנתה מעם הארץ. התוספות יום טוב ורש משנץ תמהים: עם הארץ לא נחשד על החלה, והתבואה עוד לא נתחייבה בחלה ביד עם הארץ, ואיזה ספק יש כאן? ומהי אפוא מציאות המשנה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:6:1",
+      "era": "acharon",
+      "quote": "ותימה על הר\"ב דמסיים ואומר וחלת דמאי היינו הלוקח תבואה מעם הארץ"
+     },
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Challah 4:6:3",
+      "era": "rishon",
+      "quote": "ותימה מה היא חלת דמאי אי בלוקח עיסה או לחם מעם הארץ"
+     },
+     {
+      "name": "בועז",
+      "ref": "Boaz on Mishnah Challah 4:1",
+      "era": "acharon",
+      "quote": "ותמוה הרי הע\"ה לא נחשד על החלה כמו שלא נחשד על ת\"ג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ם: אדם מניח שיעור מעיסה טהורה שיהיה חלה על עיסות אחרות של דמאי, אפילו טמאות.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 4:6:1",
+        "quote": "לוקח אדם שיעור מן העיסה והוא טהור ומצניעו להיות חלה על עיסות אחרות שילוש מן הדמאי"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: הלוקח תבואה מעם הארץ ומאכילה לעניים ולאכסניא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 4:6:2",
+        "quote": "וחלת דמאי הינו הלוקח תבואה מעם הארץ ומאכילה לעניים ולאכסניא"
+       }
+      ]
+     },
+     {
+      "text": "רבי יוסף (כפי שמובא במלאכת שלמה): הקונה פת מנחתום שאינו נאמן להפריש חלה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:6:2",
+        "quote": "חלת דמאי היינו הנוטל עיסה מן הנחתום שאינו נאמן להפריש חלה ומעשרו'"
+       }
+      ]
+     }
+    ],
+    "why": "מציאות המשנה תלויה בכך, ולכן המפרשים חלוקים במה מותר כאן.",
+    "mishnah": 6,
+    "anchors": [
+     "נוטל אדם כדי חלה מעסה שלא הורמה חלתה"
+    ]
+   },
+   {
+    "title": "מדוע אסורה לזבים ולזבות?",
+    "pasuk": {
+     "text": "אסורה לזבים ולזבות",
+     "ref": "Mishnah Challah 4:8",
+     "label": "משנה חלה ד, 8"
+    },
+    "question": "המשנה אומרת שטבול יום אוכלה, ואומרת גם שאסורה לזבים ולזבות. אם בעל קרי שלא טבל אסור, זב ודאי אסור, ולמה נשנה? ואם הכוונה לזבים שטבלו, מדוע החמירו בהם יותר מבעל קרי, שגם הוא צריך הערב שמש?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:8:6",
+      "era": "acharon",
+      "quote": "ויש לדקדק הך איסורא דזבים וזבות במאי מוקים לה אי בדלא טבלי פשיטא"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Challah 4:8:1",
+      "era": "acharon",
+      "quote": "ולי קשה גם לחכמים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים: קל לתרץ. הייתי אומר שזבים עדיפים, כי אצלם הטבילה אינה מועילה, ולכן המשנה מלמדת שהם אסורים.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Challah 4:8:1-2",
+        "quote": "נקל לתרץ דהוה אמינא אדרבה זבין"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב עצמו מציע: מפני שטומאתם חמורה החמירו בהם, ואסורים לאכול אפילו חלה זו עד הערב.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 4:8:6",
+        "quote": "ושמא יש לומר הואיל וטומאתן חמורה החמירו לאכול אפילו חלת חוצה לארץ הראשונה עד שיעריב שמשן"
+       }
+      ]
+     }
+    ],
+    "why": "היא מבררת מי אוכל את החלה ומי לא.",
+    "mishnah": 8,
+    "anchors": [
+     "אסורה לזבים ולזבות"
+    ]
+   },
+   {
+    "title": "מהו שיעור חלת האור?",
+    "pasuk": {
+     "text": "של אור יש לה שעור",
+     "ref": "Mishnah Challah 4:8",
+     "label": "משנה חלה ד, 8"
+    },
+    "question": "המשנה אומרת שלחלת האור יש שיעור. הרמב\"ם וברטנורא נותנים אחד מעשרים וארבעה או אחד מארבעים ושמונה, כבעיסה טמאה. התוספות יום טוב תמה: במה זה שונה מהדין השלישי שבו השיעור אחד מארבעים ושמונה, ומדוע לשאול את שיעור העיסה הטמאה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:8:5",
+      "era": "acharon",
+      "quote": "ודבר תמוה דמאי שנא מדין השלישי דכתבו בו אחד ממ\"ח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ם: השיעור חלק מעשרים וארבעה או מארבעים ושמונה, כי הארץ נכבשה בידי עולי מצרים ולא נתקדשה בימי עזרא.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 4:8:2",
+        "quote": "ולפיכך צריך להוציא חלה כשיעור שזכרנו והוא חלק מכ\"ד או חלק מארבעים ושמונה"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: השיעור אחד מארבעים ושמונה, כדין עיסה שנטמאה באונס, כי טומאת ארץ העמים היא טומאת אונס.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 4:8:12",
+        "quote": "אחד מארבעים ושמנה, כדין כל עסה שנטמאה באנס"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה איך שיעורי החלה קשורים למעמד כל אזור.",
+    "mishnah": 8,
+    "anchors": [
+     "של אור יש לה שעור"
+    ]
+   },
+   {
+    "title": "מדוע לא קיבלו חלות מחוץ לארץ?",
+    "pasuk": {
+     "text": "ולא קבלו ממנו",
+     "ref": "Mishnah Challah 4:10",
+     "label": "משנה חלה ד, 10"
+    },
+    "question": "המשנה אומרת שלא קיבלו את החלות של נתאי ואנשי אלכסנדריא. ברטנורא אומר שאי אפשר לאכלן, לשרפן או להחזירן. התוספות יום טוב מתקשה באלכסנדריא, שהיא רחוקה מאוד מהארץ. והרש\"ש תמה איך אי אפשר לאכלן, והרי טבול יום אוכלן. מה אפוא הבעיה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:10:1",
+      "era": "acharon",
+      "quote": "אבל באלכסנדריא קשיא לפי שהיא לערך תשעים פרסאות"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Challah 4:10:1",
+      "era": "acharon",
+      "quote": "ולכאורה תמוה דהרי נאכלת שמה לטבו\"י ולטמאי מגע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: אי אפשר לאכלן כי נטמאו בארץ העמים, ואי אפשר לשרפן כי הטומאה אינה ידועה, ואי אפשר להחזירן. לכן מניחים עד ערב פסח ושורפים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Challah 4:10:2",
+        "quote": "ולשרפן אי אפשר לפי שאין טמאה זו ידועה, שמא יאמרו ראינו תרומה טהורה נשרפת"
+       }
+      ]
+     },
+     {
+      "text": "רש\"ש: כוונת הירושלמי כשבאה לארץ דוקא, וגוזרים עליה שם משום חלת ארץ ישראל עצמה.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Challah 4:10:1",
+        "quote": "דוקא. דגזרינן שמה אטו חלת א\"י עצמה"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב: אף שבארץ העמים הטומאה ידועה, כשהובאה לארץ ישראל אין יודעים מאיזה מקום הובאה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Challah 4:10:1",
+        "quote": "וצ\"ל דאע\"ג דכשהיא בארץ העמים הויא טומאה ידועה ונשרפת מ\"מ כשהובאה לארץ ישראל מיקרי אינה ידועה"
+       }
+      ]
+     }
+    ],
+    "why": "היא מסבירה מדוע מתנה שהובאה מחוץ לארץ מונחת עד הפסח.",
+    "mishnah": 10,
+    "anchors": [
+     "ולא קבלו ממנו"
+    ]
+   },
+   {
+    "title": "האם מקבלים ביכורי יין ושמן?",
+    "pasuk": {
+     "text": "הביא בכורי יין ושמן ולא קבלו ממנו",
+     "ref": "Mishnah Challah 4:11",
+     "label": "משנה חלה ד, 11"
+    },
+    "question": "יוסף הכהן הביא ביכורי יין ושמן ולא קיבלו ממנו. אבל משנה בתרומות נראית כאומרת אחרת. איך מיישבים את שתי המשניות?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Challah 4:11:2",
+      "era": "acharon",
+      "quote": "דלא תקשה אדתנן בפרק בתרא דתרומות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ם: מה שנאמר בתרומות שמביאים ביכורי משקין הוא דעת רבי יהודה לבדו, ומה שבמשנתנו היא הסברא האמיתית.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Challah 4:11:1",
+        "quote": "היא הסברא האמתית"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: הרמב\"ם אומר שמשנת תרומות היא רבי יהושע, והגרסה רבי יהודה טעות.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Challah 4:11:1",
+        "quote": "תירץ הרמב\"ם ז\"ל דההיא דתרומות ר' יהושע היא"
+       }
+      ]
+     }
+    ],
+    "why": "היא מכריעה אם מביאים ביכורים ממשקים.",
+    "mishnah": 11,
+    "anchors": [
+     "הביא בכורי יין ושמן ולא קבלו ממנו"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "מלאכת שלמה",
+   "תוספות יום טוב",
+   "רש משנץ",
+   "בועז",
+   "רמב\"ם",
+   "ברטנורא",
+   "רש\"ש",
+   "לחם שמים",
+   "הון עשיר"
+  ]
+ }
 }
