@@ -1,51 +1,816 @@
 {
+ "date": "2026-12-18",
+ "hebrew_date": {
+  "hebrew": "ח׳ בְּטֵבֵת תשפ״ז",
+  "english": "8 Tevet 5787"
+ },
  "masechet": "bikkurim",
  "perek": 1,
  "ref": "Mishnah Bikkurim 1",
  "mishnayot": [
   {
-   "he": "יֵשׁ מְבִיאִין בִּכּוּרִים וְקוֹרִין, מְבִיאִין וְלֹא קוֹרִין, וְיֵשׁ שֶׁאֵינָן מְבִיאִין. אֵלּוּ שֶׁאֵינָן מְבִיאִין, הַנּוֹטֵעַ לְתוֹךְ שֶׁלּוֹ וְהִבְרִיךְ לְתוֹךְ שֶׁל יָחִיד אוֹ שֶׁל רַבִּים, וְכֵן הַמַּבְרִיךְ מִתּוֹךְ שֶׁל יָחִיד אוֹ מִתּוֹךְ שֶׁל רַבִּים לְתוֹךְ שֶׁלּוֹ. הַנּוֹטֵעַ לְתוֹךְ שֶׁלּוֹ וְהִבְרִיךְ לְתוֹךְ שֶׁלּוֹ, וְדֶרֶךְ הַיָּחִיד וְדֶרֶךְ הָרַבִּים בָּאֶמְצַע, הֲרֵי זֶה אֵינוֹ מֵבִיא. רַבִּי יְהוּדָה אוֹמֵר, כָּזֶה מֵבִיא: \n",
+   "he": "יֵשׁ מְבִיאִין בִּכּוּרִים וְקוֹרִין; מְבִיאִין וְלֹא קוֹרִין; וְיֵשׁ שֶׁאֵינָן מְבִיאִין. אֵלּוּ שֶׁאֵינָן מְבִיאִין: הַנּוֹטֵעַ לְתוֹךְ שֶׁלּוֹ וְהִבְרִיךְ לְתוֹךְ שֶׁל יָחִיד אוֹ שֶׁל רַבִּים, וְכֵן הַמַּבְרִיךְ מִתּוֹךְ שֶׁל יָחִיד אוֹ מִתּוֹךְ שֶׁל רַבִּים לְתוֹךְ שֶׁלּוֹ; הַנּוֹטֵעַ לְתוֹךְ שֶׁלּוֹ, וְהִבְרִיךְ לְתוֹךְ שֶׁלּוֹ, וְדֶרֶךְ הַיָּחִיד וְדֶרֶךְ הָרַבִּים בָּאֶמְצַע, הֲרֵי זֶה אֵינוֹ מֵבִיא. רַבִּי יְהוּדָה אוֹמֵר: כָּזֶה מֵבִיא.",
    "en": "There are some who bring bikkurim and recite [the declaration]; others who only bring, but do not recite; and there are some who neither bring nor recite.The following are those that do not bring: one who plants [a vine] on his own property, but buries [a shoot in the ground] so that [it] grows on property belonging to [another] individual or to the public. And similarly if one buries [a shoot in the ground] of another person’s private property or in public property, so that it grows on his own property; Or, if one plants [a vine] on his own [property] and [buries it in the ground] so that it still grows on his own property, but there is a private or public road between, such a one does not bring [bikkurim.] Rabbi Judah says: such a one has to bring bikkurim."
   },
   {
-   "he": "מֵאֵיזֶה טַעַם אֵינוֹ מֵבִיא, מִשּׁוּם שֶׁנֶּאֱמַר, רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ (שמות כג), עַד שֶׁיְּהוּ כָל הַגִּדּוּלִין מֵאַדְמָתְךָ. הָאֲרִיסִין וְהֶחָכוֹרוֹת וְהַסִּקָּרִיקוֹן וְהַגַּזְלָן, אֵין מְבִיאִין מֵאוֹתוֹ הַטַּעַם, מִשּׁוּם שֶׁנֶּאֱמַר, רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ: \n",
+   "he": "מֵאֵיזֶה טַעַם אֵינוֹ מֵבִיא? מִשּׁוּם שֶׁנֶּאֱמַר (שמות כג, יט): \"רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ\" — עַד שֶׁיִּהְיוּ כָּל הַגִּדּוּלִין מֵאַדְמָתְךָ. הָאֲרִיסִין, וְהֶחָכוֹרוֹת, וְהַסִּקְרִיקוֹן, וְהַגַּזְלָן אֵין מְבִיאִין מֵאוֹתוֹ הַטַּעַם, מִשּׁוּם שֶׁנֶּאֱמַר: \"רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ\".",
    "en": "For what reason may he not bring them? Because it is said, “The first-fruits of your land” (Exodus 23:19) until all of their growth is on your land. Sharecroppers, leasers, or occupiers of confiscated property (sikarikon), or a robber does not bring them for the same reason, because it says, “The first-fruits of your land.”"
   },
   {
-   "he": "אֵין מְבִיאִין בִּכּוּרִים חוּץ מִשִּׁבְעַת הַמִּינִים. לֹא מִתְּמָרִים שֶׁבֶּהָרִים, וְלֹא מִפֵּרוֹת שֶׁבָּעֲמָקִים, וְלֹא מִזֵּיתֵי שֶׁמֶן שֶׁאֵינָם מִן הַמֻּבְחָר. אֵין מְבִיאִין בִּכּוּרִים קֹדֶם לָעֲצֶרֶת. אַנְשֵׁי הַר צְבוֹעִים הֵבִיאוּ בִכּוּרֵיהֶם קֹדֶם לָעֲצֶרֶת, וְלֹא קִבְּלוּ מֵהֶם, מִפְּנֵי הַכָּתוּב שֶׁבַּתּוֹרָה (שמות כג) וְחַג הַקָּצִיר בִּכּוּרֵי מַעֲשֶׂיךָ אֲשֶׁר תִּזְרַע בַּשָּׂדֶה: \n",
+   "he": "אֵין מְבִיאִין בִּכּוּרִים חוּץ מִשִּׁבְעַת הַמִּינִים; לֹא מִתְּמָרִים שֶׁבֶּהָרִים, וְלֹא מִפֵּרוֹת שֶׁבָּעֲמָקִים, וְלֹא מִזֵּיתֵי שֶׁמֶן שֶׁאֵינָם מִן הַמֻּבְחָר. אֵין מְבִיאִין בִּכּוּרִים קֹדֶם לָעֲצֶרֶת. אַנְשֵׁי הַר צְבוֹעִים הֵבִיאוּ בִּכּוּרֵיהֶם קֹדֶם לָעֲצֶרֶת, וְלֹא קִבְּלוּ מֵהֶם, מִפְּנֵי הַכָּתוּב שֶׁבַּתּוֹרָה (שמות כג, טז): \"וְחַג הַקָּצִיר בִּכּוּרֵי מַעֲשֶׂיךָ אֲשֶׁר תִּזְרַע בַּשָּׂדֶה\".",
    "en": "Bikkurim are brought only from the seven species. Not from dates grown on hills, nor from [the other species] grown in the valley, nor from olives that are not choice. Bikkurim are not to be brought before Shavuot. The people from Mt. Zevoim brought bikkurim prior to Atzeret (Shavuot), but they did not accept from them, on for it is written in the Torah: “And the festival of the harvest, the first-fruits of your labors, which you have sown in the field” (Exodus 23:16)."
   },
   {
-   "he": "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין, הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא, שֶׁאֵינוֹ יָכוֹל לוֹמַר אֲשֶׁר נִשְׁבַּע ה' לַאֲבוֹתֵינוּ לָתֵת לָנוּ (דברים כ״ו:ג׳). וְאִם הָיְתָה אִמּוֹ מִיִּשְׂרָאֵל, מֵבִיא וְקוֹרֵא. וּכְשֶׁהוּא מִתְפַּלֵּל בֵּינוֹ לְבֵין עַצְמוֹ, אוֹמֵר, אֱלֹהֵי אֲבוֹת יִשְׂרָאֵל. וּכְשֶׁהוּא בְבֵית הַכְּנֶסֶת, אוֹמֵר, אֱלֹהֵי אֲבוֹתֵיכֶם. וְאִם הָיְתָה אִמּוֹ מִיִּשְׂרָאֵל, אוֹמֵר, אֱלֹהֵי אֲבוֹתֵינוּ: \n",
+   "he": "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין: הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא, שֶׁאֵינוֹ יָכוֹל לוֹמַר (דברים כו, ג): \"אֲשֶׁר נִשְׁבַּע ה' לַאֲבוֹתֵינוּ לָתֶת לָנוּ\". וְאִם הָיְתָה אִמּוֹ מִיִּשְׂרָאֵל, מֵבִיא וְקוֹרֵא. וּכְשֶׁהוּא מִתְפַּלֵּל בֵּינוֹ לְבֵין עַצְמוֹ, אוֹמֵר: \"אֱלֹהֵי אֲבוֹת יִשְׂרָאֵל\". וּכְשֶׁהוּא בְּבֵית הַכְּנֶסֶת, אוֹמֵר: \"אֱלֹהֵי אֲבוֹתֵיכֶם\". וְאִם הָיְתָה אִמּוֹ מִיִּשְׂרָאֵל אוֹמֵר: \"אֱלֹהֵי אֲבוֹתֵינוּ\".",
    "en": "These bring [bikkurim] but do not read the declaration:The convert, since he cannot say: “Which the Lord has sworn to our fathers, to give to us” (Deuteronomy 26:3). If his mother was an Israelite, then he brings bikkurim and recites. When he prays privately, he says: “God of the fathers of Israel,” but when he is in the synagogue, he should say: “The God of your fathers.” But if his mother was an Israelite, he says: “The God of our fathers’."
   },
   {
-   "he": "רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר, אִשָּׁה בַת גֵּרִים לֹא תִנָּשֵׂא לַכְּהֻנָּה, עַד שֶׁתְּהֵא אִמָּהּ מִיִּשְׂרָאֵל. אֶחָד גֵּרִים וְאֶחָד עֲבָדִים מְשֻׁחְרָרִים, וַאֲפִלּוּ עַד עֲשָׂרָה דוֹרוֹת, עַד שֶׁתְּהֵא אִמָּן מִיִּשְׂרָאֵל. הָאַפּוֹטְרוֹפּוֹס וְהַשָּׁלִיחַ וְהָעֶבֶד וְהָאִשָּׁה וְטֻמְטוּם וְאַנְדְּרוֹגִינוֹס, מְבִיאִין וְלֹא קוֹרִין, שֶׁאֵינָן יְכוֹלִין לוֹמַר (דברים כ״ו:י׳) אֲשֶׁר נָתַתָּה לִּי ה': \n",
+   "he": "רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: אִשָּׁה בַּת גֵּרִים לֹא תִּנָּשֵׂא לַכְּהֻנָּה, עַד שֶׁתְּהֵא אִמָּהּ מִיִּשְׂרָאֵל; אֶחָד גֵּרִים וְאֶחָד עֲבָדִים מְשֻׁחְרָרִים, וַאֲפִלּוּ עַד עֲשָׂרָה דּוֹרוֹת, עַד שֶׁתְּהֵא אִמָּן מִיִּשְׂרָאֵל. הָאַפּוֹטְרוֹפּוֹס, וְהַשָּׁלִיחַ, וְהָעֶבֶד, וְהָאִשָּׁה, וְטֻמְטוּם, וְאַנְדְּרוֹגִינוֹס — מְבִיאִין וְלֹא קוֹרִין, שֶׁאֵינָן יְכוֹלִין לוֹמַר (דברים כו, י): \"אֲשֶׁר־נָתַתָּה לִּי ה'\".",
    "en": "Rabbi Eliezer ben Yaakov says: a woman who is a daughter of a convert may not marry a priest unless her mother was herself an Israelite. [This law applies equally to the offspring] whether of proselytes or freed slaves, even to ten generations, unless their mother is an Israelite. A guardian, an agent, a slave, a woman, one of doubtful sex, or a hermaphrodite bring the bikkurim, but do not recite, since they cannot say: “Which you, O Lord, have given to me” (Deuteronomy 26:10)."
   },
   {
-   "he": "הַקּוֹנֶה שְׁתֵּי אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵרוֹ, מֵבִיא וְאֵינוֹ קוֹרֵא. רַבִּי מֵאִיר אוֹמֵר, מֵבִיא וְקוֹרֵא. יָבַשׁ הַמַּעְיָן, נִקְצַץ הָאִילָן, מֵבִיא וְאֵינוֹ קוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר, מֵבִיא וְקוֹרֵא. מֵעֲצֶרֶת וְעַד הֶחָג, מֵבִיא וְקוֹרֵא. מִן הֶחָג וְעַד חֲנֻכָּה, מֵבִיא וְאֵינוֹ קוֹרֵא. רַבִּי יְהוּדָה בֶן בְּתֵירָא אוֹמֵר, מֵבִיא וְקוֹרֵא: \n",
+   "he": "הַקּוֹנֶה שְׁנֵי אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵרוֹ, מֵבִיא וְאֵינוֹ קוֹרֵא; רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא. יָבַשׁ הַמַּעְיָן, נִקְצַץ הָאִילָן, מֵבִיא וְאֵינוֹ קוֹרֵא; רַבִּי יְהוּדָה אוֹמֵר: מֵבִיא וְקוֹרֵא. מֵעֲצֶרֶת וְעַד הֶחָג, מֵבִיא וְקוֹרֵא. מִן הֶחָג וְעַד חֲנֻכָּה, מֵבִיא וְאֵינוֹ קוֹרֵא; רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: מֵבִיא וְקוֹרֵא.",
    "en": "One who buys two trees [that had grown] in property belonging to his fellow brings bikkurim but does not recite the declaration. Rabbi Meir says: he brings and recites. If the well dried up, or the tree was cut down, he brings but does not recite. Rabbi Judah says: he brings and recites. From Atzeret (Shavuot) until the Festival (of Sukkot) he brings and recites. From the Festival (of Sukkot) and until Hannukah he brings, but does not recite. Rabbi Judah ben Batera says: he brings and recites."
   },
   {
-   "he": "הִפְרִישׁ בִּכּוּרָיו וּמָכַר שָׂדֵהוּ, מֵבִיא וְאֵינוֹ קוֹרֵא. וְהַשֵּׁנִי, מֵאוֹתוֹ הַמִּין אֵינוֹ מֵבִיא, מִמִּין אַחֵר, מֵבִיא וְקוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר, אַף מֵאוֹתוֹ הַמִּין מֵבִיא וְקוֹרֵא: \n",
+   "he": "הִפְרִישׁ בִּכּוּרָיו, וּמָכַר שָׂדֵהוּ — מֵבִיא וְאֵינוֹ קוֹרֵא. וְהַשֵּׁנִי, מֵאוֹתוֹ הַמִּין — אֵינוֹ מֵבִיא; מִמִּין אַחֵר — מֵבִיא וְקוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר: אַף מֵאוֹתוֹ הַמִּין מֵבִיא וְקוֹרֵא.",
    "en": "If one set aside his bikkurim and [afterwards] sold his field, he brings but does not recite. The second one [who bought the field] does not bring [bikkurim] of the same species, but of another species he brings and recites. Rabbi Judah says: he may also bring of the same kind and recite."
   },
   {
-   "he": "הִפְרִישׁ בִּכּוּרָיו, נִבְזְזוּ, נָמַקּוּ, נִגְנְבוּ, אָבְדוּ, אוֹ שֶׁנִּטְמְאוּ, מֵבִיא אֲחֵרִים תַּחְתֵּיהֶם וְאֵינוֹ קוֹרֵא. וְהַשְּׁנִיִּים אֵינָם חַיָּבִים עֲלֵיהֶם חֹמֶשׁ. נִטְמְאוּ בָעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא: \n",
+   "he": "הִפְרִישׁ בִּכּוּרָיו; נִבְזְזוּ, נָמַקּוּ, נִגְנְבוּ, אָבְדוּ, אוֹ שֶׁנִּטְמְאוּ — מֵבִיא אֲחֵרִים תַּחְתֵּיהֶם וְאֵינוֹ קוֹרֵא; וְהַשְּׁנִיִּים אֵינָם חַיָּבִים עֲלֵיהֶם חֹמֶשׁ. נִטְמְאוּ בָּעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא.",
    "en": "If one set aside his bikkurim and they were robbed, or rotted, were stolen or lost, or became unclean, he must bring others in their place, but does not recite [the declaration]. These others are not subject to the law of the [added] fifth. If they become unclean while in the Temple court, he must scatter them and he does not recite."
   },
   {
-   "he": "וּמִנַּיִן שֶׁהוּא חַיָּב בְּאַחֲרָיוּתָן עַד שֶׁיָּבִיא לְהַר הַבַּיִת, שֶׁנֶּאֱמַר (שמות כג) רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא בֵּית ה' אֱלֹהֶיךָ, מְלַמֵּד שֶׁחַיָּב בְּאַחֲרָיוּתָם עַד שֶׁיָּבִיא לְהַר הַבָּיִת. הֲרֵי שֶׁהֵבִיא מִמִּין אֶחָד וְקָרָא, וְחָזַר וְהֵבִיא מִמִּין אַחֵר, אֵינוֹ קוֹרֵא: \n",
+   "he": "וּמִנַּיִן שֶׁהוּא חַיָּב בְּאַחֲרָיוּתָן עַד שֶׁיָּבִיא לְהַר הַבַּיִת? שֶׁנֶּאֱמַר (שמות כג, יט): \"רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא בֵּית ה' אֱלֹהֶיךָ\" — מְלַמֵּד שֶׁהוּא חַיָּב בְּאַחֲרָיוּתָם עַד שֶׁיָּבִיא לְהַר הַבַּיִת. הֲרֵי שֶׁהֵבִיא מִמִּין אֶחָד וְקָרָא, וְחָזַר וְהֵבִיא מִמִּין אַחֵר — אֵינוֹ קוֹרֵא.",
    "en": "From where do we know that one is responsible [for his bikkurim] until he brings them to the temple Mount? Because it says: “The first of the first-fruits of your land you shall bring into the house of the Lord your God” (Exodus 23:19) this teaches that he is responsible until he brings them to the Temple Mount. If he brought [bikkurim] of one kind and made the recital and then brought of another kind, he does not make a [second] recital."
   },
   {
-   "he": "וְאֵלּוּ מְבִיאִין וְקוֹרִין, מִן הָעֲצֶרֶת וְעַד הֶחָג, מִשִּׁבְעַת הַמִּינִים, מִפֵּרוֹת שֶׁבֶּהָרִים, מִתְּמָרוֹת שֶׁבָּעֲמָקִים, וּמִזֵּיתֵי שֶׁמֶן, מֵעֵבֶר הַיַּרְדֵּן. רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר, אֵין מְבִיאִין בִּכּוּרִים מֵעֵבֶר הַיַּרְדֵּן, שֶׁאֵינָהּ אֶרֶץ זָבַת חָלָב וּדְבָשׁ: \n",
+   "he": "וְאֵלּוּ מְבִיאִין וְקוֹרִין: מִן הָעֲצֶרֶת וְעַד הֶחָג, מִשִּׁבְעַת הַמִּינִים, מִפֵּרוֹת שֶׁבֶּהָרִים, מִתְּמָרוֹת שֶׁבָּעֲמָקִים, וּמִזֵּיתֵי שֶׁמֶן, מֵעֵבֶר הַיַּרְדֵּן. רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר: אֵין מְבִיאִין בִּכּוּרִים מֵעֵבֶר הַיַּרְדֵּן, שֶׁאֵינָהּ אֶרֶץ זָבַת חָלָב וּדְבָשׁ.",
    "en": "These bring and recite:[One who brings bikkurim] from Atzeret until the Festival [of Sukkot], from the seven species, from fruit grown on the mountains, or dates grown in the valleys, from oil-olives, and from [produce] from the other side of the Jordan. Rabbi Yose the Galilean says: one does not bring [bikkurim] from transjordania, since that is not a land flowing with milk and honey."
   },
   {
-   "he": "הַקּוֹנֶה שְׁלֹשָׁה אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵרוֹ, מֵבִיא וְקוֹרֵא. רַבִּי מֵאִיר אוֹמֵר, אֲפִלּוּ שְׁנָיִם. קָנָה אִילָן וְקַרְקָעוֹ, מֵבִיא וְקוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר, אַף בַּעֲלֵי אֲרִיסוּת וְחָכוֹרוֹת, מְבִיאִין וְקוֹרִין: \n",
+   "he": "הַקּוֹנֶה שְׁלֹשָׁה אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵרוֹ, מֵבִיא וְקוֹרֵא. רַבִּי מֵאִיר אוֹמֵר: אֲפִלּוּ שְׁנַיִם. קָנָה אִילָן וְקַרְקָעוֹ, מֵבִיא וְקוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר: אַף בַּעֲלֵי אֲרִיסוּת וְחָכוֹרוֹת מְבִיאִין וְקוֹרִין.",
    "en": "One who bought three trees in another’s field, he brings [bikkurim] and recites. Rabbi Meir says: even [if he bought] only two. If he bought one tree with its land, he brings [bikkurim] and recites. Rabbi Judah says: even sharecroppers and leasers bring and recite."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 sorts people into those who bring and recite, those who bring but do not recite, and those who do not bring, and lists planting and layering cases that do not bring. Mishnah 2 gives the reason, \"your land\", and excludes sharecroppers, tenants and robbers. Mishnah 3 limits bikkurim to the seven species and to the time after Shavuot. Mishnah 4 says a convert brings but does not recite, and Mishnah 5 adds guardians, agents, slaves, women, and those of unclear sex. Mishnayot 6–9 give cases of changed circumstances: buying two trees, a dried spring, the season after Sukkot, a sold field, and bikkurim that were lost or defiled. Mishnayot 10–11 list who brings and recites, including those across the Jordan, and who counts as an owner.",
+  "topics": [
+   {
+    "term": "The recital of bikkurim",
+    "explanation": "Bikkurim, the first fruits, were brought to the Temple and the bringer recited a passage from the Torah (Deuteronomy 26). The mishnah opens by sorting people into three groups: those who bring and recite, those who bring but do not recite, and those who do not bring at all.",
+    "mishnah": 1,
+    "anchors": [
+     "יש מביאין בכורים וקורין"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 1:1:1",
+     "quote": "הדבר שהיו קורין הוא הכתוב בפרשת והיה כי תבוא"
+    }
+   },
+   {
+    "term": "Hevrich: layering a vine shoot",
+    "explanation": "A vine is propagated by burying a branch in the ground so that it takes root and sprouts elsewhere. If the shoot starts on one person's land and grows up on land that is not the planter's, the fruit does not all grow from his own soil, so he does not bring bikkurim.",
+    "mishnah": 1,
+    "anchors": [
+     "והבריך"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 1:1:2",
+     "quote": "שחפר גמא והטמין יחור של אילן בתוכה וכסהו בעפר"
+    }
+   },
+   {
+    "term": "Arisin, chakhorot and sikarikon",
+    "explanation": "These are people who work or hold land without owning it outright: sharecroppers, tenants and those who took land by force or threat. The mishnah says they do not bring bikkurim because the verse says \"your land\", meaning land that is yours.",
+    "mishnah": 2,
+    "anchors": [
+     "האריסין",
+     "והחכורות",
+     "והסקריקון"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 1:2:1",
+     "quote": "אריסין הם השותפין בעבודת הקרקע בלבד"
+    }
+   },
+   {
+    "term": "The seven species and the choice olive",
+    "explanation": "Bikkurim come only from the seven species that the Torah uses to praise the Land of Israel: wheat, barley, grapes, figs, pomegranates, olive oil and date honey. Even among olives, only the choice kind counts.",
+    "mishnah": 3,
+    "anchors": [
+     "שבעת המינים",
+     "מזיתי שמן שאינם מן המובחר"
+    ],
+    "source": {
+     "name": "Yachin",
+     "ref": "Yachin on Mishnah Bikkurim 1:12:1",
+     "quote": "אבל צריך להביא זית אגורי שהוא המובחר שאוגר שמנו"
+    }
+   },
+   {
+    "term": "Before Atzeret (Shavuot)",
+    "explanation": "Bikkurim cannot be brought before Shavuot. The people of Har Tzevoim brought early and the kohanim did not accept it. The mefarshim connect the date to the two loaves brought on Shavuot, which the Torah also calls bikkurim.",
+    "mishnah": 3,
+    "anchors": [
+     "אין מביאין בכורים קודם לעצרת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 1:3:4",
+     "quote": "דשתי הלחם שמביאין בעצרת אקרו בכורים"
+    }
+   },
+   {
+    "term": "\"Which You gave me\": who cannot recite",
+    "explanation": "The recital includes the words \"which You, Lord, have given me\". A guardian, agent, slave, woman, and one of uncertain sex bring but do not recite, because the land was not apportioned to them. A woman whose husband brings is a different case: he brings and recites.",
+    "mishnah": 5,
+    "anchors": [
+     "שאינן יכולין לומר"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 1:5:3",
+     "quote": "שאינה יכולה לומר אשר נתתה לי"
+    }
+   },
+   {
+    "term": "Recital only in a time of joy",
+    "explanation": "From Shavuot to Sukkot one brings and recites. From Sukkot until Chanukah one brings but does not recite, since the verse links the recital to rejoicing. After Chanukah the fruit is no longer found in the fields, so nothing is brought.",
+    "mishnah": 6,
+    "anchors": [
+     "מן החג ועד חנוכה"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 1:6:4",
+     "quote": "אין קריאה אלא בשעת שמחה"
+    }
+   },
+   {
+    "term": "Nofetz: scattering defiled bikkurim",
+    "explanation": "If the bikkurim became impure inside the Temple court, the bringer shakes the fruit out of the basket and does not recite. The basket itself is given to the kohen.",
+    "mishnah": 8,
+    "anchors": [
+     "נופץ ואינו קורא"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 1:8:4",
+     "quote": "מנער ומריק הסל מן הפרות כיון שנטמאו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Does R. Yehuda say a road in between still brings?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר: כָּזֶה מֵבִיא",
+     "ref": "Mishnah Bikkurim 1:1",
+     "label": "Mishnah Bikkurim 1:1"
+    },
+    "question": "In the Yerushalmi, Rabbi Shmuel bar Yitzchak asks: if R. Yehuda follows R. Eliezer, who permits digging a hollow under the public road, then why does R. Yehuda say he brings but does not recite? If the space is his, he should recite too.",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 1:2:3",
+      "quote": "אי כר' אליעזר יביא ויקרא",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Yerushalmi concludes that R. Eliezer permits making the hollow but it does not stay his forever, since whoever comes first may use it. So the owner brings but cannot recite.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:1:2",
+        "quote": "ומסיק דמתיר לעשות אבל אינו שלו לעולם"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura gives it simply: since the law lets him make the hollow, the soil counts as \"your land\", so he brings, but R. Yehuda holds he still does not recite.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 1:1:4",
+        "quote": "ומכל מקום סבר רבי יהודה שאף על פי שמביא אינו קורא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the mefarshim work out why bringing and reciting are two separate things.",
+    "mishnah": 1,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר: כָּזֶה מֵבִיא"
+    ]
+   },
+   {
+    "title": "Why is the convert excluded for the wrong reason?",
+    "pasuk": {
+     "text": "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין: הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא",
+     "ref": "Mishnah Bikkurim 1:4",
+     "label": "Mishnah Bikkurim 1:4"
+    },
+    "question": "The mishnah says a convert does not recite because he cannot say \"which God swore to our fathers\". But the woman and the others in Mishnah 5 are excluded because they cannot say \"which You gave me\". Why not give the convert that reason too? And if the reason is that converts took no share in the land, why does a convert with an Israelite mother recite?",
+    "asked_by": [
+     {
+      "name": "Yesh Seder LaMishnah",
+      "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 1:4:1",
+      "quote": "לכאורה צ\"ע דהוה מצי ליתן טעם שאינו יכול לומר אשר נתת לי",
+      "era": "acharon"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Bikkurim 1:4:1",
+      "quote": "אבל קשה איך פסק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam rules against this mishnah: a convert brings and recites, because Avraham became the father of all nations, so a convert can say \"our fathers\".",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Bikkurim 1:4:1",
+        "quote": "ומפני זה יכול כל גר לומר אשר נשבעת לאבותינו"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov notes that all agree the land was not apportioned to converts, and explains the Rambam's Mishneh Torah: the oath to Avraham came before he was called father of nations.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:4:1",
+        "quote": "אבל כ\"ע מודו דלא נתחלקה הארץ לגרים"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the Rambam's ruling on conversion and inheritance of the land against the plain mishnah.",
+    "mishnah": 4,
+    "anchors": [
+     "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין: הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא"
+    ]
+   },
+   {
+    "title": "Why is the tumtum excluded when the verse is clear?",
+    "pasuk": {
+     "text": "וְהָאִשָּׁה, וְטֻמְטוּם, וְאַנְדְּרוֹגִינוֹס",
+     "ref": "Mishnah Bikkurim 1:5",
+     "label": "Mishnah Bikkurim 1:5"
+    },
+    "question": "Bartenura learns from \"each man according to his number\" that the tumtum and androginos cannot say \"which You gave me\". Tosafot Yom Tov is surprised: elsewhere they are excluded simply because of doubt, so why bring a verse at all?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:5:3",
+      "quote": "תמיהני דכל דוכתי אימעטו מכח ספק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Yesh Seder LaMishnah answers that the verse excludes women outright, and Bartenura brings it to show that a man certainly received a share, so no one thinks the doubtful case was included.",
+      "sources": [
+       {
+        "name": "Yesh Seder LaMishnah",
+        "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 1:5:1",
+        "quote": "שפיר י\"ל דניחא ליה להר\"ב לאתויי מה שנודע מקרא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why Bartenura cites a verse where doubt alone would suffice.",
+    "mishnah": 5,
+    "anchors": [
+     "וְהָאִשָּׁה, וְטֻמְטוּם, וְאַנְדְּרוֹגִינוֹס"
+    ]
+   },
+   {
+    "title": "Doesn't R. Meir's two trees fall short of sixteen amot?",
+    "pasuk": {
+     "text": "רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא",
+     "ref": "Mishnah Bikkurim 1:6",
+     "label": "Mishnah Bikkurim 1:6"
+    },
+    "question": "Bartenura says one who buys trees buys the ground under them and outside them \"as far as a basket and a path\". But then a tree buyer would get less than the sixteen amot Ula requires in Bava Batra. How does R. Meir's two-tree rule fit with that?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 1:6:1",
+      "quote": "ואם תאמר והא לא קנה אלא תחתיהן וביניהן וחוצה להן כמלא אורה וסלו",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 1:6:2",
+      "quote": "וא\"ת והא לא קנה אלא תחתיהן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash answers that the mishnah speaks where the branches extend beyond sixteen amot.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 1:6:1",
+        "quote": "וי\"ל דהכא כשהענפים יוצאים חוץ לי\"ו אמה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh quotes the same answer in the name of Rabbi Shimshon.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 1:6:2",
+        "quote": "וי\"ל דהכא כשהענפים יוצאים חוץ לט\"ז אמה"
+       }
+      ]
+     }
+    ],
+    "why": "It tests how much land a purchase of trees acquires.",
+    "mishnah": 6,
+    "anchors": [
+     "רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא"
+    ]
+   },
+   {
+    "title": "Why does the mishnah say \"in the Temple court\"?",
+    "pasuk": {
+     "text": "נִטְמְאוּ בָּעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא",
+     "ref": "Mishnah Bikkurim 1:8",
+     "label": "Mishnah Bikkurim 1:8"
+    },
+    "question": "Mishnah 9 says one is responsible for the bikkurim only until he reaches the Temple Mount. So why does Mishnah 8 say \"in the courtyard\" rather than \"on the Temple Mount\"?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:8:3",
+      "quote": "וקשה דהואיל ואינו חייב באחריותן אלא עד הר הבית",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov answers that \"does not recite\" is the novelty: even if the bikkurim were pure when they reached the courtyard, he still does not recite.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:8:3",
+        "quote": "ויש לומר דמשום אינו קורא הוי רבותא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the mefarshim read the order of the two mishnayot together.",
+    "mishnah": 8,
+    "anchors": [
+     "נִטְמְאוּ בָּעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא"
+    ]
+   },
+   {
+    "title": "Why does the mishnah repeat R. Meir's two trees?",
+    "pasuk": {
+     "text": "רַבִּי מֵאִיר אוֹמֵר: אֲפִלּוּ שְׁנַיִם",
+     "ref": "Mishnah Bikkurim 1:11",
+     "label": "Mishnah Bikkurim 1:11"
+    },
+    "question": "R. Meir's view that two trees are enough already appeared in Mishnah 6. Why does the mishnah teach it again at the end of the perek?",
+    "asked_by": [
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Bikkurim 1:43:1",
+      "quote": "משנה חמורה תמוה דכבר במעי' לעיל מ\"ו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Yachin answers that the repetition teaches that the first tanna holds three trees bring and recite.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Bikkurim 1:43:1",
+        "quote": "להכי צריך הכא לאשמועי' דיוקא דג' מביא וקורא"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh quotes the Rashba: the repetition may show the strength of R. Meir's view, so the mishnah repeats it.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 1:11:1",
+        "quote": "א\"נ להודיעך כחו דר\"מ לפיכך חזר ושנה אחרת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the mefarshim account for repetition within the mishnah.",
+    "mishnah": 11,
+    "anchors": [
+     "רַבִּי מֵאִיר אוֹמֵר: אֲפִלּוּ שְׁנַיִם"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Rash MiShantz",
+   "Tosafot Yom Tov",
+   "Bartenura",
+   "Yesh Seder LaMishnah",
+   "Hon Ashir",
+   "Rambam",
+   "Melekhet Shelomoh",
+   "Yachin"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מחלקת בין מי שמביא וקורא, מי שמביא ואינו קורא ומי שאינו מביא, ומונה מקרי נטיעה והברכה שאינם מביאים. משנה ב נותנת את הטעם, \"אדמתך\", ומוציאה אריסים, חוכרים וגזלנים. משנה ג מגבילה את הביכורים לשבעת המינים ולזמן שאחרי עצרת. משנה ד אומרת שהגר מביא ואינו קורא, ומשנה ה מוסיפה אפוטרופוס, שליח, עבד, אשה, טומטום ואנדרוגינוס. משניות ו-ט נותנות מקרים של שינוי נסיבות: קניית שני אילנות, מעיין שיבש, הזמן שאחרי החג, שדה שנמכר וביכורים שאבדו או נטמאו. משניות י-יא מונות מי מביא וקורא, כולל מעבר הירדן, ומי נחשב בעלים.",
+  "topics": [
+   {
+    "term": "קריאת הביכורים",
+    "explanation": "ביכורים הם ראשית הפירות המובאים למקדש, ומי שמביא אותם קורא פרשה מן התורה (דברים כו). המשנה פותחת בחלוקה לשלוש קבוצות: מי שמביא וקורא, מי שמביא ואינו קורא, ומי שאינו מביא כלל.",
+    "mishnah": 1,
+    "anchors": [
+     "יש מביאין בכורים וקורין"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 1:1:1",
+     "quote": "הדבר שהיו קורין הוא הכתוב בפרשת והיה כי תבוא"
+    }
+   },
+   {
+    "term": "מבריך",
+    "explanation": "הברכה היא הטמנת ענף של גפן בקרקע כדי שישריש ויצמח במקום אחר. אם היחור נטמן בקרקע אחת וגדל בקרקע שאינה של הנוטע, אין כל הגידולים מאדמתו, ואינו מביא ביכורים.",
+    "mishnah": 1,
+    "anchors": [
+     "והבריך"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 1:1:2",
+     "quote": "שחפר גמא והטמין יחור של אילן בתוכה וכסהו בעפר"
+    }
+   },
+   {
+    "term": "אריסין, חכורות וסיקריקון",
+    "explanation": "אלה אנשים שעובדים קרקע או מחזיקים בה בלי להיות בעליה: אריסים, חוכרים ומי שלקח קרקע בכוח או באיום. המשנה קובעת שאינם מביאים ביכורים משום שנאמר \"אדמתך\", כלומר קרקע שהיא שלך.",
+    "mishnah": 2,
+    "anchors": [
+     "האריסין",
+     "והחכורות",
+     "והסקריקון"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 1:2:1",
+     "quote": "אריסין הם השותפין בעבודת הקרקע בלבד"
+    }
+   },
+   {
+    "term": "שבעת המינים וזית שמן",
+    "explanation": "ביכורים באים רק משבעת המינים שהתורה משבחת בהם את ארץ ישראל: חיטה, שעורה, גפן, תאנה, רימון, זית שמן ודבש. גם בזיתים, רק הזית המובחר נחשב.",
+    "mishnah": 3,
+    "anchors": [
+     "שבעת המינים",
+     "מזיתי שמן שאינם מן המובחר"
+    ],
+    "source": {
+     "name": "תפארת ישראל (יכין)",
+     "ref": "Yachin on Mishnah Bikkurim 1:12:1",
+     "quote": "אבל צריך להביא זית אגורי שהוא המובחר שאוגר שמנו"
+    }
+   },
+   {
+    "term": "לפני עצרת",
+    "explanation": "אין מביאים ביכורים לפני עצרת. אנשי הר צבועים הביאו מוקדם ולא קיבלו מהם. המפרשים קושרים את הזמן לשתי הלחם שמביאים בעצרת, שגם הן נקראות ביכורים.",
+    "mishnah": 3,
+    "anchors": [
+     "אין מביאין בכורים קודם לעצרת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 1:3:4",
+     "quote": "דשתי הלחם שמביאין בעצרת אקרו בכורים"
+    }
+   },
+   {
+    "term": "\"אשר נתת לי\": מי אינו קורא",
+    "explanation": "בקריאה אומרים \"אשר נתתה לי ה'\". האפוטרופוס, השליח, העבד, האשה, הטומטום והאנדרוגינוס מביאים ואינם קוראים, כי הארץ לא נתחלקה להם. אשה שבעלה מביא אינה כמו האחרים: בעלה מביא וקורא.",
+    "mishnah": 5,
+    "anchors": [
+     "שאינן יכולין לומר"
+    ],
+    "source": {
+     "name": "ר\"ש משאנץ",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 1:5:3",
+     "quote": "שאינה יכולה לומר אשר נתתה לי"
+    }
+   },
+   {
+    "term": "קריאה רק בזמן שמחה",
+    "explanation": "מעצרת ועד החג מביא וקורא. מן החג ועד חנוכה מביא ואינו קורא, כי הפסוק קושר את הקריאה לשמחה. אחרי חנוכה אין הפירות מצויים בשדה, ולכן אינו מביא כלל.",
+    "mishnah": 6,
+    "anchors": [
+     "מן החג ועד חנוכה"
+    ],
+    "source": {
+     "name": "ר\"ש משאנץ",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 1:6:4",
+     "quote": "אין קריאה אלא בשעת שמחה"
+    }
+   },
+   {
+    "term": "נופץ",
+    "explanation": "אם נטמאו הביכורים בעזרה, המביא מנער את הפירות מן הסל ואינו קורא. הסל עצמו נתן לכהן.",
+    "mishnah": 8,
+    "anchors": [
+     "נופץ ואינו קורא"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 1:8:4",
+     "quote": "מנער ומריק הסל מן הפרות כיון שנטמאו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "רבי יהודה: האם דרך באמצע ועדיין מביא?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר: כָּזֶה מֵבִיא",
+     "ref": "Mishnah Bikkurim 1:1",
+     "label": "משנה ביכורים א, 1"
+    },
+    "question": "בירושלמי שואל רבי שמואל בר יצחק: אם רבי יהודה כרבי אליעזר, שמתיר לעשות חלל תחת רשות הרבים, מדוע אינו קורא? אם החלל שלו, שיביא ויקרא.",
+    "asked_by": [
+     {
+      "name": "ר\"ש משאנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 1:2:3",
+      "quote": "אי כר' אליעזר יביא ויקרא",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הירושלמי מסיק שרבי אליעזר מתיר לעשות את החלל, אבל אינו שלו לעולם, וכל הקודם זכה. לכן מביא ואינו קורא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:1:2",
+        "quote": "ומסיק דמתיר לעשות אבל אינו שלו לעולם"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: כיון שמותר לו לעשות חלל, נחשב אדמתו ומביא, אבל לדעת רבי יהודה אינו קורא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 1:1:4",
+        "quote": "ומכל מקום סבר רבי יהודה שאף על פי שמביא אינו קורא"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים מבארים מדוע הבאה וקריאה הן שני דברים נפרדים.",
+    "mishnah": 1,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר: כָּזֶה מֵבִיא"
+    ]
+   },
+   {
+    "title": "הגר: מדוע הטעם הוא \"נשבע לאבותינו\"?",
+    "pasuk": {
+     "text": "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין: הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא",
+     "ref": "Mishnah Bikkurim 1:4",
+     "label": "משנה ביכורים א, 4"
+    },
+    "question": "המשנה אומרת שהגר אינו קורא כי אינו יכול לומר \"אשר נשבע ה' לאבותינו\", ואילו האשה והאחרים במשנה ה אינם קוראים כי אינם יכולים לומר \"אשר נתת לי\". מדוע לא נתן את הטעם הזה גם בגר? ואם הטעם שגרים לא נטלו חלק בארץ, מדוע גר שאמו מישראל קורא?",
+    "asked_by": [
+     {
+      "name": "יש סדר למשנה",
+      "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 1:4:1",
+      "quote": "לכאורה צ\"ע דהוה מצי ליתן טעם שאינו יכול לומר אשר נתת לי",
+      "era": "acharon"
+     },
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Bikkurim 1:4:1",
+      "quote": "אבל קשה איך פסק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם פוסק שלא כמשנה: הגר מביא וקורא, כי אברהם הוא אב לכל העולם, ולכן הגר יכול לומר \"לאבותינו\".",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Bikkurim 1:4:1",
+        "quote": "ומפני זה יכול כל גר לומר אשר נשבעת לאבותינו"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב: הכל מודים שהארץ לא נתחלקה לגרים, ובחיבורו מבאר הרמב\"ם שהשבועה לאברהם היתה קודם שנקרא אב המון גוים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:4:1",
+        "quote": "אבל כ\"ע מודו דלא נתחלקה הארץ לגרים"
+       }
+      ]
+     }
+    ],
+    "why": "מעמיד את פסק הרמב\"ם על גרים וחלק בארץ מול משנת המשנה.",
+    "mishnah": 4,
+    "anchors": [
+     "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין: הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא"
+    ]
+   },
+   {
+    "title": "טומטום ואנדרוגינוס: מדוע נפסלים מספק?",
+    "pasuk": {
+     "text": "וְהָאִשָּׁה, וְטֻמְטוּם, וְאַנְדְּרוֹגִינוֹס",
+     "ref": "Mishnah Bikkurim 1:5",
+     "label": "משנה ביכורים א, 5"
+    },
+    "question": "ברטנורא לומד מ\"איש לפי פקודיו\" שהטומטום והאנדרוגינוס אינם יכולים לומר \"אשר נתת לי\". התוספות יום טוב תמה: בכל מקום הם מתמעטים בגלל הספק, ולמה צריך פסוק?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:5:3",
+      "quote": "תמיהני דכל דוכתי אימעטו מכח ספק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "יש סדר למשנה: הפסוק ממעט נקבות לגמרי, וברטנורא מביאו כדי להראות ש\"איש\" ודאי נטל חלק בארץ, וממילא הספק מתמעט.",
+      "sources": [
+       {
+        "name": "יש סדר למשנה",
+        "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 1:5:1",
+        "quote": "שפיר י\"ל דניחא ליה להר\"ב לאתויי מה שנודע מקרא"
+       }
+      ]
+     }
+    ],
+    "why": "מראה מדוע ברטנורא מביא פסוק כשהספק לבדו מספיק.",
+    "mishnah": 5,
+    "anchors": [
+     "וְהָאִשָּׁה, וְטֻמְטוּם, וְאַנְדְּרוֹגִינוֹס"
+    ]
+   },
+   {
+    "title": "רבי מאיר: שני אילנות וט\"ז אמה",
+    "pasuk": {
+     "text": "רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא",
+     "ref": "Mishnah Bikkurim 1:6",
+     "label": "משנה ביכורים א, 6"
+    },
+    "question": "ברטנורא אומר שהקונה אילנות קונה את הקרקע שתחתיהם וחוצה להם כמלוא אורה וסלו. אבל אז קנה פחות משש עשרה אמה שדורש עולא בבבא בתרא. איך מתיישבת שיטת רבי מאיר?",
+    "asked_by": [
+     {
+      "name": "ר\"ש משאנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 1:6:1",
+      "quote": "ואם תאמר והא לא קנה אלא תחתיהן וביניהן וחוצה להן כמלא אורה וסלו",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 1:6:2",
+      "quote": "וא\"ת והא לא קנה אלא תחתיהן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הר\"ש משאנץ: המשנה מדברת כשהענפים יוצאים חוץ לשש עשרה אמה.",
+      "sources": [
+       {
+        "name": "ר\"ש משאנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 1:6:1",
+        "quote": "וי\"ל דהכא כשהענפים יוצאים חוץ לי\"ו אמה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא אותה תשובה בשם ר' שמשון.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 1:6:2",
+        "quote": "וי\"ל דהכא כשהענפים יוצאים חוץ לט\"ז אמה"
+       }
+      ]
+     }
+    ],
+    "why": "בודק כמה קרקע קונים בקניית אילנות.",
+    "mishnah": 6,
+    "anchors": [
+     "רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא"
+    ]
+   },
+   {
+    "title": "\"נטמאו בעזרה\" ולא בהר הבית",
+    "pasuk": {
+     "text": "נִטְמְאוּ בָּעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא",
+     "ref": "Mishnah Bikkurim 1:8",
+     "label": "משנה ביכורים א, 8"
+    },
+    "question": "משנה ט אומרת שחייב באחריותן רק עד הר הבית. אם כן, מדוע משנה ח אומרת \"בעזרה\" ולא \"בהר הבית\"?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:8:3",
+      "quote": "וקשה דהואיל ואינו חייב באחריותן אלא עד הר הבית",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב: החידוש הוא \"ואינו קורא\", שאפילו הביאם טהורים עד העזרה אינו קורא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 1:8:3",
+        "quote": "ויש לומר דמשום אינו קורא הוי רבותא"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים קוראים יחד את שתי המשניות.",
+    "mishnah": 8,
+    "anchors": [
+     "נִטְמְאוּ בָּעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא"
+    ]
+   },
+   {
+    "title": "מדוע שונה המשנה שנית את שני האילנות של ר' מאיר?",
+    "pasuk": {
+     "text": "רַבִּי מֵאִיר אוֹמֵר: אֲפִלּוּ שְׁנַיִם",
+     "ref": "Mishnah Bikkurim 1:11",
+     "label": "משנה ביכורים א, 11"
+    },
+    "question": "דעת רבי מאיר ששני אילנות מספיקים כבר הופיעה במשנה ו. מדוע שונה אותה המשנה שוב בסוף הפרק?",
+    "asked_by": [
+     {
+      "name": "תפארת ישראל (יכין)",
+      "ref": "Yachin on Mishnah Bikkurim 1:43:1",
+      "quote": "משנה חמורה תמוה דכבר במעי' לעיל מ\"ו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תפארת ישראל (יכין): החזרה באה ללמד שלתנא קמא שלושה אילנות מביא וקורא.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Bikkurim 1:43:1",
+        "quote": "להכי צריך הכא לאשמועי' דיוקא דג' מביא וקורא"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא את הרשב\"א: אולי כדי להודיע את כוחו של רבי מאיר.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 1:11:1",
+        "quote": "א\"נ להודיעך כחו דר\"מ לפיכך חזר ושנה אחרת"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים מסבירים כפילות בתוך המשנה.",
+    "mishnah": 11,
+    "anchors": [
+     "רַבִּי מֵאִיר אוֹמֵר: אֲפִלּוּ שְׁנַיִם"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "ר\"ש משאנץ",
+   "תוספות יום טוב",
+   "ברטנורא",
+   "יש סדר למשנה",
+   "הון עשיר",
+   "רמב\"ם",
+   "מלאכת שלמה",
+   "תפארת ישראל (יכין)"
+  ]
+ }
 }
