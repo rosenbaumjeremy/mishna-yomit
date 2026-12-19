@@ -1,51 +1,932 @@
 {
+ "date": "2026-12-19",
+ "hebrew_date": {
+  "hebrew": "ט׳ בְּטֵבֵת תשפ״ז",
+  "english": "9 Tevet 5787"
+ },
  "masechet": "bikkurim",
  "perek": 2,
  "ref": "Mishnah Bikkurim 2",
  "mishnayot": [
   {
-   "he": "הַתְּרוּמָה וְהַבִּכּוּרִים, חַיָּבִים עֲלֵיהֶן מִיתָה וְחֹמֶשׁ, וַאֲסוּרִים לְזָרִים, וְהֵם נִכְסֵי כֹהֵן, וְעוֹלִין בְּאֶחָד וּמֵאָה, וּטְעוּנִין רְחִיצַת יָדַיִם וְהַעֲרֵב שֶׁמֶשׁ. הֲרֵי אֵלּוּ בִתְרוּמָה וּבִכּוּרִים, מַה שֶׁאֵין כֵּן בַּמַּעֲשֵׂר: \n",
+   "he": "הַתְּרוּמָה וְהַבִּכּוּרִים, חַיָּבִים עֲלֵיהֶן מִיתָה וָחֹמֶשׁ, וַאֲסוּרִים לַזָּרִים, וְהֵם נִכְסֵי כֹהֵן, וְעוֹלִין בְּאֶחָד וּמֵאָה, וּטְעוּנִין רְחִיצַת יָדַיִם וְהַעֲרֵב שֶׁמֶשׁ. הֲרֵי אֵלּוּ בַּתְּרוּמָה וּבַבִּכּוּרִים, מַה שֶּׁאֵין כֵּן בַּמַּעֲשֵׂר.",
    "en": "Regarding terumah and bikkurim:One is liable to death And the [additional] fifth; And they are forbidden to non-priests; And they are the property of the priest; And they are neutralized in a hundred and one parts; And they require the washing of hands; And the setting of the sun. These [laws] apply only to terumah and bikkurim, but not to tithe."
   },
   {
-   "he": "יֵשׁ בְּמַעֲשֵׂר וּבִכּוּרִים מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה, שֶׁהַמַּעֲשֵׂר וְהַבִּכּוּרִים טְעוּנִים הֲבָאַת מָקוֹם, וּטְעוּנִים וִדּוּי, וַאֲסוּרִין לָאוֹנֵן. רַבִּי שִׁמְעוֹן מַתִּיר. וְחַיָּבִין בַּבִּעוּר. וְרַבִּי שִׁמְעוֹן פּוֹטֵר. וַאֲסוּרִין כָּל שֶׁהֵן מִלֶּאֱכֹל בִּירוּשָׁלַיִם. וְגִדּוּלֵיהֶן אֲסוּרִים מִלֶּאֱכֹל בִּירוּשָׁלַיִם אַף לְזָרִים וְלַבְּהֵמָה. רַבִּי שִׁמְעוֹן מַתִּיר. הֲרֵי אֵלּוּ בַּמַּעֲשֵׂר וּבַבִּכּוּרִים, מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה: \n",
+   "he": "יֵשׁ בַּמַּעֲשֵׂר וּבַבִּכּוּרִים מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה: שֶׁהַמַּעֲשֵׂר וְהַבִּכּוּרִים טְעוּנִים הֲבָאַת מָקוֹם, וּטְעוּנִים וִדּוּי, וַאֲסוּרִין לָאוֹנֵן; רַבִּי שִׁמְעוֹן מַתִּיר. וְחַיָּבִין בַּבִּעוּר; וְרַבִּי שִׁמְעוֹן פּוֹטֵר. וַאֲסוּרִין כָּל שֶׁהֵן מִלֶּאֱכוֹל בִּירוּשָׁלַיִם, וְגִדּוּלֵיהֶן אֲסוּרִים מִלֶּאֱכוֹל בִּירוּשָׁלַיִם, אַף לַזָּרִים וְלַבְּהֵמָה; רַבִּי שִׁמְעוֹן מַתִּיר. הֲרֵי אֵלּוּ בַּמַּעֲשֵׂר וּבַבִּכּוּרִים, מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה.",
    "en": "There are [laws] which apply to [second tithe] and bikkurim but not to terumah:That [second] tithe and bikkurim must to be brought to [the appointed] place; They require confession; They are forbidden to an onen. But Rabbi Shimon permits [bikkurim to an onen]; They are subject to [the law of] removal. But Rabbi Shimon exempts [bikkurim from removal]. And in Jerusalem the slightest mixture of them [with hullin of the same species] renders it forbidden to be consumed [as common food outside of Jerusalem.] And what grows from them in Jerusalem is forbidden to be consumed [outside of Jerusalem], Even by non-priests or by cattle; But Rabbi Shimon permits. These are [the laws] which apply to [second] tithe and bikkurim, but not to terumah."
   },
   {
-   "he": "יֵשׁ בַּתְּרוּמָה וְבַמַּעֲשֵׂר מַה שֶּׁאֵין כֵּן בַּבִּכּוּרִים, שֶׁהַתְּרוּמָה וְהַמַּעֲשֵׂר אוֹסְרִין אֶת הַגֹּרֶן, וְיֵשׁ לָהֶם שִׁעוּר, וְנוֹהֲגִים בְּכָל הַפֵּרוֹת, בִּפְנֵי הַבַּיִת וְשֶׁלֹּא בִפְנֵי הַבַּיִת, וּבָאֲרִיסִין וּבֶחָכוֹרוֹת וּבַסִּקָּרִיקוֹן וּבַגַּזְלָן. הֲרֵי אֵלּוּ בַתְּרוּמָה וּבַמַּעֲשֵׂר, מַה שֶּׁאֵין כֵּן בַּבִּכּוּרִים: \n",
+   "he": "יֵשׁ בַּתְּרוּמָה וּבַמַּעֲשֵׂר מַה שֶּׁאֵין כֵּן בַּבִּכּוּרִים: שֶׁהַתְּרוּמָה וְהַמַּעֲשֵׂר אוֹסְרִין אֶת הַגֹּרֶן, וְיֵשׁ לָהֶם שִׁעוּר, וְנוֹהֲגִים בְּכָל הַפֵּרוֹת, בִּפְנֵי הַבַּיִת וְשֶׁלֹּא בִּפְנֵי הַבַּיִת, וּבָאֲרִיסִין וּבֶחָכוֹרוֹת וּבַסִּקְרִיקוֹן וּבַגַּזְלָן. הֲרֵי אֵלּוּ בַּתְּרוּמָה וּבַמַּעֲשֵׂר, מַה שֶּׁאֵין כֵּן בַּבִּכּוּרִים.",
    "en": "There are [laws] which apply to terumah and maaser [sheni] but not to bikkurim:Terumah and the [second] tithe render forbidden [the contents of] the threshing-floor; They have a set amount. They apply to all produce; Both during and after Temple times; [And they apply to to produce grown] by sharecroppers, leasers, or occupiers of confiscated property (sikarikon), or a robber. These are [the laws] which apply to terumah and maaser [sheni], but not to bikkurim."
   },
   {
-   "he": "וְיֵשׁ בַּבִּכּוּרִים מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה וּבַמַּעֲשֵׂר, שֶׁהַבִּכּוּרִים נִקְנִין בִּמְחֻבָּר לַקַּרְקַע, וְעוֹשֶׂה אָדָם כָּל שָׂדֵהוּ בִּכּוּרִים, וְחַיָּב בְּאַחֲרָיוּתָם, וּטְעוּנִים קָרְבָּן וְשִׁיר וּתְנוּפָה וְלִינָה: \n",
+   "he": "וְיֵשׁ בַּבִּכּוּרִים מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה וּבַמַּעֲשֵׂר: שֶׁהַבִּכּוּרִים נִקְנִין בִּמְחֻבָּר לַקַּרְקַע, וְעוֹשֶׂה אָדָם כָּל שָׂדֵהוּ בִּכּוּרִים, וְחַיָּב בְּאַחֲרָיוּתָם, וּטְעוּנִים קָרְבָּן וְשִׁיר וּתְנוּפָה וְלִינָה.",
    "en": "And there are [laws] which apply to bikkurim which do not [apply] to terumah or maaser sheni:For bikkurim can become acquired while still attached [to the soil]. And a man may make his entire field bikkurim; He is responsible for them; And they require a sacrifice, a song, waving and spending the night in Jerusalem."
   },
   {
-   "he": "תְּרוּמַת מַעֲשֵׂר שָׁוָה לַבִּכּוּרִים בִּשְׁתֵּי דְרָכִים, וְלַתְּרוּמָה בִּשְׁתֵּי דְרָכִים. נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא, וְשֶׁלֹּא מִן הַמֻּקָּף, כַּבִּכּוּרִים. וְאוֹסֶרֶת אֶת הַגֹּרֶן, וְיֶשׁ לָהּ שִׁעוּר, כַּתְּרוּמָה: \n",
+   "he": "תְּרוּמַת מַעֲשֵׂר, שָׁוָה לַבִּכּוּרִים בִּשְׁתֵּי דְרָכִים, וְלַתְּרוּמָה בִּשְׁתֵּי דְרָכִים: נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא, וְשֶׁלֹּא מִן הַמֻּקָּף כַּבִּכּוּרִים, וְאוֹסֶרֶת אֶת הַגֹּרֶן, וְיֶשׁ לָהּ שִׁעוּר כַּתְּרוּמָה.",
    "en": "The terumah of tithe is like bikkurim in two ways, and like terumah in two other ways:It may be taken from pure produce for impure produce; And from such produce that is not in close proximity, like bikkurim. And it renders the contents of the threshing-floor forbidden, And it has a prescribed amount like terumah."
   },
   {
-   "he": "אֶתְרוֹג שָׁוֶה לָאִילָן בִּשְׁלֹשָׁה דְרָכִים, וְלַיָּרָק בְּדֶרֶךְ אֶחָד. שָׁוֶה לָאִילָן, בָּעָרְלָה וּבָרְבָעִי וּבַשְּׁבִיעִית. וְלַיָּרָק בְּדֶרֶךְ אֶחָד, שֶׁבִּשְׁעַת לְקִיטָתוֹ עִשּׂוּרוֹ, דִּבְרֵי רַבָּן גַּמְלִיאֵל. רַבִּי אֱלִיעֶזֶר אוֹמֵר, שָׁוֶה לָאִילָן בְּכָל דָּבָר: \n",
+   "he": "אֶתְרוֹג שָׁוֶה לָאִילָן בִּשְׁלֹשָׁה דְּרָכִים, וְלַיָּרָק בְּדֶרֶךְ אֶחָד. שָׁוֶה לָאִילָן בָּעָרְלָה, וּבָרְבָעִי, וּבַשְּׁבִיעִית. וְלַיָּרָק בְּדֶרֶךְ אֶחָד: שֶׁבְּשָׁעַת לְקִיטָתוֹ עִשּׂוּרוֹ; דִּבְרֵי רַבָּן גַּמְלִיאֵל. רַבִּי אֱלִיעֶזֶר אוֹמֵר: שָׁוֶה לָאִילָן בְּכָל דָּבָר.",
    "en": "An etrog is similar in three ways to [the fruit of an ordinary] tree, and in one way to a vegetable. It is similar to a tree in respect of orlah, fourth year plantings, and [the law of] the seventh year; And it is similar to a vegetable in one thing: that its tithing goes according to the time it is harvested, the words of Rabban Gamaliel. Rabbi Eliezer says: it is similar to a tree in all ways."
   },
   {
-   "he": "דַּם מְהַלְּכֵי שְׁתַּיִם, שָׁוֶה לְדַם בְּהֵמָה, לְהַכְשִׁיר אֶת הַזְּרָעִים. וְדַם הַשֶּׁרֶץ, אֵין חַיָּבִין עָלָיו: \n",
+   "he": "דַּם מְהַלְּכֵי שְׁתַּיִם שָׁוֶה לְדַם בְּהֵמָה, לְהַכְשִׁיר אֶת הַזְּרָעִים; וְדַם הַשֶּׁרֶץ אֵין חַיָּבִין עָלָיו.",
    "en": "The blood of those who walk on two [legs] is like the blood of beasts in that it renders seeds susceptible [to impurity]. And it is like the blood of a sheretz, in that one is not liable for eating it."
   },
   {
-   "he": "כּוֹי, יֶשׁ בּוֹ דְרָכִים שָׁוֶה לַחַיָּה, וְיֶשׁ בּוֹ דְרָכִים שָׁוֶה לַבְּהֵמָה, וְיֶשׁ בּוֹ דְרָכִים שָׁוֶה לַבְּהֵמָה וְלַחַיָּה, וְיֶשׁ בּוֹ דְרָכִים שֶׁאֵינוֹ שָׁוֶה לֹא לַבְּהֵמָה וְלֹא לַחַיָּה: \n",
+   "he": "כּוֹי, יֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַחַיָּה; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַבְּהֵמָה; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַבְּהֵמָה וְלַחַיָּה; וְיֶשׁ בּוֹ דְּרָכִים שֶׁאֵינוֹ שָׁוֶה לֹא לַבְּהֵמָה וְלֹא לַחַיָּה.",
    "en": "A koy is in some ways like a wild animal (hayyah); in some ways it is like a domesticated animal (behemah); in some ways it is like both a behemah and a hayyah, and in some ways it is like neither a behemah nor a hayyah."
   },
   {
-   "he": "כֵּיצַד שָׁוֶה לַחַיָּה, דָּמוֹ טָעוּן כִּסּוּי כְּדַם חַיָּה, וְאֵין שׁוֹחֲטִין אוֹתוֹ בְּיוֹם טוֹב, וְאִם שְׁחָטוֹ, אֵין מְכַסִּין אֶת דָּמוֹ, וְחֶלְבּוֹ מְטַמֵּא בְטֻמְאַת נְבֵלָה כַּחַיָּה, וְטֻמְאָתוֹ בְסָפֵק, וְאֵין פּוֹדִין בּוֹ פֶּטֶר חֲמוֹר: \n",
+   "he": "כֵּיצַד שָׁוֶה לַחַיָּה? דָּמוֹ טָעוּן כִּסּוּי כְּדַם חַיָּה, וְאֵין שׁוֹחֲטִין אוֹתוֹ בְּיוֹם טוֹב; וְאִם שְׁחָטוֹ, אֵין מְכַסִּין אֶת דָּמוֹ. וְחֶלְבּוֹ מְטַמֵּא בְּטֻמְאַת נְבֵלָה כַּחַיָּה, וְטֻמְאָתוֹ בְּסָפֵק, וְאֵין פּוֹדִין בּוֹ פֶּטֶר חֲמוֹר.",
    "en": "How is it like a wild animal?Its blood must be covered like the blood of a wild animal. It may not be slaughtered on a festival. If he slaughtered it, he should not cover its blood. Its fat is impure like that of a wild animal, but its impurity is of doubtful status. One does not redeem with it the first-born of a donkey."
   },
   {
-   "he": "כֵּיצַד שָׁוֶה לַבְּהֵמָה, חֶלְבּוֹ אָסוּר כְּחֵלֶב בְּהֵמָה, וְאֵין חַיָּבִין עָלָיו כָּרֵת, וְאֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר לֶאֱכֹל בִּירוּשָׁלַיִם, וְחַיָּב בִּזְרוֹעַ וּלְחָיַיִם וְקֵבָה. רַבִּי אֱלִיעֶזֶר פּוֹטֵר, שֶׁהַמּוֹצִיא מֵחֲבֵרוֹ עָלָיו הָרְאָיָה: \n",
+   "he": "כֵּיצַד שָׁוֶה לַבְּהֵמָה? חֶלְבּוֹ אָסוּר כְּחֵלֶב בְּהֵמָה, וְאֵין חַיָּבִין עָלָיו כָּרֵת. וְאֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר לֶאֱכוֹל בִּירוּשָׁלַיִם, וְחַיָּב בִּזְרוֹעַ וּלְחָיַיִם וְקֵבָה. רַבִּי אֱלִיעֶזֶר פּוֹטֵר, שֶׁהַמּוֹצִיא מֵחֲבֵרוֹ עָלָיו הָרְאָיָה.",
    "en": "And how is [the koy] similar to a behemah (a domesticated beast)?Its fat (helev) is prohibited like the fat of a behemah, but one [who eats it] is not liable for karet. It may not be bought with the money from second tithe to be eaten in Jerusalem. It is subject to [the priest’s share of] the shoulder, the two cheeks and the maw. Rabbi Eliezer exempts it because the burden of proof is upon the one who extracts from his neighbor."
   },
   {
-   "he": "כֵּיצַד אֵינוֹ שָׁוֶה לֹא לַחַיָּה וְלֹא לַבְּהֵמָה, אָסוּר מִשּׁוּם כִּלְאַיִם עִם הַחַיָּה וְעִם הַבְּהֵמָה, הַכּוֹתֵב חַיָּתוֹ וּבְהֶמְתּוֹ לִבְנוֹ, לֹא כָתַב לוֹ אֶת הַכּוֹי, אִם אָמַר הֲרֵינִי נָזִיר שֶׁזֶּה חַיָּה אוֹ בְהֵמָה, הֲרֵי הוּא נָזִיר. וּשְׁאָר כָּל דְּרָכָיו, שָׁוִים לַחַיָּה וְלַבְּהֵמָה, וְטָעוּן שְׁחִיטָה כָּזֶה וְכָזֶה, וּמְטַמֵּא מִשּׁוּם נְבֵלָה וּמִשּׁוּם אֵבֶר מִן הַחַי כָּזֶה וְכָזֶה: \n",
+   "he": "כֵּיצַד אֵינוֹ שָׁוֶה לֹא לַחַיָּה וְלֹא לַבְּהֵמָה? אָסוּר מִשּׁוּם כִּלְאַיִם עִם הַחַיָּה וְעִם הַבְּהֵמָה. הַכּוֹתֵב חַיָּתוֹ וּבְהֶמְתּוֹ לִבְנוֹ, לֹא כָּתַב לוֹ אֶת הַכּוֹי. אִם אָמַר: הֲרֵינִי נָזִיר שֶׁזֶּה חַיָּה אוֹ בְּהֵמָה, הֲרֵי הוּא נָזִיר. וּשְׁאָר כָּל דְּרָכָיו שָׁוִים לַחַיָּה וְלַבְּהֵמָה, וְטָעוּן שְׁחִיטָה כָּזֶה וְכָזֶה, וּמְטַמֵּא מִשּׁוּם נְבֵלָה וּמִשּׁוּם אֵבֶר מִן הַחַי, כָּזֶה וְכָזֶה.",
    "en": "And how is [a koy] neither like a behemah nor like a hayyah?It is forbidden because of kilayim [to yoke it] with either a behemah or a hayyah. One who deeds his son his behemah and his hayyah he has not [thereby] given him the koy. If one says, “I will become a nazirite if this is [not] a hayyah or a behemah”, he is a nazirite. In all other ways it is like a behemah and a hayyah: It requires slaughtering (shehitah) like them both; It carries carrion impurity; And to it applies the law relating to a limb of a living being like them both."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 lists what terumah and bikkurim have that tithe lacks: death and the added fifth, being forbidden to non-priests, being the priest's property, being neutralized in 101, hand-washing and nightfall. Mishnah 2 lists what ma'aser sheni and bikkurim share and terumah lacks (bringing to Jerusalem, confession, being forbidden to an onen, removal, and their growth being forbidden), with Rabbi Shimon's leniencies. Mishnah 3 gives what terumah and tithe have that bikkurim lack, such as forbidding the threshing floor and applying to all produce, and Mishnah 4 what bikkurim have: acquisition while attached, an entire field may be bikkurim, a sacrifice, song, waving and lodging. Mishnah 5 places terumat ma'aser between bikkurim and terumah. Mishnah 6 puts the etrog between a tree and a vegetable, with Rabban Gamliel and Rabbi Eliezer. Mishnah 7 treats the blood of those who walk on two legs, and Mishnayot 8–11 describe the koy, which is like a hayyah, like a behemah, like both and like neither.",
+  "topics": [
+   {
+    "term": "Bikkurim called 'terumah'",
+    "explanation": "The firstfruits are given a status like terumah because the Torah calls them 'your terumah' (terumat yadekha). Therefore they share the laws of terumah that the mishnah lists: death for eating them as a non-priest, the added fifth, and the prohibition to non-priests.",
+    "mishnah": 1,
+    "anchors": [
+     "התרומה והבכורים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 2:1:1",
+     "quote": "וּבִכּוּרִים אִקְּרוּ תְּרוּמָה, דְּאָמַר מַר וּתְרוּמַת יָדֶךָ, אֵלּוּ בִּכּוּרִים"
+    }
+   },
+   {
+    "term": "Death and the added fifth (mitah vechomesh)",
+    "explanation": "A non-priest who deliberately eats terumah or bikkurim is liable to death at the hands of Heaven. One who eats them by mistake pays the principal to the owner and an added fifth to any priest he chooses.",
+    "mishnah": 1,
+    "anchors": [
+     "חייבים עליהן מיתה וחומש"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 2:1:2",
+     "quote": "הָאוֹכְלָן שׁוֹגֵג מְשַׁלֵּם קֶרֶן לַבְּעָלִים וְחֹמֶשׁ לְכָל כֹּהֵן שֶׁיִּרְצֶה"
+    }
+   },
+   {
+    "term": "Forbidding the threshing floor (osrin et hagoren)",
+    "explanation": "Terumah and tithe bind the produce on the threshing floor: it is forbidden to eat until the portion is separated. Bikkurim do not make produce tevel, so they do not forbid the floor.",
+    "mishnah": 3,
+    "anchors": [
+     "אוסרין את הגרן"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 2:3:1",
+     "quote": "אוסרין את הגורן משום טבל אבל ביכורין אינן טובלין"
+    }
+   },
+   {
+    "term": "Bikkurim taken while attached to the ground",
+    "explanation": "Bikkurim are 'the firstfruits of all that is in their land', so they are bikkurim already while attached to the ground. A man may even tie a fig with a reed and declare it bikkurim.",
+    "mishnah": 4,
+    "anchors": [
+     "נקנין במחובר לקרקע"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 2:4:1",
+     "quote": "בְּשָׁעָה שֶׁהֵם מְחֻבָּרִים בְּאַרְצָם בִּכּוּרִים הֵם, וְהָכִי תְּנַן לְקַמָּן יוֹרֵד אָדָם לְתוֹךְ שָׂדֵהו"
+    }
+   },
+   {
+    "term": "Taking from the muqaf",
+    "explanation": "Terumah gedolah must be taken from produce that lies together (muqaf). The reason for taking from pure produce on impure is the concern that the pure may touch the impure. This does not apply to terumat ma'aser, which may be taken not from the muqaf.",
+    "mishnah": 5,
+    "anchors": [
+     "נטלת מן הטהור על הטמא"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 2:5:1",
+     "quote": "דְּבָעִינַן מֻקָּף וְחָיְשִׁינַן דִּלְמָא לֹא מַקִּיף דְּמִסְתְּפֵי דִּלְמָא נָגַע הַטָּהוֹר בַּטָּמֵא"
+    }
+   },
+   {
+    "term": "The etrog: by setting or by picking",
+    "explanation": "For orlah, the fourth year and the seventh year the etrog follows the tree: we go by the time the fruit set (chanatah). For tithe it follows a vegetable: we go by the time it was picked.",
+    "mishnah": 6,
+    "anchors": [
+     "שוה לאילן בערלה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 2:6:1",
+     "quote": "דְּאָזְלִינַן בָּתַר חֲנָטָה"
+    }
+   },
+   {
+    "term": "Koy",
+    "explanation": "The koy is an animal whose status is undecided: it has some laws of a wild animal (hayyah), some of a domesticated animal (behemah), some of both and some of neither. The Sages did not decide and gave it the stringencies of both.",
+    "mishnah": 8,
+    "anchors": [
+     "כוי"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 2:8:1",
+     "quote": "ולא הכריעו בה חכמים אם מין בהמה או חיה היא ונתנו עליו חומרי בהמה וחומרי חיה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Is 'property of the priest' a stringency?",
+    "pasuk": {
+     "text": "והם נכסי כהן",
+     "ref": "Mishnah Bikkurim 2:1",
+     "label": "Mishnah Bikkurim 2:1"
+    },
+    "question": "The mishnah lists what terumah and bikkurim have that tithe lacks, and includes 'they are the property of the priest'. But that is a leniency, not a stringency: a priest may sell it and buy things with it. Why is it listed among the stringencies?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Bikkurim 2:1:1",
+      "quote": "וזה הוי קולא דתרומה ובכורים ומתניתין לכאורה חומרי חשיב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rashash himself answers that the mishnah means the law of betrothing a woman with them: terumah and bikkurim are the priest's property, so he may betroth with them, unlike second tithe (according to Rabbi Meir).",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Bikkurim 2:1:1",
+        "quote": "והנל\"פ דהמכוון כאן לענין קדושי אשה"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam reads it the same way: 'property of the priest' means that he betroths a woman with them.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Bikkurim 2:1:1",
+        "quote": "וענין אמרם הן נכסי כהן שהוא מקדש אשה בהן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that 'what terumah has and tithe lacks' is not always a stringency, and fixes what this phrase means.",
+    "mishnah": 1,
+    "anchors": [
+     "והם נכסי כהן"
+    ]
+   },
+   {
+    "title": "Grown produce of ma'aser sheni and bikkurim",
+    "pasuk": {
+     "text": "וגדוליהן אסורים מלאכול בירושלים, אף לזרים ולבהמה",
+     "ref": "Mishnah Bikkurim 2:2",
+     "label": "Mishnah Bikkurim 2:2"
+    },
+    "question": "The mishnah says that the grown produce of ma'aser sheni and bikkurim is forbidden 'even to non-priests', 'but not so terumah'. Yet the mishnah in Terumot 9 teaches that the grown produce of terumah is terumah. How can this mishnah say terumah is lenient?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:2:2",
+      "quote": "ותימה דבמ\"ד פ\"ט דתרומות תנן גדולי תרומה תרומה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Tosafot (as cited by the Tosafot Yom Tov) answer that 'non-priests' in this mishnah means idolaters.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:2:2",
+        "quote": "והקשו קושיא זו ותירצו דלזרים דמתני' פירושו עובדי כוכבים"
+       }
+      ]
+     },
+     {
+      "text": "The Tosafot Yom Tov himself says it is no difficulty: 'even to non-priests' is read as 'although it remains forbidden to non-priests', and the main law is that the grown produce is forbidden for other uses, unlike terumah, whose grown produce is forbidden only to non-priests.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:2:2",
+        "quote": "נפרש אף ע\"פ שנשאר אסור לזרים"
+       }
+      ]
+     },
+     {
+      "text": "The Yerushalmi, as brought by the Rash MiShantz, answers that the 'grown produce are permitted' of Terumot refers to a plant whose seed is consumed, while 'forbidden' refers to one whose seed is not consumed.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 2:2:8",
+        "quote": "ושני ליה הכא דאתמר גידוליהן מותרין בדבר שזרעו כלה ודתימר גידוליהן אסורין בדבר שאין זרעו כלה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the same words 'grown produce' are read differently in two mishnayot.",
+    "mishnah": 2,
+    "anchors": [
+     "וגדוליהן אסורים מלאכול בירושלים, אף לזרים ולבהמה"
+    ]
+   },
+   {
+    "title": "How can tithe 'forbid the threshing floor'?",
+    "pasuk": {
+     "text": "התרומה והמעשר אוסרין את הגרן",
+     "ref": "Mishnah Bikkurim 2:3",
+     "label": "Mishnah Bikkurim 2:3"
+    },
+    "question": "The mishnah says that terumah and tithe forbid the threshing floor, that is, they bind the produce so that it may not be eaten until the portion is separated. But terumah is always separated first. How can tithe forbid the floor?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 2:3:1",
+      "quote": "קשיא ליה במעשר היכי משכחת לה דאסר שהתרומה לעולם קודמת",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:3:1",
+      "quote": "קשיא לי' במעשר היכי משכחת לה דאסר שהתרומה לעולם קודמת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rash MiShantz: the Yerushalmi answers that it is a case where the tithe was taken first, while the produce was still in ears (shevolin).",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 2:3:1",
+        "quote": "ומשני בשהקדימו בשבלין"
+       }
+      ]
+     },
+     {
+      "text": "The Melekhet Shelomoh reads the Yerushalmi differently: the case is where he took tithe first from the heap (kri), and he says that this is the correct reading there, not 'in ears'.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:3:1",
+        "quote": "ומשני דהקדימו בכרי והכי היא עיקר הגרסא בירוש'"
+       }
+      ]
+     }
+    ],
+    "why": "Two readings of the Yerushalmi lead to two different cases in which tithe makes the produce forbidden.",
+    "mishnah": 3,
+    "anchors": [
+     "התרומה והמעשר אוסרין את הגרן"
+    ]
+   },
+   {
+    "title": "Taken 'while attached to the ground'",
+    "pasuk": {
+     "text": "שהבכורים נקנין במחובר לקרקע",
+     "ref": "Mishnah Bikkurim 2:4",
+     "label": "Mishnah Bikkurim 2:4"
+    },
+    "question": "The mishnah says bikkurim become fixed while still attached to the ground, but terumah and tithe do not. Yet a man who says 'the fruit of this bed' will be terumah 'when they are detached', and they are detached, his words stand. So terumah can also be designated while attached. What, then, is the difference?",
+    "asked_by": [
+     {
+      "name": "Yesh Seder LaMishnah",
+      "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 2:4:1",
+      "quote": "וקשיא לי והתני' ומייתינן לה בקדושין דף ס\"ב האומר פירות ערוגה זו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rashba, as cited in Yesh Seder LaMishnah: bikkurim become fixed immediately while attached, whereas terumah only when he says 'when they are detached' and they are then detached.",
+      "sources": [
+       {
+        "name": "Yesh Seder LaMishnah",
+        "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 2:4:1",
+        "quote": "וניחא לי דבכורים נקנים במחובר לקרקע מיד משא\"כ בתרומה אלא באומר כשיתלשו ונתלשו"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura gives the source for bikkurim: 'the firstfruits of all that is in their land' – while they are attached to their land, they are bikkurim.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 2:4:1",
+        "quote": "בְּשָׁעָה שֶׁהֵם מְחֻבָּרִים בְּאַרְצָם בִּכּוּרִים הֵם"
+       }
+      ]
+     }
+    ],
+    "why": "It sharpens the line between bikkurim, which may be designated while attached, and terumah, which needs a stated condition.",
+    "mishnah": 4,
+    "anchors": [
+     "שהבכורים נקנין במחובר לקרקע"
+    ]
+   },
+   {
+    "title": "Terumat ma'aser without 'the muqaf'",
+    "pasuk": {
+     "text": "נטלת מן הטהור על הטמא, ושלא מן המוקף",
+     "ref": "Mishnah Bikkurim 2:5",
+     "label": "Mishnah Bikkurim 2:5"
+    },
+    "question": "The mishnah says terumat ma'aser may be taken 'not from the muqaf' (the produce lying together). But in Gittin it seems that terumat ma'aser needs the muqaf, since it asks: were the haverim suspected of separating not from the muqaf?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 2:5:2",
+      "quote": "ותימה דבסוף פרק כל הגט (גיטין דף ל:) משמע דתרומת מעשר בעי מוקף",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:5:3",
+      "quote": "הקשה ר\"ת דבסוף כל הגט משמע דתרומת מעשר בעיא מוקף",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Tam: by rabbinic law the muqaf is required.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 2:5:2",
+        "quote": "ואומר ר\"ת דמדרבנן בעי מוקף"
+       }
+      ]
+     },
+     {
+      "text": "A follow-up difficulty (that the 'prescribed amount like terumah' would then also be rabbinic) is answered: there is no minimum amount, but there is a maximum, since a person may not make his whole heap terumah.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:5:3",
+        "quote": "וי\"ל דאין לה שיעור למטה אבל יש לה שיעור למעלה"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the Mishnah against the sugya in Gittin and shows how the Rishonim reconcile them.",
+    "mishnah": 5,
+    "anchors": [
+     "נטלת מן הטהור על הטמא, ושלא מן המוקף"
+    ]
+   },
+   {
+    "title": "Why is the lack of purchase not repeated for the koy?",
+    "pasuk": {
+     "text": "ואינו נלקח בכסף מעשר לאכול בירושלים",
+     "ref": "Mishnah Bikkurim 2:10",
+     "label": "Mishnah Bikkurim 2:10"
+    },
+    "question": "The mishnah says the koy 'cannot be bought with ma'aser money to be eaten in Jerusalem', listed among the ways it is like a behemah. But it cannot be bought for a peace-offering either, which is a way it is like neither. Why does the tanna not teach that in the next mishnah?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:10:2",
+      "quote": "וקשיא לי דהוי ליה לתנא לשנות זה הדין במשנה דלקמן שאינו שוה לא לחיה ולא לבהמה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Hon Ashir: the tanna is teaching only in what way it is like a behemah; the other point is understood from his wording, so he did not need to state it where it is unlike a behemah.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Bikkurim 2:10:2",
+        "quote": "ולכן לא חש התנא להזכירו בפירוש במה שאינו שוה לבהמה"
+       }
+      ]
+     },
+     {
+      "text": "The Tosafot Yom Tov himself, after weighing other readings, concludes that his first difficulty stands.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:10:2",
+        "quote": "ומכל מקום קושיא הראשונה במקומה עומדת"
+       }
+      ]
+     }
+    ],
+    "why": "It asks what organizes the mishnah's list of the koy's ways, and why one law is listed under only one heading.",
+    "mishnah": 10,
+    "anchors": [
+     "ואינו נלקח בכסף מעשר לאכול בירושלים"
+    ]
+   },
+   {
+    "title": "Is the koy a 'mixture' of goat and deer?",
+    "pasuk": {
+     "text": "כוי, יש בו דרכים שוה לחיה",
+     "ref": "Mishnah Bikkurim 2:8",
+     "label": "Mishnah Bikkurim 2:8"
+    },
+    "question": "The Rambam writes that the koy is 'a mixed species of goat and deer' and also that it is a creature of its own which the Sages did not decide. But those are conflicting opinions in the Gemara. Why does the Rambam combine them?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:8:1",
+      "quote": "ולפיכך תמיהני על הרמב\"ם שכתב הכוי הוא מין מורכב מן העז ומן הצבי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rashash: 'mixed' does not mean it is born of a goat and a deer, but that it has features like a goat and features like a deer, as if it were composed of both, and so the Sages did not decide.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Bikkurim 2:8:1",
+        "quote": "אינו ר\"ל שהוא בא מן העז ומן הצבי"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam himself: the Sages did not decide whether it is a behemah or a hayyah, and gave it the stringencies of both.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Bikkurim 2:8:1",
+        "quote": "ולא הכריעו בה חכמים אם מין בהמה או חיה היא ונתנו עליו חומרי בהמה וחומרי חיה"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies what the koy's mixed status means, and why the mishnah gives it the stringencies of both.",
+    "mishnah": 8,
+    "anchors": [
+     "כוי, יש בו דרכים שוה לחיה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Rashash",
+   "Rambam",
+   "Tosafot Yom Tov",
+   "Rash MiShantz",
+   "Melekhet Shelomoh",
+   "Yesh Seder LaMishnah",
+   "Bartenura",
+   "Hon Ashir"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מונה מה שיש בתרומה ובכורים ואין במעשר: מיתה וחומש, איסור לזרים, נכסי כהן, עולין באחד ומאה, רחיצת ידים והערב שמש. משנה ב מונה מה שיש במעשר שני ובכורים ואין בתרומה: הבאת מקום, וידוי, איסור לאונן, ביעור, ואיסור הגידולין, עם קולות רבי שמעון. משנה ג מונה מה שיש בתרומה ומעשר ואין בבכורים, כגון אוסרין את הגרן ונוהגין בכל הפירות, ומשנה ד מה שיש בבכורים: נקנין במחובר, עושה כל שדהו בכורים, קרבן, שיר, תנופה ולינה. משנה ה מעמידה את תרומת מעשר בין הבכורים לתרומה. משנה ו מעמידה את האתרוג בין אילן לירק, בדברי רבן גמליאל ורבי אליעזר. משנה ז עוסקת בדם מהלכי שתים, ומשניות ח-יא מתארות את הכוי, ששוה לחיה, לבהמה, לשתיהן ולא לאחת מהן.",
+  "topics": [
+   {
+    "term": "בכורים נקראים 'תרומה'",
+    "explanation": "הבכורים נקראים 'תרומה' מפני שהתורה קוראת להם 'תרומת ידך', ולכן יש בהם דיני תרומה שהמשנה מונה: מיתה לזר האוכלם, חומש, ואיסור לזרים.",
+    "mishnah": 1,
+    "anchors": [
+     "התרומה והבכורים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 2:1:1",
+     "quote": "וּבִכּוּרִים אִקְּרוּ תְּרוּמָה, דְּאָמַר מַר וּתְרוּמַת יָדֶךָ, אֵלּוּ בִּכּוּרִים"
+    }
+   },
+   {
+    "term": "מיתה וחומש",
+    "explanation": "זר האוכל תרומה או בכורים במזיד חייב מיתה בידי שמים, ובשוגג משלם קרן לבעלים וחומש לכל כהן שירצה.",
+    "mishnah": 1,
+    "anchors": [
+     "חייבים עליהן מיתה וחומש"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 2:1:2",
+     "quote": "הָאוֹכְלָן שׁוֹגֵג מְשַׁלֵּם קֶרֶן לַבְּעָלִים וְחֹמֶשׁ לְכָל כֹּהֵן שֶׁיִּרְצֶה"
+    }
+   },
+   {
+    "term": "אוסרין את הגרן",
+    "explanation": "התרומה והמעשר קובעים את הגרן: אסור לאכול ממנו עד שיפרישו. הבכורים אינם עושים את הפרי טבל, ולכן אינם אוסרים את הגרן.",
+    "mishnah": 3,
+    "anchors": [
+     "אוסרין את הגרן"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 2:3:1",
+     "quote": "אוסרין את הגורן משום טבל אבל ביכורין אינן טובלין"
+    }
+   },
+   {
+    "term": "בכורים במחובר לקרקע",
+    "explanation": "בכורים הם 'בכורי כל אשר בארצם', ולכן הם בכורים כבר בשעה שהם מחוברים לקרקע. אפילו קושר תאנה בגמי ואומר הרי אלו בכורים.",
+    "mishnah": 4,
+    "anchors": [
+     "נקנין במחובר לקרקע"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 2:4:1",
+     "quote": "בְּשָׁעָה שֶׁהֵם מְחֻבָּרִים בְּאַרְצָם בִּכּוּרִים הֵם, וְהָכִי תְּנַן לְקַמָּן יוֹרֵד אָדָם לְתוֹךְ שָׂדֵהו"
+    }
+   },
+   {
+    "term": "'מן המוקף'",
+    "explanation": "תרומה גדולה נטלת מן המוקף. הטעם שאין תורמים מן הטהור על הטמא הוא החשש שמא יגע הטהור בטמא. טעם זה אינו שייך בתרומת מעשר, שנטלת שלא מן המוקף.",
+    "mishnah": 5,
+    "anchors": [
+     "נטלת מן הטהור על הטמא"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 2:5:1",
+     "quote": "דְּבָעִינַן מֻקָּף וְחָיְשִׁינַן דִּלְמָא לֹא מַקִּיף דְּמִסְתְּפֵי דִּלְמָא נָגַע הַטָּהוֹר בַּטָּמֵא"
+    }
+   },
+   {
+    "term": "אתרוג: אחר החנטה או אחר הלקיטה",
+    "explanation": "לענין ערלה, רבעי ושביעית האתרוג כאילן – הולכים אחר החנטה. לענין מעשר הוא כירק – הולכים אחר הלקיטה.",
+    "mishnah": 6,
+    "anchors": [
+     "שוה לאילן בערלה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 2:6:1",
+     "quote": "דְּאָזְלִינַן בָּתַר חֲנָטָה"
+    }
+   },
+   {
+    "term": "כוי",
+    "explanation": "הכוי בריה שמעמדה לא הוכרע: יש בו דרכים כחיה, כבהמה, כשתיהן וכאף אחת מהן. חכמים לא הכריעו ונתנו עליו חומרי שתיהן.",
+    "mishnah": 8,
+    "anchors": [
+     "כוי"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 2:8:1",
+     "quote": "ולא הכריעו בה חכמים אם מין בהמה או חיה היא ונתנו עליו חומרי בהמה וחומרי חיה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "האם 'נכסי כהן' חומרה?",
+    "pasuk": {
+     "text": "והם נכסי כהן",
+     "ref": "Mishnah Bikkurim 2:1",
+     "label": "משנה ביכורים ב, א"
+    },
+    "question": "המשנה מונה מה שיש בתרומה ובכורים ואין במעשר, וביניהם 'והם נכסי כהן'. אך זו קולא ולא חומרה – הכהן יכול למכרם וליקח בהם. מדוע היא נמנית בין החומרות?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Bikkurim 2:1:1",
+      "quote": "וזה הוי קולא דתרומה ובכורים ומתניתין לכאורה חומרי חשיב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש\"ש עצמו משיב שהמשנה מכוונת לענין קידושי אשה: התרומה והבכורים ממון כהן, ולכן אפשר לקדש בהם, שלא כמעשר שני (לרבי מאיר).",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Bikkurim 2:1:1",
+        "quote": "והנל\"פ דהמכוון כאן לענין קדושי אשה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם מפרש כך: 'נכסי כהן' – שהוא מקדש בהם אשה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Bikkurim 2:1:1",
+        "quote": "וענין אמרם הן נכסי כהן שהוא מקדש אשה בהן"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שאין כל 'יש בזה ואין בזה' חומרה, וקובע מה משמעות הביטוי הזה.",
+    "mishnah": 1,
+    "anchors": [
+     "והם נכסי כהן"
+    ]
+   },
+   {
+    "title": "גידולי מעשר שני ובכורים",
+    "pasuk": {
+     "text": "וגדוליהן אסורים מלאכול בירושלים, אף לזרים ולבהמה",
+     "ref": "Mishnah Bikkurim 2:2",
+     "label": "משנה ביכורים ב, ב"
+    },
+    "question": "המשנה אומרת שגידולי מעשר שני ובכורים אסורים 'אף לזרים', 'מה שאין כן בתרומה'. אך במשנה בתרומות פרק ט שנינו שגידולי תרומה תרומה. איך אפשר לומר כאן שהתרומה קלה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:2:2",
+      "quote": "ותימה דבמ\"ד פ\"ט דתרומות תנן גדולי תרומה תרומה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות (כפי שהביאם התוספות יום טוב) מתרצים ש'זרים' במשנה זו הם עובדי כוכבים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:2:2",
+        "quote": "והקשו קושיא זו ותירצו דלזרים דמתני' פירושו עובדי כוכבים"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב עצמו אומר שאין זו קושיא: 'אף לזרים' פירושו 'אף על פי שנשאר אסור לזרים', ועיקר הדין שגידוליהן אסורים לכל דבר, שלא כגידולי תרומה שאסורים רק לזרים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:2:2",
+        "quote": "נפרש אף ע\"פ שנשאר אסור לזרים"
+       }
+      ]
+     },
+     {
+      "text": "הירושלמי, כפי שהביאו הרש משנץ, מתרץ שגידולי המעשר והבכורים 'מותרין' בדבר שזרעו כלה, ו'אסורין' בדבר שאין זרעו כלה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 2:2:8",
+        "quote": "ושני ליה הכא דאתמר גידוליהן מותרין בדבר שזרעו כלה ודתימר גידוליהן אסורין בדבר שאין זרעו כלה"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד אותו לשון 'גידולין' מתפרש אחרת בשתי משניות.",
+    "mishnah": 2,
+    "anchors": [
+     "וגדוליהן אסורים מלאכול בירושלים, אף לזרים ולבהמה"
+    ]
+   },
+   {
+    "title": "איך המעשר 'אוסר את הגרן'?",
+    "pasuk": {
+     "text": "התרומה והמעשר אוסרין את הגרן",
+     "ref": "Mishnah Bikkurim 2:3",
+     "label": "משנה ביכורים ב, ג"
+    },
+    "question": "המשנה אומרת שהתרומה והמעשר אוסרין את הגרן. אך התרומה קודמת תמיד. איך המעשר אוסר את הגרן?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 2:3:1",
+      "quote": "קשיא ליה במעשר היכי משכחת לה דאסר שהתרומה לעולם קודמת",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:3:1",
+      "quote": "קשיא לי' במעשר היכי משכחת לה דאסר שהתרומה לעולם קודמת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש משנץ: הירושלמי משיב שמדובר שהקדימו את המעשר בשבלים.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 2:3:1",
+        "quote": "ומשני בשהקדימו בשבלין"
+       }
+      ]
+     },
+     {
+      "text": "המלאכת שלמה גורס בירושלמי אחרת: מדובר שהקדימו בכרי, ולדבריו זו עיקר הגרסא בירושלמי ולא 'בשבלים'.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:3:1",
+        "quote": "ומשני דהקדימו בכרי והכי היא עיקר הגרסא בירוש'"
+       }
+      ]
+     }
+    ],
+    "why": "שתי גרסאות בירושלמי מובילות לשני מקרים שבהם המעשר אוסר את הגרן.",
+    "mishnah": 3,
+    "anchors": [
+     "התרומה והמעשר אוסרין את הגרן"
+    ]
+   },
+   {
+    "title": "'נקנין במחובר לקרקע'",
+    "pasuk": {
+     "text": "שהבכורים נקנין במחובר לקרקע",
+     "ref": "Mishnah Bikkurim 2:4",
+     "label": "משנה ביכורים ב, ד"
+    },
+    "question": "המשנה אומרת שבכורים נקנים במחובר לקרקע, ותרומה ומעשר לא. אך האומר 'פירות ערוגה זו' תרומה 'כשיתלשו' ונתלשו, דבריו קיימים. אם כן גם תרומה יכולה להיות במחובר. מה ההבדל?",
+    "asked_by": [
+     {
+      "name": "יש סדר למשנה",
+      "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 2:4:1",
+      "quote": "וקשיא לי והתני' ומייתינן לה בקדושין דף ס\"ב האומר פירות ערוגה זו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרשב\"א, כפי שהובא ביש סדר למשנה: בכורים נקנים במחובר מיד, ואילו התרומה רק באומר 'כשיתלשו' ונתלשו.",
+      "sources": [
+       {
+        "name": "יש סדר למשנה",
+        "ref": "Yesh Seder LaMishnah on Mishnah Bikkurim 2:4:1",
+        "quote": "וניחא לי דבכורים נקנים במחובר לקרקע מיד משא\"כ בתרומה אלא באומר כשיתלשו ונתלשו"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא מביא את המקור לבכורים: 'בכורי כל אשר בארצם' – בשעה שהם מחוברים בארצם בכורים הם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 2:4:1",
+        "quote": "בְּשָׁעָה שֶׁהֵם מְחֻבָּרִים בְּאַרְצָם בִּכּוּרִים הֵם"
+       }
+      ]
+     }
+    ],
+    "why": "מחדד את ההבדל בין בכורים, שמפרישים במחובר, לבין תרומה, שצריכה תנאי מפורש.",
+    "mishnah": 4,
+    "anchors": [
+     "שהבכורים נקנין במחובר לקרקע"
+    ]
+   },
+   {
+    "title": "תרומת מעשר שלא מן המוקף",
+    "pasuk": {
+     "text": "נטלת מן הטהור על הטמא, ושלא מן המוקף",
+     "ref": "Mishnah Bikkurim 2:5",
+     "label": "משנה ביכורים ב, ה"
+    },
+    "question": "המשנה אומרת שתרומת מעשר נטלת 'שלא מן המוקף'. אך בגיטין נראה שתרומת מעשר צריכה מוקף, שהרי שואלים שם: וכי נחשדו חברים לתרום שלא מן המוקף?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 2:5:2",
+      "quote": "ותימה דבסוף פרק כל הגט (גיטין דף ל:) משמע דתרומת מעשר בעי מוקף",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:5:3",
+      "quote": "הקשה ר\"ת דבסוף כל הגט משמע דתרומת מעשר בעיא מוקף",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבנו תם: מדרבנן צריך מוקף.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 2:5:2",
+        "quote": "ואומר ר\"ת דמדרבנן בעי מוקף"
+       }
+      ]
+     },
+     {
+      "text": "קושיה נוספת (שגם 'שיעור כתרומה' יהיה אז מדרבנן) מתורצת: אין לה שיעור למטה, אבל יש שיעור למעלה, שאין אדם עושה כל גרנו תרומה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 2:5:3",
+        "quote": "וי\"ל דאין לה שיעור למטה אבל יש לה שיעור למעלה"
+       }
+      ]
+     }
+    ],
+    "why": "מעמיד את המשנה מול סוגיית גיטין ומראה כיצד הראשונים מיישבים.",
+    "mishnah": 5,
+    "anchors": [
+     "נטלת מן הטהור על הטמא, ושלא מן המוקף"
+    ]
+   },
+   {
+    "title": "מדוע לא נשנה הדין אצל הכוי שאינו שוה?",
+    "pasuk": {
+     "text": "ואינו נלקח בכסף מעשר לאכול בירושלים",
+     "ref": "Mishnah Bikkurim 2:10",
+     "label": "משנה ביכורים ב, י"
+    },
+    "question": "המשנה אומרת שהכוי 'אינו נלקח בכסף מעשר לאכול בירושלים', בין הדרכים שבהן הוא שוה לבהמה. אך אינו נלקח גם לזבחי שלמים, וזה בדרך שאינו שוה לא לחיה ולא לבהמה. מדוע התנא לא שנה זאת במשנה הבאה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:10:2",
+      "quote": "וקשיא לי דהוי ליה לתנא לשנות זה הדין במשנה דלקמן שאינו שוה לא לחיה ולא לבהמה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "החון עשיר: התנא לא בא כאן אלא להשמיענו במה הוא שוה לבהמה, ומלשונו שומעים גם את הדין השני, ולכן לא טרח להזכירו במה שאינו שוה לבהמה.",
+      "sources": [
+       {
+        "name": "חון עשיר",
+        "ref": "Hon Ashir on Mishnah Bikkurim 2:10:2",
+        "quote": "ולכן לא חש התנא להזכירו בפירוש במה שאינו שוה לבהמה"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב עצמו, אחר שבחן פירושים אחרים, מסיק שקושיא הראשונה במקומה עומדת.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:10:2",
+        "quote": "ומכל מקום קושיא הראשונה במקומה עומדת"
+       }
+      ]
+     }
+    ],
+    "why": "שואל מה מארגן את רשימת הדרכים של הכוי, ולמה דין אחד נמנה תחת כותרת אחת בלבד.",
+    "mishnah": 10,
+    "anchors": [
+     "ואינו נלקח בכסף מעשר לאכול בירושלים"
+    ]
+   },
+   {
+    "title": "האם הכוי 'מורכב' מעז וצבי?",
+    "pasuk": {
+     "text": "כוי, יש בו דרכים שוה לחיה",
+     "ref": "Mishnah Bikkurim 2:8",
+     "label": "משנה ביכורים ב, ח"
+    },
+    "question": "הרמב\"ם כותב שהכוי 'מין מורכב מן העז ומן הצבי' וגם שהוא בריה בפני עצמה שלא הכריעו בה חכמים. אך אלו דעות חלוקות בגמרא. מדוע הרמב\"ם משלבן?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 2:8:1",
+      "quote": "ולפיכך תמיהני על הרמב\"ם שכתב הכוי הוא מין מורכב מן העז ומן הצבי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש\"ש: 'מורכב' אינו אומר שנולד מעז וצבי, אלא שיש בו ענינים הדומים לעז וענינים הדומים לצבי, כאילו מורכב משניהם, ולכן לא הכריעו חכמים.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Bikkurim 2:8:1",
+        "quote": "אינו ר\"ל שהוא בא מן העז ומן הצבי"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם עצמו: לא הכריעו חכמים אם בהמה או חיה, ונתנו עליו חומרי בהמה וחומרי חיה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Bikkurim 2:8:1",
+        "quote": "ולא הכריעו בה חכמים אם מין בהמה או חיה היא ונתנו עליו חומרי בהמה וחומרי חיה"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר מה פירוש מעמדו המעורב של הכוי, ולמה נותנת המשנה חומרי שניהם.",
+    "mishnah": 8,
+    "anchors": [
+     "כוי, יש בו דרכים שוה לחיה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "רש\"ש",
+   "רמב\"ם",
+   "תוספות יום טוב",
+   "רש משנץ",
+   "מלאכת שלמה",
+   "יש סדר למשנה",
+   "ברטנורא",
+   "חון עשיר"
+  ]
+ }
 }
