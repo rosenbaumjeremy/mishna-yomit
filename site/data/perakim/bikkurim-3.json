@@ -1,55 +1,1046 @@
 {
+ "date": "2026-12-20",
+ "hebrew_date": {
+  "hebrew": "י׳ בְּטֵבֵת תשפ״ז",
+  "english": "10 Tevet 5787"
+ },
  "masechet": "bikkurim",
  "perek": 3,
  "ref": "Mishnah Bikkurim 3",
  "mishnayot": [
   {
-   "he": "כֵּיצַד מַפְרִישִׁין הַבִּכּוּרִים. יוֹרֵד אָדָם בְּתוֹךְ שָׂדֵהוּ וְרוֹאֶה תְּאֵנָה שֶׁבִּכְּרָה, אֶשְׁכּוֹל שֶׁבִּכֵּר, רִמּוֹן שֶׁבִּכֵּר, קוֹשְׁרוֹ בְגֶמִי, וְאוֹמֵר, הֲרֵי אֵלּוּ בִּכּוּרִים. רַבִּי שִׁמְעוֹן אוֹמֵר, אַף עַל פִּי כֵן חוֹזֵר וְקוֹרֵא אוֹתָם בִּכּוּרִים מֵאַחַר שֶׁיִּתָּלְשׁוּ מִן הַקַּרְקָע: \n",
+   "he": "כֵּיצַד מַפְרִישִׁין אֶת הַבִּכּוּרִים? יוֹרֵד אָדָם לְתוֹךְ שָׂדֵהוּ, וְרוֹאֶה תְּאֵנָה שֶׁבִּכְּרָה, אֶשְׁכּוֹל שֶׁבִּכֵּר, רִמּוֹן שֶׁבִּכֵּר — קוֹשְׁרוֹ בְּגֶמִי וְאוֹמֵר: הֲרֵי אֵלּוּ בִּכּוּרִים. רַבִּי שִׁמְעוֹן אוֹמֵר: אַף עַל פִּי כֵן, חוֹזֵר וְקוֹרֵא אוֹתָם בִּכּוּרִים מֵאַחַר שֶׁיִּתָּלְשׁוּ מִן הַקַּרְקַע.",
    "en": "How does one set aside bikkurim? A man goes down into his field, he sees a fig that ripened, or a cluster of grapes that ripened, or a pomegranate that ripened, he ties a reed-rope around it and says: “Let these be bikkurim.” Rabbi Shimon says: even so, he must again designate them as bikkurim after they have been plucked from the soil."
   },
   {
-   "he": "כֵּיצַד מַעֲלִין אֶת הַבִּכּוּרִים. כָּל הָעֲיָרוֹת שֶׁבַּמַּעֲמָד מִתְכַּנְּסוֹת לָעִיר שֶׁל מַעֲמָד, וְלָנִין בִּרְחוֹבָהּ שֶׁל עִיר, וְלֹא הָיוּ נִכְנָסִין לַבָּתִּים. וְלַמַּשְׁכִּים, הָיָה הַמְמֻנֶּה אוֹמֵר (ירמיה לא), קוּמוּ וְנַעֲלֶה צִיּוֹן אֶל בֵּית ה' אֱלֹהֵינוּ: \n",
+   "he": "כֵּיצַד מַעֲלִין אֶת הַבִּכּוּרִים? כָּל הָעֲיָרוֹת שֶׁבַּמַּעֲמָד מִתְכַּנְּסוֹת לָעִיר שֶׁל מַעֲמָד, וְלָנִין בִּרְחוֹבָהּ שֶׁל עִיר, וְלֹא הָיוּ נִכְנָסִין לַבָּתִּים. וְלַמַּשְׁכִּים הָיָה הַמְמֻנֶּה אוֹמֵר (ירמיה לא, ה): \"קוּמוּ וְנַעֲלֶה צִיּוֹן אֶל־ה' אֱלֹהֵינוּ\".",
    "en": "How were the bikkurim taken up [to Jerusalem]? All [the inhabitants of] the cities of the maamad would assemble in the city of the maamad, and they would spend the night in the open street and they would not entering any of the houses. Early in the morning the officer would say: “Let us arise and go up to Zion, into the house of the Lord our God” (Jeremiah 31:5)."
   },
   {
-   "he": "הַקְּרוֹבִים מְבִיאִים הַתְּאֵנִים וְהָעֲנָבִים, וְהָרְחוֹקִים מְבִיאִים גְּרוֹגָרוֹת וְצִמּוּקִים. וְהַשּׁוֹר הוֹלֵךְ לִפְנֵיהֶם, וְקַרְנָיו מְצֻפּוֹת זָהָב, וַעֲטֶרֶת שֶׁל זַיִת בְּרֹאשׁוֹ. הֶחָלִיל מַכֶּה לִפְנֵיהֶם, עַד שֶׁמַּגִּיעִים קָרוֹב לִירוּשָׁלָיִם. הִגִּיעוּ קָרוֹב לִירוּשָׁלַיִם, שָׁלְחוּ לִפְנֵיהֶם, וְעִטְּרוּ אֶת בִּכּוּרֵיהֶם. הַפַּחוֹת, הַסְּגָנִים וְהַגִּזְבָּרִים יוֹצְאִים לִקְרָאתָם. לְפִי כְבוֹד הַנִּכְנָסִים הָיוּ יוֹצְאִים. וְכָל בַּעֲלֵי אֻמָּנִיּוֹת שֶׁבִּירוּשָׁלַיִם עוֹמְדִים לִפְנֵיהֶם וְשׁוֹאֲלִין בִּשְׁלוֹמָם, אַחֵינוּ אַנְשֵׁי הַמָּקוֹם פְּלוֹנִי, בָּאתֶם לְשָׁלוֹם: \n",
+   "he": "הַקְּרוֹבִים מְבִיאִים תְּאֵנִים וַעֲנָבִים, וְהָרְחוֹקִים מְבִיאִים גְּרוֹגְרוֹת וְצִמּוּקִים. וְהַשּׁוֹר הוֹלֵךְ לִפְנֵיהֶם, וְקַרְנָיו מְצֻפּוֹת זָהָב, וַעֲטָרָה שֶׁל זַיִת בְּרֹאשׁוֹ. הֶחָלִיל מַכֶּה לִפְנֵיהֶם, עַד שֶׁמַּגִּיעִים קָרוֹב לִירוּשָׁלַיִם. הִגִּיעוּ קָרוֹב לִירוּשָׁלַיִם, שָׁלְחוּ לִפְנֵיהֶם, וְעִטְּרוּ אֶת בִּכּוּרֵיהֶם. הַפַּחוֹת, הַסְּגָנִים וְהַגִּזְבָּרִים יוֹצְאִים לִקְרָאתָם; לְפִי כְּבוֹד הַנִּכְנָסִים הָיוּ יוֹצְאִים. וְכָל בַּעֲלֵי אֻמָּנִיּוֹת שֶׁבִּירוּשָׁלַיִם עוֹמְדִים לִפְנֵיהֶם וְשׁוֹאֲלִין בִּשְׁלוֹמָם: אַחֵינוּ אַנְשֵׁי מָקוֹם פְּלוֹנִי, בָּאתֶם לְשָׁלוֹם.",
    "en": "Those who lived near [Jerusalem] would bring fresh figs and grapes, while those who lived far away would bring dried figs and raisins. An ox would go in front of them, his horns bedecked with gold and with an olive-crown on its head. The flute would play before them until they would draw close to Jerusalem. When they drew close to Jerusalem they would send messengers in advance, and they would adorn their bikkurim. The governors and chiefs and treasurers [of the Temple] would go out to greet them, and according to the rank of the entrants they would go forth. All the skilled artisans of Jerusalem would stand up before them and greet them saying, “Our brothers, men of such and such a place, we welcome you in peace.”"
   },
   {
-   "he": "הֶחָלִיל מַכֶּה לִפְנֵיהֶם עַד שֶׁמַּגִּיעִין לְהַר הַבָּיִת. הִגִּיעוּ לְהַר הַבַּיִת, אֲפִלּוּ אַגְרִיפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפוֹ וְנִכְנָס, עַד שֶׁמַּגִּיעַ לָעֲזָרָה. הִגִּיעַ לָעֲזָרָה וְדִבְּרוּ הַלְוִיִּם בַּשִּׁיר, אֲרוֹמִמְךָ ה' כִּי דִלִּיתָנִי וְלֹא שִׂמַּחְתָּ אֹיְבַי לִי (תהלים ל): \n",
+   "he": "הֶחָלִיל מַכֶּה לִפְנֵיהֶם, עַד שֶׁמַּגִּיעִין לְהַר הַבַּיִת. הִגִּיעוּ לְהַר הַבַּיִת — אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפוֹ וְנִכְנָס, עַד שֶׁמַּגִּיעַ לָעֲזָרָה. הִגִּיעַ לָעֲזָרָה, וְדִבְּרוּ הַלְוִיִּם בַּשִּׁיר: (תהלים ל, ב) \"אֲרוֹמִמְךָ ה' כִּי דִלִּיתָנִי וְלֹא־שִׂמַּחְתָּ אֹיְבַי לִי\".",
    "en": "The flute would play before them, until they reached the Temple Mount. When they reached the Temple Mount even King Agrippas would take the basket and place it on his shoulder and walk as far as the Temple Court. When he got to the Temple Court, the Levites would sing the song: “I will extol You, O Lord, for You have raised me up, and You have not let my enemies rejoice over me” (Psalms 30:2)."
   },
   {
-   "he": "הַגּוֹזָלוֹת שֶׁעַל גַּבֵּי הַסַּלִּים, הָיוּ עוֹלוֹת. וּמַה שֶּׁבְּיָדָם, נוֹתְנִים לַכֹּהֲנִים: \n",
+   "he": "הַגּוֹזָלוֹת שֶׁעַל גַּבֵּי הַסַּלִּים הָיוּ עוֹלוֹת, וּמַה שֶּׁבְּיָדָם נוֹתְנִים לַכֹּהֲנִים.",
    "en": "The birds [tied to] the basket were [offered] as whole burnt-offerings, and those which they held in their hands they gave to the priests."
   },
   {
-   "he": "עוֹדֵהוּ הַסַּל עַל כְּתֵפוֹ, קוֹרֵא מֵהִגַּדְתִּי הַיּוֹם לַה' אֱלֹהֶיךָ (דברים כו), עַד שֶׁגּוֹמֵר כָּל הַפָּרָשָׁה. רַבִּי יְהוּדָה אוֹמֵר עַד אֲרַמִּי אֹבֵד אָבִי. הִגִּיעַ לַאֲרַמִּי אֹבֵד אָבִי, מוֹרִיד הַסַּל מֵעַל כְּתֵפוֹ וְאוֹחֲזוֹ בְשִׂפְתוֹתָיו, וְכֹהֵן מַנִּיחַ יָדוֹ תַחְתָּיו וּמְנִיפוֹ, וְקוֹרֵא מֵאֲרַמִּי אֹבֵד אָבִי עַד שֶׁהוּא גוֹמֵר כָּל הַפָּרָשָׁה, וּמַנִּיחוֹ בְּצַד הַמִּזְבֵּחַ, וְהִשְׁתַּחֲוָה וְיָצָא: \n",
+   "he": "עוֹדֵהוּ הַסַּל עַל כְּתֵפוֹ, קוֹרֵא מֵ\"הִגַּדְתִּי הַיּוֹם לַה' אֱלֹהֶיךָ\" (דברים כו, ג), עַד שֶׁגּוֹמֵר כָּל הַפָּרָשָׁה. רַבִּי יְהוּדָה אוֹמֵר: עַד \"אֲרַמִּי אֹבֵד אָבִי\" (דברים כו, ה). הִגִּיעַ לַ\"אֲרַמִּי אֹבֵד אָבִי\", מוֹרִיד הַסַּל מֵעַל כְּתֵפוֹ וְאוֹחֲזוֹ בְּשִׂפְתוֹתָיו, וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפוֹ, וְקוֹרֵא מֵ\"אֲרַמִּי אֹבֵד אָבִי\" עַד שֶׁהוּא גּוֹמֵר כָּל הַפָּרָשָׁה, וּמַנִּיחוֹ בְּצַד הַמִּזְבֵּחַ, וְהִשְׁתַּחֲוָה וְיָצָא.",
    "en": "While the basket was still on his shoulder he recites from: \"I acknowledge this day before the LORD your God that I have entered the land that the LORD swore to our fathers to assign us” (Deuteronomy 26:3) until he completes the passage. Rabbi Judah said: until [he reaches] “My father was a fugitive Aramean” (v.. When he reaches, “My father was a fugitive Aramean”, he takes the basket off his shoulder and holds it by its edges, and the priest places his hand beneath it and waves it. He then recites from “My father was a fugitive Aramean” until he completes the entire passage. He then deposits the basket by the side of the altar, bow and depart."
   },
   {
-   "he": "בָּרִאשׁוֹנָה, כָּל מִי שֶׁיּוֹדֵעַ לִקְרוֹת, קוֹרֵא. וְכָל מִי שֶׁאֵינוֹ יוֹדֵעַ לִקְרוֹת, מַקְרִין אוֹתוֹ. נִמְנְעוּ מִלְּהָבִיא, הִתְקִינוּ שֶׁיְּהוּ מַקְרִין אֶת מִי שֶׁיּוֹדֵעַ וְאֶת מִי שֶׁאֵינוֹ יוֹדֵעַ: \n",
+   "he": "בָּרִאשׁוֹנָה, כָּל מִי שֶׁיּוֹדֵעַ לִקְרוֹת, קוֹרֵא, וְכָל מִי שֶׁאֵינוֹ יוֹדֵעַ לִקְרוֹת, מַקְרִין אוֹתוֹ. נִמְנְעוּ מִלְּהָבִיא, הִתְקִינוּ שֶׁיְּהוּ מַקְרִין אֶת מִי שֶׁיּוֹדֵעַ וְאֶת מִי שֶׁאֵינוֹ יוֹדֵעַ.",
    "en": "Originally all who knew how to recite would recite while those who did not know how to recite, others would read it for them [and they would repeat the words]. But when they refrained from bringing, they decreed that they should read the words to both those who could and those who could not [recite so that they could repeat after them]."
   },
   {
-   "he": "הָעֲשִׁירִים מְבִיאִים בִּכּוּרֵיהֶם בִּקְלָתוֹת שֶׁל כֶּסֶף וְשֶׁל זָהָב, וְהָעֲנִיִּים מְבִיאִין אוֹתָם בְּסַלֵּי נְצָרִים שֶׁל עֲרָבָה קְלוּפָה, וְהַסַּלִּים וְהַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים: \n",
+   "he": "הָעֲשִׁירִים מְבִיאִים בִּכּוּרֵיהֶם בִּקְלָתוֹת שֶׁל כֶּסֶף וְשֶׁל זָהָב, וְהָעֲנִיִּים מְבִיאִין אוֹתָם בְּסַלֵּי נְצָרִים שֶׁל עֲרָבָה קְלוּפָה, וְהַסַּלִּים וְהַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים.",
    "en": "The rich would bring their bikkurim in baskets overlaid with silver or gold, while the poor used wicker-baskets of peeled willow-branches, and the baskets and the bikkurim were given to the priest."
   },
   {
-   "he": "רַבִּי שִׁמְעוֹן בֶּן נַנָּס אוֹמֵר, מְעַטְּרִין אֶת הַבִּכּוּרִים חוּץ מִשִּׁבְעַת הַמִּינִים. רַבִּי עֲקִיבָא אוֹמֵר, אֵין מְעַטְּרִין אֶת הַבִּכּוּרִים אֶלָּא מִשִּׁבְעַת הַמִּינִים: \n",
+   "he": "רַבִּי שִׁמְעוֹן בֶּן נַנָּס אוֹמֵר: מְעַטְּרִין אֶת הַבִּכּוּרִים חוּץ מִשִּׁבְעַת הַמִּינִים. רַבִּי עֲקִיבָא אוֹמֵר: אֵין מְעַטְּרִין אֶת הַבִּכּוּרִים אֶלָּא מִשִּׁבְעַת הַמִּינִים.",
    "en": "Rabbi Shimon ben Nanas says: they would decorate the bikkurim [with produce] other than the seven species. But Rabbi Akiva says: they may decorate only with produce of the seven kinds."
   },
   {
-   "he": "רַבִּי שִׁמְעוֹן אוֹמֵר, שָׁלֹשׁ מִדּוֹת בַּבִּכּוּרִים, הַבִּכּוּרִים, וְתוֹסֶפֶת הַבִּכּוּרִים, וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים, מִין בְּמִינוֹ. וְעִטּוּר הַבִּכּוּרִים, מִין בְּשֶׁאֵינוֹ מִינוֹ. תּוֹסֶפֶת הַבִּכּוּרִים נֶאֱכֶלֶת בְּטָהֳרָה, וּפְטוּרָה מִן הַדְּמַאי. וְעִטּוּר הַבִּכּוּרִים חַיָּב בַּדְּמַאי: \n",
+   "he": "רַבִּי שִׁמְעוֹן אוֹמֵר: שָׁלשׁ מִדּוֹת בַּבִּכּוּרִים: הַבִּכּוּרִים, וְתוֹסֶפֶת הַבִּכּוּרִים, וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינוֹ. וְעִטּוּר הַבִּכּוּרִים — מִין בְּשֶׁאֵינוֹ מִינוֹ. תּוֹסֶפֶת הַבִּכּוּרִים נֶאֱכֶלֶת בְּטַהֲרָה, וּפְטוּרָה מִן הַדְּמַאי; וְעִטּוּר הַבִּכּוּרִים חַיָּב בַּדְּמַאי.",
    "en": "Rabbi Shimon says: there are three elements in bikkurim: the bikkurim, the additions to the bikkurim, and the ornamentations of the bikkurim. The additions to the bikkurim must be of a like kind; But the ornamentations can be of a different kind. The additions to the bikkurim can only be eaten in purity, and are exempt from demai. But the ornamentations of the bikkurim are subject to demai."
   },
   {
-   "he": "אֵימָתַי אָמְרוּ תּוֹסֶפֶת הַבִּכּוּרִים כַּבִּכּוּרִים, בִּזְמַן שֶׁהִיא בָאָה מִן הָאָרֶץ. וְאִם אֵינָהּ בָּאָה מִן הָאָרֶץ, אֵינָהּ כַּבִּכּוּרִים: \n",
+   "he": "אֵימָתַי אָמְרוּ: תּוֹסֶפֶת הַבִּכּוּרִים כַּבִּכּוּרִים? בִּזְמַן שֶׁהִיא בָּאָה מִן הָאָרֶץ. וְאִם אֵינָהּ בָּאָה מִן הָאָרֶץ, אֵינָהּ כַּבִּכּוּרִים.",
    "en": "When did they say that the additions to the bikkurim are like bikkurim [themselves]? When they come from the land [of Israel]; but if they do not come from the land, they were not regarded as bikkurim [themselves]."
   },
   {
-   "he": "לְמָה אָמְרוּ הַבִּכּוּרִים כְּנִכְסֵי כֹהֵן, שֶׁהוּא קוֹנֶה מֵהֶם עֲבָדִים וְקַרְקָעוֹת וּבְהֵמָה טְמֵאָה, וּבַעַל חוֹב נוֹטְלָן בְּחוֹבוֹ, וְהָאִשָּׁה בִכְתֻבָּתָהּ, כְּסֵפֶר תּוֹרָה. וְרַבִּי יְהוּדָה אוֹמֵר, אֵין נוֹתְנִים אוֹתָם אֶלָּא לְחָבֵר בְּטוֹבָה. וַחֲכָמִים אוֹמְרִים, נוֹתְנִין אוֹתָם לְאַנְשֵׁי מִשְׁמָר, וְהֵם מְחַלְּקִין בֵּינֵיהֶם, כְּקָדְשֵׁי הַמִּקְדָּשׁ: \n",
+   "he": "לְמָה אָמְרוּ: הַבִּכּוּרִים כְּנִכְסֵי כֹהֵן? שֶׁהוּא קוֹנֶה מֵהֶם עֲבָדִים, וְקַרְקָעוֹת וּבְהֵמָה טְמֵאָה, וּבַעַל חוֹב נוֹטְלָן בְּחוֹבוֹ וְהָאִשָּׁה בִּכְתֻבָּתָהּ, כְּסֵפֶר תּוֹרָה. וְרַבִּי יְהוּדָה אוֹמֵר: אֵין נוֹתְנִים אוֹתָם אֶלָּא לְחָבֵר בְּטוֹבָה. וַחֲכָמִים אוֹמְרִים: נוֹתְנִין אוֹתָם לְאַנְשֵׁי מִשְׁמָר, וְהֵם מְחַלְּקִים בֵּינֵיהֶם, כְּקָדְשֵׁי הַמִּקְדָּשׁ.",
    "en": "In what respect did they say that bikkurim are the property of the priest? In that he can purchase with bikkurim slaves and land and unclean beasts, and a creditor [of his] may take them for his debt, and his wife for her ketubah. As may be done with a Torah scroll. Rabbi Judah says: bikkurim may be given only to [a priest that is] a haver (an associate) and as a favor. But the sages say: they are given to the men of the mishmar, and they divide them among themselves as [they do] with all other consecrated objects."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 A man may mark the first ripened fig, cluster or pomegranate in his field with a reed and declare it bikkurim, though Rabbi Shimon says he must name them again after plucking. Mishnah 2 The towns of a ma'amad gather in the main town and sleep in the open street, and in the morning the officer calls them to go up to Zion. Mishnayot 3–4 Near pilgrims bring fresh fruit, far ones dried, an ox with gilded horns leads them, a flute plays, and Temple officials and artisans greet them; even King Agrippas carries the basket to the Temple Court, where the Levites sing. Mishnayot 5–6 The birds on the baskets are burnt offerings and the rest go to the kohanim, and the owner recites the passage from Deuteronomy, which Rabbi Judah stops at 'Arami oved avi', with the basket waved by the kohen. Mishnayot 7–8 Originally each recited by himself and later all were prompted so that none be embarrassed, and the rich bring their bikkurim in silver and gold vessels while the poor bring wicker baskets that go to the kohanim. Mishnayot 9–12 Rabbi Shimon ben Nanas and Rabbi Akiva dispute what may adorn bikkurim, Rabbi Shimon distinguishes bikkurim, tosefet and itur, and bikkurim are the kohen's property, with Rabbi Judah and the sages disagreeing on to whom they are given.",
+  "topics": [
+   {
+    "term": "Designating bikkurim in the field",
+    "explanation": "A man could mark the first ripened fruit while still on the tree, tying it with a reed and declaring them bikkurim. The designation is valid even if the fruit is not yet ripe, because the fruit needs to be a fruit only when it is brought. Rabbi Shimon requires naming them again after they are plucked.",
+    "mishnah": 1,
+    "anchors": [
+     "קוֹשְׁרוֹ בְּגֶמִי וְאוֹמֵר: הֲרֵי אֵלּוּ בִּכּוּרִים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 3:1:1",
+     "quote": "בשעת הבאה בלבד יצטרך שיהיה פרי אבל בשעת הפרשה אפי' הן פגין"
+    }
+   },
+   {
+    "term": "Ma'amad",
+    "explanation": "Twenty-four groups of Israelites, matching the twenty-four priestly watches, stood by the offerings of the week with the kohanim and Levites. The people of a ma'amad's cities gathered in its main city before going up with their bikkurim.",
+    "mishnah": 2,
+    "anchors": [
+     "כָּל הָעֲיָרוֹת שֶׁבַּמַּעֲמָד מִתְכַּנְּסוֹת לָעִיר שֶׁל מַעֲמָד"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 3:2:1",
+     "quote": "עֶשְׂרִים וְאַרְבָּעָה מַעֲמָדוֹת הָיוּ בְיִשְׂרָאֵל, כְּנֶגֶד אַרְבָּעָה וְעֶשְׂרִים מִשְׁמְרוֹת כְּהֻנָּה"
+    }
+   },
+   {
+    "term": "Pachot, segenim and gizbarim",
+    "explanation": "The officials who went out to greet the pilgrims: the pachot and segenim are priestly deputies and the gizbarim are the treasurers who manage Temple property. They went out in numbers matching the number of arrivals.",
+    "mishnah": 3,
+    "anchors": [
+     "הַפַּחוֹת, הַסְּגָנִים וְהַגִּזְבָּרִים יוֹצְאִים לִקְרָאתָם"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 3:3:5",
+     "quote": "וגזברים הם הממונים על עסקי ההקדש ועל נכסיו"
+    }
+   },
+   {
+    "term": "The olive crown on the ox",
+    "explanation": "The ox that led the procession had gold-covered horns and an olive wreath on its head, and was later offered as a shelamim. The olive was chosen as the most beautiful of the seven species.",
+    "mishnah": 3,
+    "anchors": [
+     "וְהַשּׁוֹר הוֹלֵךְ לִפְנֵיהֶם, וְקַרְנָיו מְצֻפּוֹת זָהָב, וַעֲטָרָה שֶׁל זַיִת בְּרֹאשׁו"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 3:3:1",
+     "quote": "ולפי שאין באילנות נאה כמו הזית היו עושין העטרה מענפי הזית בלבד"
+    }
+   },
+   {
+    "term": "King Agrippas",
+    "explanation": "Agrippas was one of the last kings of the Second Temple period. The mishnah mentions him to show that even a king took the basket on his shoulder until the Temple Court.",
+    "mishnah": 4,
+    "anchors": [
+     "אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפו"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Bikkurim 3:4:2",
+     "quote": "ואגריפס המלך ממלכי בית שני בעל נפש גדולה ושררה רבה"
+    }
+   },
+   {
+    "term": "Tenufah (waving)",
+    "explanation": "The kohen waved the basket together with the owner while the owner held it by its rim. Bartenura brings a view in the Sifrei that two wavings are needed, one while reading and one after finishing.",
+    "mishnah": 6,
+    "anchors": [
+     "וְאוֹחֲזוֹ בְּשִׂפְתוֹתָיו, וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפו"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 3:6:4",
+     "quote": "וְתַנָּא דְסִפְרִי מַצְרִיךְ שְׁתֵּי תְנוּפוֹת, אַחַת בִּשְׁעַת הַקְּרִיאָה"
+    }
+   },
+   {
+    "term": "Makrin (reading to the owner)",
+    "explanation": "At first each person recited the passage himself and those who could not were prompted. After people stopped bringing out of shame, they decreed that everyone is prompted, based on the verse 'you shall answer'.",
+    "mishnah": 7,
+    "anchors": [
+     "מַקְרִין אוֹתוֹ. נִמְנְעוּ מִלְּהָבִיא, הִתְקִינוּ שֶׁיְּהוּ מַקְרִין אֶת מִי שֶׁיּוֹדֵעַ וְאֶת מִי שֶׁאֵינוֹ יוֹדֵע"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 3:7:2",
+     "quote": "וְאַסְמְכוּהָ אַקְּרָא דִּכְתִיב (דברים כו) וְעָנִיתָ וְאָמַרְתָּ, וְאֵין עֲנִיָּה אֶלָּא מִפִּי אַחֵר"
+    }
+   },
+   {
+    "term": "Tosefet and itur of bikkurim",
+    "explanation": "Tosefet is added fruit of the same kind as the bikkurim. Itur is fruit used to adorn the basket and make it beautiful. The mishnah gives Rabbi Shimon's rule that tosefet is like bikkurim, and itur is subject to demai.",
+    "mishnah": 10,
+    "anchors": [
+     "תוֹסֶפֶת הַבִּכּוּרִים, וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינו"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 3:10:2",
+     "quote": "בִּשְׁעַת לְקִיטַת הַבִּכּוּרִים מוֹסִיף עֲלֵיהֶם מִשְּׁאָר תְּאֵנִים אוֹ מִשְּׁאָר עֲנָבִים"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why must the bikkurim be called by name again after plucking?",
+    "pasuk": {
+     "text": "רַבִּי שִׁמְעוֹן אוֹמֵר: אַף עַל פִּי כֵן, חוֹזֵר וְקוֹרֵא אוֹתָם בִּכּוּרִים מֵאַחַר שֶׁיִּתָּלְשׁוּ מִן הַקַּרְקַע",
+     "ref": "Mishnah Bikkurim 3:1",
+     "label": "Mishnah Bikkurim 3:1"
+    },
+    "question": "Rabbi Shimon says that a man who designated bikkurim while they were still attached must designate them again once they are plucked. What is the source for requiring the fruit to be detached at that moment?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:1:4",
+      "era": "acharon",
+      "quote": "ואיני יודע היכי מפיק ליה מפרי דהא אף במחובר פרי הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura learns it from the verse: the fruit must be a 'fruit' at the time of bringing, so also at the time of designation, and that can only be when it is detached.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 3:1:3",
+        "quote": "דְּדָרֵישׁ וְלָקַחְתָּ מֵרֵאשִׁית כָּל פְּרִי הָאֲדָמָה, מַה בִּשְׁעַת הֲבָאָה פְּרִי, אַף בִּשְׁעַת הַפְרָשָׁה פְּרִי, דְּבִשְׁעַת קְרִיאַת שֵׁם צָרִיךְ שֶׁיִּהְיוּ הַפֵּרוֹת בְּתָלוּשׁ כְּמוֹ בִשְׁעַת הֲבָאָה"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh gives the same reasoning in the name of the earlier commentators: you only find it so if he names them while detached.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:1:1",
+        "quote": "ור\"ש סבר מה בשעת הבאה פרי אף בשעת הפרשה פרי ואי אתה מוצא כן אא\"כ קורא להם שם בתלוש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators ground a dispute of tannaim in the verse's wording.",
+    "mishnah": 1,
+    "anchors": [
+     "רַבִּי שִׁמְעוֹן אוֹמֵר: אַף עַל פִּי כֵן, חוֹזֵר וְקוֹרֵא אוֹתָם בִּכּוּרִים מֵאַחַר שֶׁיִּתָּלְשׁוּ מִן הַקַּרְקַע"
+    ]
+   },
+   {
+    "title": "Why does the mishnah stress that even King Agrippas carried the basket?",
+    "pasuk": {
+     "text": "אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפוֹ וְנִכְנָס, עַד שֶׁמַּגִּיעַ לָעֲזָרָה",
+     "ref": "Mishnah Bikkurim 3:4",
+     "label": "Mishnah Bikkurim 3:4"
+    },
+    "question": "Rambam calls Agrippas a man of great spirit and great authority, so his carrying the basket is remarkable. Lechem Shamayim is puzzled: other sources show him humble, and the law only requires the kohen to take the basket from his hand. What then does the mishnah teach?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Bikkurim 3:4:1-5",
+      "era": "acharon",
+      "quote": "ואני תמה על זה דבפ\"ז דסוטה [ד' מ\"א ע\"א] משמע שמלך כשר ובעל נפש שפלה היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: Agrippas was one of the kings of the Second Temple, a man of great spirit and great authority, and still he carried the basket.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Bikkurim 3:4:2",
+        "quote": "ואגריפס המלך ממלכי בית שני בעל נפש גדולה ושררה רבה"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: the mishnah comes to teach that a king may do this, and it is praiseworthy, because it is done for the honor of God.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Bikkurim 3:4:1-5",
+        "quote": "וקמ\"ל דלא תימא דאין המלך רשאי לנהוג כל כך תלות ראש בעצמו. (שצריך להיות אימתו מוטלת). בדבר שאינו חובה. להכי אשמעינן דשפיר עבד. ויכול לעשות כן ומשובח הוא כיון שעושה לכבוד המקום"
+       }
+      ]
+     }
+    ],
+    "why": "It shows two readings of why a king is named: his greatness, or the permission to humble himself in a mitzvah.",
+    "mishnah": 4,
+    "anchors": [
+     "אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפוֹ וְנִכְנָס, עַד שֶׁמַּגִּיעַ לָעֲזָרָה"
+    ]
+   },
+   {
+    "title": "What is 'what is in their hands' given to the kohanim?",
+    "pasuk": {
+     "text": "וּמַה שֶּׁבְּיָדָם נוֹתְנִים לַכֹּהֲנִים",
+     "ref": "Mishnah Bikkurim 3:5",
+     "label": "Mishnah Bikkurim 3:5"
+    },
+    "question": "The birds on the baskets are offered as burnt offerings, and 'what is in their hands' is given to the kohanim. Are these further birds carried in the hand, or is it the bikkurim themselves?",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Bikkurim 3:5:2",
+      "era": "rishon",
+      "quote": "רַמְבַּ\"ם פֵּרֵשׁ הַגּוֹזָלוֹת שֶׁהֵבִיאוּ בְיָדָם"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:5:1",
+      "era": "acharon",
+      "quote": "ולמאן דמפ' דשבידם היינו הסלים ק\"ק ממתניתין דבסמוך דקתני והסלים והבכורים ניתנין לכהנים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: birds that they brought in their hand, and did not hang behind the baskets, were given to the kohanim.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Bikkurim 3:5:1",
+        "quote": "ואותן שהיו מביאין בידיהם היו נותנים לכהנים"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura disagrees and explains it as the bikkurim that they brought in their hands.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 3:5:2",
+        "quote": "וְלִי נִרְאֶה וּמַה שֶּׁבְּיָדָם, הַבִּכּוּרִים שֶׁהֵבִיאוּ בְיָדָם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows a plain disagreement between Rambam and Bartenura on the text of the mishnah.",
+    "mishnah": 5,
+    "anchors": [
+     "וּמַה שֶּׁבְּיָדָם נוֹתְנִים לַכֹּהֲנִים"
+    ]
+   },
+   {
+    "title": "Where does Rabbi Judah stop the recitation, and what is the dispute?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר: עַד \"אֲרַמִּי אֹבֵד אָבִי",
+     "ref": "Mishnah Bikkurim 3:6",
+     "label": "Mishnah Bikkurim 3:6"
+    },
+    "question": "Rabbi Judah says the first recitation goes only until 'Arami oved avi'. But the verse itself says 'you shall answer and say: Arami oved avi'. What exactly do the first tanna and Rabbi Judah dispute?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:6:1",
+      "era": "acharon",
+      "quote": "ותימה גדול מהרמב\"ם ז\"ל שכתב בחבורו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: they do not dispute whether he reads 'Arami', but whether the hand of the kohen is with the owner's hand while he reads it.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:6:1",
+        "quote": "אלא דבהא פליגי אי הוי יד כהן עם הבעלים כשהוא קורא ארמי אי לא"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing Rash Sirilio: Rabbi Judah holds he pauses with the waving between 'Higadti hayom' and 'Arami oved avi', following the plain order of the verses.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:6:1",
+        "quote": "ור' יהודה סבר שמפסיק בתנופה בין הגדתי היום וגו' לארמי אובד אבי כפשט הפסוקים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators resolve a mishnah that seems to contradict the plain verse.",
+    "mishnah": 6,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר: עַד \"אֲרַמִּי אֹבֵד אָבִי"
+    ]
+   },
+   {
+    "title": "Is the kohen's hand under the owner's hand or under the basket?",
+    "pasuk": {
+     "text": "וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפו",
+     "ref": "Mishnah Bikkurim 3:6",
+     "label": "Mishnah Bikkurim 3:6"
+    },
+    "question": "'The priest places his hand beneath it and waves it.' Beneath the owner's hand, or beneath the basket? Tosafot Yom Tov notes that Bartenura seems to disagree with Rambam's own words in Hilkhot Ma'aseh HaKorbanot.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:6:2",
+      "era": "acharon",
+      "quote": "והיה קשה עלי לעשות מחלוקת ביניהם שהרמב\"ם בפ\"ח מהלכות מעשה הקרבנות כתב מניח ידו תחת יד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the basket was on the kohen's hand, and the owners held its lips above, not like those who say the kohen puts his hand under the owner's hand.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 3:6:2",
+        "quote": "וְשֶׁלֹּא כְדִבְרֵי הָאוֹמֵר כֹּהֵן מַנִּיחַ יָדוֹ תַּחַת יַד הַבְּעָלִים וּמֵנִיף"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov brings the Yerushalmi, which proves it is literally under the owner's hand.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:6:2",
+        "quote": "הביאו הירוש' דמוכח שתחת יד ממש"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh suggests the Tosafists mean: under the owner's hand, and both hold the rim of the basket.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:6:1",
+        "quote": "ושמא הם ז\"ל מפרשים וכהן מניח ידו תחתיו פי' תחת יד הבעלים ושניהם בשפתות הסל"
+       }
+      ]
+     }
+    ],
+    "why": "It is a case of Bartenura's own reading against the Rambam's other work.",
+    "mishnah": 6,
+    "anchors": [
+     "וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפו"
+    ]
+   },
+   {
+    "title": "Why were the poor not spared embarrassment with the baskets?",
+    "pasuk": {
+     "text": "וְהַסַּלִּים וְהַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים",
+     "ref": "Mishnah Bikkurim 3:8",
+     "label": "Mishnah Bikkurim 3:8"
+    },
+    "question": "According to Bartenura the baskets of the poor were given to the kohanim, while the silver and gold vessels of the rich were returned. Tosafot Yom Tov asks: do the poor not feel ashamed, and why did the sages not make a rule so the rich also use wicker baskets?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:8:2",
+      "era": "acharon",
+      "quote": "וקשיא לי דאי הכי עניים מתביישים ולמה לא תקנו כדרך שתקנו בנשים המתות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov answers: for the sake of the honor of the Temple and its servants they did not worry that the poor would be embarrassed.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:8:2",
+        "quote": "וי\"ל דמשום כבוד בית אלהינו ומשרתיו לא חשו על שיתביישו העניים"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim answers: on the contrary, it is an honor for the poor that the kohanim also acquire their baskets.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Bikkurim 3:8:1-3",
+        "quote": "אדרבה שבח הוא לעניים שהכהנים זוכים גם בסליהם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the sages weighed a poor man's dignity against the honor of the mitzvah.",
+    "mishnah": 8,
+    "anchors": [
+     "וְהַסַּלִּים וְהַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים"
+    ]
+   },
+   {
+    "title": "Which Rabbi Shimon is meant in the mishnah?",
+    "pasuk": {
+     "text": "וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינוֹ. וְעִטּוּר הַבִּכּוּרִים — מִין בְּשֶׁאֵינוֹ מִינו",
+     "ref": "Mishnah Bikkurim 3:10",
+     "label": "Mishnah Bikkurim 3:10"
+    },
+    "question": "Rabbi Shimon says the ornamentation is of a different kind. Is he Rabbi Shimon ben Nanas of the previous mishnah, or Rabbi Akiva's view, or a different Rabbi Shimon?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:10:1",
+      "era": "acharon",
+      "quote": "ולא ידעינן רבי שמעון כמאן סבירא ליה אי סבר כר' עקיבא אי סבר כבן ננס"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: Rabbi Shimon in the previous mishnah is also simply Rabbi Shimon, and we do not read 'ben Nanas'.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:10:1",
+        "quote": "אלא דרבי שמעון דלעיל נמי רבי שמעון סתמא הוא"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: it even includes fruit that are not of the seven species, according to Rabbi Shimon, who holds so above.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 3:10:4",
+        "quote": "וַאֲפִלּוּ בְּפֵרוֹת שֶׁאֵינָם מִשִּׁבְעַת הַמִּינִים לְדִבְרֵי רַבִּי שִׁמְעוֹן דִּסְבִירָא לֵיהּ כָּךְ לְעֵיל"
+       }
+      ]
+     }
+    ],
+    "why": "It connects two mishnayot and shows how the commentators settle a girsa on the basis of a dispute.",
+    "mishnah": 10,
+    "anchors": [
+     "וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינוֹ. וְעִטּוּר הַבִּכּוּרִים — מִין בְּשֶׁאֵינוֹ מִינו"
+    ]
+   },
+   {
+    "title": "What does 'does not come from the land' include?",
+    "pasuk": {
+     "text": "וְאִם אֵינָהּ בָּאָה מִן הָאָרֶץ, אֵינָהּ כַּבִּכּוּרִים",
+     "ref": "Mishnah Bikkurim 3:11",
+     "label": "Mishnah Bikkurim 3:11"
+    },
+    "question": "Bartenura offers two explanations of 'if the addition does not come from the land', one that learns from the ornamentation, which may come from outside Israel. Tosafot Yom Tov and the Rashash question the second. What is the right reading?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:11:1",
+      "era": "acharon",
+      "quote": "אבל הא דבעי למילף מיניה דהוא הדין לתוספת מלתא דתמיהא הוא"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Bikkurim 3:11:1",
+      "era": "acharon",
+      "quote": "ובתוי\"ט גמגם עליו דמנ\"ל הא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura, first: it means the addition was brought from beyond the Jordan.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 3:11:1",
+        "quote": "כְּגוֹן שֶׁהֵבִיאוּ הַתּוֹסֶפֶת מֵעֵבֶר לַיַּרְדֵּן"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: the bikkurim are brought from beyond the Jordan, and those are not from the land of Israel.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Bikkurim 3:11:1",
+        "quote": "שהבכורים מביאין אותם מעבר לירדן ואינם מא\"י"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators test the proof Bartenura brings against the structure of the mishnayot.",
+    "mishnah": 11,
+    "anchors": [
+     "וְאִם אֵינָהּ בָּאָה מִן הָאָרֶץ, אֵינָהּ כַּבִּכּוּרִים"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Bartenura",
+   "Melekhet Shelomoh",
+   "Lechem Shamayim",
+   "Rambam",
+   "Rashash"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א אדם יורד לשדהו, רואה תאנה, אשכול או רימון שבכרו, קושרו בגמי ואומר הרי אלו בכורים, ורבי שמעון אומר שחוזר וקורא להם שם אחרי שיתלשו. משנה ב אנשי העיירות שבמעמד מתכנסים לעיר המעמד ולנים ברחובה, ובבוקר קורא הממונה לעלות ציון. משניות ג-ד הקרובים מביאים לחים והרחוקים יבשים, השור הולך לפניהם בקרניים מצופות זהב, החליל מכה והנכבדים ובעלי האומניות יוצאים לקראתם, ואפילו אגריפס המלך נושא את הסל עד העזרה והלוויים אומרים שיר. משניות ה-ו הגוזלות שעל הסלים עולות והשאר לכהנים, והמביא קורא את הפרשה, ורבי יהודה אומר עד ארמי אובד אבי, והכהן מניף את הסל. משניות ז-ח בראשונה כל אחד קרא בעצמו ואחר כך מקרין לכולם, והעשירים מביאים בקלתות כסף וזהב והעניים בסלי נצרים הניתנים לכהנים. משניות ט-יב רבי שמעון בן ננס ורבי עקיבא נחלקו במה מעטרים, רבי שמעון מחלק בין בכורים תוספת ועיטור, והבכורים נכסי כהן ורבי יהודה והחכמים נחלקו למי נותנים אותם.",
+  "topics": [
+   {
+    "term": "הפרשת בכורים בשדה",
+    "explanation": "אדם יכול לסמן את הפרי הראשון שבכר כשהוא עדיין באילן, לקשרו בגמי ולומר שהם בכורים. ההפרשה תקפה גם אם הפרי עדיין לא בשל, כי רק בשעת ההבאה צריך שיהיה פרי. רבי שמעון דורש לקרוא להם שם שוב אחרי התלישה.",
+    "mishnah": 1,
+    "anchors": [
+     "קוֹשְׁרוֹ בְּגֶמִי וְאוֹמֵר: הֲרֵי אֵלּוּ בִּכּוּרִים"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 3:1:1",
+     "quote": "בשעת הבאה בלבד יצטרך שיהיה פרי אבל בשעת הפרשה אפי' הן פגין"
+    }
+   },
+   {
+    "term": "מעמד",
+    "explanation": "עשרים וארבע קבוצות של ישראלים, כנגד עשרים וארבע משמרות הכהונה, עמדו על הקרבן של אותו שבוע עם הכהנים והלוויים. אנשי עיירות המעמד התכנסו בעיר המעמד לפני העלייה עם הבכורים.",
+    "mishnah": 2,
+    "anchors": [
+     "כָּל הָעֲיָרוֹת שֶׁבַּמַּעֲמָד מִתְכַּנְּסוֹת לָעִיר שֶׁל מַעֲמָד"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 3:2:1",
+     "quote": "עֶשְׂרִים וְאַרְבָּעָה מַעֲמָדוֹת הָיוּ בְיִשְׂרָאֵל, כְּנֶגֶד אַרְבָּעָה וְעֶשְׂרִים מִשְׁמְרוֹת כְּהֻנָּה"
+    }
+   },
+   {
+    "term": "הפחות, הסגנים והגזברים",
+    "explanation": "הנכבדים שיצאו לקראת העולים: הפחות והסגנים הם סגני הכהנים, והגזברים הם הממונים על נכסי ההקדש. הם יצאו במספר לפי מספר הנכנסים.",
+    "mishnah": 3,
+    "anchors": [
+     "הַפַּחוֹת, הַסְּגָנִים וְהַגִּזְבָּרִים יוֹצְאִים לִקְרָאתָם"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 3:3:5",
+     "quote": "וגזברים הם הממונים על עסקי ההקדש ועל נכסיו"
+    }
+   },
+   {
+    "term": "עטרת הזית על השור",
+    "explanation": "השור שהלך בראש התהלוכה היו קרניו מצופות זהב ועטרה של זית בראשו, ואחר כך הוקרב שלמים. הזית נבחר כנאה שבשבעת המינים.",
+    "mishnah": 3,
+    "anchors": [
+     "וְהַשּׁוֹר הוֹלֵךְ לִפְנֵיהֶם, וְקַרְנָיו מְצֻפּוֹת זָהָב, וַעֲטָרָה שֶׁל זַיִת בְּרֹאשׁו"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 3:3:1",
+     "quote": "ולפי שאין באילנות נאה כמו הזית היו עושין העטרה מענפי הזית בלבד"
+    }
+   },
+   {
+    "term": "אגריפס המלך",
+    "explanation": "אגריפס היה מאחרוני מלכי בית שני. המשנה מזכירה אותו כדי להראות שאפילו מלך נשא את הסל על כתפו עד העזרה.",
+    "mishnah": 4,
+    "anchors": [
+     "אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפו"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Bikkurim 3:4:2",
+     "quote": "ואגריפס המלך ממלכי בית שני בעל נפש גדולה ושררה רבה"
+    }
+   },
+   {
+    "term": "תנופה",
+    "explanation": "הכהן הניף את הסל עם הבעלים כשהבעלים אוחזים בשפתותיו. הברטנורא מביא שבספרי נדרשות שתי תנופות, אחת בשעת הקריאה ואחת אחריה.",
+    "mishnah": 6,
+    "anchors": [
+     "וְאוֹחֲזוֹ בְּשִׂפְתוֹתָיו, וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפו"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 3:6:4",
+     "quote": "וְתַנָּא דְסִפְרִי מַצְרִיךְ שְׁתֵּי תְנוּפוֹת, אַחַת בִּשְׁעַת הַקְּרִיאָה"
+    }
+   },
+   {
+    "term": "מקרין",
+    "explanation": "בתחילה כל אחד קרא בעצמו ומי שלא ידע הוקרא לו. אחרי שנמנעו מלהביא מפני הבושה, התקינו שמקרין לכל אחד, וסמכו על הפסוק \"וענית\".",
+    "mishnah": 7,
+    "anchors": [
+     "מַקְרִין אוֹתוֹ. נִמְנְעוּ מִלְּהָבִיא, הִתְקִינוּ שֶׁיְּהוּ מַקְרִין אֶת מִי שֶׁיּוֹדֵעַ וְאֶת מִי שֶׁאֵינוֹ יוֹדֵע"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 3:7:2",
+     "quote": "וְאַסְמְכוּהָ אַקְּרָא דִּכְתִיב (דברים כו) וְעָנִיתָ וְאָמַרְתָּ, וְאֵין עֲנִיָּה אֶלָּא מִפִּי אַחֵר"
+    }
+   },
+   {
+    "term": "תוספת ועיטור הבכורים",
+    "explanation": "תוספת היא פרי מאותו מין שמוסיפים על הבכורים. עיטור הוא פרי שמקיפים בו את הסל להדרו. המשנה מביאה את דברי רבי שמעון שתוספת כבכורים ועיטור חייב בדמאי.",
+    "mishnah": 10,
+    "anchors": [
+     "תוֹסֶפֶת הַבִּכּוּרִים, וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינו"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 3:10:2",
+     "quote": "בִּשְׁעַת לְקִיטַת הַבִּכּוּרִים מוֹסִיף עֲלֵיהֶם מִשְּׁאָר תְּאֵנִים אוֹ מִשְּׁאָר עֲנָבִים"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מדוע חוזר וקורא שם לבכורים אחרי התלישה?",
+    "pasuk": {
+     "text": "רַבִּי שִׁמְעוֹן אוֹמֵר: אַף עַל פִּי כֵן, חוֹזֵר וְקוֹרֵא אוֹתָם בִּכּוּרִים מֵאַחַר שֶׁיִּתָּלְשׁוּ מִן הַקַּרְקַע",
+     "ref": "Mishnah Bikkurim 3:1",
+     "label": "משנה ביכורים ג, 1"
+    },
+    "question": "רבי שמעון אומר שמי שהפריש בכורים כשהם עדיין מחוברים חוזר וקורא להם שם אחרי שנתלשו. מהיכן לומדים שבשעת ההפרשה צריכים הפירות להיות תלושים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:1:4",
+      "era": "acharon",
+      "quote": "ואיני יודע היכי מפיק ליה מפרי דהא אף במחובר פרי הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא לומד זאת מן הפסוק: כשם שבשעת ההבאה הוא פרי כך בשעת ההפרשה, וזה רק כשהוא תלוש.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 3:1:3",
+        "quote": "דְּדָרֵישׁ וְלָקַחְתָּ מֵרֵאשִׁית כָּל פְּרִי הָאֲדָמָה, מַה בִּשְׁעַת הֲבָאָה פְּרִי, אַף בִּשְׁעַת הַפְרָשָׁה פְּרִי, דְּבִשְׁעַת קְרִיאַת שֵׁם צָרִיךְ שֶׁיִּהְיוּ הַפֵּרוֹת בְּתָלוּשׁ כְּמוֹ בִשְׁעַת הֲבָאָה"
+       }
+      ]
+     },
+     {
+      "text": "המלאכת שלמה מביא טעם זה: אי אתה מוצא כן אלא אם קורא להם שם בתלוש.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:1:1",
+        "quote": "ור\"ש סבר מה בשעת הבאה פרי אף בשעת הפרשה פרי ואי אתה מוצא כן אא\"כ קורא להם שם בתלוש"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים מעגנים מחלוקת תנאים בלשון הפסוק.",
+    "mishnah": 1,
+    "anchors": [
+     "רַבִּי שִׁמְעוֹן אוֹמֵר: אַף עַל פִּי כֵן, חוֹזֵר וְקוֹרֵא אוֹתָם בִּכּוּרִים מֵאַחַר שֶׁיִּתָּלְשׁוּ מִן הַקַּרְקַע"
+    ]
+   },
+   {
+    "title": "מדוע מדגישה המשנה שאפילו אגריפס המלך נשא את הסל?",
+    "pasuk": {
+     "text": "אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפוֹ וְנִכְנָס, עַד שֶׁמַּגִּיעַ לָעֲזָרָה",
+     "ref": "Mishnah Bikkurim 3:4",
+     "label": "משנה ביכורים ג, 4"
+    },
+    "question": "הרמב\"ם מתאר את אגריפס כבעל נפש גדולה ושררה רבה, ולכן נשיאת הסל מפליאה. בעל לחם שמים תמה: ממקורות אחרים נראה שהיה שפל רוח, וההלכה דורשת רק שהכהן יקח את הסל מידו. מה אפוא באה המשנה ללמד?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Bikkurim 3:4:1-5",
+      "era": "acharon",
+      "quote": "ואני תמה על זה דבפ\"ז דסוטה [ד' מ\"א ע\"א] משמע שמלך כשר ובעל נפש שפלה היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: אגריפס היה ממלכי בית שני, בעל נפש גדולה ושררה רבה, ובכל זאת נשא את הסל.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Bikkurim 3:4:2",
+        "quote": "ואגריפס המלך ממלכי בית שני בעל נפש גדולה ושררה רבה"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: המשנה מלמדת שהמלך רשאי לנהוג כך, ושבח הוא לו, שהרי עושה לכבוד המקום.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Bikkurim 3:4:1-5",
+        "quote": "וקמ\"ל דלא תימא דאין המלך רשאי לנהוג כל כך תלות ראש בעצמו. (שצריך להיות אימתו מוטלת). בדבר שאינו חובה. להכי אשמעינן דשפיר עבד. ויכול לעשות כן ומשובח הוא כיון שעושה לכבוד המקום"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שני הסברים להזכרת המלך: גדלותו, או ההיתר להשפיל עצמו במצווה.",
+    "mishnah": 4,
+    "anchors": [
+     "אֲפִלּוּ אַגְרִפַּס הַמֶּלֶךְ נוֹטֵל הַסַּל עַל כְּתֵפוֹ וְנִכְנָס, עַד שֶׁמַּגִּיעַ לָעֲזָרָה"
+    ]
+   },
+   {
+    "title": "מהו \"מה שבידם\" הניתן לכהנים?",
+    "pasuk": {
+     "text": "וּמַה שֶּׁבְּיָדָם נוֹתְנִים לַכֹּהֲנִים",
+     "ref": "Mishnah Bikkurim 3:5",
+     "label": "משנה ביכורים ג, 5"
+    },
+    "question": "הגוזלות שעל גבי הסלים עולות, ו\"מה שבידם\" ניתן לכהנים. האם אלה גוזלות נוספות שבידם, או הבכורים עצמם?",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Bikkurim 3:5:2",
+      "era": "rishon",
+      "quote": "רַמְבַּ\"ם פֵּרֵשׁ הַגּוֹזָלוֹת שֶׁהֵבִיאוּ בְיָדָם"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:5:1",
+      "era": "acharon",
+      "quote": "ולמאן דמפ' דשבידם היינו הסלים ק\"ק ממתניתין דבסמוך דקתני והסלים והבכורים ניתנין לכהנים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: הגוזלות שהביאו בידיהם ולא תלו אחורי הסלים נתנו לכהנים.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Bikkurim 3:5:1",
+        "quote": "ואותן שהיו מביאין בידיהם היו נותנים לכהנים"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא חולק ומפרש שהכוונה לבכורים שהביאו בידיהם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 3:5:2",
+        "quote": "וְלִי נִרְאֶה וּמַה שֶּׁבְּיָדָם, הַבִּכּוּרִים שֶׁהֵבִיאוּ בְיָדָם"
+       }
+      ]
+     }
+    ],
+    "why": "מראה מחלוקת ישירה בין הרמב\"ם לברטנורא בפירוש המשנה.",
+    "mishnah": 5,
+    "anchors": [
+     "וּמַה שֶּׁבְּיָדָם נוֹתְנִים לַכֹּהֲנִים"
+    ]
+   },
+   {
+    "title": "היכן עוצר רבי יהודה את הקריאה, ובמה נחלקו?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר: עַד \"אֲרַמִּי אֹבֵד אָבִי",
+     "ref": "Mishnah Bikkurim 3:6",
+     "label": "משנה ביכורים ג, 6"
+    },
+    "question": "רבי יהודה אומר שהקריאה הראשונה היא עד \"ארמי אובד אבי\". אך הפסוק עצמו אומר \"וענית ואמרת ארמי אובד אבי\". במה אפוא נחלקו התנא הראשון ורבי יהודה?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:6:1",
+      "era": "acharon",
+      "quote": "ותימה גדול מהרמב\"ם ז\"ל שכתב בחבורו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב: אינם נחלקים אם קורא \"ארמי\", אלא אם יד הכהן עם יד הבעלים כשהוא קורא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:6:1",
+        "quote": "אלא דבהא פליגי אי הוי יד כהן עם הבעלים כשהוא קורא ארמי אי לא"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, בשם הר\"ש שירילי\"ו: לרבי יהודה מפסיק בתנופה בין \"הגדתי היום\" ל\"ארמי אובד אבי\", כפשט הפסוקים.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:6:1",
+        "quote": "ור' יהודה סבר שמפסיק בתנופה בין הגדתי היום וגו' לארמי אובד אבי כפשט הפסוקים"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים מיישבים משנה שנראית כסותרת את הפסוק.",
+    "mishnah": 6,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר: עַד \"אֲרַמִּי אֹבֵד אָבִי"
+    ]
+   },
+   {
+    "title": "האם יד הכהן תחת יד הבעלים או תחת הסל?",
+    "pasuk": {
+     "text": "וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפו",
+     "ref": "Mishnah Bikkurim 3:6",
+     "label": "משנה ביכורים ג, 6"
+    },
+    "question": "\"וכהן מניח ידו תחתיו ומניפו\". האם תחת יד הבעלים או תחת הסל? התוספות יום טוב מעיר שהברטנורא נראה חולק על דברי הרמב\"ם עצמו בהלכות מעשה הקרבנות.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:6:2",
+      "era": "acharon",
+      "quote": "והיה קשה עלי לעשות מחלוקת ביניהם שהרמב\"ם בפ\"ח מהלכות מעשה הקרבנות כתב מניח ידו תחת יד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: הסל היה על יד הכהן והבעלים אוחזים בשפתותיו למעלה, ושלא כדברי האומר שהכהן מניח ידו תחת יד הבעלים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 3:6:2",
+        "quote": "וְשֶׁלֹּא כְדִבְרֵי הָאוֹמֵר כֹּהֵן מַנִּיחַ יָדוֹ תַּחַת יַד הַבְּעָלִים וּמֵנִיף"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מביא את הירושלמי שמוכח ממנו שהוא תחת היד ממש.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:6:2",
+        "quote": "הביאו הירוש' דמוכח שתחת יד ממש"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מציע שהתוספות מפרשים: תחת יד הבעלים, ושניהם בשפתות הסל.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:6:1",
+        "quote": "ושמא הם ז\"ל מפרשים וכהן מניח ידו תחתיו פי' תחת יד הבעלים ושניהם בשפתות הסל"
+       }
+      ]
+     }
+    ],
+    "why": "זו דוגמה לפירוש הברטנורא מול דבריו של הרמב\"ם בחיבור אחר.",
+    "mishnah": 6,
+    "anchors": [
+     "וְכֹהֵן מַנִּיחַ יָדוֹ תַּחְתָּיו וּמְנִיפו"
+    ]
+   },
+   {
+    "title": "מדוע לא חסכו מהעניים את הבושה בעניין הסלים?",
+    "pasuk": {
+     "text": "וְהַסַּלִּים וְהַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים",
+     "ref": "Mishnah Bikkurim 3:8",
+     "label": "משנה ביכורים ג, 8"
+    },
+    "question": "לפי הברטנורא סלי העניים ניתנים לכהנים וקלתות העשירים מוחזרות. התוספות יום טוב שואל: האם העניים אינם מתביישים, ולמה לא תקנו שגם העשירים יביאו בסלי נצרים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:8:2",
+      "era": "acharon",
+      "quote": "וקשיא לי דאי הכי עניים מתביישים ולמה לא תקנו כדרך שתקנו בנשים המתות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב עונה: מפני כבוד בית אלהינו ומשרתיו לא חששו שיתביישו העניים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:8:2",
+        "quote": "וי\"ל דמשום כבוד בית אלהינו ומשרתיו לא חשו על שיתביישו העניים"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים עונה: להפך, שבח הוא לעניים שהכהנים זוכים גם בסליהם.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Bikkurim 3:8:1-3",
+        "quote": "אדרבה שבח הוא לעניים שהכהנים זוכים גם בסליהם"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד שקלו חכמים את כבוד העני מול הידור המצווה.",
+    "mishnah": 8,
+    "anchors": [
+     "וְהַסַּלִּים וְהַבִּכּוּרִים נִתָּנִין לַכֹּהֲנִים"
+    ]
+   },
+   {
+    "title": "איזה רבי שמעון נזכר במשנה?",
+    "pasuk": {
+     "text": "וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינוֹ. וְעִטּוּר הַבִּכּוּרִים — מִין בְּשֶׁאֵינוֹ מִינו",
+     "ref": "Mishnah Bikkurim 3:10",
+     "label": "משנה ביכורים ג, 10"
+    },
+    "question": "רבי שמעון אומר שהעיטור הוא מין בשאינו מינו. האם הוא רבי שמעון בן ננס שבמשנה הקודמת, או כדעת רבי עקיבא, או רבי שמעון אחר?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 3:10:1",
+      "era": "acharon",
+      "quote": "ולא ידעינן רבי שמעון כמאן סבירא ליה אי סבר כר' עקיבא אי סבר כבן ננס"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב: גם רבי שמעון שבמשנה הקודמת הוא רבי שמעון סתם, ואיננו גורסים \"בן ננס\".",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:10:1",
+        "quote": "אלא דרבי שמעון דלעיל נמי רבי שמעון סתמא הוא"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: אפילו בפירות שאינם משבעת המינים לדברי רבי שמעון שסובר כך לעיל.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 3:10:4",
+        "quote": "וַאֲפִלּוּ בְּפֵרוֹת שֶׁאֵינָם מִשִּׁבְעַת הַמִּינִים לְדִבְרֵי רַבִּי שִׁמְעוֹן דִּסְבִירָא לֵיהּ כָּךְ לְעֵיל"
+       }
+      ]
+     }
+    ],
+    "why": "מקשר בין שתי משניות ומראה כיצד המפרשים מכריעים בגרסה לפי המחלוקת.",
+    "mishnah": 10,
+    "anchors": [
+     "וְעִטּוּר הַבִּכּוּרִים. תּוֹסֶפֶת הַבִּכּוּרִים — מִין בְּמִינוֹ. וְעִטּוּר הַבִּכּוּרִים — מִין בְּשֶׁאֵינוֹ מִינו"
+    ]
+   },
+   {
+    "title": "מה כולל \"אינה באה מן הארץ\"?",
+    "pasuk": {
+     "text": "וְאִם אֵינָהּ בָּאָה מִן הָאָרֶץ, אֵינָהּ כַּבִּכּוּרִים",
+     "ref": "Mishnah Bikkurim 3:11",
+     "label": "משנה ביכורים ג, 11"
+    },
+    "question": "הברטנורא נותן שני פירושים ל\"אם אינה באה מן הארץ\", ואחד מהם לומד מן העיטור שיכול לבוא מחוץ לארץ. התוספות יום טוב והרש\"ש מקשים על הפירוש השני. מהו הפירוש הנכון?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Bikkurim 3:11:1",
+      "era": "acharon",
+      "quote": "אבל הא דבעי למילף מיניה דהוא הדין לתוספת מלתא דתמיהא הוא"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Bikkurim 3:11:1",
+      "era": "acharon",
+      "quote": "ובתוי\"ט גמגם עליו דמנ\"ל הא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא, ראשון: הכוונה שהביאו את התוספת מעבר לירדן.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 3:11:1",
+        "quote": "כְּגוֹן שֶׁהֵבִיאוּ הַתּוֹסֶפֶת מֵעֵבֶר לַיַּרְדֵּן"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: מביאים בכורים מעבר לירדן, ואינם מארץ ישראל.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Bikkurim 3:11:1",
+        "quote": "שהבכורים מביאין אותם מעבר לירדן ואינם מא\"י"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים בודקים את ההוכחה שמביא הברטנורא מול מבנה המשניות.",
+    "mishnah": 11,
+    "anchors": [
+     "וְאִם אֵינָהּ בָּאָה מִן הָאָרֶץ, אֵינָהּ כַּבִּכּוּרִים"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "ברטנורא",
+   "מלאכת שלמה",
+   "לחם שמים",
+   "רמב\"ם",
+   "רש\"ש"
+  ]
+ }
 }
