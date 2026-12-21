@@ -1,27 +1,928 @@
 {
+ "date": "2026-12-21",
+ "hebrew_date": {
+  "hebrew": "י״א בְּטֵבֵת תשפ״ז",
+  "english": "11 Tevet 5787"
+ },
  "masechet": "bikkurim",
  "perek": 4,
  "ref": "Mishnah Bikkurim 4",
  "mishnayot": [
   {
-   "he": "אַנְדְּרוֹגִינוֹס יֵשׁ בּוֹ דְּרָכִים שָׁוֶה לַאֲנָשִׁים, וְיֵשׁ בּוֹ דְּרָכִים שָׁוֶה לַנָּשִׁים, וְיֵשׁ בּוֹ דְּרָכִים שָׁוֶה לַאֲנָשִׁים וְנָשִׁים, וְיֵשׁ בּוֹ דְּרָכִים אֵינוֹ שָׁוֶה לֹא לַאֲנָשִׁים וְלֹא לַנָּשִׁים:",
+   "he": "אַנְדְּרוֹגִינוֹס, יֶשׁ בּוֹ דְּרָכִים שָׁוֶה לָאֲנָשִׁים; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַנָּשִׁים; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לָאֲנָשִׁים וְלַנָּשִׁים; וְיֶשׁ בּוֹ דְּרָכִים אֵינוֹ שָׁוֶה לֹא לָאֲנָשִׁים וְלֹא לַנָּשִׁים.",
    "en": "The hermaphrodite is in some ways like men, and in other ways like women. In other ways he is like men and women, and in others he is like neither men nor women."
   },
   {
-   "he": "כֵּיצַד שָׁוֶה לַאֲנָשִׁים: מְטַמֵּא בְּלֹבֶן כַּאֲנָשִׁים, וְזוֹקֵק לְיִבּוּם כַּאֲנָשִׁים, וּמִתְעַטֵּף וּמִסְתַּפֵּר כַּאֲנָשִׁים, וְנוֹשֵׂא אֲבָל לֹא נִשָּׂא כַּאֲנָשִׁים, וְחַיָּב בְּכָל מִצְוֹת הָאֲמוּרוֹת בַּתּוֹרָה כַּאֲנָשִׁים:",
+   "he": "כֵּיצַד שָׁוֶה לָאֲנָשִׁים? מְטַמֵּא בְּלֹבֶן כָּאֲנָשִׁים, וּמִתְעַטֵּף כָּאֲנָשִׁים, וְנוֹשֵׂא אֲבָל לֹא נִשָּׂא כָּאֲנָשִׁים, וְאִמּוֹ יוֹשֶׁבֶת עָלָיו בְּדַם טֹהַר כָּאֲנָשִׁים, וְאֵינוֹ מִתְיַחֵד עִם הַנָּשִׁים כָּאֲנָשִׁים, וְאֵינוֹ נִזּוֹן עִם הַבָּנוֹת כָּאֲנָשִׁים, וְעוֹבֵר עַל בַּל תַּקִּיף וּבַל תַּשְׁחִית וּבַל תִּטַּמֵּא לְמֵתִים כָּאֲנָשִׁים, וְחַיָּב בְּכָל הַמִּצְוֹת הָאֲמוּרוֹת בַּתּוֹרָה כָּאֲנָשִׁים.",
    "en": "In what ways is he like men? He causes impurity with white discharge, like men; He dresses like men; He can take a wife but not be taken as a wife, like men. [When he is born] his mother counts the blood of purification, like men; He may not be secluded with women, like men. He is not maintained with the daughters, like men; He transgresses the law of: “You shall not round” (Leviticus 19:2 and “You shall not defile for the dead,” (Leviticus 21:1) like men; And he must perform all the commandments of the Torah, like men."
   },
   {
-   "he": "כֵּיצַד שָׁוֶה לַנָּשִׁים: מְטַמֵּא בְּאֹדֶם כַּנָּשִׁים, וְאֵינוֹ מִתְיַחֵד עִם הָאֲנָשִׁים כַּנָּשִׁים, וְאֵינוֹ עוֹבֵר עַל \"בַּל תַּקִּיף\" וְלֹא עַל \"בַּל תַּשְׁחִית\" וְלֹא עַל \"בַּל תְּטַמֵּא לַמֵּתִים\" כַּנָּשִׁים, וּפָסוּל מִן הָעֵדוּת כַּנָּשִׁים, וְאֵינוֹ נִבְעַל בַּעֲבֵירָה כַּנָּשִׁים, וְנִפְסַל מִן הַכְּהֻנָּה כַּנָּשִׁים:",
+   "he": "כֵּיצַד שָׁוֶה לַנָּשִׁים? מְטַמֵּא בְּאֹדֶם כַּנָּשִׁים, וְאֵינוֹ מִתְיַחֵד עִם הָאֲנָשִׁים כַּנָּשִׁים, וְאֵינוֹ זוֹקֵק לְיִבּוּם כַּנָּשִׁים, וְאֵינוֹ חוֹלֵק עִם הַבָּנִים כַּנָּשִׁים, וְאֵין אוֹכֵל בְּקָדְשֵׁי הַמִּקְדָּשׁ כַּנָּשִׁים, וְאִמּוֹ יוֹשֶׁבֶת עָלָיו בְּדַם טָמֵא כַּנָּשִׁים, וּפָסוּל מִן הָעֵדוּת כַּנָּשִׁים, וְאִם נִבְעַל בַּעֲבֵרָה נִפְסַל מִן הַתְּרוּמָה כַּנָּשִׁים.",
    "en": "And in what ways is he like women? He causes impurity with red discharge, like women; And he must not be secluded with men, like women; And he doesn’t make his brother’s wife liable for yibbum (levirate marriage); And he does not share [in the inheritance] with the sons, like women; And he cannot eat most holy sacrifices, like women. At his birth his mother counts the blood of her impurity like [they do when they give birth to a] girl; And he is disqualified from being a witness, like women. If he had illicit intercourse, he is disqualified from eating terumah, like women."
   },
   {
-   "he": "כֵּיצַד שָׁוֶה לַאֲנָשִׁים וְלַנָּשִׁים: חַיָּבִים עַל מַכָּתוֹ וְעַל קִלְלָתוֹ כַּאֲנָשִׁים וְכַנָּשִׁים, וְהַהוֹרְגוֹ שׁוֹגֵג גּוֹלֶה וּמֵזִיד נֶהֱרַג כַּאֲנָשִׁים וְנָשִׁים, וְיוֹשֶׁבֶת עָלָיו דָּם טָמֵא וְדָם טָהוֹר כַּאֲנָשִׁים וְכַנָּשִׁים, וְחוֹלֵק בְּקָדְשֵׁי קֳדָשִׁים כַּאֲנָשִׁים וְכַנָּשִׁים, וְנוֹחֵל לְכָל הַנְּחָלוֹת כַּאֲנָשִׁים וְכַנָּשִׁים, וְאִם אָמַר \"הֲרֵינִי נָזִיר שֶׁזֶּה אִישׁ וְאִשָּׁה\" הֲרֵי זֶה נָזִיר:",
+   "he": "כֵּיצַד שָׁוֶה לָאֲנָשִׁים וְלַנָּשִׁים? חַיָּבִים עַל מַכָּתוֹ וְקִלְלָתוֹ כָּאֲנָשִׁים וְכַנָּשִׁים, וְהַהוֹרְגוֹ שׁוֹגֵג גּוֹלֶה, וּמֵזִיד נֶהֱרָג, כָּאֲנָשִׁים וְכַנָּשִׁים, וְאִמּוֹ מְבִיאָה עָלָיו קָרְבָּן כָּאֲנָשִׁים וְכַנָּשִׁים, וְאוֹכֵל בְּקָדְשֵׁי הַגְּבוּל כָּאֲנָשִׁים וְכַנָּשִׁים, וְנוֹחֵל לְכָל הַנְּחָלוֹת כָּאֲנָשִׁים וְכַנָּשִׁים.",
    "en": "In what ways is he like both men and women? One who strikes him or curses him is liable, as in the case of men and women; One who unwittingly kills him must go into exile, and if on purpose, then [the slayer] receives the death penalty, as in the case of men and women. His mother must [at his birth] bring an offering, as in the case of men and women. He may eat holy things that are eaten outside of the Temple; And he may inherit any inheritance, as in the case of men and women."
   },
   {
-   "he": "כֵּיצַד אֵינוֹ שָׁוֶה לֹא לַאֲנָשִׁים וְלֹא לַנָּשִׁים: אֵין חַיָּבִים לֹא עַל מַכָּתוֹ וְלֹא עַל קִלְלָתוֹ לֹא כַּאֲנָשִׁים וְלֹא כַּנָּשִׁים, וְאֵינוֹ נֶעֱרָךְ לֹא כַּאֲנָשִׁים וְלֹא כַּנָּשִׁים, וְאִם אָמַר \"הֲרֵינִי נָזִיר שֶׁזֶּה לֹא אִישׁ וְלֹא אִשָּׁה\" אֵינוֹ נָזִיר. רַבִּי מֵאִיר אוֹמֵר: אַנְדְּרוֹגִינוֹס בְּרִיָּה בִּפְנֵי עַצְמָהּ הוּא וְלֹא יָכְלוּ חֲכָמִים לְהַכְרִיעַ עָלָיו אִם הוּא אִישׁ אוֹ אִשָּׁה. אֲבָל טֻמְטוּם אֵינוֹ כֵּן, פְּעָמִים שֶׁהוּא אִישׁ פְּעָמִים שֶׁהוּא אִשָּׁה:",
+   "he": "כֵּיצַד אֵינוֹ שָׁוֶה לֹא לָאֲנָשִׁים וְלֹא לַנָּשִׁים? אֵין שׂוֹרְפִין תְּרוּמָה עַל טֻמְאַת זִיבָתוֹ, וְאֵין חַיָּבִין עָלָיו עַל בִּיאַת מִקְדָּשׁ, לֹא כָּאֲנָשִׁים וְלֹא כַּנָּשִׁים, וְאֵין נִמְכָּר בְּעֶבֶד עִבְרִי לֹא כָּאֲנָשִׁים וְלֹא כַּנָּשִׁים, וְאֵינוֹ נֶעֱרָךְ לֹא כָּאֲנָשִׁים וְלֹא כַּנָּשִׁים, וְאִם אָמַר הֲרֵינִי נָזִיר שֶׁזֶּה לֹא אִישׁ וְלֹא אִשָּׁה, נָזִיר. רַבִּי יוֹסֵי אוֹמֵר: אַנְדְּרוֹגִינוֹס בְּרִיָּה בִּפְנֵי עַצְמָהּ הוּא, וְלֹא יָכְלוּ חֲכָמִים לְהַכְרִיעַ עָלָיו אִם הוּא אִישׁ אוֹ אִשָּׁה. אֲבָל טֻמְטוּם אֵינוֹ כֵן, פְּעָמִים שֶׁהוּא אִישׁ, פְּעָמִים שֶׁהוּא אִשָּׁה.",
    "en": "And in what is he different from both men and women? One does not burn terumah if it came into contact with his discharge, Neither is he liable for entering the temple while impure, unlike men or women. He must not be sold as a Hebrew slave, unlike men or women. He cannot be evaluated, unlike men or women. If one says: “I will be a nazirite, if he is neither a man nor a woman,” then he becomes a nazirite. Rabbi Yose says: the hermaphrodite is a unique creature, and the sages could not decide about him. But this is not so with a tumtum (one of doubtful), for sometimes he is a man and sometimes he is a woman."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 The hermaphrodite (androginos) is like men in some ways, like women in others, like both in others, and like neither in others. Mishnah 2 He is like men in impurity through a white discharge, in dress, in marrying but not being married, in his mother's pure-blood days, in seclusion, in food, in the laws of the head and beard, and in all the commandments. Mishnah 3 He is like women in impurity through red blood, in seclusion with men, yibbum, inheritance, most holy offerings, his mother's impure days, testimony, and disqualification from terumah. Mishnah 4 He is like both in liability for striking or cursing him, in exile or death for killing him, in his mother's offering, in holy food outside the Temple, and in inheritance. Mishnah 5 He is like neither in burning terumah, entering the Temple, being sold as a slave, valuation, and a nazirite vow, and Rabbi Yose says he is a creature of his own, unlike a tumtum.",
+  "topics": [
+   {
+    "term": "Androginos",
+    "explanation": "A person with both male and female signs. The mishnah sorts the laws that apply to him into four groups: where he is like men, like women, like both, and like neither, because his status is in doubt.",
+    "mishnah": 1,
+    "anchors": [
+     "אנדרוגינוס",
+     "יש בו דרכים"
+    ],
+    "source": {
+     "name": "Kehati",
+     "ref": "Kehati on Mishnah Bikkurim 4:1:2",
+     "quote": "שיש לו סימני זכר ונקבה כאחד"
+    }
+   },
+   {
+    "term": "Why this perek is a Tosefta supplement",
+    "explanation": "This perek is not part of the main text of Mishnah Bikkurim in some witnesses; it is known from the Naples print and from the Tosefta. The Mishnat Eretz Yisrael commentary says it did not explain it, and Kehati explains that he added it because it is in the daily Mishnah schedule.",
+    "mishnah": 1,
+    "anchors": [
+     "אנדרוגינוס"
+    ],
+    "source": {
+     "name": "Mishnat Eretz Yisrael",
+     "ref": "Mishnat Eretz Yisrael on Mishnah Bikkurim 4:1:1-2",
+     "quote": "בדפוס נפולי מופיע פרק ד' שאיננו בחלק מעדי הנוסח"
+    }
+   },
+   {
+    "term": "White and red discharge (lovan and odem)",
+    "explanation": "A man becomes a zav through a white discharge; a woman becomes impure through red blood. The androginos, whose sex is in doubt, takes the stringencies of each, and this is why he is sometimes like men and sometimes like women.",
+    "mishnah": 2,
+    "anchors": [
+     "מטמא בלובן"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 4:2:1",
+     "quote": "שהאיש מטמא בלובן כדאיתא בזבים"
+    }
+   },
+   {
+    "term": "The mother's days of blood after birth",
+    "explanation": "After a boy a mother counts 33 days of pure blood after 7 days of impurity; after a girl, 66 days after 14 days. The mishnah says the mother of an androginos counts as for a male, and a later mishnah says she counts as for a female, so she is stringent both ways.",
+    "mishnah": 2,
+    "anchors": [
+     "בדם טהר"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:1",
+     "quote": "הכא לחומרא והכא לחומרא ומקולקלת למנינה"
+    }
+   },
+   {
+    "term": "Yibbum and chalitzah",
+    "explanation": "When a man dies childless, his brother must marry or release his widow. A woman cannot bind a brother's widow to yibbum. The androginos is likened to women here: if he is the only brother, the widow is free of both yibbum and chalitzah.",
+    "mishnah": 3,
+    "anchors": [
+     "זוקק ליבום"
+    ],
+    "source": {
+     "name": "Kehati",
+     "ref": "Kehati on Mishnah Bikkurim 4:3:1",
+     "quote": "אשת אחיו המת פטורה מן הייבום ומן החליצה"
+    }
+   },
+   {
+    "term": "Kodshei hagvul",
+    "explanation": "The holy foods eaten outside the Temple, such as terumah, terumat maaser and challah, as opposed to the most holy offerings eaten in the Temple. An androginos who is a kohen may eat the first kind, like men and women, but not the second, like women.",
+    "mishnah": 4,
+    "anchors": [
+     "קדשי הגבול"
+    ],
+    "source": {
+     "name": "Rash MiShantz",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:2",
+     "quote": "כגון תרומה ותרומת מעשר וחלה אם הוא כהן"
+    }
+   },
+   {
+    "term": "Vadai versus safek",
+    "explanation": "The laws of entering the Temple while impure and of arachin speak of a definite male or a definite female. The androginos is a doubt, so these laws do not apply to him.",
+    "mishnah": 5,
+    "anchors": [
+     "ביאת מקדש",
+     "נערך"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Bikkurim 4:5:2",
+     "quote": "זָכָר וַדַּאי וּנְקֵבָה וַדָּאִית"
+    }
+   },
+   {
+    "term": "Tumtum",
+    "explanation": "A person whose sex is hidden and may be revealed. Rabbi Yose says a tumtum is not like an androginos: he is definitely male or definitely female, but concealed, while the androginos stays in doubt.",
+    "mishnah": 5,
+    "anchors": [
+     "טומטום"
+    ],
+    "source": {
+     "name": "Kehati",
+     "ref": "Kehati on Mishnah Bikkurim 4:5:1",
+     "quote": "טומטום הוא זכר ודאי או נקבה ודאית אלא שהוא מכוסה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why 'he marries but is not married'?",
+    "pasuk": {
+     "text": "ונושא אבל לא נישא כאנשים",
+     "ref": "Mishnah Bikkurim 4:2",
+     "label": "Mishnah Bikkurim 4:2"
+    },
+    "question": "If the androginos is only a doubt, why does the mishnah say he may marry a wife but may not be married?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:2:2",
+      "quote": "לענין מה קתני נושא אבל לא נישא",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:2:4",
+      "quote": "לאיזה ענין תני נושא אבל לא נישא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz explains that it speaks of terumah, according to Reish Lakish: an androginos kohen who marries a woman lets her eat terumah, but if he is married to a kohen he does not let him eat terumah.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:2:2",
+        "quote": "אלא לענין תרומה איירי"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: he is not married because one who has relations with him is treated as having relations with a male.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 4:2:3",
+        "quote": "משום דהבא עליו כבא על הזכר"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the law is built on doubt, so each rule needs its own reason.",
+    "mishnah": 2,
+    "anchors": [
+     "ונושא אבל לא נישא כאנשים"
+    ]
+   },
+   {
+    "title": "Yibbum and the text of the mishnah",
+    "pasuk": {
+     "text": "ואינו זוקק ליבום כנשים",
+     "ref": "Mishnah Bikkurim 4:3",
+     "label": "Mishnah Bikkurim 4:3"
+    },
+    "question": "The books read that he is not 'bound to yibbum like women'. But women are bound to yibbum, so what does 'like women' add?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:3:6",
+      "quote": "אבל א\"א לפרש כן דא\"כ מאי כנשים אדרבה נשים זקוקות הן",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:3:2",
+      "quote": "אבל אי אפשר לפרש כן דא\"כ מאי כנשים אדרבה נשים זקוקות הן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz changes the reading to 'does not bind to yibbum', since a woman does not bind her brother's wife; if there is no other brother the widow is free of yibbum and chalitzah.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:3:6",
+        "quote": "אלא הכי גרסינן ואין זקוק ליבם כנשים"
+       }
+      ]
+     },
+     {
+      "text": "Kehati reads it the same way: if he is the only brother, his brother's widow is free of yibbum and chalitzah.",
+      "sources": [
+       {
+        "name": "Kehati",
+        "ref": "Kehati on Mishnah Bikkurim 4:3:1",
+        "quote": "אשת אחיו המת פטורה מן הייבום ומן החליצה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators fix the text when the plain reading contradicts itself.",
+    "mishnah": 3,
+    "anchors": [
+     "ואינו זוקק ליבום כנשים"
+    ]
+   },
+   {
+    "title": "Disqualified from terumah by an illicit act",
+    "pasuk": {
+     "text": "ואם נבעל בעבירה נפסל מן התרומה כנשים",
+     "ref": "Mishnah Bikkurim 4:3",
+     "label": "Mishnah Bikkurim 4:3"
+    },
+    "question": "If the androginos is counted as a male he is not disqualified by such relations, and if as a female he is disqualified only by forbidden relations. So why is he disqualified?",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Bikkurim 4:3:5",
+      "quote": "ויש לגמגם דהוי תרתי דסתרי",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: it means a relative or a person unfit for the priesthood had relations with him, as with a woman, who would be disqualified from terumah.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Bikkurim 4:3:5",
+        "quote": "שאם היתה נקבה היתה נפסלת מן התרומה"
+       }
+      ]
+     },
+     {
+      "text": "Kehati: if he is a kohen, he is disqualified from eating terumah, just as a woman would be.",
+      "sources": [
+       {
+        "name": "Kehati",
+        "ref": "Kehati on Mishnah Bikkurim 4:3:1",
+        "quote": "הרי הוא נפסל מלאכול בתרומה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows an internal tension in treating one person as both male and female.",
+    "mishnah": 3,
+    "anchors": [
+     "ואם נבעל בעבירה נפסל מן התרומה כנשים"
+    ]
+   },
+   {
+    "title": "Rabbi Yose: a creature on its own",
+    "pasuk": {
+     "text": "אנדרוגינוס בריה בפני עצמה הוא",
+     "ref": "Mishnah Bikkurim 4:5",
+     "label": "Mishnah Bikkurim 4:5"
+    },
+    "question": "If Rabbi Yose says the sages could not decide whether the androginos is a man or a woman, how does he differ from the first tanna?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+      "quote": "ותימה אם כן ר' יוסי דהכא היינו ת\"ק",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+      "quote": "ותימה דא\"כ ר' יוסי דהכא היינו ת\"ק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz: for Rabbi Yose the androginos has three doubts, whether he is a separate creature, a man, or a woman.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+        "quote": "אנדרוגינוס לרבי יוסי שלשה ספיקות יש בו ספק בריה ספק איש ספק אשה"
+       }
+      ]
+     },
+     {
+      "text": "Kehati: some say Rabbi Yose has three doubts, while the Tosafot say he does not disagree at all, and only explains the tanna's reason.",
+      "sources": [
+       {
+        "name": "Kehati",
+        "ref": "Kehati on Mishnah Bikkurim 4:5:1",
+        "quote": "שרבי יוסי אינו חולק כלל על תנא קמא"
+       }
+      ]
+     }
+    ],
+    "why": "The answer decides whether the androginos could be his own category, which affects the nazir case.",
+    "mishnah": 5,
+    "anchors": [
+     "אנדרוגינוס בריה בפני עצמה הוא"
+    ]
+   },
+   {
+    "title": "What does 'a tumtum is not so' mean?",
+    "pasuk": {
+     "text": "אבל טומטום אינו כן",
+     "ref": "Mishnah Bikkurim 4:5",
+     "label": "Mishnah Bikkurim 4:5"
+    },
+    "question": "A tumtum is also a man or a woman in doubt, so why does the mishnah say 'but a tumtum is not so'?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+      "quote": "ועוד מאי אבל טומטום אינו כן",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+      "quote": "ועוד מאי אבל טומטום אינו כן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Kehati, citing the Tosafot: a tumtum is definitely male or female but covered, and his doubt can be resolved, while the androginos stays in doubt.",
+      "sources": [
+       {
+        "name": "Kehati",
+        "ref": "Kehati on Mishnah Bikkurim 4:5:1",
+        "quote": "יש שספקו יכול להתברר"
+       }
+      ]
+     },
+     {
+      "text": "Rash MiShantz notes that one could say this, but finds it forced.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+        "quote": "ודוחק לומר דנקיט אינו כן משום דטומטום ספק שלו יכול להתברר"
+       }
+      ]
+     }
+    ],
+    "why": "It sharpens the difference between a doubt that can be removed and one that cannot.",
+    "mishnah": 5,
+    "anchors": [
+     "אבל טומטום אינו כן"
+    ]
+   },
+   {
+    "title": "Why 'inherits' and not 'shares'?",
+    "pasuk": {
+     "text": "ונוחל לכל הנחלות כאנשים וכנשים",
+     "ref": "Mishnah Bikkurim 4:4",
+     "label": "Mishnah Bikkurim 4:4"
+    },
+    "question": "Why does the mishnah say he 'inherits' holy foods of the border and not 'shares' them?",
+    "asked_by": [
+     {
+      "name": "Rash MiShantz",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:2",
+      "quote": "ותנא נוחל ולא תנא חולק",
+      "era": "rishon"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:4:3",
+      "quote": "ותנא נוחל ולא תנא חולק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rash MiShantz: because terumah is not divided for him at the threshing floors; it is sent to his house.",
+      "sources": [
+       {
+        "name": "Rash MiShantz",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:2",
+        "quote": "לפי שאין חולקין לו תרומה בגרנות אלא משגרן לביתו"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh gives the same reason, citing the Gemara in Nosin al HaAnusa.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:4:3",
+        "quote": "לפי שאין חולקין לו תרומה בבית הגרנות אלא משגרין לו לביתו"
+       }
+      ]
+     }
+    ],
+    "why": "A small word choice is explained from how terumah is actually given.",
+    "mishnah": 4,
+    "anchors": [
+     "ונוחל לכל הנחלות כאנשים וכנשים"
+    ]
+   },
+   {
+    "title": "The Rambam and the Tosefta on yichud",
+    "pasuk": {
+     "text": "ואינו מתייחד עם האנשים כנשים",
+     "ref": "Mishnah Bikkurim 4:3",
+     "label": "Mishnah Bikkurim 4:3"
+    },
+    "question": "The Tosefta says he may not be secluded with men. The Rambam writes that a man may be secluded with an androginos or a tumtum. How can the Rambam disagree?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+      "quote": "וכבר תמה עליו בית יוסף",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Melekhet Shelomoh, citing the Beit Yosef: perhaps the Rambam had a different version of the text.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+        "quote": "דשמא נוסחא אחרת היתה לו להרמב\"ם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how a halakhic difference can come from a difference in the text.",
+    "mishnah": 3,
+    "anchors": [
+     "ואינו מתייחד עם האנשים כנשים"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Rash MiShantz",
+   "Melekhet Shelomoh",
+   "Bartenura",
+   "Kehati",
+   "Mishnat Eretz Yisrael"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א אנדרוגינוס יש בו דרכים שוה לאנשים, לנשים, לשניהם, ואינו שוה לא לאנשים ולא לנשים. משנה ב שוה לאנשים בטומאת לובן, בלבוש, בנושא אבל לא נישא, בדם טהר של אמו, ביחוד, בהזנה, בבל תקיף ובל תשחית, ובכל המצוות. משנה ג שוה לנשים בטומאת אודם, ביחוד עם אנשים, ביבום, בחלוקה עם הבנים, בקדשי המקדש, בדם טמא של אמו, בעדות, ובפסול מן התרומה. משנה ד שוה לשניהם בחיוב על מכתו וקללתו, בגלות או מיתה בהורגו, בקרבן אמו, בקדשי הגבול, ובנחלות. משנה ה אינו שוה לא לזה ולא לזה בשריפת תרומה, בביאת מקדש, במכירה כעבד, בערכין, ובנזירות, ורבי יוסי אומר בריה בפני עצמה הוא, ולא כטומטום.",
+  "topics": [
+   {
+    "term": "אנדרוגינוס",
+    "explanation": "אדם שיש לו סימני זכר ונקבה כאחד. המשנה מסדרת את הדינים שלו בארבע קבוצות: שוה לאנשים, שוה לנשים, שוה לשניהם, ואינו שוה לא לזה ולא לזה, מפני שמעמדו ספק.",
+    "mishnah": 1,
+    "anchors": [
+     "אנדרוגינוס",
+     "יש בו דרכים"
+    ],
+    "source": {
+     "name": "קהתי",
+     "ref": "Kehati on Mishnah Bikkurim 4:1:2",
+     "quote": "שיש לו סימני זכר ונקבה כאחד"
+    }
+   },
+   {
+    "term": "מדוע הפרק הוא נספח מן התוספתא",
+    "explanation": "הפרק אינו נמצא בחלק מעדי הנוסח של משנה ביכורים; הוא ידוע מדפוס נפולי ומן התוספתא. משנת ארץ ישראל מעידה שלא פירשה אותו, וקהתי מסביר שהוסיף אותו מפני שהוא כלול בלוח המשנה היומית.",
+    "mishnah": 1,
+    "anchors": [
+     "אנדרוגינוס"
+    ],
+    "source": {
+     "name": "משנת ארץ ישראל",
+     "ref": "Mishnat Eretz Yisrael on Mishnah Bikkurim 4:1:1-2",
+     "quote": "בדפוס נפולי מופיע פרק ד' שאיננו בחלק מעדי הנוסח"
+    }
+   },
+   {
+    "term": "לובן ואודם",
+    "explanation": "איש נעשה זב בלובן, ואשה נטמאת באודם. האנדרוגינוס, שמינו ספק, נוהג בו הדין של כל אחד מהם, ולכן הוא שוה בדינים מסוימים לאנשים ובאחרים לנשים.",
+    "mishnah": 2,
+    "anchors": [
+     "מטמא בלובן"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 4:2:1",
+     "quote": "שהאיש מטמא בלובן כדאיתא בזבים"
+    }
+   },
+   {
+    "term": "ימי דם טהר של האם",
+    "explanation": "אחרי לידת זכר היולדת יושבת שלושים ושלושה ימי דם טהר אחר שבעה ימי טומאה, ואחרי לידת נקבה ששים ושישה אחר ארבעה עשר. אמו של אנדרוגינוס יושבת כזכר, ובמשנה אחרת כנקבה, ולכן היא מחמירה לשני הצדדים.",
+    "mishnah": 2,
+    "anchors": [
+     "בדם טהר"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:1",
+     "quote": "הכא לחומרא והכא לחומרא ומקולקלת למנינה"
+    }
+   },
+   {
+    "term": "יבום וחליצה",
+    "explanation": "כשמת אדם בלא בנים, אחיו צריך לייבם או לחלוץ. אשה אינה זוקקת את אשת אחיה ליבום. האנדרוגינוס נדמה כאן לנשים: אם אין יבם אחר אלא הוא, האלמנה פטורה מן הייבום ומן החליצה.",
+    "mishnah": 3,
+    "anchors": [
+     "זוקק ליבום"
+    ],
+    "source": {
+     "name": "קהתי",
+     "ref": "Kehati on Mishnah Bikkurim 4:3:1",
+     "quote": "אשת אחיו המת פטורה מן הייבום ומן החליצה"
+    }
+   },
+   {
+    "term": "קדשי הגבול",
+    "explanation": "הקדשים הנאכלים מחוץ למקדש, כגון תרומה ותרומת מעשר וחלה, להבדיל מקדשי הקדשים הנאכלים במקדש. אנדרוגינוס כהן אוכל את הראשונים, כאנשים וכנשים, ואינו אוכל את האחרונים, כנשים.",
+    "mishnah": 4,
+    "anchors": [
+     "קדשי הגבול"
+    ],
+    "source": {
+     "name": "רש משנץ",
+     "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:2",
+     "quote": "כגון תרומה ותרומת מעשר וחלה אם הוא כהן"
+    }
+   },
+   {
+    "term": "ודאי וספק",
+    "explanation": "דיני ביאת מקדש וערכין נאמרו בזכר ודאי או בנקבה ודאית. האנדרוגינוס ספק, ולכן דינים אלה אינם חלים עליו.",
+    "mishnah": 5,
+    "anchors": [
+     "ביאת מקדש",
+     "נערך"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Bikkurim 4:5:2",
+     "quote": "זָכָר וַדַּאי וּנְקֵבָה וַדָּאִית"
+    }
+   },
+   {
+    "term": "טומטום",
+    "explanation": "אדם שמינו מכוסה ויכול להתברר. רבי יוסי אומר שטומטום אינו כאנדרוגינוס: הוא זכר ודאי או נקבה ודאית אלא שהוא מכוסה, ואילו האנדרוגינוס נשאר בספק.",
+    "mishnah": 5,
+    "anchors": [
+     "טומטום"
+    ],
+    "source": {
+     "name": "קהתי",
+     "ref": "Kehati on Mishnah Bikkurim 4:5:1",
+     "quote": "טומטום הוא זכר ודאי או נקבה ודאית אלא שהוא מכוסה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מדוע נושא אבל לא נישא?",
+    "pasuk": {
+     "text": "ונושא אבל לא נישא כאנשים",
+     "ref": "Mishnah Bikkurim 4:2",
+     "label": "משנה ביכורים ד, ב"
+    },
+    "question": "אם האנדרוגינוס ספק, מדוע המשנה אומרת שהוא נושא אבל לא נישא? הרי ספק אשה הוא.",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:2:2",
+      "quote": "לענין מה קתני נושא אבל לא נישא",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:2:4",
+      "quote": "לאיזה ענין תני נושא אבל לא נישא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש משנץ מפרש שהמשנה מדברת לענין תרומה, כדעת ריש לקיש: אנדרוגינוס כהן שנשא מאכיל את אשתו בתרומה, אך אם נישא אינו מאכיל.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:2:2",
+        "quote": "אלא לענין תרומה איירי"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: אינו נישא משום שהבא עליו כבא על הזכר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 4:2:3",
+        "quote": "משום דהבא עליו כבא על הזכר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שהדין בנוי על ספק, ולכן כל הלכה צריכה טעם משלה.",
+    "mishnah": 2,
+    "anchors": [
+     "ונושא אבל לא נישא כאנשים"
+    ]
+   },
+   {
+    "title": "יבום וגרסת המשנה",
+    "pasuk": {
+     "text": "ואינו זוקק ליבום כנשים",
+     "ref": "Mishnah Bikkurim 4:3",
+     "label": "משנה ביכורים ד, ג"
+    },
+    "question": "הגרסה בספרים היא 'אין זקוק ליבום כנשים'. אבל נשים זקוקות ליבום, אז מה מוסיף 'כנשים'?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:3:6",
+      "quote": "אבל א\"א לפרש כן דא\"כ מאי כנשים אדרבה נשים זקוקות הן",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:3:2",
+      "quote": "אבל אי אפשר לפרש כן דא\"כ מאי כנשים אדרבה נשים זקוקות הן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש משנץ מגיה 'אינו זוקק ליבם', שהרי אשה אינה זוקקת את אשת אחיה, ואם אין יבם אחר אלא הוא היבמה פטורה מן הייבום ומן החליצה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:3:6",
+        "quote": "אלא הכי גרסינן ואין זקוק ליבם כנשים"
+       }
+      ]
+     },
+     {
+      "text": "קהתי מפרש כך: אם אין יבם אחר אלא הוא, אשת אחיו המת פטורה מן הייבום ומן החליצה.",
+      "sources": [
+       {
+        "name": "קהתי",
+        "ref": "Kehati on Mishnah Bikkurim 4:3:1",
+        "quote": "אשת אחיו המת פטורה מן הייבום ומן החליצה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד המפרשים מתקנים את הגרסה כשהפשט סותר את עצמו.",
+    "mishnah": 3,
+    "anchors": [
+     "ואינו זוקק ליבום כנשים"
+    ]
+   },
+   {
+    "title": "נפסל מן התרומה בעבירה",
+    "pasuk": {
+     "text": "ואם נבעל בעבירה נפסל מן התרומה כנשים",
+     "ref": "Mishnah Bikkurim 4:3",
+     "label": "משנה ביכורים ד, ג"
+    },
+    "question": "אם נחשב זכר אינו נפסל בביאת עבירה, ואם נחשב נקבה נפסלת רק בביאת פסולים או קרובים. מדוע אפוא נפסל?",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Bikkurim 4:3:5",
+      "quote": "ויש לגמגם דהוי תרתי דסתרי",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: הכוונה שבא עליו אחד מקרוביו או מפסולי כהונה, שאם היתה נקבה היתה נפסלת מן התרומה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Bikkurim 4:3:5",
+        "quote": "שאם היתה נקבה היתה נפסלת מן התרומה"
+       }
+      ]
+     },
+     {
+      "text": "קהתי: אם הוא כהן נפסל מלאכול בתרומה, כשם שאילו היתה אשה נפסלת מן התרומה.",
+      "sources": [
+       {
+        "name": "קהתי",
+        "ref": "Kehati on Mishnah Bikkurim 4:3:1",
+        "quote": "הרי הוא נפסל מלאכול בתרומה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את הסתירה הפנימית שבהתייחסות לאדם אחד כזכר וכנקבה.",
+    "mishnah": 3,
+    "anchors": [
+     "ואם נבעל בעבירה נפסל מן התרומה כנשים"
+    ]
+   },
+   {
+    "title": "רבי יוסי: בריה בפני עצמה",
+    "pasuk": {
+     "text": "אנדרוגינוס בריה בפני עצמה הוא",
+     "ref": "Mishnah Bikkurim 4:5",
+     "label": "משנה ביכורים ד, ה"
+    },
+    "question": "אם רבי יוסי אומר שלא יכלו חכמים להכריע אם הוא איש או אשה, במה הוא חולק על התנא הראשון?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+      "quote": "ותימה אם כן ר' יוסי דהכא היינו ת\"ק",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+      "quote": "ותימה דא\"כ ר' יוסי דהכא היינו ת\"ק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש משנץ: לרבי יוסי יש באנדרוגינוס שלשה ספיקות, ספק בריה, ספק איש, ספק אשה.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+        "quote": "אנדרוגינוס לרבי יוסי שלשה ספיקות יש בו ספק בריה ספק איש ספק אשה"
+       }
+      ]
+     },
+     {
+      "text": "קהתי: יש מפרשים שלרבי יוסי שלושה ספקות, ובתוספות פירשו שרבי יוסי אינו חולק כלל על תנא קמא אלא בא לפרש טעמו.",
+      "sources": [
+       {
+        "name": "קהתי",
+        "ref": "Kehati on Mishnah Bikkurim 4:5:1",
+        "quote": "שרבי יוסי אינו חולק כלל על תנא קמא"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה קובעת אם האנדרוגינוס הוא קטגוריה בפני עצמה, וכך גם בדין הנזיר.",
+    "mishnah": 5,
+    "anchors": [
+     "אנדרוגינוס בריה בפני עצמה הוא"
+    ]
+   },
+   {
+    "title": "מהו 'טומטום אינו כן'?",
+    "pasuk": {
+     "text": "אבל טומטום אינו כן",
+     "ref": "Mishnah Bikkurim 4:5",
+     "label": "משנה ביכורים ד, ה"
+    },
+    "question": "גם טומטום ספק איש או ספק אשה, אז מה פירוש 'אבל טומטום אינו כן'?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+      "quote": "ועוד מאי אבל טומטום אינו כן",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+      "quote": "ועוד מאי אבל טומטום אינו כן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "קהתי, בשם התוספות: טומטום הוא זכר ודאי או נקבה ודאית אלא שהוא מכוסה, וספקו יכול להתברר, מה שאין כן אנדרוגינוס.",
+      "sources": [
+       {
+        "name": "קהתי",
+        "ref": "Kehati on Mishnah Bikkurim 4:5:1",
+        "quote": "יש שספקו יכול להתברר"
+       }
+      ]
+     },
+     {
+      "text": "רש משנץ אומר שאפשר לומר כך, אך מוצא את זה דחוק.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:5:5",
+        "quote": "ודוחק לומר דנקיט אינו כן משום דטומטום ספק שלו יכול להתברר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מחדד את ההבדל בין ספק שאפשר להסירו לספק שאי אפשר.",
+    "mishnah": 5,
+    "anchors": [
+     "אבל טומטום אינו כן"
+    ]
+   },
+   {
+    "title": "מדוע 'נוחל' ולא 'חולק'?",
+    "pasuk": {
+     "text": "ונוחל לכל הנחלות כאנשים וכנשים",
+     "ref": "Mishnah Bikkurim 4:4",
+     "label": "משנה ביכורים ד, ד"
+    },
+    "question": "מדוע נאמר 'נוחל' ולא 'חולק' בקדשי הגבול?",
+    "asked_by": [
+     {
+      "name": "רש משנץ",
+      "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:2",
+      "quote": "ותנא נוחל ולא תנא חולק",
+      "era": "rishon"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:4:3",
+      "quote": "ותנא נוחל ולא תנא חולק",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש משנץ: מפני שאין חולקין לו תרומה בגרנות אלא משגרין לביתו.",
+      "sources": [
+       {
+        "name": "רש משנץ",
+        "ref": "Rash MiShantz on Mishnah Bikkurim 4:4:2",
+        "quote": "לפי שאין חולקין לו תרומה בגרנות אלא משגרן לביתו"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא אותו טעם.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:4:3",
+        "quote": "לפי שאין חולקין לו תרומה בבית הגרנות אלא משגרין לו לביתו"
+       }
+      ]
+     }
+    ],
+    "why": "בחירת מילה קטנה מוסברת מן האופן שבו נותנים תרומה.",
+    "mishnah": 4,
+    "anchors": [
+     "ונוחל לכל הנחלות כאנשים וכנשים"
+    ]
+   },
+   {
+    "title": "הרמב\"ם והתוספתא ביחוד",
+    "pasuk": {
+     "text": "ואינו מתייחד עם האנשים כנשים",
+     "ref": "Mishnah Bikkurim 4:3",
+     "label": "משנה ביכורים ד, ג"
+    },
+    "question": "התוספתא אומרת שאינו מתייחד עם האנשים. הרמב\"ם כתב שהאיש מתייחד עם האנדרוגינוס ועם הטומטום. כיצד חולק הרמב\"ם?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+      "quote": "וכבר תמה עליו בית יוסף",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלאכת שלמה, בשם הבית יוסף: אולי היתה לרמב\"ם נוסחה אחרת.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Bikkurim 4:5:5",
+        "quote": "דשמא נוסחא אחרת היתה לו להרמב\"ם"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד חילוק הלכתי יכול לנבוע מנוסחה שונה.",
+    "mishnah": 3,
+    "anchors": [
+     "ואינו מתייחד עם האנשים כנשים"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "רש משנץ",
+   "מלאכת שלמה",
+   "ברטנורא",
+   "קהתי",
+   "משנת ארץ ישראל"
+  ]
+ }
 }
