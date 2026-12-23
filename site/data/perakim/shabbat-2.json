@@ -1,35 +1,1014 @@
 {
+ "date": "2026-12-23",
+ "hebrew_date": {
+  "hebrew": "י״ג בְּטֵבֵת תשפ״ז",
+  "english": "13 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 2,
  "ref": "Mishnah Shabbat 2",
  "mishnayot": [
   {
-   "he": "בַּמֶּה מַדְלִיקִין וּבַמָּה אֵין מַדְלִיקִין. אֵין מַדְלִיקִין לֹא בְלֶכֶשׁ, וְלֹא בְחֹסֶן, וְלֹא בְכָלָךְ, וְלֹא בִפְתִילַת הָאִידָן, וְלֹא בִפְתִילַת הַמִּדְבָּר, וְלֹא בִירוֹקָה שֶׁעַל פְּנֵי הַמָּיִם. וְלֹא בְזֶפֶת, וְלֹא בְשַׁעֲוָה, וְלֹא בְשֶׁמֶן קִיק, וְלֹא בְשֶׁמֶן שְׂרֵפָה, וְלֹא בְאַלְיָה, וְלֹא בְחֵלֶב. נַחוּם הַמָּדִי אוֹמֵר, מַדְלִיקִין בְּחֵלֶב מְבֻשָּׁל. וַחֲכָמִים אוֹמְרִים, אֶחָד מְבֻשָּׁל וְאֶחָד שֶׁאֵינוֹ מְבֻשָּׁל, אֵין מַדְלִיקִין בּוֹ: \n",
+   "he": "בַּמֶּה מַדְלִיקִין וּבַמָּה אֵין מַדְלִיקִין? אֵין מַדְלִיקִין לֹא בְּלֶכֶשׁ, וְלֹא בְּחֹסֶן, וְלֹא בְּכָלָךְ, וְלֹא בִּפְתִילַת הָאִידָן, וְלֹא בִּפְתִילַת הַמִּדְבָּר, וְלֹא בִּירוֹקָה שֶׁעַל פְּנֵי הַמָּיִם; וְלֹא בְּזֶפֶת, וְלֹא בְּשַׁעֲוָה, וְלֹא בְּשֶׁמֶן קִיק, וְלֹא בְּשֶׁמֶן שְׂרֵפָה, וְלֹא בְּאַלְיָה, וְלֹא בְּחֵלֶב. נַחוּם הַמָּדִי אוֹמֵר: מַדְלִיקִין בְּחֵלֶב מְבֻשָּׁל; וַחֲכָמִים אוֹמְרִים: אֶחָד מְבֻשָּׁל אֶחָד שֶׁאֵינוֹ מְבֻשָּׁל — אֵין מַדְלִיקִין בּוֹ.",
    "en": "This mishna cites a list of fuels and wicks that one may not use in kindling the Shabbat lights, either because their use might induce one to perform a prohibited labor on Shabbat or because they are not in keeping with the deference due Shabbat. The mishna begins by listing the materials that one may not use as wicks. That is followed by a list of the substances that one may not use as fuel.<br><br><b>With what may one light</b> the Shabbat lamp, <b>and with what may one not light</b> it? With regard to types of prohibited wicks, one may light <b>neither with cedar bast [<i>lekhesh</i>], nor with uncombed flax [<i>ḥosen</i>], nor with raw silk [<i>kalakh</i>], nor with willow bast [<i>petilat ha</i>’<i>idan</i>], nor with desert weed [<i>petilat hamidbar</i>], nor with green</b> moss <b>that is on</b> the <b>surface of the water.</b> With regard to types of prohibited oils, one may light <b>neither with pitch [<i>zefet</i>], nor with wax [<i>sha</i>’<i>ava</i>], nor with castor oil [<i>shemen kik</i>], nor with burnt oil [<i>shemen sereifa</i>], nor with</b> fat from <b>a sheep’s tail [<i>alya</i>], nor with tallow [<i>ḥelev</i>]. Naḥum the Mede says: One may light with boiled tallow. And the Rabbis say: Both</b> tallow that was <b>boiled and</b> tallow that was <b>not boiled, one may not light with them.</b>"
   },
   {
-   "he": "אֵין מַדְלִיקִין בְּשֶׁמֶן שְׂרֵפָה בְּיוֹם טוֹב. רַבִּי יִשְׁמָעֵאל אוֹמֵר, אֵין מַדְלִיקִין בְּעִטְרָן, מִפְּנֵי כְבוֹד הַשַּׁבָּת. וַחֲכָמִים מַתִּירִין בְּכָל הַשְּׁמָנִים, בְּשֶׁמֶן שֻׁמְשְׁמִין, בְּשֶׁמֶן אֱגוֹזִים, בְּשֶׁמֶן צְנוֹנוֹת, בְּשֶׁמֶן דָּגִים, בְּשֶׁמֶן פַּקּוּעוֹת, בְּעִטְרָן וּבְנֵפְט. רַבִּי טַרְפוֹן אוֹמֵר, אֵין מַדְלִיקִין אֶלָּא בְשֶׁמֶן זַיִת בִּלְבָד: \n",
+   "he": "אֵין מַדְלִיקִין בְּשֶׁמֶן שְׂרֵפָה בְּיוֹם טוֹב. רַבִּי יִשְׁמָעֵאל אוֹמֵר: אֵין מַדְלִיקִין בְּעִטְרָן, מִפְּנֵי כְּבוֹד הַשַּׁבָּת; וַחֲכָמִים מַתִּירִין בְּכָל הַשְּׁמָנִים: בְּשֶׁמֶן שֻׁמְשְׁמִין, בְּשֶׁמֶן אֱגוֹזִים, בְּשֶׁמֶן צְנוֹנוֹת, בְּשֶׁמֶן דָּגִים, בְּשֶׁמֶן פַּקּוּעוֹת, בְּעִטְרָן וּבְנֵפְטְ. רַבִּי טַרְפוֹן אוֹמֵר: אֵין מַדְלִיקִין אֶלָּא בְּשֶׁמֶן זַיִת בִּלְבַד.",
    "en": "In continuation of the previous mishna, this mishna adds that <b>one may not light with burnt oil on a Festival,</b> as the Gemara will explain below. With regard to lighting Shabbat lamps, there were Sages who prohibited the use of specific oils. <b>Rabbi Yishmael says</b> that <b>one may not light with tar [<i>itran</i>] in deference to Shabbat</b> because tar smells bad and disturbs those in the house. <b>And the Rabbis permit</b> lighting <b>with all oils</b> for lamps as long as they burn properly; <b>with sesame oil, with nut oil, with turnip oil, with fish oil, with gourd oil, with tar, and</b> even <b>with naphtha [<i>neft</i>]. Rabbi Tarfon says: One may light only with olive oil</b> in deference to Shabbat, as it is the choicest and most pleasant of the oils."
   },
   {
-   "he": "כָּל הַיּוֹצֵא מִן הָעֵץ אֵין מַדְלִיקִין בּוֹ אֶלָּא פִשְׁתָּן. וְכָל הַיּוֹצֵא מִן הָעֵץ אֵינוֹ מִטַּמֵּא טֻמְאַת אֹהָלִים אֶלָּא פִשְׁתָּן. פְּתִילַת הַבֶּגֶד שֶׁקִּפְּלָהּ וְלֹא הִבְהֲבָהּ, רַבִּי אֱלִיעֶזֶר אוֹמֵר, טְמֵאָה, וְאֵין מַדְלִיקִין בָּהּ. רַבִּי עֲקִיבָא אוֹמֵר, טְהוֹרָה, וּמַדְלִיקִין בָּהּ: \n",
+   "he": "כָּל הַיּוֹצֵא מִן הָעֵץ אֵין מַדְלִיקִין בּוֹ, אֶלָּא פִּשְׁתָּן. וְכָל הַיּוֹצֵא מִן הָעֵץ אֵינוֹ מִטַּמֵּא טֻמְאַת אֹהָלִים, אֶלָּא פִּשְׁתָּן. פְּתִילַת הַבֶּגֶד, שֶׁקִּפְּלָהּ וְלֹא הִבְהֲבָהּ — רַבִּי אֱלִיעֶזֶר אוֹמֵר: טְמֵאָה, וְאֵין מַדְלִיקִין בָּהּ. רַבִּי עֲקִיבָא אוֹמֵר: טְהוֹרָה, וּמַדְלִיקִין בָּהּ.",
    "en": "Of <b>all</b> substances <b>that emerge from the tree, one may light only with flax</b> on Shabbat (<i>Tosafot</i>) because the other substances do not burn well. <b>And</b> of <b>all</b> substances <b>that emerge from the tree, the only</b> substance <b>that becomes ritually impure</b> with impurity transmitted by <b>tents</b> over a corpse <b>is flax.</b> If there is a dead body inside a house or a tent that is made from any materials that originate from a tree, everything in the house becomes ritually impure. However, only in the case of flax does the tent itself become impure. <b>The wick of a garment,</b> i.e., cloth made into a wick for a lamp, <b>that one folded it</b> into a size and shape suitable for a wick, <b>but did not</b> yet <b>singe it</b> slightly in order to facilitate its lighting, <b>Rabbi Eliezer says:</b> This wick is <b>ritually impure.</b> With regard to the laws of ritual impurity, it can, like other garments, still become ritually impure <b>and one may not light with it</b> on Shabbat. <b>Rabbi Akiva says: It is ritually pure and one may</b> even <b>light with it</b> on Shabbat."
   },
   {
-   "he": "לֹא יִקֹּב אָדָם שְׁפוֹפֶרֶת שֶׁל בֵּיצָה וִימַלְאֶנָּה שֶׁמֶן וְיִתְּנֶנָּה עַל פִּי הַנֵּר בִּשְׁבִיל שֶׁתְּהֵא מְנַטֶּפֶת, אֲפִלּוּ הִיא שֶׁל חֶרֶס. וְרַבִּי יְהוּדָה מַתִּיר. אֲבָל אִם חִבְּרָהּ הַיּוֹצֵר מִתְּחִלָּה, מֻתָּר, מִפְּנֵי שֶׁהוּא כְלִי אֶחָד. לֹא יְמַלֵּא אָדָם אֶת הַקְּעָרָה שֶׁמֶן וְיִתְּנֶנָּה בְצַד הַנֵּר וְיִתֵּן רֹאשׁ הַפְּתִילָה בְתוֹכָהּ, בִּשְׁבִיל שֶׁתְּהֵא שׁוֹאֶבֶת. וְרַבִּי יְהוּדָה מַתִּיר: \n",
+   "he": "לֹא יִקֹּב אָדָם שְׁפוֹפֶרֶת שֶׁל בֵּיצָה וִימַלְאֶנָּה שֶׁמֶן, וְיִתְּנֶנָּה עַל פִּי הַנֵּר, בִּשְׁבִיל שֶׁתְּהֵא מְנַטֶּפֶת, אֲפִלּוּ הִיא שֶׁל חֶרֶס; וְרַבִּי יְהוּדָה מַתִּיר. אֲבָל אִם חִבְּרָהּ הַיּוֹצֵר מִתְּחִלָּה — מֻתָּר, מִפְּנֵי שֶׁהוּא כְּלִי אֶחָד. לֹא יְמַלֵּא אָדָם אֶת הַקְּעָרָה שֶׁמֶן וְיִתְּנֶנָּה בְּצַד הַנֵּר, וְיִתֵּן רֹאשׁ הַפְּתִילָה בְּתוֹכָהּ בִּשְׁבִיל שֶׁתְּהֵא שׁוֹאֶבֶת; וְרַבִּי יְהוּדָה מַתִּיר.",
    "en": "The fundamental dispute in this mishna is with regard to the determination whether or not indirect acts of kindling and extinguishing fall within the parameters of the prohibition on Shabbat. The Rabbis said: <b>A person may not pierce</b> a hole in <b>an eggshell and fill it with oil, and place it over</b> the mouth of <b>a lamp so that</b> the egg <b>will drip</b> additional oil into the lamp and thereby extend the time that it burns. <b>And</b> this is the ruling <b>even</b> if <b>it is</b> not an actual egg but an <b>earthenware</b> vessel. <b>And Rabbi Yehuda permits</b> doing so. <b>However, if the craftsman,</b> who crafts ceramic vessels, <b>attached</b> the egg to the lamp <b>from the outset, one is permitted</b> to fill it with oil <b>because it</b> constitutes <b>a single,</b> large <b>vessel.</b> The Rabbis decreed that <b>a person may not fill a bowl with oil, and place it beside the lamp, and place the</b> unlit <b>head of the wick into</b> the bowl <b>so that it draws</b> additional oil from the bowl and thereby extend the time that the lamp burns. <b>And Rabbi Yehuda permits</b> doing so."
   },
   {
-   "he": "הַמְכַבֶּה אֶת הַנֵּר מִפְּנֵי שֶׁהוּא מִתְיָרֵא מִפְּנֵי גוֹיִם, מִפְּנֵי לִסְטִים, מִפְּנֵי רוּחַ רָעָה, וְאִם בִּשְׁבִיל הַחוֹלֶה שֶׁיִּישַׁן, פָּטוּר. כְּחָס עַל הַנֵּר, כְּחָס עַל הַשֶּׁמֶן, כְּחָס עַל הַפְּתִילָה, חַיָּב. וְרַבִּי יוֹסֵי פּוֹטֵר בְּכֻלָּן חוּץ מִן הַפְּתִילָה, מִפְּנֵי שֶׁהוּא עוֹשָׂהּ פֶּחָם: \n",
+   "he": "הַמְכַבֶּה אֶת הַנֵּר מִפְּנֵי שֶׁהוּא מִתְיָרֵא מִפְּנֵי גּוֹיִם, מִפְּנֵי לִסְטִים, מִפְּנֵי רוּחַ רָעָה, וְאִם בִּשְׁבִיל הַחוֹלֶה שֶׁיִּישַׁן — פָּטוּר; כְּחָס עַל הַנֵּר, כְּחָס עַל הַשֶּׁמֶן, כְּחָס עַל הַפְּתִילָה — חַיָּב. וְרַבִּי יוֹסֵי פּוֹטֵר בְּכֻלָּן, חוּץ מִן הַפְּתִילָה, מִפְּנֵי שֶׁהוּא עוֹשָׂהּ פֶּחָם.",
    "en": "<b>One who extinguishes the lamp</b> on Shabbat <b>because he is afraid due to gentiles,</b> from whom he is hiding in his home, <b>and due to thieves,</b> or if one is afraid <b>due to an evil spirit,</b> i.e., he is depressed and prefers sitting in the dark, or if he extinguished the flame <b>due to the sick person</b> so that he <b>will sleep,</b> he is <b>exempt.</b> However, in a case where he extinguishes the flame in order to <b>spare the lamp, spare the oil, or spare the wick,</b> he is <b>liable. Rabbi Yosei exempts</b> him <b>in all of</b> those cases, as in his opinion no labor prohibited by Torah law is being performed by extinguishing the flame, <b>except for</b> the case where he seeks to spare <b>the wick.</b> Only in that case is extinguishing a creative action <b>because he makes</b> the wick into <b>charcoal</b> by extinguishing the flame."
   },
   {
-   "he": "עַל שָׁלשׁ עֲבֵרוֹת נָשִׁים מֵתוֹת בִּשְׁעַת לֵדָתָן, עַל שֶׁאֵינָן זְהִירוֹת בַּנִּדָּה וּבַחַלָּה וּבְהַדְלָקַת הַנֵּר: \n",
+   "he": "עַל שָׁלֹשׁ עֲבֵרוֹת נָשִׁים מֵתוֹת בְּשָׁעַת לֵדָתָן: עַל שֶׁאֵינָן זְהִירוֹת בַּנִּדָּה וּבַחַלָּה וּבְהַדְלָקַת הַנֵּר.",
    "en": "This mishna concludes the aggadic treatment of the topic of kindling the Shabbat lights. <b>For three transgressions women</b> are punished and <b>die during childbirth: For</b> the fact <b>that they are not careful in</b> observing the laws of <b>a menstruating woman,</b> and <b>in</b> separating <b><i>ḥalla</i></b> from the dough, <b>and in lighting</b> the Shabbat <b>lamp.</b>"
   },
   {
-   "he": "שְׁלשָׁה דְבָרִים צָרִיךְ אָדָם לוֹמַר בְּתוֹךְ בֵּיתוֹ עֶרֶב שַׁבָּת עִם חֲשֵׁכָה. עִשַּׂרְתֶּם. עֵרַבְתֶּם. הַדְלִיקוּ אֶת הַנֵּר. סָפֵק חֲשֵׁכָה סָפֵק אֵין חֲשֵׁכָה, אֵין מְעַשְּׂרִין אֶת הַוַּדַּאי, וְאֵין מַטְבִּילִין אֶת הַכֵּלִים, וְאֵין מַדְלִיקִין אֶת הַנֵּרוֹת, אֲבָל מְעַשְּׂרִין אֶת הַדְּמַאי, וּמְעָרְבִין, וְטוֹמְנִין אֶת הַחַמִּין: \n",
+   "he": "שְׁלֹשָׁה דְּבָרִים צָרִיךְ אָדָם לוֹמַר בְּתוֹךְ בֵּיתוֹ, עֶרֶב שַׁבָּת עִם חֲשֵׁכָה: עִשַּׂרְתֶּם? עֵרַבְתֶּם? הַדְלִיקוּ אֶת הַנֵּר! סָפֵק חֲשֵׁכָה, סָפֵק אֵינָהּ חֲשֵׁכָה — אֵין מְעַשְּׂרִין אֶת הַוַּדַּאי, וְאֵין מַטְבִּילִין אֶת הַכֵּלִים, וְאֵין מַדְלִיקִין אֶת הַנֵּרוֹת; אֲבָל מְעַשְּׂרִין אֶת הַדְּמַאי, וּמְעָרְבִין וְטוֹמְנִין אֶת הַחַמִּין.",
    "en": "There are <b>three things a person must say in his home on Shabbat eve at nightfall</b> and not before. The mishna elaborates: He should ask the members of his household, <b>have you tithed</b> the crop that required tithing? <b>Have you placed the <i>eiruv</i></b> for joining the courtyards and joining the Shabbat borders? If you have done so, <b>light the lamp</b> in honor of Shabbat. The Sages stated a principle: If the time arrives on Friday when there is <b>uncertainty</b> whether it is <b>nightfall</b> and <b>uncertainty</b> whether it is <b>not</b> yet <b>nightfall, one may not tithe</b> the crop that has <b>definitely</b> not been tithed, <b>and one may not immerse</b> ritually impure <b>vessels</b> in a ritual bath to render them ritually pure, <b>and one may not light the</b> Shabbat <b>lights. However, one may tithe <i>demai</i>,</b> doubtfully tithed produce, which must be tithed due to mere suspicion. <b>And one may place an <i>eiruv</i> and insulate the hot water</b> to be used on Shabbat."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 The mishnah lists the wicks (cedar bast, uncombed flax, raw silk, willow bast, desert weed, water-moss) and the fuels (pitch, wax, castor oil, burnt oil, tail-fat, tallow) that may not be used for the Shabbat lamp, with Nachum the Mede permitting boiled tallow and the Sages forbidding all tallow. Mishnah 2 Burnt oil is also barred on Yom Tov; Rabbi Yishmael bars tar out of respect for Shabbat, the Sages permit every oil including naphtha, and Rabbi Tarfon allows only olive oil. Mishnah 3 Of all that comes from a tree only flax may be used as a wick, and only flax forms a tent that carries corpse impurity; Rabbi Eliezer and Rabbi Akiva dispute a folded but unsinged cloth wick. Mishnah 4 One may not pierce an eggshell or clay tube of oil over the lamp so that it drips, nor set a bowl of oil beside it with the wick-end dipped in, though Rabbi Yehuda permits, and a tube attached by the potter is allowed as one vessel. Mishnah 5 Extinguishing a lamp out of fear of gentiles, robbers or an evil spirit, or so a sick person may sleep, is exempt, but doing so to spare the lamp, oil or wick is liable, and Rabbi Yosei exempts all but the wick, which he makes into charcoal. Mishnayot 6–7 Women die in childbirth for neglecting niddah, challah and the Shabbat light, and a person must ask his household on Friday at dusk if they have tithed, set the eiruv and lit the lamp, while at twilight one may not tithe certain produce, immerse vessels or light, but may tithe demai, set an eiruv and insulate hot water.",
+  "topics": [
+   {
+    "term": "The forbidden wicks: lekhesh, ḥosen, kalakh",
+    "explanation": "These are fibres that do not take the flame well: lekhesh is the wool-like growth of the cedar, ḥosen is uncombed flax, and kalakh is silk. The mishnah bars making a lamp-wick from them for Shabbat, not using them for a fire.",
+    "mishnah": 1,
+    "anchors": [
+     "בלכש",
+     "בחסן",
+     "בכלך"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 2:1:1",
+     "quote": "לכש הצמר המתהוה באילן הארז: חוסן הפשתן שאינו מנופץ: וכלך הוא המשי"
+    }
+   },
+   {
+    "term": "Shemen sereifah (burnt oil)",
+    "explanation": "This is terumah oil that became impure and so may not be eaten; its only use is to be burned. The mishnah bars it for the Shabbat lamp, and the next mishnah ties the ban to Yom Tov.",
+    "mishnah": 1,
+    "anchors": [
+     "בשמן שריפה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 2:1:1",
+     "quote": "שמן שריפה הוא שמן תרומה שנטמאת ונקראת כן לפי שאינה מותרת באכילה"
+    }
+   },
+   {
+    "term": "Flax and tent-impurity (tum'at ohalim)",
+    "explanation": "A corpse makes impure everything under the same roof. But only a tent of flax is itself impure, because the Torah's tent of the Mishkan was learned to be of flax; a tent made of other wood-derived material is not.",
+    "mishnah": 3,
+    "anchors": [
+     "אינו מטמא טומאת אהלים",
+     "אלא פשתן"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 2:3:1",
+     "quote": "כי אין לנו דבר יוצא מן העץ ויטמא כשהוא אהל המת אלא הפשתים בלבד"
+    }
+   },
+   {
+    "term": "Shefoferet shel beitzah (the eggshell tube)",
+    "explanation": "A hollow shell or tube filled with oil and set over the lamp so that it drips slowly. The Sages ban it, lest one take oil from it on Shabbat and so be liable for extinguishing; Rabbi Yehuda permits it.",
+    "mishnah": 4,
+    "anchors": [
+     "שפופרת של ביצה"
+    ],
+    "source": {
+     "name": "Kehati",
+     "ref": "Kehati on Mishnah Shabbat 2:4:2",
+     "quote": "הקליפה הקשה העליונה"
+    }
+   },
+   {
+    "term": "Ruaḥ ra'ah (an evil spirit)",
+    "explanation": "Rambam reads this as a melancholic illness in which the sufferer finds relief only in darkness and solitude. Extinguishing a lamp for such a person falls under the danger-cases the mishnah treats as exempt.",
+    "mishnah": 5,
+    "anchors": [
+     "מפני רוח רעה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 2:5:1",
+     "quote": "כאשר יראה האור או כשיתחבר עם בני אדם"
+    }
+   },
+   {
+    "term": "Safek ḥasheikhah (twilight)",
+    "explanation": "The period between sunset and full night, when it is unclear whether it is still day. Bartenura counts it by the stars: one star is certainly day, two medium stars is the doubtful time, and three is certainly night.",
+    "mishnah": 7,
+    "anchors": [
+     "ספק חשכה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 2:7:5",
+     "quote": "כל זמן שנראים שני כוכבים בינוניים הוא ספק חשכה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why are these wicks and oils banned?",
+    "pasuk": {
+     "text": "אין מדליקין לא בלכש ולא בחסן ולא בכלך",
+     "ref": "Mishnah Shabbat 2:1",
+     "label": "Mishnah Shabbat 2:1"
+    },
+    "question": "The mishnah does not say why wicks and oils that burn poorly may not be used for the Shabbat lamp. Is the reason that one will tilt the lamp, or that one will leave the weak light and go out? Rashash finds the second reason hard, and Rabbi Akiva Eiger finds the first reason the more certain.",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 2:1:1",
+      "era": "acharon",
+      "quote": "ותמוה דכי מפני שהאור פה חלוש יניחנו וילך למקום חושך לגמרי"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:3",
+      "era": "acharon",
+      "quote": "אבל באמת קשה לי דהא מוכרח דהטעם שמא יטה מהא דאסרינן להדליק בהם נר חנוכה בשבת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura gives both reasons: since the lamp burns poorly, we fear one will tilt the oil toward the flame and so kindle, or that one will leave the lamp and go out.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:1:9",
+        "quote": "חיישינן שמא יטה השמן על פי הנר ונמצא מבעיר. אי נמי שמא יניח הנר ויצא"
+       }
+      ]
+     },
+     {
+      "text": "Rambam in his commentary gives only the second reason: the oil does not draw well, the light is weak and dark, and so one will leave it and go out.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 2:1:1",
+        "quote": "אינם נמשכים אחר הפתילה המשכה יפה ובכן יהיה אור הנר חלוש וחשוך ויניחנו ויצא"
+       }
+      ]
+     },
+     {
+      "text": "Boaz defends Rambam: if the Hanukkah lamp may be used for light, one needs no other lamp, and so if its smell is foul one will leave it and eat in the dark.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 2:1",
+        "quote": "וכיון דלהך מ\"ד מותר להשתמש בנר חנוכה. א\"כ א\"צ נר אחר במקום סעודה וכשיהי' ריחו רע יניחנו יוצא ויאכל בחושך"
+       }
+      ]
+     }
+    ],
+    "why": "It decides which of the two fears, tilting or abandoning the lamp, governs the laws of Shabbat lights.",
+    "mishnah": 1,
+    "anchors": [
+     "אין מדליקין לא בלכש ולא בחסן ולא בכלך"
+    ]
+   },
+   {
+    "title": "Why is burnt oil barred on Yom Tov?",
+    "pasuk": {
+     "text": "אין מדליקין בשמן שריפה ביום טוב",
+     "ref": "Mishnah Shabbat 2:2",
+     "label": "Mishnah Shabbat 2:2"
+    },
+    "question": "The ban on burning kodashim on Yom Tov is learned from the verse about leftovers, \"until the morning.\" But even the night after Yom Tov they are not burned, so how can the verse teach Yom Tov in particular?",
+    "asked_by": [
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 2:1:4",
+      "era": "acharon",
+      "quote": "ואם תאמר היאך ילפינן דאין שורפין כו' הא אפילו בליל מוצאי יום טוב נמי אין שורפו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Tosafot quoted by Ikar Tosafot Yom Tov answer that the Torah took care not to burn kodashim at night, which is why they are burned only on the second day.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 2:1:4",
+        "quote": "ויש לומר דהא דאין שורפין בלילה הינו משום דהקפיד הכתוב שלא לשרוף קדשים בלילה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger quotes a different answer from Ri: for impure terumah there is no learning from kodashim, but the Sages decreed it lest one come to burn kodashim.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:4",
+        "quote": "ולר\"י נראה דבתרומה טמאה דאין עושין ממנו דבר לגבוה ל\"ש בזה משלחן גבוה קזכו אלא דגזרו חכמים אטו שריפת קדשים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether burnt terumah oil is barred by the Torah or by a decree of the Sages.",
+    "mishnah": 2,
+    "anchors": [
+     "אין מדליקין בשמן שריפה ביום טוב"
+    ]
+   },
+   {
+    "title": "Is this only a cloth of exactly three by three?",
+    "pasuk": {
+     "text": "פתילת הבגד שקפלה ולא הבהבה רבי אליעזר אומר טמאה ואין מדליקין בה",
+     "ref": "Mishnah Shabbat 2:3",
+     "label": "Mishnah Shabbat 2:3"
+    },
+    "question": "Rabbi Eliezer calls the folded wick impure and not usable for lighting. Bartenura limits this to a cloth of exactly three fingers by three. Rabbi Akiva Eiger finds this strange, since the Gemara shows the dispute is about impurity even beyond that size.",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:3:3",
+      "era": "acharon",
+      "quote": "תמוה לי דהא מבואר בסוגיין דהך בבא פלוגתייהו בטומאה מיירי אף ביותר מג' על ג'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the lighting dispute is about a cloth of exactly three by three, for once a little of it burns it is less than three by three and becomes a broken vessel.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:3:6",
+        "quote": "ובבגד שיש בו שלש אצבעות על שלש אצבעות מצומצמות עסקינן"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:3:9",
+        "quote": "כיון דשלש על שלש מצומצמות היו הוה ליה שבר כלי דפחות משלש על שלש לאו כלי הוא"
+       }
+      ]
+     },
+     {
+      "text": "Rambam likewise says the cloth in dispute is exactly three fingers by three.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 2:3:1",
+        "quote": "וזו החתיכה של בגד שקפלה ועשה ממנה פתילה שבה נחלקו בכאן היא ג' אצבעות על ג' אצבעות מצומצמות"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the size of cloth to which the lighting dispute applies.",
+    "mishnah": 3,
+    "anchors": [
+     "פתילת הבגד שקפלה ולא הבהבה רבי אליעזר אומר טמאה ואין מדליקין בה"
+    ]
+   },
+   {
+    "title": "Why teach egg, clay and bowl together?",
+    "pasuk": {
+     "text": "לא יקב אדם שפופרת של ביצה וימלאנה שמן ויתננה על פי הנר",
+     "ref": "Mishnah Shabbat 2:4",
+     "label": "Mishnah Shabbat 2:4"
+    },
+    "question": "The mishnah gives three cases: eggshell, clay tube and bowl. Tosafot Yom Tov asks why it does not teach only clay and bowl, since if the Sages ban the repulsive clay they would ban the egg, and if Rabbi Yehuda permits the separate bowl he would permit the egg. Rashash says the answer he gives is not satisfying.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:4:4",
+      "era": "acharon",
+      "quote": "ואיכא למידק דאכתי תקשה דליתני חרס דמאיס וקאסרי רבנן וקערה דמפסיק ומתיר רבי יהודה ולשתוק מביצה"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 2:4:1",
+      "era": "acharon",
+      "quote": "תירוצו ל\"נ כלל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: one dispute would not be enough, for each case would suggest a different ruling; so the mishnah teaches that they dispute in all three.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 2:4:1",
+        "quote": "לפי שלא מספיק לנו ידיעת המחלוקת באחת מהן אלא בכולן השלשה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: if only the eggshell were taught we would say that clay, being repulsive, is conceded; and the bowl, being separate from the lamp, would need to be taught too.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:4:6",
+        "quote": "אבל בקערה דמפסקא שהרי אצל הנר מונחת ויש כאן הפסק וליכא למימר גופיה הוא אימא מודה דנגזר"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov himself: for Rabbi Yehuda, even though the bowl is separate, there is another sign for leniency since the wick sits in it, so the egg is needed too.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:4:4",
+        "quote": "ויש לומר דלר\"י איצטריך שפיר דאע\"ג דקערה מפסיק איכא נמי סימנא אחר להיתר משום שהפתילה נתונה בה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why the mishnah repeats a single dispute in three cases.",
+    "mishnah": 4,
+    "anchors": [
+     "לא יקב אדם שפופרת של ביצה וימלאנה שמן ויתננה על פי הנר"
+    ]
+   },
+   {
+    "title": "Why \"exempt,\" and whose view is it?",
+    "pasuk": {
+     "text": "ואם בשביל החולה שיישן פטור",
+     "ref": "Mishnah Shabbat 2:5",
+     "label": "Mishnah Shabbat 2:5"
+    },
+    "question": "For the sick person the mishnah says \"exempt\" rather than \"permitted.\" And whose view is the first half: Rabbi Yehuda's, who holds liable for a labour not needed for itself, or Rabbi Shimon's? Melekhet Shelomoh finds it astonishing to put the first half with Rabbi Shimon.",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Shabbat 2:5:4",
+      "era": "rishon",
+      "quote": "ובדין הוא דלתני מותר"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 2:5:2",
+      "era": "acharon",
+      "quote": "והוא מן התימה מה שכתב דרישא כר\"ש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura and Rambam: the sick person is one in danger, and the mishnah says \"exempt\" only because it must go on to teach \"liable\" in the second half.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:5:4",
+        "quote": "אלא משום דבעי למתני סיפא חייב תנא רישא פטור"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 2:5:1",
+        "quote": "ומפני זה אמר פטור במקום מותר לפי שהדין בסוף המשנה חייב"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: the Gemara itself proves from the second half, which says \"liable,\" that the first half is also Rabbi Yehuda's.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 2:5:2",
+        "quote": "דרישא נמי ר' יהודה היא דקתני סיפא חייב"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes both the wording of the mishnah and the single tanna behind the whole first half.",
+    "mishnah": 5,
+    "anchors": [
+     "ואם בשביל החולה שיישן פטור"
+    ]
+   },
+   {
+    "title": "Is the wick liable only to make charcoal?",
+    "pasuk": {
+     "text": "ורבי יוסי פוטר בכולן חוץ מן הפתילה מפני שהוא עושה פחם",
+     "ref": "Mishnah Shabbat 2:5",
+     "label": "Mishnah Shabbat 2:5"
+    },
+    "question": "Rabbi Yosei exempts everything except the wick, because he makes it charcoal. Does this apply only when one intends to make charcoal, or to any wick that still needs singeing? Rabbi Akiva Eiger and Boaz both call this a matter for further study.",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:5:3",
+      "era": "acharon",
+      "quote": "אבל לענ\"ד צ\"ע דבסוגיין איתא סתם בפתילה שצריך להבהבה עסקי'"
+     },
+     {
+      "name": "Boaz",
+      "ref": "Boaz on Mishnah Shabbat 2:6",
+      "era": "acharon",
+      "quote": "אמנם צ\"ע דלמא הא דקאמר הש\"ס בפתילה שצריך להבהבה עסקינן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: it is a wick being prepared, for he intends to make charcoal of it now by extinguishing, so that it lights well.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:5:7",
+        "quote": "שהוא מתכוין לעשותה עכשיו בכבוי זה פחם"
+       }
+      ]
+     },
+     {
+      "text": "Rambam sets a condition: the wick is liable only if he intends to singe what burned so it will light well again, and then the labour is needed for itself.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 2:5:1",
+        "quote": "ובתנאי שיכוין להבהב מה שנשרף ממנה כדי שתאיר יפה כשידליקנה פעם שנית ואז תהיה מלאכה שצריכה לגופה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, quoting Tosafot: in the Mishkan the only extinguishing was to make charcoal, so sparing an already singed wick is not needed for itself.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:5:2",
+        "quote": "וכחס על הנר ועל השמן או על הפתילה שהובהבה כבר א\"צ לגופן"
+       }
+      ]
+     }
+    ],
+    "why": "It limits when Rabbi Yosei's exception of the wick applies.",
+    "mishnah": 5,
+    "anchors": [
+     "ורבי יוסי פוטר בכולן חוץ מן הפתילה מפני שהוא עושה פחם"
+    ]
+   },
+   {
+    "title": "Why forbid tithing at twilight?",
+    "pasuk": {
+     "text": "ספק חשכה ספק אינה חשכה אין מעשרין את הוודאי ואין מטבילין את הכלים ואין מדליקין את הנרות",
+     "ref": "Mishnah Shabbat 2:7",
+     "label": "Mishnah Shabbat 2:7"
+    },
+    "question": "At twilight one may not tithe certain produce, yet Beit Hillel in the first chapter allowed such acts until sunset. Tosafot Yom Tov asks how the mishnah fits that, and Boaz asks why it names just these three forbidden acts.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:7:2",
+      "era": "acharon",
+      "quote": "וקשיא דהא ב\"ה בפ\"ק לא התירו אלא עם השמש"
+     },
+     {
+      "name": "Boaz",
+      "ref": "Boaz on Mishnah Shabbat 2:8",
+      "era": "acharon",
+      "quote": "ק\"ל למה נקט דוקא הנך שלשה שבותין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, following the Tur: whatever is not for a mitzvah or when pressed, all agree the Sages decreed against at twilight.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:7:2",
+        "quote": "דכל שאינו לדבר מצוה או טרדא לכ\"ע גזרו עליו בין השמשות"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: this tanna holds that the Sages decreed against even a rabbinic prohibition (shevut) at twilight.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 2:7:6",
+        "quote": "קסבר האי תנא דגזרו על השבות אף בין השמשות"
+       }
+      ]
+     },
+     {
+      "text": "Boaz: the mishnah follows the Sages, who forbid a shevut even for a need at twilight.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 2:8",
+        "quote": "אע\"כ דמתני' כרבנן. דאפי' לצורך אסור שבות ביה\"ש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows which view on twilight the mishnah follows.",
+    "mishnah": 7,
+    "anchors": [
+     "ספק חשכה ספק אינה חשכה אין מעשרין את הוודאי ואין מטבילין את הכלים ואין מדליקין את הנרות"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Rashash",
+   "Tosafot Rabbi Akiva Eiger",
+   "Bartenura",
+   "Rambam",
+   "Boaz",
+   "Ikar Tosafot Yom Tov",
+   "Tosafot Yom Tov",
+   "Melekhet Shelomoh",
+   "Kehati"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א המשנה מונה את הפתילות (לכש, חוסן, כלך, פתילת האידן, פתילת המדבר, ירוקה שעל פני המים) ואת השמנים (זפת, שעוה, שמן קיק, שמן שריפה, אליה, חלב) שאין מדליקין בהם נר שבת, ונחום המדי מתיר חלב מבושל והחכמים אוסרים כל חלב. משנה ב אין מדליקין שמן שריפה ביום טוב; רבי ישמעאל אוסר עטרן מפני כבוד השבת, החכמים מתירים בכל השמנים ואף בנפט, ורבי טרפון אומר אין מדליקין אלא בשמן זית. משנה ג מכל היוצא מן העץ מדליקין רק בפשתן, ורק הפשתן מטמא טומאת אוהלים; רבי אליעזר ורבי עקיבא חולקים בפתילת הבגד שקפלה ולא הבהבה. משנה ד לא יקוב אדם שפופרת של ביצה וימלאנה שמן על פי הנר כדי שתנטף, ולא ימלא קערה שמן ויתן בה ראש הפתילה, ורבי יהודה מתיר, ואם חברה היוצר מתחילה מותר מפני שהוא כלי אחד. משנה ה המכבה את הנר מפני עובדי כוכבים, לסטים, רוח רעה או בשביל החולה שיישן פטור, אבל כחס על הנר, על השמן או על הפתילה חייב, ורבי יוסי פוטר בכולן חוץ מן הפתילה שהוא עושה פחם. משניות ו-ז על שלוש עבירות נשים מתות בשעת לידתן, ויש לומר בבית בערב שבת עם חשכה עשרתם, עירבתם, הדליקו את הנר; ובספק חשכה אין מעשרין את הוודאי, אין מטבילין כלים ואין מדליקין, אבל מעשרין את הדמאי, מערבין וטומנין את החמין.",
+  "topics": [
+   {
+    "term": "הפתילות הפסולות: לכש, חוסן, כלך",
+    "explanation": "אלה סיבים שהאש אינה אוחזת בהם יפה: לכש הוא הצמר שבארז, חוסן הוא פשתן שלא נופץ, וכלך הוא משי. המשנה אוסרת לעשות מהם פתילה לנר שבת, ולא להשתמש בהם למדורה.",
+    "mishnah": 1,
+    "anchors": [
+     "בלכש",
+     "בחסן",
+     "בכלך"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 2:1:1",
+     "quote": "לכש הצמר המתהוה באילן הארז: חוסן הפשתן שאינו מנופץ: וכלך הוא המשי"
+    }
+   },
+   {
+    "term": "שמן שריפה",
+    "explanation": "זהו שמן תרומה שנטמא ואסור באכילה ועומד רק לשריפה. המשנה אוסרת אותו לנר שבת, והמשנה הבאה קושרת את האיסור ליום טוב.",
+    "mishnah": 1,
+    "anchors": [
+     "בשמן שריפה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 2:1:1",
+     "quote": "שמן שריפה הוא שמן תרומה שנטמאת ונקראת כן לפי שאינה מותרת באכילה"
+    }
+   },
+   {
+    "term": "פשתן וטומאת אוהלים",
+    "explanation": "מת מטמא את כל מה שתחת הגג. אך רק אוהל של פשתן טמא בעצמו, שכן אוהל המשכן נלמד שהיה מפשתן; אוהל מדבר אחר היוצא מן העץ אינו מטמא.",
+    "mishnah": 3,
+    "anchors": [
+     "אינו מטמא טומאת אהלים",
+     "אלא פשתן"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 2:3:1",
+     "quote": "כי אין לנו דבר יוצא מן העץ ויטמא כשהוא אהל המת אלא הפשתים בלבד"
+    }
+   },
+   {
+    "term": "שפופרת של ביצה",
+    "explanation": "קליפה חלולה או שפופרת מלאה שמן שמניחים על פי הנר כדי שתטפטף לאט. חכמים אוסרים, שמא יסתפק ממנה בשבת ויתחייב משום מכבה; ורבי יהודה מתיר.",
+    "mishnah": 4,
+    "anchors": [
+     "שפופרת של ביצה"
+    ],
+    "source": {
+     "name": "קהתי",
+     "ref": "Kehati on Mishnah Shabbat 2:4:2",
+     "quote": "הקליפה הקשה העליונה"
+    }
+   },
+   {
+    "term": "רוח רעה",
+    "explanation": "הרמב\"ם מפרש שזהו מין חולי של מרה שחורה, שהחולה נח רק בחושך ובהתבודדות. הכיבוי בשבילו נחשב בין מקרי הסכנה שהמשנה פוטרת בהם.",
+    "mishnah": 5,
+    "anchors": [
+     "מפני רוח רעה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 2:5:1",
+     "quote": "כאשר יראה האור או כשיתחבר עם בני אדם"
+    }
+   },
+   {
+    "term": "ספק חשכה",
+    "explanation": "הזמן שבין השקיעה ללילה גמור, שאין ברור אם עדיין יום. הברטנורא סופר לפי הכוכבים: כוכב אחד ודאי יום, שני כוכבים בינוניים ספק חשכה, ושלושה ודאי לילה.",
+    "mishnah": 7,
+    "anchors": [
+     "ספק חשכה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 2:7:5",
+     "quote": "כל זמן שנראים שני כוכבים בינוניים הוא ספק חשכה"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מה טעם האיסור בפתילות ובשמנים אלו?",
+    "pasuk": {
+     "text": "אין מדליקין לא בלכש ולא בחסן ולא בכלך",
+     "ref": "Mishnah Shabbat 2:1",
+     "label": "משנה שבת ב, א"
+    },
+    "question": "המשנה אינה מפרשת למה אין מדליקין בפתילות ובשמנים שאינם דולקים יפה. האם מפני שמא יטה את הנר, או שמא יניח את האור החלש ויצא? הרש\"ש מתקשה בטעם השני, ורבי עקיבא איגר מוכיח שהטעם הראשון הוא העיקר.",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 2:1:1",
+      "era": "acharon",
+      "quote": "ותמוה דכי מפני שהאור פה חלוש יניחנו וילך למקום חושך לגמרי"
+     },
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:3",
+      "era": "acharon",
+      "quote": "אבל באמת קשה לי דהא מוכרח דהטעם שמא יטה מהא דאסרינן להדליק בהם נר חנוכה בשבת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא נותן שני טעמים: מתוך שהנר אינו דולק יפה חוששים שמא יטה את השמן אל פי הנר ונמצא מבעיר, או שמא יניח הנר ויצא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:1:9",
+        "quote": "חיישינן שמא יטה השמן על פי הנר ונמצא מבעיר. אי נמי שמא יניח הנר ויצא"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם בפירושו נותן רק את הטעם השני: השמן אינו נמשך יפה, האור חלש וחשוך, ולכן יניחנו ויצא.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 2:1:1",
+        "quote": "אינם נמשכים אחר הפתילה המשכה יפה ובכן יהיה אור הנר חלוש וחשוך ויניחנו ויצא"
+       }
+      ]
+     },
+     {
+      "text": "בועז מגן על הרמב\"ם: אם מותר להשתמש בנר חנוכה, אין צריך נר אחר, ולכן כשריחו רע יניחנו ויצא ויאכל בחושך.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Shabbat 2:1",
+        "quote": "וכיון דלהך מ\"ד מותר להשתמש בנר חנוכה. א\"כ א\"צ נר אחר במקום סעודה וכשיהי' ריחו רע יניחנו יוצא ויאכל בחושך"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע איזה משני החששות, הטיה או הנחת הנר, עומד ביסוד דיני נרות שבת.",
+    "mishnah": 1,
+    "anchors": [
+     "אין מדליקין לא בלכש ולא בחסן ולא בכלך"
+    ]
+   },
+   {
+    "title": "למה אסור שמן שריפה ביום טוב?",
+    "pasuk": {
+     "text": "אין מדליקין בשמן שריפה ביום טוב",
+     "ref": "Mishnah Shabbat 2:2",
+     "label": "משנה שבת ב, ב"
+    },
+    "question": "האיסור לשרוף קדשים ביום טוב נלמד מהפסוק של הנותר, \"עד בקר\". אבל גם בלילה שאחרי יום טוב אין שורפין, אז איך הפסוק מלמד דווקא על יום טוב?",
+    "asked_by": [
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 2:1:4",
+      "era": "acharon",
+      "quote": "ואם תאמר היאך ילפינן דאין שורפין כו' הא אפילו בליל מוצאי יום טוב נמי אין שורפו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות המובאים בעיקר תוספות יום טוב משיבים שהתורה הקפידה שלא לשרוף קדשים בלילה, ולכן שורפין רק ביום השני.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 2:1:4",
+        "quote": "ויש לומר דהא דאין שורפין בלילה הינו משום דהקפיד הכתוב שלא לשרוף קדשים בלילה"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר מביא תשובה אחרת של הר\"י: בתרומה טמאה אין לימוד מקדשים, אלא שחכמים גזרו אותה אטו שריפת קדשים.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:1:4",
+        "quote": "ולר\"י נראה דבתרומה טמאה דאין עושין ממנו דבר לגבוה ל\"ש בזה משלחן גבוה קזכו אלא דגזרו חכמים אטו שריפת קדשים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה אם איסור שמן שריפה הוא מן התורה או גזירת חכמים.",
+    "mishnah": 2,
+    "anchors": [
+     "אין מדליקין בשמן שריפה ביום טוב"
+    ]
+   },
+   {
+    "title": "האם מדובר רק בבגד של שלוש על שלוש מצומצמות?",
+    "pasuk": {
+     "text": "פתילת הבגד שקפלה ולא הבהבה רבי אליעזר אומר טמאה ואין מדליקין בה",
+     "ref": "Mishnah Shabbat 2:3",
+     "label": "משנה שבת ב, ג"
+    },
+    "question": "רבי אליעזר אומר שהפתילה המקופלת טמאה ואין מדליקין בה. הברטנורא מגביל זאת לבגד של שלוש אצבעות על שלוש מצומצמות. רבי עקיבא איגר תמה, שהרי בגמרא מבואר שהמחלוקת בטומאה היא גם ביותר מכך.",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:3:3",
+      "era": "acharon",
+      "quote": "תמוה לי דהא מבואר בסוגיין דהך בבא פלוגתייהו בטומאה מיירי אף ביותר מג' על ג'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: מחלוקת ההדלקה היא בבגד של שלוש על שלוש מצומצמות, שכיון שנשרף ממנו מעט הוא פחות משלוש על שלוש ונעשה שבר כלי.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:3:6",
+        "quote": "ובבגד שיש בו שלש אצבעות על שלש אצבעות מצומצמות עסקינן"
+       },
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:3:9",
+        "quote": "כיון דשלש על שלש מצומצמות היו הוה ליה שבר כלי דפחות משלש על שלש לאו כלי הוא"
+       }
+      ]
+     },
+     {
+      "text": "גם הרמב\"ם אומר שהבגד שבו נחלקו הוא שלוש אצבעות על שלוש מצומצמות.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 2:3:1",
+        "quote": "וזו החתיכה של בגד שקפלה ועשה ממנה פתילה שבה נחלקו בכאן היא ג' אצבעות על ג' אצבעות מצומצמות"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע באיזה גודל בגד חל הוויכוח בהדלקה.",
+    "mishnah": 3,
+    "anchors": [
+     "פתילת הבגד שקפלה ולא הבהבה רבי אליעזר אומר טמאה ואין מדליקין בה"
+    ]
+   },
+   {
+    "title": "למה שנו ביצה, חרס וקערה יחד?",
+    "pasuk": {
+     "text": "לא יקב אדם שפופרת של ביצה וימלאנה שמן ויתננה על פי הנר",
+     "ref": "Mishnah Shabbat 2:4",
+     "label": "משנה שבת ב, ד"
+    },
+    "question": "המשנה שונה שלושה מקרים: ביצה, חרס וקערה. התוספות יום טוב שואל למה לא שנה רק חרס וקערה, שהרי אם חכמים אוסרים חרס המאוס כל שכן ביצה, ואם רבי יהודה מתיר קערה המופסקת כל שכן ביצה. הרש\"ש אומר שתירוצו אינו נראה.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:4:4",
+      "era": "acharon",
+      "quote": "ואיכא למידק דאכתי תקשה דליתני חרס דמאיס וקאסרי רבנן וקערה דמפסיק ומתיר רבי יהודה ולשתוק מביצה"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 2:4:1",
+      "era": "acharon",
+      "quote": "תירוצו ל\"נ כלל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: אין מספיק מחלוקת באחת מהן, שכל מקרה היה מוליד הסבר אחר; לכן המשנה מלמדת שחולקים בכולן.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 2:4:1",
+        "quote": "לפי שלא מספיק לנו ידיעת המחלוקת באחת מהן אלא בכולן השלשה"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: אילו שנה רק ביצה היינו אומרים שבחרס המאוס מודים; וקערה, שהיא מופסקת מהנר, צריכה להשנות גם היא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:4:6",
+        "quote": "אבל בקערה דמפסקא שהרי אצל הנר מונחת ויש כאן הפסק וליכא למימר גופיה הוא אימא מודה דנגזר"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב עצמו: לרבי יהודה, אף על פי שהקערה מופסקת יש סימן אחר להיתר מפני שהפתילה נתונה בה, ולכן צריך גם ביצה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:4:4",
+        "quote": "ויש לומר דלר\"י איצטריך שפיר דאע\"ג דקערה מפסיק איכא נמי סימנא אחר להיתר משום שהפתילה נתונה בה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר למה המשנה חוזרת על מחלוקת אחת בשלושה מקרים.",
+    "mishnah": 4,
+    "anchors": [
+     "לא יקב אדם שפופרת של ביצה וימלאנה שמן ויתננה על פי הנר"
+    ]
+   },
+   {
+    "title": "למה \"פטור\", ולדעת מי?",
+    "pasuk": {
+     "text": "ואם בשביל החולה שיישן פטור",
+     "ref": "Mishnah Shabbat 2:5",
+     "label": "משנה שבת ב, ה"
+    },
+    "question": "במשנה נאמר על החולה \"פטור\" ולא \"מותר\". ולדעת מי הרישא: רבי יהודה המחייב במלאכה שאינה צריכה לגופה, או רבי שמעון? מלאכת שלמה תמה על מי שהעמיד את הרישא כרבי שמעון.",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Shabbat 2:5:4",
+      "era": "rishon",
+      "quote": "ובדין הוא דלתני מותר"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 2:5:2",
+      "era": "acharon",
+      "quote": "והוא מן התימה מה שכתב דרישא כר\"ש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא והרמב\"ם: החולה הוא חולה סכנה, והמשנה אומרת \"פטור\" רק מפני שהיא עתידה לשנות \"חייב\" בסיפא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:5:4",
+        "quote": "אלא משום דבעי למתני סיפא חייב תנא רישא פטור"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 2:5:1",
+        "quote": "ומפני זה אמר פטור במקום מותר לפי שהדין בסוף המשנה חייב"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: הגמרא עצמה מוכיחה מן הסיפא, שאומרת \"חייב\", שגם הרישא היא של רבי יהודה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 2:5:2",
+        "quote": "דרישא נמי ר' יהודה היא דקתני סיפא חייב"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע את לשון המשנה ואת התנא האחד העומד מאחורי כל הרישא.",
+    "mishnah": 5,
+    "anchors": [
+     "ואם בשביל החולה שיישן פטור"
+    ]
+   },
+   {
+    "title": "האם הפתילה חייבת רק כשמתכוון לעשות פחם?",
+    "pasuk": {
+     "text": "ורבי יוסי פוטר בכולן חוץ מן הפתילה מפני שהוא עושה פחם",
+     "ref": "Mishnah Shabbat 2:5",
+     "label": "משנה שבת ב, ה"
+    },
+    "question": "רבי יוסי פוטר בכולן חוץ מן הפתילה, מפני שהוא עושה פחם. האם הדבר נאמר רק כשמתכוון לעשות פחם, או בכל פתילה שצריכה עדיין הבהוב? רבי עקיבא איגר ובועז שניהם אומרים שצריך עיון.",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 2:5:3",
+      "era": "acharon",
+      "quote": "אבל לענ\"ד צ\"ע דבסוגיין איתא סתם בפתילה שצריך להבהבה עסקי'"
+     },
+     {
+      "name": "בועז",
+      "ref": "Boaz on Mishnah Shabbat 2:6",
+      "era": "acharon",
+      "quote": "אמנם צ\"ע דלמא הא דקאמר הש\"ס בפתילה שצריך להבהבה עסקינן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: מדובר בפתילה שמכינים, שמתכוון לעשותה עכשיו בכיבוי זה פחם כדי שתאיר יפה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:5:7",
+        "quote": "שהוא מתכוין לעשותה עכשיו בכבוי זה פחם"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם מתנה: הפתילה חייבת רק אם מתכוון להבהב מה שנשרף כדי שתאיר יפה בהדלקה שנית, ואז המלאכה צריכה לגופה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 2:5:1",
+        "quote": "ובתנאי שיכוין להבהב מה שנשרף ממנה כדי שתאיר יפה כשידליקנה פעם שנית ואז תהיה מלאכה שצריכה לגופה"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב, בשם התוספות: במשכן לא היה כיבוי אלא לעשות פחמין, ולכן חיסכון בפתילה שכבר הובהבה אינו צריך לגופו.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:5:2",
+        "quote": "וכחס על הנר ועל השמן או על הפתילה שהובהבה כבר א\"צ לגופן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגדיר מתי חל החריג של רבי יוסי בפתילה.",
+    "mishnah": 5,
+    "anchors": [
+     "ורבי יוסי פוטר בכולן חוץ מן הפתילה מפני שהוא עושה פחם"
+    ]
+   },
+   {
+    "title": "למה אסור לעשר בין השמשות?",
+    "pasuk": {
+     "text": "ספק חשכה ספק אינה חשכה אין מעשרין את הוודאי ואין מטבילין את הכלים ואין מדליקין את הנרות",
+     "ref": "Mishnah Shabbat 2:7",
+     "label": "משנה שבת ב, ז"
+    },
+    "question": "בספק חשכה אין מעשרין את הוודאי, אך בית הלל בפרק הראשון התירו מעשים כאלה עד השקיעה. התוספות יום טוב שואל איך המשנה מתיישבת עם זה, ובועז שואל למה נקטה דווקא שלוש שבותים אלה.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:7:2",
+      "era": "acharon",
+      "quote": "וקשיא דהא ב\"ה בפ\"ק לא התירו אלא עם השמש"
+     },
+     {
+      "name": "בועז",
+      "ref": "Boaz on Mishnah Shabbat 2:8",
+      "era": "acharon",
+      "quote": "ק\"ל למה נקט דוקא הנך שלשה שבותין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב, בעקבות הטור: כל שאינו לדבר מצוה או טרדא, לכולי עלמא גזרו עליו בין השמשות.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 2:7:2",
+        "quote": "דכל שאינו לדבר מצוה או טרדא לכ\"ע גזרו עליו בין השמשות"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: תנא זה סבור שחכמים גזרו על השבות אף בין השמשות.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 2:7:6",
+        "quote": "קסבר האי תנא דגזרו על השבות אף בין השמשות"
+       }
+      ]
+     },
+     {
+      "text": "בועז: המשנה כחכמים, שאוסרים שבות אף לצורך בין השמשות.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Shabbat 2:8",
+        "quote": "אע\"כ דמתני' כרבנן. דאפי' לצורך אסור שבות ביה\"ש"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה לפי איזו שיטה בבין השמשות שנויה המשנה.",
+    "mishnah": 7,
+    "anchors": [
+     "ספק חשכה ספק אינה חשכה אין מעשרין את הוודאי ואין מטבילין את הכלים ואין מדליקין את הנרות"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "רש\"ש",
+   "תוספות רבי עקיבא איגר",
+   "ברטנורא",
+   "רמב\"ם",
+   "בועז",
+   "עיקר תוספות יום טוב",
+   "תוספות יום טוב",
+   "מלאכת שלמה",
+   "קהתי"
+  ]
+ }
 }
