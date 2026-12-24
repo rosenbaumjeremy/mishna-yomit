@@ -1,31 +1,1096 @@
 {
+ "date": "2026-12-24",
+ "hebrew_date": {
+  "hebrew": "י״ד בטבת תשפ״ז",
+  "english": "14 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 3,
  "ref": "Mishnah Shabbat 3",
  "mishnayot": [
   {
-   "he": "כִּירָה שֶׁהִסִּיקוּהָ בְקַשׁ וּבִגְבָבָא, נוֹתְנִים עָלֶיהָ תַּבְשִׁיל. בְּגֶפֶת וּבְעֵצִים, לֹא יִתֵּן עַד שֶׁיִּגְרֹף, אוֹ עַד שֶׁיִּתֵּן אֶת הָאֵפֶר. בֵּית שַׁמַּאי אוֹמְרִים, חַמִּין אֲבָל לֹא תַבְשִׁיל. וּבֵית הִלֵּל אוֹמְרִים, חַמִּין וְתַבְשִׁיל. בֵּית שַׁמַּאי אוֹמְרִים, נוֹטְלִין אֲבָל לֹא מַחֲזִירִין. וּבֵית הִלֵּל אוֹמְרִים, אַף מַחֲזִירִין:  ",
+   "he": "כִּירָה שֶׁהִסִּקוּהָ בַּקַּשׁ וּבַגְּבָבָא — נוֹתְנִין עָלֶיהָ תַּבְשִׁיל. בַּגֶּפֶת וּבָעֵצִים — לֹא יִתֵּן עַד שֶׁיִּגְרֹף, אוֹ עַד שֶׁיִּתֵּן אֶת הָאֵפֶר. בֵּית שַׁמַּאי אוֹמְרִים: חַמִּין אֲבָל לֹא תַּבְשִׁיל. וּבֵית הִלֵּל אוֹמְרִים: חַמִּין וְתַבְשִׁיל. בֵּית שַׁמַּאי אוֹמְרִים: נוֹטְלִין אֲבָל לֹא מַחֲזִירִין; וּבֵית הִלֵּל אוֹמְרִים: אַף מַחֲזִירִין.",
    "en": "With regard to <b>a stove that was lit</b> on Shabbat eve <b>with straw</b> or <b>with rakings,</b> scraps collected from the field, one may <b>place</b> a pot of <b>cooked food atop it</b> on Shabbat. The fire in this stove was certainly extinguished while it was still day, as both straw and rakings are materials that burn quickly. However, if the stove was lit <b>with pomace,</b> pulp that remains from sesame seeds, olives, and the like after the oil is squeezed from them, <b>and</b> if it was lit <b>with wood,</b> one may <b>not place</b> a pot atop it on Shabbat <b>until he sweeps</b> the coals from the stove while it is still day <b>or until he places ashes</b> on the coals, so that the fire will not ignite on Shabbat. <b>Beit Shammai say:</b> Even after one has swept away the coals, it is only permitted to place <b>hot water</b> on it, as it is sufficiently hot and does not require additional cooking, <b>but not cooked food.</b> Since, in general, one prefers that food will cook more, there is concern lest he come to ignite the fire by stoking the coals. <b>And Beit Hillel say:</b> Both <b>hot water and cooked food</b> may be placed. <b>Beit Shammai say: One may remove</b> a pot from the stove on Shabbat <b>but</b> may <b>not return</b> it. <b>And Beit Hillel say:</b> One may <b>even return it.</b>"
   },
   {
-   "he": "תַּנּוּר שֶׁהִסִּיקוּהוּ בְקַשׁ וּבַגְּבָבָא, לֹא יִתֵּן בֵּין מִתּוֹכוֹ בֵּין מֵעַל גַּבָּיו. כֻּפָּח שֶׁהִסִּיקוּהוּ בְקַשׁ וּבִגְבָבָא, הֲרֵי זֶה כְכִירַיִם, בְּגֶפֶת וּבְעֵצִים, הֲרֵי הוּא כְתַנּוּר:  ",
+   "he": "תַּנּוּר שֶׁהִסִּיקוּהוּ בַּקַּשׁ וּבַגְּבָבָא — לֹא יִתֵּן בֵּין מִתּוֹכוֹ בֵּין מֵעַל גַּבָּיו. כֻּפַּח שֶׁהִסִּיקוּהוּ בַּקַּשׁ וּבַגְּבָבָא — הֲרֵי זֶה כַּכִּירַיִם; בַּגֶּפֶת וּבָעֵצִים — הֲרֵי הוּא כַּתַּנּוּר.",
    "en": "The <i>halakhot</i> that were stated with regard to a stove were specific to a stove’s unique structure and the manner in which it retains heat. However, with regard to other baking apparatuses, i.e., an oven or a <i>kupaḥ,</i> there are different rules. The mishna delineates: <b>An oven that they lit</b> even <b>with straw</b> or <b>rakings, one may neither place</b> a pot <b>inside it nor atop it</b> on Shabbat. Whereas a <b><i>kupaḥ</i> that was lit with straw</b> or <b>rakings, its</b> legal status is <b>like</b> that of <b>a stove,</b> and one is permitted to place a pot atop it on Shabbat. If it were lit <b>with pomace</b> or <b>with wood, its</b> legal status is <b>like</b> that of <b>an oven</b> and it is prohibited to place a pot atop it on Shabbat."
   },
   {
-   "he": "אֵין נוֹתְנִין בֵּיצָה בְצַד הַמֵּחַם בִּשְׁבִיל שֶׁתִּתְגַּלְגֵּל. וְלֹא יַפְקִיעֶנָּה בְסוּדָרִין. וְרַבִּי יוֹסֵי מַתִּיר. וְלֹא יַטְמִינֶנָּה בְחֹל וּבַאֲבַק דְּרָכִים בִּשְׁבִיל שֶׁתִּצָּלֶה:  ",
+   "he": "אֵין נוֹתְנִין בֵּיצָה בְּצַד הַמֵּחַם בִּשְׁבִיל שֶׁתִּתְגַּלְגֵּל, וְלֹא יַפְקִיעֶנָּה בְּסוּדָרִין; וְרַבִּי יוֹסֵי מַתִּיר. וְלֹא יַטְמִינֶנָּה בַּחוֹל וּבַאֲבַק דְּרָכִים בִּשְׁבִיל שֶׁתִּצָּלֶה.",
    "en": "In addition to the <i>halakhot</i> that deal with cooking on the fire on Shabbat, several related <i>halakhot</i> are discussed. The mishna says: <b>One may not place a</b> raw <b>egg next to an urn</b> full of hot water <b>so that it will roast slightly. And one may not</b> even <b>wrap it in cloths,</b> i.e., one may not heat the egg inside cloths that were heated in the sun. <b>And Rabbi Yosei permits</b> doing so in that case. <b>And,</b> similarly, <b>one may not insulate it in sand</b> or <b>in road dust</b> that was heated in the sun <b>so that it will roast.</b> Although there is no actual cooking with fire here, it is similar to cooking and the Sages issued a decree to prohibit doing so."
   },
   {
-   "he": "מַעֲשֶׂה שֶׁעָשׂוּ אַנְשֵׁי טְבֶרְיָא וְהֵבִיאוּ סִלּוֹן שֶׁל צוֹנֵן לְתוֹךְ אַמָּה שֶׁל חַמִּין. אָמְרוּ לָהֶן חֲכָמִים, אִם בְּשַׁבָּת, כְּחַמִּין שֶׁהוּחַמּוּ בְשַׁבָּת, אֲסוּרִין בִּרְחִיצָה וּבִשְׁתִיָּה; בְּיוֹם טוֹב, כְּחַמִּין שֶׁהוּחַמּוּ בְיוֹם טוֹב, אֲסוּרִין בִּרְחִיצָה וּמֻתָּרִין בִּשְׁתִיָּה. מוּלְיָאר הַגָּרוּף, שׁוֹתִין הֵימֶנּוּ בְשַׁבָּת. אַנְטִיכִי, אַף עַל פִּי שֶׁגְּרוּפָה, אֵין שׁוֹתִין מִמֶּנָּה:  ",
+   "he": "מַעֲשֶׂה שֶׁעָשׂוּ אַנְשֵׁי טְבֶרְיָא, וְהֵבִיאוּ סִילוֹן שֶׁל צוֹנֵן לְתוֹךְ אַמָּה שֶל חַמִּין. אָמְרוּ לָהֶן חֲכָמִים: אִם בַּשַּׁבָּת, כְּחַמִּין שֶׁהוּחַמּוּ בַּשַּׁבָּת — אֲסוּרִין בִּרְחִיצָה וּבִשְׁתִיָּה; בְּיוֹם טוֹב, כְּחַמִּין שֶׁהוּחַמּוּ בְּיוֹם טוֹב — אֲסוּרִים בִּרְחִיצָה וּמֻתָּרִין בִּשְׁתִיָּה. מֻלְיָאר הַגָּרוּף שׁוֹתִין הֵימֶנּוּ בַּשַּׁבָּת. אַנְטִיכִי, אַף עַל פִּי שֶׁגְּרוּפָה — אֵין שׁוֹתִין מִמֶּנָּה.",
    "en": "The mishna relates <b>a story about the people of</b> the city of <b>Tiberias, and they ran a cold-water pipe [<i>silon</i>] through a canal of hot</b> water from the Tiberias hot springs. They thought that by doing so, they could heat the cold potable water on Shabbat. <b>The Rabbis said to them: If</b> the water passed through <b>on Shabbat,</b> its legal status is <b>like</b> that of <b>hot water that was heated on Shabbat, and</b> the water is <b>prohibited</b> both <b>for bathing and for drinking. And if</b> the water passed through <b>on a Festival, then it is prohibited</b> for <b>bathing but permitted for drinking.</b> On Festivals, one is even permitted to boil water on actual fire for the purposes of eating and drinking. In this mishna, the Sages discuss two vessels used for heating water. With regard to <b>a <i>mulyar</i>,</b> a bronze vessel into which coals are placed in an outer compartment and water is placed into an adjacent inner compartment, whose coals were <b>swept, one may drink from it on Shabbat.</b> With regard to <b>an <i>antikhi</i>,</b> which is a vessel with a different configuration, <b>even if</b> its coals were <b>swept, one may not drink from it</b> on Shabbat."
   },
   {
-   "he": "הַמֵּחַם שֶׁפִּנָּהוּ, לֹא יִתֵּן לְתוֹכוֹ צוֹנֵן בִּשְׁבִיל שֶׁיֵּחַמּוּ, אֲבָל נוֹתֵן הוּא לְתוֹכוֹ אוֹ לְתוֹךְ הַכּוֹס כְּדֵי לְהַפְשִׁירָן. הָאִלְפָּס וְהַקְּדֵרָה שֶׁהֶעֱבִירָן מְרֻתָּחִין, לֹא יִתֵּן לְתוֹכָן תְּבָלִין, אֲבָל נוֹתֵן הוּא לְתוֹךְ הַקְּעָרָה אוֹ לְתוֹךְ הַתַּמְחוּי. רַבִּי יְהוּדָה אוֹמֵר, לַכֹּל הוּא נוֹתֵן, חוּץ מִדָּבָר שֶׁיֶּשׁ בּוֹ חֹמֶץ וְצִיר:  ",
+   "he": "הַמֵּחַם שֶׁפִּנָּהוּ — לֹא יִתֵּן לְתוֹכוֹ צוֹנֵן בִּשְׁבִיל שֶׁיֵּחַמּוּ; אֲבָל נוֹתֵן הוּא לְתוֹכוֹ אוֹ לְתוֹךְ הַכּוֹס כְּדֵי לְהַפְשִׁירָן. הָאִלְפָּס וְהַקְּדֵרָה שֶׁהֶעֱבִירָן מְרֻתָּחִין — לֹא יִתֵּן לְתוֹכָן תַּבְלִין; אֲבָל נוֹתֵן הוּא לְתוֹךְ הַקְּעָרָה אוֹ לְתוֹךְ הַתַּמְחוּי. רַבִּי יְהוּדָה אוֹמֵר: לַכֹּל הוּא נוֹתֵן, חוּץ מִדָּבָר שֶׁיֶּשׁ בּוֹ חֹמֶץ וָצִיר.",
    "en": "The Sages added to the laws of leaving food on a source of heat and cooking food on Shabbat: <b>An urn that was emptied</b> of its hot water on Shabbat, <b>one may not place cold water into it so that</b> the cold water <b>will be heated. However, one may place</b> cold water <b>into</b> an urn <b>or into a cup</b> that were emptied of their hot water <b>in order to warm it</b> but not in order to heat it. In continuation of the discussion of vessels where the prohibition of cooking applies even though the vessels are not actually on the fire itself, the mishna establishes: <b>A stew pot [<i>ilpas</i>] and a pot that were removed</b> from the fire while they were still <b>boiling,</b> even if they were removed before Shabbat, <b>one may not place spices into them</b> on Shabbat itself. Even though the pot is not actually standing on the fire, the spices are still cooked in it because the pot is a primary vessel, i.e., a vessel whose contents were cooked on the fire. <b>However, one may place</b> the spices <b>into a bowl or into a tureen [<i>tamḥui</i>],</b> which is a large bowl into which people pour the contents a stew pot or a pot. Bowls and tureens are both secondary vessels and food placed into them does not get cooked. <b>Rabbi Yehuda says: One may place</b> spices <b>into anything</b> on Shabbat <b>except for</b> a vessel that has in it <b>something containing vinegar</b> or <b>brine</b> of salted fish."
   },
   {
-   "he": "אֵין נוֹתְנִין כְּלִי תַּחַת הַנֵּר לְקַבֵּל בּוֹ אֶת הַשֶּׁמֶן. וְאִם נוֹתְנוֹ מִבְּעוֹד יוֹם, מֻתָּר. וְאֵין נֵאוֹתִין מִמֶּנּוּ, לְפִי שֶׁאֵינוֹ מִן הַמּוּכָן. מְטַלְטְלִין נֵר חָדָשׁ, אֲבָל לֹא יָשָׁן. רַבִּי שִׁמְעוֹן אוֹמֵר, כָּל הַנֵּרוֹת מְטַלְטְלִין, חוּץ מִן הַנֵּר הַדּוֹלֵק בְּשַׁבָּת. נוֹתְנִין כְּלִי תַחַת הַנֵּר לְקַבֵּל נִיצוֹצוֹת. וְלֹא יִתֵּן לְתוֹכוֹ מַיִם, מִפְּנֵי שֶׁהוּא מְכַבֶּה:  ",
+   "he": "אֵין נוֹתְנִין כְּלִי תַּחַת הַנֵּר לְקַבֵּל בּוֹ אֶת הַשֶּׁמֶן, וְאִם נוֹתְנוֹ מִבְּעוֹד יוֹם — מֻתָּר. וְאֵין נֵאוֹתִין מִמֶּנּוּ, לְפִי שֶׁאֵינוֹ מִן הַמּוּכָן. מְטַלְטְלִין נֵר חָדָשׁ, אֲבָל לֹא יָשָׁן. רַבִּי שִׁמְעוֹן אוֹמֵר: כָּל הַנֵּרוֹת מִטַּלְטְלִין, חוּץ מִן הַנֵּר הַדּוֹלֵק בַּשַּׁבָּת. נוֹתְנִין כְּלִי תַּחַת הַנֵּר לְקַבֵּל נִיצוֹצוֹת; וְלֹא יִתֵּן לְתוֹכוֹ מַיִם מִפְּנֵי שֶׁהוּא מְכַבֶּה.",
    "en": "From a discussion of the <i>halakhot</i> of insulation and preparation for Shabbat followed by a brief tangent dealing with the prohibited labor of cooking on Shabbat, the mishna proceeds to briefly discuss prohibitions relating to set-aside [<i>muktze</i>] items in terms of Shabbat lamps. <b>One may not place a vessel beneath the</b> oil <b>lamp,</b> the vessel containing the oil and the wick, on Shabbat in order <b>to receive the oil</b> that drips from the wick. <b>And if one placed</b> the vessel on Friday <b>while it was still day, it is permitted. However,</b> in any case, <b>one may not make use of</b> the oil on Shabbat <b>because it is not from the</b> oil <b>prepared</b> from Shabbat eve for use on Shabbat. The oil in the lamp was already set aside and designated solely for the purpose of lighting the lamp. The dispute in this mishna seems to be a local one; however, it is the key to several <i>halakhot</i> in the area of the prohibition of set-aside [<i>muktze</i>]. <b>One may move a new</b> oil <b>lamp</b> on Shabbat <b>but not</b> an <b>old</b> one that was already used. A lamp that was used is covered with soot and unsuitable for use. It is therefore considered set aside from use due to its disgusting nature. <b>Rabbi Shimon says: All</b> oil <b>lamps may be moved</b> on Shabbat <b>except for an</b> oil <b>lamp</b> that is <b>burning on Shabbat,</b> due to the concern that it might be extinguished. <b>One may place a vessel beneath the</b> oil <b>lamp</b> in order <b>to receive</b> burning <b>sparks</b> of oil that fall from the lamp so that they will not cause a fire. <b>And he may not place water into</b> the vessel <b>because he</b> thereby <b>extinguishes</b> the sparks. "
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 A stove fired with straw or kindling may hold a pot left from before Shabbat, but one fired with pulp or wood requires sweeping the coals or covering them with ash, and Beit Shammai and Beit Hillel differ on hot water, cooked food and returning a pot. Mishnah 2 An oven forbids a pot even when fired with straw, and a kupach is treated like a stove or like an oven according to its fuel. Mishnah 3 One may not put an egg beside an urn, wrap it in cloths heated by the sun, or bury it in sand, though Rabbi Yosei permits the cloths. Mishnah 4 The people of Tiberias drew cold water through a hot channel, and the Sages ruled that water heated this way is forbidden for bathing and drinking on Shabbat, while the muliar may be drunk from and the antichi may not. Mishnah 5 One may not pour cold water into a vessel emptied of hot water to heat it, nor put spices into a pot removed from the fire, though a bowl is allowed, and Rabbi Yehuda differs. Mishnah 6 One may not put a vessel under a lamp to catch oil, nor use the oil, and a new lamp may be moved but not an old one, according to Rabbi Shimon, while a vessel may catch sparks but without water.",
+  "topics": [
+   {
+    "term": "Kirah (stove)",
+    "explanation": "A kirah is a built-in cooking place in the ground that holds two pots, with the fire passing beneath both. It is the base case of the mishnah: what may be left on it from before Shabbat depends on what fuel fed it and whether the coals were cleared.",
+    "mishnah": 1,
+    "anchors": [
+     "כירה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 3:1:1",
+     "quote": "כירה. מקום עשוי בארץ כדי שפיתת שתי קדרות, והאש עוברת תחת שתי הקדרות"
+    }
+   },
+   {
+    "term": "Sweeping the coals and covering them with ash",
+    "explanation": "The mishnah says that with fuel that burns long, one may not leave a pot until he sweeps out the coals or puts ash over them. Both acts make the fire visibly weaker, so he will not be tempted to stoke the coals on Shabbat to speed the cooking.",
+    "mishnah": 1,
+    "anchors": [
+     "עד שיגרף",
+     "או עד שיתן את האפר"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 3:1:1",
+     "quote": "וגם אינו צריך להשים דשן על גבי גחלים כדי שיועמו והוא אמרם עד שיתן את האפר"
+    }
+   },
+   {
+    "term": "Gefet (olive and sesame pulp)",
+    "explanation": "Gefet is the residue of olives and sesame seeds after the oil has been pressed out. Like wood, it burns for a long time, so a stove fired with it needs the coals cleared before a pot may be left on it.",
+    "mishnah": 1,
+    "anchors": [
+     "בגפת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 3:1:4",
+     "quote": "פסלת של זיתים ושומשמין לאחר שהוציאו שמנן"
+    }
+   },
+   {
+    "term": "Kupach (small stove)",
+    "explanation": "A kupach is like a kirah, but its top is open only to the size of one pot, so its heat is greater than a kirah and less than an oven. The mishnah therefore treats it like a kirah or like an oven according to the fuel used.",
+    "mishnah": 2,
+    "anchors": [
+     "כפח"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 3:2:3",
+     "quote": "כפח. עשוי ככירה, אלא שארכו כרחבו ואין בו אלא מקום שפיתת קדרה אחת"
+    }
+   },
+   {
+    "term": "Toldot chamah (heat from the sun)",
+    "explanation": "Heat that comes from the sun, such as a cloth warmed in the sun, is called a toledah of chamah. The Sages ban cooking an egg in it, lest people treat it like heat from fire, which is a toledah of the fire that is forbidden on Shabbat.",
+    "mishnah": 3,
+    "anchors": [
+     "ולא יפקיענה בסודרין"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 3:3:4",
+     "quote": "לא ישברנה על סודר שהוחם בחמה כדי שתצלה בו, דגזרינן תולדות חמה אטו תולדות האור"
+    }
+   },
+   {
+    "term": "Muliar and antichi (heating vessels)",
+    "explanation": "Both are vessels that heat water with coals. In the muliar the coals sit outside the water chamber, so once the coals are swept away before Shabbat the water may be drunk, while the antichi holds heat beneath the water so that the water keeps heating on Shabbat itself.",
+    "mishnah": 4,
+    "anchors": [
+     "מוליאר",
+     "אנטיכי"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 3:4:2",
+     "quote": "מוליאר. פרשו בגמרא מים מבפנים וגחלים מבחוץ"
+    }
+   },
+   {
+    "term": "Kli rishon (first vessel)",
+    "explanation": "A kli rishon is the vessel in which food was cooked on the fire. As long as it is boiling it still cooks whatever is put into it, even after it was removed from the fire. A kli sheni, a vessel into which the hot food was poured, does not cook.",
+    "mishnah": 5,
+    "anchors": [
+     "האילפס והקדרה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 3:5:8",
+     "quote": "לא יתן לתוכן תבלין. משתחשך, דכלי ראשון כל זמן שרותח מבשל"
+    }
+   },
+   {
+    "term": "Muktzeh mechamat miyus (set aside as repulsive)",
+    "explanation": "An old lamp is covered with soot and is repulsive, so it is set aside from use and may not be moved on Shabbat. Rabbi Shimon does not accept the category of muktzeh at all, which is why he permits moving every lamp not burning on Shabbat.",
+    "mishnah": 6,
+    "anchors": [
+     "אבל לא ישן"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 3:6:1",
+     "quote": "וטעם איסור טלטול נר ישן לפי שהוא מאוס וזה יקרא מוקצה מחמת מיאוס"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why do Beit Shammai forbid cooked food but allow hot water on a swept stove?",
+    "pasuk": {
+     "text": "בית שמאי אומרים: חמין אבל לא תבשיל",
+     "ref": "Mishnah Shabbat 3:1",
+     "label": "Mishnah Shabbat 3:1"
+    },
+    "question": "If Beit Shammai fear that one will stoke the coals, why does that fear apply to cooked food but not to hot water, and what is the dispute really about?",
+    "asked_by": [
+     {
+      "name": "Boaz",
+      "ref": "Boaz on Mishnah Shabbat 3:2",
+      "quote": "תמוה דבתבשיל לבד פליגי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura explains why hot water is permitted: it needs no further cooking, so there is no reason to fear stoking.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:1:8",
+        "quote": "דלא צריכי לבשולי וליכא למגזר שמא יחתה"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura gives the reason cooked food is forbidden even after sweeping: one cannot clear every spark, and since the cook wants the food cooked he will come to stoke.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:1:9",
+        "quote": "שאי אפשר לגרף כל הגחלים עד שלא ישאר שם ניצוץ אחד, ואתי לחתויי מאחר דניחא ליה בבשוליה"
+       }
+      ]
+     },
+     {
+      "text": "Boaz's quoted view: cooked food is named to show how far the permit reaches on a swept stove, and hot water to show the prohibition on an unswept one.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 3:2",
+        "quote": "ונ\"ל דתבשיל לרבותא דהיתר בגרוף וקטום. וחמין לרבותא דאיסור. בלא גרוף וקטום"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what exactly the sweeping is meant to prevent.",
+    "mishnah": 1,
+    "anchors": [
+     "בית שמאי אומרים: חמין אבל לא תבשיל"
+    ]
+   },
+   {
+    "title": "Does the first mishnah speak of insulating food or of leaving it on the fire?",
+    "pasuk": {
+     "text": "לא יתן עד שיגרף, או עד שיתן את האפר",
+     "ref": "Mishnah Shabbat 3:1",
+     "label": "Mishnah Shabbat 3:1"
+    },
+    "question": "Elsewhere the mishnah forbids insulating food in something that adds heat, even before Shabbat. Yet here, even after sweeping the coals, the stove surely adds heat. How can the pot be left there?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:1:3",
+      "quote": "והא דתנן בר\"פ דלקמן והביאו הר\"ב בס\"פ דלעיל דאין טומנין בדבר המוסיף הבל אפילו מבע\"י והכא אפילו גרף וקטם ודאי דמוסיף הבל הוא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, following the Tosafot: this mishnah is not about insulation at all but about leaving a pot on the stove, where a swept stove shows the cook has put the idea of stoking aside.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:1:3",
+        "quote": "דהכא לאו בהטמנה איירינן אלא בשהוי כגון שהקדרה יושבת על כסא של ברזל וכיוצא בו או שהיא תלויה באבנים שאין שולי הקדירה נוגעים בגחלים ומש\"ה כל שגרוף וקטום דאיכא היכרא שמסלק דעתו מלחתות בגחלים"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura on the return of a pot reads it as insulation: once the pot was set down on the ground it is as if one insulates on Shabbat from the start. Tosafot Yom Tov notes that Bartenura follows Rashi in reading the whole chapter that way.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:1:11",
+        "quote": "אבל לאחר שהניחן בקרקע או על גבי דבר אחר אסור להחזירן אפלו לבית הלל, דהוי כמטמין לכתחלה בשבת"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:1:4",
+        "quote": "דמפרש לכוליה פירקין בהטמנה"
+       }
+      ]
+     }
+    ],
+    "why": "It is the root dispute between Rashi and the Tosafot on how to read the chapter.",
+    "mishnah": 1,
+    "anchors": [
+     "לא יתן עד שיגרף, או עד שיתן את האפר"
+    ]
+   },
+   {
+    "title": "Why does the oven say \"inside or on top\" when the stove said only \"on it\"?",
+    "pasuk": {
+     "text": "לא יתן בין מתוכו בין מעל גביו",
+     "ref": "Mishnah Shabbat 3:2",
+     "label": "Mishnah Shabbat 3:2"
+    },
+    "question": "The stove was described as \"on it\", yet the oven is described as \"inside it and on top of it\". What does the added wording teach, and why is the oven stricter?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 3:2:1",
+      "quote": "נ\"ל הא דבכירה תני עליה ול\"ת רבותא טפי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura says an oven is narrow at the top and wide at the bottom, so it holds its heat more than a stove, and the cook never puts the idea of stoking out of his mind.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:2:1",
+        "quote": "מתוך שצר למעלה ורחב למטה נקלט חמו לתוכו טפי מכירה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger on the Tosafot Yom Tov: on a stove one may even lean a pot against it without sweeping, while on an oven it is forbidden even after sweeping.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:2:2",
+        "quote": "בכירה אף היכא דאסור להשהות מ\"מ מותר לסמוך אף באינו גרוף ובתנור אסור לסמוך אף בגרוף"
+       }
+      ]
+     },
+     {
+      "text": "Rashash reads the wording as tied to the next clause, on returning a pot: on a stove returning is permitted only on top of it, while the oven teaches there is no distinction between inside and on top.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 3:2:1",
+        "quote": "ואי להחזיר תנן א\"כ בכירה קאמר דוקא עליה. ובתנור אשמעינן דאין חילוק"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the three ovens differ in how readily they keep heat.",
+    "mishnah": 2,
+    "anchors": [
+     "לא יתן בין מתוכו בין מעל גביו"
+    ]
+   },
+   {
+    "title": "If Rabbi Yosei permits wrapping the egg in cloths, why does he still forbid burying it in sand?",
+    "pasuk": {
+     "text": "ולא יטמיננה בחול ובאבק דרכים בשביל שתצלה",
+     "ref": "Mishnah Shabbat 3:3",
+     "label": "Mishnah Shabbat 3:3"
+    },
+    "question": "Rabbi Yosei forbids burying the egg in sand only when it is done as insulation. But wrapping it in cloths is not insulation, so why is sand forbidden and cloths permitted, and what is the difference?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:3:3",
+      "quote": "וק\"ל הא גם בחול לא אסור לר\"י רק דרך הטמנה וא\"כ הפקעת סודרים דלא הוי הטמנה שרי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura gives two reasons: Rabbi Yosei decreed on sand lest it be taken for glowing ash, since both are insulation; or lest one move earth that is attached and plow.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:3:6",
+        "quote": "דגזר חל אטו רמץ, הואיל ותרויהו דרך הטמנה אתי למימר מה לי רמץ מה לי חל. אי נמי גזר רבי יוסי שמא יזיז עפר ממקומו, שמא לא יהא שם חל עקור ככל הצרך, ואתי לאזוזי עפר הדבוק, והוי תולדה דחורש"
+       }
+      ]
+     },
+     {
+      "text": "Rambam says Rabbi Yosei forbids sand not because the sun heated it, but because moving earth is forbidden to all.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 3:3:1",
+        "quote": "ולא מפני שהוחמה מן השמש אלא מפני טלטול העפר שהוא אסור לדברי הכל"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov spells out the second reason: when the earth is loose the hollow around the egg collapses, but when it is firm the hollow stays and it counts as plowing.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:3:4",
+        "quote": "שכשעושה גומא ע\"י הביצה אינה מתקיימת כי דופני הגומא יפלו ולא יוכלו להתקיים לפי שאין הקרקע קשה אבל כשהקרקע שסביב הביצה [* הוא מעט תיחוח וסביב קרקע] קשה שתשאר הגומא קיימת אסור דהא חורש בכל שהוא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Rabbi Yosei's leniency is limited to the sun-heated cloth and does not reach sand.",
+    "mishnah": 3,
+    "anchors": [
+     "ולא יטמיננה בחול ובאבק דרכים בשביל שתצלה"
+    ]
+   },
+   {
+    "title": "What was the point of the story of the people of Tiberias?",
+    "pasuk": {
+     "text": "מעשה שעשו אנשי טבריא, והביאו סילון של צונן לתוך אמה של חמין. אמרו להן חכמים: אם בשבת, כחמין שהוחמו בשבת",
+     "ref": "Mishnah Shabbat 3:4",
+     "label": "Mishnah Shabbat 3:4"
+    },
+    "question": "The mishnah brings a story but does not say which dispute it is meant to prove. Which ruling in the previous mishnah does it support, and what is the water forbidden for?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:4:1",
+      "quote": "תמוה לי דלא ביאר הרע\"ב כלל אהיכא קאי הך מעשה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura describes the case: the pipe was sunk in the hot springs of Tiberias and heated, and cold water flowing through it was heated, so the water counts as heated on Shabbat.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:4:1",
+        "quote": "סלון. צנור שממשיכין המים לתוכו, והיה אותו צנור משקע בחמי טבריא ומתחמם מכח אותם המים החמים, וכשהיו המים צוננין נמשכין בתוכו מתחממין באותו סלון שנתחמם בתוך חמי טבריא. ואמרו חכמים שהמים שנמשכו באותו צנור בשבת דינם כדין חמין שהוחמו בשבת"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, citing the Tosafot and later authorities: the reason is that the cold water in the pipe is insulated in the hot water of the canal, which adds heat.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:4:1",
+        "quote": "מסקים התוס' והאחרונים דטעמא דאסורא משום דהוי כמטמין בדבר המוסיף הבל שהמים צוננים שבצינור הם טמונים בחמין שבאמה המוסיפים הבל"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger says the story is a proof against Rabbi Yosei, but Rabbi Yosei holds there is no proof, since the springs of Tiberias are not a derivative of fire.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:4:1",
+        "quote": "ע\"כ דקאי ארישא דחכמים באו להוכיח ממעשה זו דתולדת חמה אסור"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the story is about insulating or about a derivative of heat.",
+    "mishnah": 4,
+    "anchors": [
+     "מעשה שעשו אנשי טבריא, והביאו סילון של צונן לתוך אמה של חמין. אמרו להן חכמים: אם בשבת, כחמין שהוחמו בשבת"
+    ]
+   },
+   {
+    "title": "May one pour hot water over spices, or only put them into a vessel?",
+    "pasuk": {
+     "text": "לא יתן לתוכן תבלין; אבל נותן הוא לתוך הקערה או לתוך התמחוי",
+     "ref": "Mishnah Shabbat 3:5",
+     "label": "Mishnah Shabbat 3:5"
+    },
+    "question": "The first clause forbids putting spices \"into\" the pot, which implies pouring over them is allowed, while the second clause permits putting them only into a bowl, which implies pouring hot water over spices from a first vessel is forbidden. How do the two clauses fit together?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:1",
+      "quote": "בתוס' הקשו הדיוקים אהדדי דברישא משמע דדוקא לתוכו אסור אבל לערות על התבלין שרי דעירוי אינו מבשל. ובסיפא קתני אבל נותן הוא לתוך הקערה דמשמע לערות עליהם מכלי ראשון אסור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbi Akiva Eiger suggests that pouring cooks by the rabbis, and the mishnah says \"into\" because that is forbidden even at twilight.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:1",
+        "quote": "י\"ל דעירוי מבשל מדרבנן ונקט לא יתן לתוכו דאפילו בה\"ש אסור"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh brings a view that pouring is neither like a first vessel nor a second vessel but cooks only the thickness of a peel.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 3:5:4",
+        "quote": "ערוי לא הוי לא ככלי ראשון ולא ככלי שני אלא מבשל כדי קליפה"
+       }
+      ]
+     }
+    ],
+    "why": "It defines how far cooking by pouring reaches.",
+    "mishnah": 5,
+    "anchors": [
+     "לא יתן לתוכן תבלין; אבל נותן הוא לתוך הקערה או לתוך התמחוי"
+    ]
+   },
+   {
+    "title": "Does a second vessel cook?",
+    "pasuk": {
+     "text": "אבל נותן הוא לתוכו או לתוך הכוס כדי להפשירן",
+     "ref": "Mishnah Shabbat 3:5",
+     "label": "Mishnah Shabbat 3:5"
+    },
+    "question": "The mishnah permits putting cold water into a cup only to warm it slightly, which implies that a cup, a second vessel, cooks. Yet the later clause permits spices in a bowl, which implies a second vessel does not cook. How can both be true?",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Shabbat 3:5:5",
+      "quote": "דסבירא ליה להאי תנא דכלי שני מבשל",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura says this tanna holds that a second vessel cooks, while the later mishnah implies it does not, and the halakhah is that a second vessel does not cook.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:5:5",
+        "quote": "ולקמן תנינן אבל נותן הוא לתוך הקערה, דמשמע דכלי שני אינו מבשל"
+       }
+      ]
+     },
+     {
+      "text": "Tiferet Yisrael (Yachin) explains why a small amount of cold water in a cup is allowed: in a second vessel the cold water cannot become cooked.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 3:43:1",
+        "quote": "דבכלי שני אי אפשר שיתבשלו הצוננים. להכי אפי' נותן לתוך הרותחין שבכוס. מים צוננים מועטין. שרי"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the rule of first and second vessels that governs cooking on Shabbat.",
+    "mishnah": 5,
+    "anchors": [
+     "אבל נותן הוא לתוכו או לתוך הכוס כדי להפשירן"
+    ]
+   },
+   {
+    "title": "Why is it forbidden to put water in the vessel even before Shabbat?",
+    "pasuk": {
+     "text": "ולא יתן לתוכו מים מפני שהוא מכבה",
+     "ref": "Mishnah Shabbat 3:6",
+     "label": "Mishnah Shabbat 3:6"
+    },
+    "question": "Water is forbidden because it extinguishes the sparks, but if the vessel is put in place before Shabbat, why does the mishnah forbid even that?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:6:4",
+      "quote": "וא\"ת מ\"ש משריית דיו וסממנים וכל הנהו דפ\"ק דשרינן עם השמש",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: we decree about Friday on account of Shabbat, since if one did this on Shabbat he would be extinguishing and be liable.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 3:6:8",
+        "quote": "דגזרינן ערב שבת אטו שבת, ובשבת אי הוה עביד כי האי גונא הוי מכבה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, citing Rabbeinu Tam: soaking ink and dyes before Shabbat is different because they are primary labors that one would not do on Shabbat, while here one may come to extinguish.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:6:4",
+        "quote": "תירץ הרב פור\"ת דהתם ליכא למיחש שמא יעשה כן בשבת דהא אב מלאכה הן אבל הכא איכא למיחש דלא דמי איסור כל כך במה שמניח כלי תחת הניצוצות ואיכא למיחש שמא יבא לידי כבוי"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Ran: water here brings the extinguishing closer than a mere cause, unlike a cloak on fire.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 3:6:6",
+        "quote": "הכא מקרב כבוי טפי מגורם הוי ואסור"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the reach of the rabbinic decree against extinguishing.",
+    "mishnah": 6,
+    "anchors": [
+     "ולא יתן לתוכו מים מפני שהוא מכבה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Boaz",
+   "Bartenura",
+   "Tosafot Yom Tov",
+   "Rashash",
+   "Tosafot Rabbi Akiva Eiger",
+   "Rambam",
+   "Melekhet Shelomoh",
+   "Yachin"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א כירה שהסיקוה בקש ובגבבא נותנים עליה תבשיל מערב שבת, ובגפת ובעצים צריך לגרוף את הגחלים או לתת עליהן אפר, ובית שמאי ובית הלל נחלקים בחמין ובתבשיל ובהחזרת הקדרה. משנה ב תנור אסור להניח עליו או בתוכו אפילו הסיקוהו בקש, וכופח דינו ככירה או כתנור לפי החומר שהסיקוהו בו. משנה ג אין נותנים ביצה בצד המיחם, ולא מפקיעים אותה בסודרין שהוחמו בחמה, ולא מטמינים אותה בחול, ורבי יוסי מתיר בסודרין. משנה ד אנשי טבריא הביאו סילון של צונן לתוך אמה של חמין, וחכמים אסרו את המים ברחיצה ובשתיה בשבת, והמוליאר שותים ממנו והאנטיכי אין שותים. משנה ה אין נותנים צונן במיחם שפינהו כדי שיחמו, ואין נותנים תבלין באילפס ובקדרה שהעבירן מרותחין, אך נותנים בקערה, ורבי יהודה חולק. משנה ו אין נותנים כלי תחת הנר לקבל שמן, ואין ניאותין ממנו, ומטלטלים נר חדש ולא ישן, ורבי שמעון חולק, ונותנים כלי לקבל ניצוצות בלי מים.",
+  "topics": [
+   {
+    "term": "כִּירָה",
+    "explanation": "מקום בנוי בקרקע לשתי קדרות, והאש עוברת תחת שתיהן. היא מקרה היסוד במשנה: מה מותר להשאיר עליה מערב שבת תלוי בסוג החומר שהסיקו בו ובשאלה אם גרפו את הגחלים.",
+    "mishnah": 1,
+    "anchors": [
+     "כירה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 3:1:1",
+     "quote": "כירה. מקום עשוי בארץ כדי שפיתת שתי קדרות, והאש עוברת תחת שתי הקדרות"
+    }
+   },
+   {
+    "term": "גריפה וקטימה (כיסוי באפר)",
+    "explanation": "המשנה אומרת שבחומר שדולק זמן רב אין מניחים קדרה עד שגורפים את הגחלים או נותנים עליהן אפר. שתי הפעולות מחלישות את האש בעליל, ולכן לא יבוא לחתות בגחלים בשבת כדי להחיש את הבישול.",
+    "mishnah": 1,
+    "anchors": [
+     "עד שיגרף",
+     "או עד שיתן את האפר"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 3:1:1",
+     "quote": "וגם אינו צריך להשים דשן על גבי גחלים כדי שיועמו והוא אמרם עד שיתן את האפר"
+    }
+   },
+   {
+    "term": "גפת",
+    "explanation": "גפת היא פסולת הזיתים והשומשמין לאחר שנסחט שמנם. כמו עצים היא דולקת זמן רב, ולכן כירה שהסיקוה בה צריכה גריפה לפני שמניחים עליה קדרה.",
+    "mishnah": 1,
+    "anchors": [
+     "בגפת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 3:1:4",
+     "quote": "פסלת של זיתים ושומשמין לאחר שהוציאו שמנן"
+    }
+   },
+   {
+    "term": "כֻּפָּח",
+    "explanation": "כופח דומה לכירה, אך פתחו כשיעור קדרה אחת, ולכן הבל חומו רב מזה של כירה ופחות מזה של תנור. לפיכך המשנה דנה בו כבכירה או כבתנור לפי החומר שהסיקו בו.",
+    "mishnah": 2,
+    "anchors": [
+     "כפח"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 3:2:3",
+     "quote": "כפח. עשוי ככירה, אלא שארכו כרחבו ואין בו אלא מקום שפיתת קדרה אחת"
+    }
+   },
+   {
+    "term": "תולדות חמה",
+    "explanation": "חום שבא מן השמש, כגון סודר שהוחם בחמה, נקרא תולדת חמה. חכמים אסרו לבשל בו ביצה כדי שלא יבואו להתיר גם חום הבא מן האש, שהוא תולדת האור האסורה בשבת.",
+    "mishnah": 3,
+    "anchors": [
+     "ולא יפקיענה בסודרין"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 3:3:4",
+     "quote": "לא ישברנה על סודר שהוחם בחמה כדי שתצלה בו, דגזרינן תולדות חמה אטו תולדות האור"
+    }
+   },
+   {
+    "term": "מוליאר ואנטיכי",
+    "explanation": "שני כלים שמחממים בהם מים בגחלים. במוליאר הגחלים מבחוץ לתא המים, ולכן אחרי שגרפו אותן מערב שבת מותר לשתות מן המים, ואילו באנטיכי החום נשאר תחת המים והם ממשיכים להתחמם בשבת עצמה.",
+    "mishnah": 4,
+    "anchors": [
+     "מוליאר",
+     "אנטיכי"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 3:4:2",
+     "quote": "מוליאר. פרשו בגמרא מים מבפנים וגחלים מבחוץ"
+    }
+   },
+   {
+    "term": "כלי ראשון",
+    "explanation": "כלי ראשון הוא הכלי שבו בושל המאכל על האש. כל זמן שהוא רותח הוא מבשל מה שנותנים לתוכו גם אחרי שהסירוהו מן האש. כלי שני, שמערים אליו את התבשיל, אינו מבשל.",
+    "mishnah": 5,
+    "anchors": [
+     "האילפס והקדרה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 3:5:8",
+     "quote": "לא יתן לתוכן תבלין. משתחשך, דכלי ראשון כל זמן שרותח מבשל"
+    }
+   },
+   {
+    "term": "מוקצה מחמת מיאוס",
+    "explanation": "נר ישן מלוכלך בפיח ומאוס, ולכן הוא מוקצה ואסור לטלטלו בשבת. רבי שמעון אינו מקבל כלל את דין המוקצה, ולכן הוא מתיר לטלטל כל נר שאינו דולק בשבת.",
+    "mishnah": 6,
+    "anchors": [
+     "אבל לא ישן"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 3:6:1",
+     "quote": "וטעם איסור טלטול נר ישן לפי שהוא מאוס וזה יקרא מוקצה מחמת מיאוס"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה בית שמאי מתירים חמין אך לא תבשיל על כירה גרופה?",
+    "pasuk": {
+     "text": "בית שמאי אומרים: חמין אבל לא תבשיל",
+     "ref": "Mishnah Shabbat 3:1",
+     "label": "משנה שבת ג, א"
+    },
+    "question": "אם בית שמאי חוששים שמא יחתה בגחלים, למה החשש חל בתבשיל ולא בחמין, ובמה בעצם נחלקו?",
+    "asked_by": [
+     {
+      "name": "בועז",
+      "ref": "Boaz on Mishnah Shabbat 3:2",
+      "quote": "תמוה דבתבשיל לבד פליגי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא מסביר למה חמין מותרים: הם אינם צריכים בישול, ולכן אין חשש שיחתה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:1:8",
+        "quote": "דלא צריכי לבשולי וליכא למגזר שמא יחתה"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא נותן את טעם איסור התבשיל גם אחרי הגריפה: אי אפשר לגרוף את כל הגחלים, ומתוך שרוצה בבישול יבוא לחתות.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:1:9",
+        "quote": "שאי אפשר לגרף כל הגחלים עד שלא ישאר שם ניצוץ אחד, ואתי לחתויי מאחר דניחא ליה בבשוליה"
+       }
+      ]
+     },
+     {
+      "text": "דברי הבועז בשם אביו: תבשיל נזכר כדי להראות עד כמה מתיר גרוף וקטום, וחמין כדי להראות את האיסור בלא גרוף וקטום.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Shabbat 3:2",
+        "quote": "ונ\"ל דתבשיל לרבותא דהיתר בגרוף וקטום. וחמין לרבותא דאיסור. בלא גרוף וקטום"
+       }
+      ]
+     }
+    ],
+    "why": "היא מבררת מה בדיוק באה הגריפה למנוע.",
+    "mishnah": 1,
+    "anchors": [
+     "בית שמאי אומרים: חמין אבל לא תבשיל"
+    ]
+   },
+   {
+    "title": "האם המשנה הראשונה עוסקת בהטמנה או בשהייה על האש?",
+    "pasuk": {
+     "text": "לא יתן עד שיגרף, או עד שיתן את האפר",
+     "ref": "Mishnah Shabbat 3:1",
+     "label": "משנה שבת ג, א"
+    },
+    "question": "במשנה אחרת נאסרה הטמנה בדבר המוסיף הבל, אפילו מערב שבת. ואילו כאן, גם אחרי הגריפה, הכירה ודאי מוסיפה הבל. איך מותר להשהות עליה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:1:3",
+      "quote": "והא דתנן בר\"פ דלקמן והביאו הר\"ב בס\"פ דלעיל דאין טומנין בדבר המוסיף הבל אפילו מבע\"י והכא אפילו גרף וקטם ודאי דמוסיף הבל הוא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב, כדעת התוספות: כאן לא מדובר בהטמנה אלא בשהייה, וכשהכירה גרופה ניכר שהסיח דעתו מחיתוי.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:1:3",
+        "quote": "דהכא לאו בהטמנה איירינן אלא בשהוי כגון שהקדרה יושבת על כסא של ברזל וכיוצא בו או שהיא תלויה באבנים שאין שולי הקדירה נוגעים בגחלים ומש\"ה כל שגרוף וקטום דאיכא היכרא שמסלק דעתו מלחתות בגחלים"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא מפרש את החזרה כהטמנה: אחרי שהניח את הקדרה בקרקע הרי זה כמטמין לכתחילה בשבת. התוספות יום טוב מעיר שהברטנורא נוקט כאן את לשון רש\"י, שמפרש את כל הפרק בהטמנה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:1:11",
+        "quote": "אבל לאחר שהניחן בקרקע או על גבי דבר אחר אסור להחזירן אפלו לבית הלל, דהוי כמטמין לכתחלה בשבת"
+       },
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:1:4",
+        "quote": "דמפרש לכוליה פירקין בהטמנה"
+       }
+      ]
+     }
+    ],
+    "why": "זו מחלוקת היסוד בין רש\"י לתוספות בדרך הלימוד של הפרק.",
+    "mishnah": 1,
+    "anchors": [
+     "לא יתן עד שיגרף, או עד שיתן את האפר"
+    ]
+   },
+   {
+    "title": "למה בתנור נאמר \"בין מתוכו בין מעל גביו\" ובכירה רק \"עליה\"?",
+    "pasuk": {
+     "text": "לא יתן בין מתוכו בין מעל גביו",
+     "ref": "Mishnah Shabbat 3:2",
+     "label": "משנה שבת ג, ב"
+    },
+    "question": "בכירה נאמר \"עליה\", ובתנור \"בין מתוכו בין מעל גביו\". מה מלמד הניסוח הנוסף, ולמה התנור חמור יותר?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 3:2:1",
+      "quote": "נ\"ל הא דבכירה תני עליה ול\"ת רבותא טפי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: התנור צר למעלה ורחב למטה ולכן חומו נקלט בו יותר מבכירה, והמבשל אינו מסיח דעתו ממנו.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:2:1",
+        "quote": "מתוך שצר למעלה ורחב למטה נקלט חמו לתוכו טפי מכירה"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר על התוספות יום טוב: בכירה מותר לסמוך את הקדרה אף בלא גריפה, ובתנור אסור לסמוך אף בגרוף.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:2:2",
+        "quote": "בכירה אף היכא דאסור להשהות מ\"מ מותר לסמוך אף באינו גרוף ובתנור אסור לסמוך אף בגרוף"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש קושר את הניסוח לסיפא של החזרה: בכירה מחזירים דוקא על גבה, ובתנור המשנה מלמדת שאין הבדל בין מתוכו למעל גביו.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Shabbat 3:2:1",
+        "quote": "ואי להחזיר תנן א\"כ בכירה קאמר דוקא עליה. ובתנור אשמעינן דאין חילוק"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה במה נבדלים שלושת הכלים ביכולתם לשמור חום.",
+    "mishnah": 2,
+    "anchors": [
+     "לא יתן בין מתוכו בין מעל גביו"
+    ]
+   },
+   {
+    "title": "אם רבי יוסי מתיר בסודרין, למה הוא אוסר להטמין בחול?",
+    "pasuk": {
+     "text": "ולא יטמיננה בחול ובאבק דרכים בשביל שתצלה",
+     "ref": "Mishnah Shabbat 3:3",
+     "label": "משנה שבת ג, ג"
+    },
+    "question": "רבי יוסי אוסר להטמין בחול רק דרך הטמנה, והפקעה בסודרין אינה הטמנה. מה אפוא החילוק בין חול לסודרין?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:3:3",
+      "quote": "וק\"ל הא גם בחול לא אסור לר\"י רק דרך הטמנה וא\"כ הפקעת סודרים דלא הוי הטמנה שרי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא נותן שני טעמים: רבי יוסי גזר חול אטו רמץ, שהרי שניהם דרך הטמנה, או שמא יזיז עפר הדבוק ויעשה תולדת חורש.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:3:6",
+        "quote": "דגזר חל אטו רמץ, הואיל ותרויהו דרך הטמנה אתי למימר מה לי רמץ מה לי חל. אי נמי גזר רבי יוסי שמא יזיז עפר ממקומו, שמא לא יהא שם חל עקור ככל הצרך, ואתי לאזוזי עפר הדבוק, והוי תולדה דחורש"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: רבי יוסי אוסר בחול לא מפני שהוחם מן השמש אלא מפני טלטול העפר, שאסור לדברי הכל.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 3:3:1",
+        "quote": "ולא מפני שהוחמה מן השמש אלא מפני טלטול העפר שהוא אסור לדברי הכל"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מבאר את הטעם השני: בעפר תיחוח הגומא נופלת, ובקרקע קשה הגומא נשארת וזה חורש.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:3:4",
+        "quote": "שכשעושה גומא ע\"י הביצה אינה מתקיימת כי דופני הגומא יפלו ולא יוכלו להתקיים לפי שאין הקרקע קשה אבל כשהקרקע שסביב הביצה [* הוא מעט תיחוח וסביב קרקע] קשה שתשאר הגומא קיימת אסור דהא חורש בכל שהוא"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שהיתרו של רבי יוסי מצטמצם בסודר שהוחם בחמה ואינו חל על החול.",
+    "mishnah": 3,
+    "anchors": [
+     "ולא יטמיננה בחול ובאבק דרכים בשביל שתצלה"
+    ]
+   },
+   {
+    "title": "לאיזו מחלוקת מכוון מעשה אנשי טבריא?",
+    "pasuk": {
+     "text": "מעשה שעשו אנשי טבריא, והביאו סילון של צונן לתוך אמה של חמין. אמרו להן חכמים: אם בשבת, כחמין שהוחמו בשבת",
+     "ref": "Mishnah Shabbat 3:4",
+     "label": "משנה שבת ג, ד"
+    },
+    "question": "המשנה מביאה מעשה ואינה אומרת איזה דין היא באה להוכיח. לאיזה דין שבמשנה הקודמת היא נוגעת, ומדוע המים אסורים?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:4:1",
+      "quote": "תמוה לי דלא ביאר הרע\"ב כלל אהיכא קאי הך מעשה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא מתאר את המעשה: הצינור היה שקוע בחמי טבריא ומתחמם, והמים הצוננים שנמשכו בו התחממו, ולכן דינם כחמין שהוחמו בשבת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:4:1",
+        "quote": "סלון. צנור שממשיכין המים לתוכו, והיה אותו צנור משקע בחמי טבריא ומתחמם מכח אותם המים החמים, וכשהיו המים צוננין נמשכין בתוכו מתחממין באותו סלון שנתחמם בתוך חמי טבריא. ואמרו חכמים שהמים שנמשכו באותו צנור בשבת דינם כדין חמין שהוחמו בשבת"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב, בשם התוספות והאחרונים: הטעם שהמים הצוננים שבצינור טמונים בחמין שבאמה המוסיפים הבל.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:4:1",
+        "quote": "מסקים התוס' והאחרונים דטעמא דאסורא משום דהוי כמטמין בדבר המוסיף הבל שהמים צוננים שבצינור הם טמונים בחמין שבאמה המוסיפים הבל"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר: המעשה בא להוכיח נגד רבי יוסי, ורבי יוסי סובר שאין ראיה, שהרי חמי טבריא אינם תולדת אור.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:4:1",
+        "quote": "ע\"כ דקאי ארישא דחכמים באו להוכיח ממעשה זו דתולדת חמה אסור"
+       }
+      ]
+     }
+    ],
+    "why": "היא קובעת אם המעשה עוסק בהטמנה או בתולדת חום.",
+    "mishnah": 4,
+    "anchors": [
+     "מעשה שעשו אנשי טבריא, והביאו סילון של צונן לתוך אמה של חמין. אמרו להן חכמים: אם בשבת, כחמין שהוחמו בשבת"
+    ]
+   },
+   {
+    "title": "האם מותר לערות מים רותחים על תבלין, או רק לתת תבלין בכלי?",
+    "pasuk": {
+     "text": "לא יתן לתוכן תבלין; אבל נותן הוא לתוך הקערה או לתוך התמחוי",
+     "ref": "Mishnah Shabbat 3:5",
+     "label": "משנה שבת ג, ה"
+    },
+    "question": "הרישא אוסרת לתת תבלין \"לתוכן\", ומשמע שלערות עליהם מותר, והסיפא מתירה לתת רק לתוך הקערה, ומשמע שלערות עליהם מכלי ראשון אסור. איך מתיישבים שני הדיוקים?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:1",
+      "quote": "בתוס' הקשו הדיוקים אהדדי דברישא משמע דדוקא לתוכו אסור אבל לערות על התבלין שרי דעירוי אינו מבשל. ובסיפא קתני אבל נותן הוא לתוך הקערה דמשמע לערות עליהם מכלי ראשון אסור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי עקיבא איגר מציע שעירוי מבשל מדרבנן, ונקטה המשנה \"לתוכו\" כי זה אסור אפילו בין השמשות.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 3:5:1",
+        "quote": "י\"ל דעירוי מבשל מדרבנן ונקט לא יתן לתוכו דאפילו בה\"ש אסור"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא שעירוי אינו ככלי ראשון ואינו ככלי שני אלא מבשל כדי קליפה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 3:5:4",
+        "quote": "ערוי לא הוי לא ככלי ראשון ולא ככלי שני אלא מבשל כדי קליפה"
+       }
+      ]
+     }
+    ],
+    "why": "היא מגדירה עד כמה אוסרת הערייה בבישול.",
+    "mishnah": 5,
+    "anchors": [
+     "לא יתן לתוכן תבלין; אבל נותן הוא לתוך הקערה או לתוך התמחוי"
+    ]
+   },
+   {
+    "title": "האם כלי שני מבשל?",
+    "pasuk": {
+     "text": "אבל נותן הוא לתוכו או לתוך הכוס כדי להפשירן",
+     "ref": "Mishnah Shabbat 3:5",
+     "label": "משנה שבת ג, ה"
+    },
+    "question": "המשנה מתירה לתת מים בכוס רק כדי להפשירם, ומשמע שכלי שני מבשל, ואילו בהמשך מותר לתת תבלין בקערה, ומשמע שכלי שני אינו מבשל. איך שניהם נכונים?",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Shabbat 3:5:5",
+      "quote": "דסבירא ליה להאי תנא דכלי שני מבשל",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: לתנא זה כלי שני מבשל, ובהמשך משמע שאינו מבשל, וההלכה שכלי שני אינו מבשל.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:5:5",
+        "quote": "ולקמן תנינן אבל נותן הוא לתוך הקערה, דמשמע דכלי שני אינו מבשל"
+       }
+      ]
+     },
+     {
+      "text": "התפארת ישראל (יכין) מסביר: בכלי שני אי אפשר שיתבשלו הצוננים, ולכן מותר.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Shabbat 3:43:1",
+        "quote": "דבכלי שני אי אפשר שיתבשלו הצוננים. להכי אפי' נותן לתוך הרותחין שבכוס. מים צוננים מועטין. שרי"
+       }
+      ]
+     }
+    ],
+    "why": "היא קובעת את כלל כלי ראשון וכלי שני בבישול בשבת.",
+    "mishnah": 5,
+    "anchors": [
+     "אבל נותן הוא לתוכו או לתוך הכוס כדי להפשירן"
+    ]
+   },
+   {
+    "title": "למה אסור ליתן מים בכלי אפילו מערב שבת?",
+    "pasuk": {
+     "text": "ולא יתן לתוכו מים מפני שהוא מכבה",
+     "ref": "Mishnah Shabbat 3:6",
+     "label": "משנה שבת ג, ו"
+    },
+    "question": "המים אסורים מפני שהם מכבים את הניצוצות, אך אם נותנים אותם מערב שבת, למה המשנה אוסרת גם זאת?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:6:4",
+      "quote": "וא\"ת מ\"ש משריית דיו וסממנים וכל הנהו דפ\"ק דשרינן עם השמש",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: גוזרים ערב שבת אטו שבת, שהרי בשבת הוא מכבה וחייב.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 3:6:8",
+        "quote": "דגזרינן ערב שבת אטו שבת, ובשבת אי הוה עביד כי האי גונא הוי מכבה"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב בשם ר\"ת: בשרייה של דיו וסממנים אין חשש שיעשה כן בשבת שהרי אלו אבות מלאכה, ואילו כאן יש חשש שיבוא לכבות.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 3:6:4",
+        "quote": "תירץ הרב פור\"ת דהתם ליכא למיחש שמא יעשה כן בשבת דהא אב מלאכה הן אבל הכא איכא למיחש דלא דמי איסור כל כך במה שמניח כלי תחת הניצוצות ואיכא למיחש שמא יבא לידי כבוי"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה בשם הר\"ן: כאן המים מקרבים כבוי יותר מגורם, שלא כטלית שאחז בה האור.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 3:6:6",
+        "quote": "הכא מקרב כבוי טפי מגורם הוי ואסור"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה את היקף גזרת חכמים נגד כיבוי.",
+    "mishnah": 6,
+    "anchors": [
+     "ולא יתן לתוכו מים מפני שהוא מכבה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "בועז",
+   "ברטנורא",
+   "תוספות יום טוב",
+   "רש\"ש",
+   "תוספות רבי עקיבא איגר",
+   "רמב\"ם",
+   "מלאכת שלמה",
+   "תפארת ישראל (יכין)"
+  ]
+ }
 }
