@@ -1,15 +1,1066 @@
 {
+ "date": "2026-12-25",
+ "hebrew_date": {
+  "hebrew": "ט״ו בְּטֵבֵת תשפ״ז",
+  "english": "15 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 4,
  "ref": "Mishnah Shabbat 4",
  "mishnayot": [
   {
-   "he": "בַּמֶּה טוֹמְנִין וּבַמָּה אֵין טוֹמְנִין. אֵין טוֹמְנִין לֹא בְגֶפֶת וְלֹא בְזֶבֶל, לֹא בְמֶלַח וְלֹא בְסִיד וְלֹא בְחֹל, בֵּין לַחִים בֵּין יְבֵשִׁים. לֹא בְתֶבֶן וְלֹא בְזָגִים וְלֹא בְמוֹכִים וְלֹא בַעֲשָׂבִים בִּזְמַן שֶׁהֵן לַחִים, אֲבָל טוֹמְנִין בָּהֶן כְּשֶׁהֵן יְבֵשִׁין. טוֹמְנִין בִּכְסוּת וּבְפֵרוֹת, בְּכַנְפֵי יוֹנָה וּבִנְסֹרֶת שֶׁל חָרָשִׁים וּבִנְעֹרֶת שֶׁל פִּשְׁתָּן דַּקָּה. רַבִּי יְהוּדָה אוֹסֵר בְּדַקָּה וּמַתִּיר בְּגַסָּה: \n",
+   "he": "בַּמֶּה טוֹמְנִין, וּבַמָּה אֵין טוֹמְנִין? אֵין טוֹמְנִין לֹא בַּגֶּפֶת וְלֹא בַּזֶּבֶל, לֹא בַּמֶּלַח וְלֹא בַּסִּיד וְלֹא בַּחוֹל, בֵּין לַחִים בֵּין יְבֵשִׁים; לֹא בַּתֶּבֶן וְלֹא בַּזָּגִּים וְלֹא בַּמּוֹכִים וְלֹא בָּעֲשָׂבִים, בִּזְמַן שֶׁהֵן לַחִים, אֲבָל טוֹמְנִין בָּהֶן כְּשֶׁהֵן יְבֵשִׁים. טוֹמְנִין בַּכְּסוּת וּבַפֵּרוֹת, בְּכַנְפֵי יוֹנָה וּבִנְסֹרֶת שֶׁל חָרָשִׁים, וּבִנְעֹרֶת שֶׁל פִּשְׁתָּן דַּקָּה. רַבִּי יְהוּדָה אוֹסֵר בַּדַּקָּה וּמַתִּיר בַּגַּסָּה.",
    "en": "When a pot is removed from the fire on Shabbat eve it may be insulated in materials that preserve its heat, but not in materials that increase its heat. Raising the temperature of a pot is tantamount to cooking. The <i>mishnayot</i> that follow list those materials in which such a pot may be insulated on Shabbat eve and those materials in which it may not be insulated.<br><br><b>In what may one insulate</b> a pot of cooked food on Shabbat eve, <b>and in what may one not insulate</b> it?<b> One may neither insulate</b> it <b>in the solid residue</b> of produce that has been pressed free of its oil, <b>nor in manure, nor in salt, nor in lime, nor in sand, whether</b> those materials are <b>moist</b> or <b>whether</b> they are <b>dry.</b> All of these materials spontaneously generate heat when piled for an extended period. Therefore, they add heat to a pot insulated in them. <b>And</b> one may <b>neither</b> insulate a pot <b>in straw, nor in the residue of grapes</b> that have been pressed for their juice, <b>nor in soft material,</b> e.g., from tattered clothing, <b>nor in grass, when these</b> materials <b>are moist. However, one may insulate</b> a pot <b>in them when they are dry.</b> <b>One</b> may <b>insulate</b> a pot of hot food on Shabbat eve <b>in clothing, in produce, in doves’ wings, in a carpenter’s wood-shavings, and in the chaff of fine flax. Rabbi Yehuda prohibits</b> doing so when it is <b>fine, and permits</b> doing so when it is <b>coarse.</b>"
   },
   {
-   "he": "טוֹמְנִין בִּשְׁלָחִין, וּמְטַלְטְלִין אוֹתָן, בְּגִזֵּי צֶמֶר, וְאֵין מְטַלְטְלִין אוֹתָן. כֵּיצַד הוּא עוֹשֶׂה, נוֹטֵל אֶת הַכִּסּוּי וְהֵן נוֹפְלוֹת. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר, קֻפָּה, מַטָּהּ עַל צִדָּהּ וְנוֹטֵל, שֶׁמָּא יִטֹּל וְאֵינוֹ יָכֹל לְהַחֲזִיר. וַחֲכָמִים אוֹמְרִים, נוֹטֵל וּמַחֲזִיר. לֹא כִסָּהוּ מִבְּעוֹד יוֹם, לֹא יְכַסֶּנּוּ מִשֶּׁתֶּחְשָׁךְ. כִּסָּהוּ וְנִתְגַּלָּה, מֻתָּר לְכַסּוֹתוֹ. מְמַלֵּא אֶת הַקִּיתוֹן וְנוֹתֵן לְתַחַת הַכַּר, אוֹ תַחַת הַכָּסֶת: \n",
+   "he": "טוֹמְנִין בַּשְּׁלָחִין וּמְטַלְטְלִין אוֹתָן, בְּגִזֵּי צֶמֶר וְאֵין מְטַלְטְלִין אוֹתָן. כֵּיצַד הוּא עוֹשֶׂה? נוֹטֵל אֶת הַכִּסּוּי, וְהֵן נוֹפְלוֹת. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: קֻפָּה — מַטָּהּ עַל צִדָּהּ וְנוֹטֵל, שֶׁמָּא יִטֹּל וְאֵינוֹ יָכוֹל לְהַחֲזִיר. וַחֲכָמִים אוֹמְרִים: נוֹטֵל וּמַחֲזִיר. לֹא כִּסָּהוּ מִבְּעוֹד יוֹם — לֹא יְכַסֶּנּוּ מִשֶּׁתֶּחְשַׁךְ. כִּסָּהוּ וְנִתְגַּלָּה — מֻתָּר לְכַסּוֹתוֹ. מְמַלֵּא אֶת הַקִּיתוֹן וְנוֹתֵן לְתַחַת הַכַּר אוֹ תַּחַת הַכֶּסֶת.",
    "en": "<b>One may insulate</b> cooked food on Shabbat eve <b>in</b> animal <b>hides and may move</b> those hides on Shabbat. So too, one may insulate food <b>in wool fleece and,</b> in contrast to hides, <b>one may not move</b> the fleece.<b>How,</b> then, <b>does one act</b> if he insulated food in fleece, and now wishes to remove the pot? <b>He lifts the cover,</b> which he is permitted to move, <b>and</b> the fleece <b>falls</b> by itself. He need not even touch it. <b>Rabbi Elazar ben Azarya says:</b> If he placed the pot in <b>a basket</b> filled with fleece, <b>he leans</b> the basket <b>on its side</b> so that the fleece will fall to the side <b>and takes</b> the pot. Otherwise, there is concern <b>lest</b> the wool collapse when <b>he lifts</b> the pot from the basket. <b>And</b> then, <b>he will be unable to replace</b> the pot, as it is prohibited to move the wool to make room for the pot, since the wool is set-aside. <b>And the Rabbis</b> disagree and <b>say: He may take</b> the pot <b>and</b> afterward <b>replace it.</b> If <b>one did not cover</b> a pot of cooked food on Shabbat eve <b>while it was still day, he may not cover it after dark.</b> However, if <b>one covered it</b> while it was still day <b>and it was uncovered</b> on Shabbat, <b>he is permitted to cover it</b> even on Shabbat. <b>One may fill a jug</b> with cold water on Shabbat <b>and place</b> it <b>beneath a pillow or a cushion</b> to prevent it from getting warm."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 lists the materials in which a pot may not be insulated before Shabbat, such as olive-pressings, manure, salt, lime and sand, and, while moist, straw, grape-skins, soft stuffing and grass. It permits clothing, produce, doves' wings and wood shavings, and Rabbi Yehuda prohibits fine flax-tow. Mishnah 2 permits insulating in hides, which may be moved, and in fleece, which may not. It describes how to take the pot out, with Rabbi Elazar ben Azarya and the Rabbis disagreeing about a basket. It also teaches that one may not cover a pot after dark if it was not covered while it was still day, but may recover it if it was uncovered, and that one may put a jug of cold water under a pillow or cushion.",
+  "topics": [
+   {
+    "term": "Hatmanah – insulating a pot of food",
+    "explanation": "Hatmanah means taking a pot off the fire before Shabbat and wrapping it in some material so that its heat is kept for the Shabbat meal. The mishnah sorts materials into those in which this is allowed and those in which it is not. The Hon Ashir adds that keeping food warm for Shabbat is itself a mitzvah of oneg.",
+    "mishnah": 1,
+    "anchors": [
+     "במה טומנין"
+    ],
+    "source": {
+     "name": "Hon Ashir",
+     "ref": "Hon Ashir on Mishnah Shabbat 4:1:1",
+     "quote": "דמצוה לטמון תבשיל לאכול דבר חם בשבת"
+    }
+   },
+   {
+    "term": "Davar hamosif hevel and davar hama'amid hevel",
+    "explanation": "A material that adds heat to the pot (\"mosif hevel\") may not be used for insulating, while one that only holds in the heat the pot already has (\"ma'amid hevel\") may. The mishnah's list of forbidden materials, such as olive-pressings, manure, salt, lime and sand, is the list of materials that add heat.",
+    "mishnah": 1,
+    "anchors": [
+     "לא בגפת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 4:1:1",
+     "quote": "אֵין טוֹמְנִין בְּדָבָר הַמּוֹסִיף הֶבֶל אֶלָּא בְּדָבָר הַמַּעֲמִיד הֶבֶל"
+    }
+   },
+   {
+    "term": "Gefet, zagim and mochin",
+    "explanation": "These are the materials the mishnah names. Gefet is the pulp left from pressed olives or sesame. Zagim are grape skins. Mochin are soft stuffing, such as old cloth or soft wool. They are named because each one generates heat.",
+    "mishnah": 1,
+    "anchors": [
+     "בגפת",
+     "בזגים",
+     "במוכים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 4:1:1",
+     "quote": "גפת כבר בארנו שהוא פסולת הזיתים שיוצא מתחת קורת בית הבד אחר שיצא ממנו השמן"
+    }
+   },
+   {
+    "term": "\"Lechim\" – moist from itself",
+    "explanation": "The mishnah forbids straw, grape-skins, soft stuffing and grass \"when they are moist\", and permits them when dry. The Bartenura explains that this means moist of their own nature, not moist because liquid fell on them after they had dried.",
+    "mishnah": 1,
+    "anchors": [
+     "בזמן שהן לחים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 4:1:6",
+     "quote": "וְלַחִין שֶׁאָמְרוּ, לַחִין מֵחֲמַת עַצְמָן, לֹא לַחִין מֵחֲמַת מַשְׁקִין שֶׁנָּפְלוּ עֲלֵיהֶן לְאַחַר שֶׁיָּבְשׁוּ"
+    }
+   },
+   {
+    "term": "Nesoret – carpenters' sawdust",
+    "explanation": "Nesoret is the fine waste that falls from wood when a carpenter saws or scrapes it. The mishnah lists it among the materials in which one may insulate, because it does not add heat. Rabbi Yehuda's prohibition applies to the fine flax-tow named next to it.",
+    "mishnah": 1,
+    "anchors": [
+     "ובנסרת של חרשים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 4:1:1",
+     "quote": "ונסורת של חרשים הוא הקש הדק הנופל מן העץ"
+    }
+   },
+   {
+    "term": "Shelachin and gizei tzemer – hides and fleece",
+    "explanation": "Hides may be moved on Shabbat even after being used for insulation, because they can serve as a seat. Fleece may not be moved, because it is muktzeh, set aside for spinning and weaving, unless it was designated for insulating.",
+    "mishnah": 2,
+    "anchors": [
+     "בשלחין",
+     "בגזי צמר"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 4:2:3",
+     "quote": "דְּמֻקְצוֹת הֵן לִטְווֹת וְלֶאֱרֹג"
+    }
+   },
+   {
+    "term": "Kar and keset – pillow and cushion",
+    "explanation": "The mishnah allows one to put a jug of water under a \"kar\" or a \"keset\", the two kinds of bedding. In the view of the Tosafot Yom Tov, following the Bartenura and the Rambam, the kar is the pillow set under the head, and the keset is the larger one. Some places explain them the other way round.",
+    "mishnah": 2,
+    "anchors": [
+     "תחת הכר",
+     "תחת הכסת"
+    ],
+    "source": {
+     "name": "Tosafot Yom Tov",
+     "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:5",
+     "quote": "הכר. פירש הר\"ב שמשימו תחת מראשותיו והכסת גדול ממנו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "A decree on top of a decree?",
+    "pasuk": {
+     "text": "אֵין טוֹמְנִין לֹא בַּגֶּפֶת וְלֹא בַּזֶּבֶל",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "The reason given for forbidding insulation in materials that add heat is the fear that one will insulate in hot ashes and then stoke the coals. That is a decree built on another decree. Does that not break the rule that one does not make a decree to protect a decree?",
+    "asked_by": [
+     {
+      "name": "Rambam",
+      "ref": "Rambam on Mishnah Shabbat 4:1:1",
+      "quote": "ואולי תקשה בעקר שהוא אצלנו אין גוזרין גזירה לגזירה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam answers that the rule applies only when the court decrees one thing and later adds a second decree to protect it. When both are decreed at the same time, the court may do so, and this is the meaning of \"the whole thing is one decree\". The Tosafot Yom Tov brings the same answer in the Rambam's words.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:1:1",
+        "quote": "אבל אם יהיו שתי הגזירות בשעה אחת הרשות בידם והוא דבר נעשה תמיד והוא ענין אמרם כולהו חדא גזירה היא ר\"ל כי מי שגזר זאת הגזירה ראה שלא תתקיים זאת הגזירה אלא בגזירה אחרת תחזק אותה ותסמוך אותה ולפיכך גזר שתי הגזורות יחד"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:1:1",
+        "quote": "אבל אם יהיו שתי הגזירות בשעה אחת הרשות בידם והוא דבר נעשה תמיד והוא ענין אמרם כולה חדא גזירה היא ר\"ל כי מי שגזר זאת הגזירה ראה שלא תתקיים זאת הגזירה אלא בגזירה אחרת תחזק אותה ותסמוך אותה ולפיכך גזר שתי הגזירות יחד"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura states the chain of reasoning itself: the decree is lest one insulate in hot ashes and come to stoke the coals after dark.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+        "quote": "גְּזֵרָה שֶׁמָּא יַטְמִין בְּרֶמֶץ וְיָבֹא לַחְתּוֹת בַּגֶּחָלִים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Rambam understands the limits of rabbinic decrees.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין טוֹמְנִין לֹא בַּגֶּפֶת וְלֹא בַּזֶּבֶל"
+    ]
+   },
+   {
+    "title": "Which decree goes with which prohibition?",
+    "pasuk": {
+     "text": "בַּמֶּה טוֹמְנִין, וּבַמָּה אֵין טוֹמְנִין",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "The Gemara gives two reasons: one for forbidding insulation in a heat-adding material before Shabbat, and one for forbidding insulation in a non-adding material once Shabbat has begun. Which reason belongs to which prohibition? The Bartenura rejects the Rambam's way of assigning them.",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+      "quote": "וְרַמְבַּ\"ם פֵּרֵשׁ בִּסְתָם קְדֵרוֹת בֵּין הַשְּׁמָשׁוֹת רוֹתְחוֹת הֵן, פֵּרוּשׁ שֶׁאֵין הַדַּעַת סוֹבַלְתּוֹ",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bartenura says the heat-adding materials are forbidden before Shabbat lest one insulate in hot ashes and stoke the coals, while in a non-adding material it is forbidden on Shabbat itself lest one find the pot cooled and boil it again on the fire.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+        "quote": "גְּזֵרָה שֶׁמָּא יִמְצָא קְדֵרָתוֹ שֶׁנִּצְטַנְּנָה וְיַרְתִּיחֶנָּה בָּאוּר בְּשַׁבָּת"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam assigns the reason of hot ashes to the prohibition on Shabbat itself, even in a non-adding material.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:1:1",
+        "quote": "ולפיכך לא התירו ההטמנה בשבת ואפילו בדבר שאינו מוסיף משום גזירת רמץ"
+       }
+      ]
+     },
+     {
+      "text": "The Melekhet Shelomoh explains that the two readings follow two versions of the Gemara: the Rambam follows his teacher the Rif, while the Bartenura chose Rashi's version, with which the Rosh and the Ran agree.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:9",
+        "quote": "הרמב\"ם ז\"ל אזיל בשיטת גרסת רבו רב אלפס ז\"ל"
+       },
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:9",
+        "quote": "והרא\"ש והר\"ן ז\"ל הסכימו ג\"כ לגירסת רש\"י ז\"ל"
+       }
+      ]
+     }
+    ],
+    "why": "The practical rulings about insulating at twilight depend on which reading of the Gemara one follows.",
+    "mishnah": 1,
+    "anchors": [
+     "בַּמֶּה טוֹמְנִין, וּבַמָּה אֵין טוֹמְנִין"
+    ]
+   },
+   {
+    "title": "What kind of moisture is meant by \"lechim\"?",
+    "pasuk": {
+     "text": "בִּזְמַן שֶׁהֵן לַחִים, אֲבָל טוֹמְנִין בָּהֶן כְּשֶׁהֵן יְבֵשִׁים",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "Does \"moist\" mean moist of its own nature only, or also moist from liquid that fell on the material later? The Melekhet Shelomoh finds that the Rambam in his Mishneh Torah seems to say the opposite of his commentary. Rabbi Akiva Eiger asks why the mishnah did not simply say \"when they are moist\" in the same words as the end of the sentence.",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:3",
+      "quote": "אלא שמדברי הרמב\"ם ז\"ל שם בפ\"ד נראה שהוא ז\"ל מפר' דלחין מחמת דבר אחר מחממין טפי",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:2",
+      "quote": "והא דלא תני ולא בעשבים כשהן לחים כדקתני בסיפא כשהן יבשים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bartenura and the Rambam in his commentary hold that only natural moisture counts. The Rambam adds that the mishnah does not mean soaked in water, but natural dampness.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:6",
+        "quote": "וְלַחִין שֶׁאָמְרוּ, לַחִין מֵחֲמַת עַצְמָן"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:1:1",
+        "quote": "אבל רוצה שיהיה בהם לחלוחית טבעית"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger answers that the wording teaches that the prohibition applies only to material that is moist of itself.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:2",
+        "quote": "לאורויי דדוקא בזמן שהם לחים היינו שהם לחים מעצמם"
+       }
+      ]
+     },
+     {
+      "text": "The Boaz says that the Rambam retracted what he wrote in his commentary, and that the halakha follows the stricter view.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 4:1",
+        "quote": "וגם רמב\"ם חזר בו ממ\"ש בפירושו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether damp straw or wool is forbidden for insulating.",
+    "mishnah": 1,
+    "anchors": [
+     "בִּזְמַן שֶׁהֵן לַחִים, אֲבָל טוֹמְנִין בָּהֶן כְּשֶׁהֵן יְבֵשִׁים"
+    ]
+   },
+   {
+    "title": "To what does Rabbi Yehuda's \"fine\" refer?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹסֵר בַּדַּקָּה וּמַתִּיר בַּגַּסָּה",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "Does Rabbi Yehuda's \"fine\" refer to the sawdust, to the flax-tow, or to both? The Melekhet Shelomoh notes that some do not have the word \"fine\" in the earlier clause at all, and that if it were said of both, the dispute would run from one extreme to the other.",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:10",
+      "quote": "אית דל\"ג מלת דקה וכן ברב אלפס ובהרא\"ש ז\"ל ובשאר פוסקים ליתא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bartenura says that it refers to the fine flax-tow, while for sawdust Rabbi Yehuda agrees that it is permitted, whether fine or coarse.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+        "quote": "בִּנְעֹרֶת שֶׁל פִּשְׁתָּן דַּקָּה, אֲבָל בִּנְסֹרֶת מוֹדֶה דְּשָׁרֵי בֵּין דַּקָּה בֵּין גַּסָּה"
+       }
+      ]
+     },
+     {
+      "text": "The Melekhet Shelomoh brings the Gemara's conclusion that it refers to the flax-tow, as the baraita says explicitly.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:11",
+        "quote": "פשטינן דאנעורת של פשתן קאי"
+       }
+      ]
+     },
+     {
+      "text": "The Hon Ashir adds that the phrase \"and permits the coarse\" is needed to teach that the word \"fine\" is meant precisely.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 4:1:3",
+        "quote": "אצטריך לאשמועינן דדקה דקאמר דווקא הוא"
+       }
+      ]
+     }
+    ],
+    "why": "It changes what the Rabbis permit and what Rabbi Yehuda forbids.",
+    "mishnah": 1,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹסֵר בַּדַּקָּה וּמַתִּיר בַּגַּסָּה"
+    ]
+   },
+   {
+    "title": "What exactly do Rabbi Elazar ben Azarya and the Rabbis dispute?",
+    "pasuk": {
+     "text": "רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: קֻפָּה — מַטָּהּ עַל צִדָּהּ וְנוֹטֵל",
+     "ref": "Mishnah Shabbat 4:2",
+     "label": "Mishnah Shabbat 4:2"
+    },
+    "question": "The \"taking\" of the Rabbis is not parallel to the \"taking\" of Rabbi Elazar ben Azarya, who tilts the basket first. So what is the dispute?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:3",
+      "quote": "אלא דנוטל דרבנן לא הוי דומיא דנוטל דראב\"ע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Ran, quoted in the Ikar Tosafot Yom Tov, says that the first tanna does not say what to do after the cover is removed, and Rabbi Elazar and the Rabbis dispute exactly that. The Tosafot Yom Tov adds that the Rabbis answer Rabbi Elazar's own words, \"lest he take\".",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 4:2:4",
+        "quote": "וְתַנָּא קַמָּא לֹא מַיְרֵי אַחַר שֶׁנָּטַל הַכִּסּוּי מַה יַּעֲשֶׂה"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:3",
+        "quote": "ונ\"ל דחכמים מהדרין על לישנא דשמא יטול דאמר ראב\"ע"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura explains that Rabbi Elazar fears the fleece will fall into the hollow when the pot is lifted, and the Rabbis permit lifting and returning the pot, and only fear that the hollow may be spoiled.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:2:6",
+        "quote": "שֶׁמָּא יִטֹּל אֶת הַקְּדֵרָה וְיִפְּלוּ הַגִּזִּין"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:2:7",
+        "quote": "גְּזֵרָה שֶׁמָּא תִּתְקַלְקֵל הַגֻּמָּא"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam says the Rabbis let him take the pot in the normal way and return it, but not if the hollow was spoiled.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:2:1",
+        "quote": "אבל אומרים יטול בדרכו ויחזיר ואם נתקלקל גומא לא יחזיר"
+       }
+      ]
+     }
+    ],
+    "why": "It determines how one may remove a pot from fleece on Shabbat.",
+    "mishnah": 2,
+    "anchors": [
+     "רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: קֻפָּה — מַטָּהּ עַל צִדָּהּ וְנוֹטֵל"
+    ]
+   },
+   {
+    "title": "Is returning the pot a new insulation?",
+    "pasuk": {
+     "text": "וַחֲכָמִים אוֹמְרִים: נוֹטֵל וּמַחֲזִיר",
+     "ref": "Mishnah Shabbat 4:2",
+     "label": "Mishnah Shabbat 4:2"
+    },
+    "question": "According to the Rambam, if the hollow was spoiled it is forbidden to return the pot, because it is as if he insulates on Shabbat. But the pot was already insulated before Shabbat, and the law permits even taking all of the material and putting other material in its place. Why is returning forbidden?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:2",
+      "quote": "תמוה לי הא כבר מוטמן מע\"ש והוי מהטמנה להטמנה דקי\"ל בסי' רנ\"ז ס\"ד דאפילו ליטלו כולו ולתת אחר במקומו שרי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam says that the pot must make a place for itself on being returned, so he is like one who insulates on Shabbat. The Melekhet Shelomoh notes that by this reasoning returning is forbidden even where the materials may be moved.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:2:1",
+        "quote": "ונמצא כמי שטומן בשבת"
+       },
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:2:2",
+        "quote": "ולפי זה אפי' בדברים המותרים לטלטל אסור להחזירה אם נתקלקלה הגומא"
+       }
+      ]
+     },
+     {
+      "text": "The Rashash is puzzled by the question: the law permits replacing only the cover, never the materials the pot is in.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 4:2:1",
+        "quote": "ואנכי תמה על קושיתו דע\"כ לא שרינן להחליף אלא הכסוי לבד"
+       }
+      ]
+     },
+     {
+      "text": "The Rashash suggests a different reason for the Gemara's concern, that if the hollow is spoiled he will be unable to insulate and the oneg Shabbat of a hot meal will be lost.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 4:2:1",
+        "quote": "ולענד\"נ שהחשש הוא שאם תתקלקל לא יוכל להטמין ויתבטל מענג שבת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how far the prohibition of insulating on Shabbat extends.",
+    "mishnah": 2,
+    "anchors": [
+     "וַחֲכָמִים אוֹמְרִים: נוֹטֵל וּמַחֲזִיר"
+    ]
+   },
+   {
+    "title": "Hides that may be moved, against a hide in Beitzah",
+    "pasuk": {
+     "text": "טוֹמְנִין בַּשְּׁלָחִין וּמְטַלְטְלִין אוֹתָן",
+     "ref": "Mishnah Shabbat 4:2",
+     "label": "Mishnah Shabbat 4:2"
+    },
+    "question": "Why may the hides of the mishnah be moved on Shabbat, when the mishnah in Beitzah appears to treat a hide as muktzeh? The Tosafot Yom Tov records that Rabbeinu Tam reads our mishnah as speaking of dry hides so that it will not be difficult from Beitzah, and Rabbi Akiva Eiger finds the Tosafot's own question puzzling.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:2",
+      "quote": "ור\"ת מפרש דהכא ביבשין. כי היכי דלא תקשה ממשנה ה' פ\"ק דביצה",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:1",
+      "quote": "לכאורה דבריהם תמוהין דמהיכן משמע דאסור לטלטלן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bartenura says they may be moved because one can lean on them as a seat.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:2:2",
+        "quote": "דְּחָזוּ לְמִזְגָּא עֲלַיְהוּ"
+       }
+      ]
+     },
+     {
+      "text": "The Melekhet Shelomoh brings Rashi, who explains that our mishnah deals with the hide of a large animal, which can be used as a seat, while the hide in Beitzah is that of a small animal, which cannot.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:2:1",
+        "quote": "מיירי בעור בהמה דקה דלא חזי למיזגא עליה"
+       }
+      ]
+     },
+     {
+      "text": "The Melekhet Shelomoh brings Rabbeinu Tam, who explains that our mishnah deals with dry hides, which can be leaned on.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:2:1",
+        "quote": "ר\"ת ז\"ל מפרש דהכא מיירי ביבשים דחזי למזגא עלייהו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Rishonim reconcile two mishnayot about muktzeh hides.",
+    "mishnah": 2,
+    "anchors": [
+     "טוֹמְנִין בַּשְּׁלָחִין וּמְטַלְטְלִין אוֹתָן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Rambam",
+   "Tosafot Yom Tov",
+   "Bartenura",
+   "Melekhet Shelomoh",
+   "Tosafot Rabbi Akiva Eiger",
+   "Boaz",
+   "Hon Ashir",
+   "Ikar Tosafot Yom Tov",
+   "Rashash"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מונה את הדברים שאין טומנין בהם קדירה, כגון גפת, זבל, מלח, סיד וחול, ובזמן שהם לחים גם תבן, זגים, מוכין ועשבים. היא מתירה כסות, פירות, כנפי יונה ונסורת, ורבי יהודה אוסר בנעורת דקה. משנה ב מתירה הטמנה בשלחין, שמטלטלים אותם, ובגזי צמר, שאין מטלטלים אותם. היא מתארת איך מוציאים את הקדירה, ורבי אלעזר בן עזריה וחכמים חלוקים לגבי קופה. עוד היא מלמדת שלא כסהו מבעוד יום לא יכסנו משתחשך, אבל כסהו ונתגלה מותר לכסותו, וממלא אדם קיתון ונותן תחת הכר או תחת הכסת.",
+  "topics": [
+   {
+    "term": "הטמנה – כיסוי קדירה כדי לשמור על חומה",
+    "explanation": "הטמנה היא סילוק קדירה מן האש בערב שבת וכיסויה בדבר אחר כדי שתשמור על חומה לסעודת שבת. המשנה מחלקת בין דברים שמותר לטמון בהם לדברים שאסור. ה\"חון עשיר\" מוסיף שהטמנת תבשיל לאכול דבר חם בשבת היא מצווה, משום עונג שבת.",
+    "mishnah": 1,
+    "anchors": [
+     "במה טומנין"
+    ],
+    "source": {
+     "name": "Hon Ashir",
+     "ref": "Hon Ashir on Mishnah Shabbat 4:1:1",
+     "quote": "דמצוה לטמון תבשיל לאכול דבר חם בשבת"
+    }
+   },
+   {
+    "term": "דבר המוסיף הבל ודבר המעמיד הבל",
+    "explanation": "דבר המוסיף הבל הוא חומר שמוסיף חום לקדירה, ואסור לטמון בו. דבר המעמיד הבל רק שומר על החום שיש בקדירה, ומותר. רשימת הדברים האסורים במשנה, כגון גפת, זבל, מלח, סיד וחול, היא רשימת הדברים המוסיפים הבל.",
+    "mishnah": 1,
+    "anchors": [
+     "לא בגפת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 4:1:1",
+     "quote": "אֵין טוֹמְנִין בְּדָבָר הַמּוֹסִיף הֶבֶל אֶלָּא בְּדָבָר הַמַּעֲמִיד הֶבֶל"
+    }
+   },
+   {
+    "term": "גפת, זגים ומוכין",
+    "explanation": "אלה החומרים שהמשנה מונה. גפת היא פסולת הזיתים או השומשמין לאחר סחיטת השמן, זגים הם קליפות הענבים, ומוכין הם חומר רך כגון בלואי בגדים או צמר רך. נמנים כאן כי כל אחד מהם מוסיף חום.",
+    "mishnah": 1,
+    "anchors": [
+     "בגפת",
+     "בזגים",
+     "במוכים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 4:1:1",
+     "quote": "גפת כבר בארנו שהוא פסולת הזיתים שיוצא מתחת קורת בית הבד אחר שיצא ממנו השמן"
+    }
+   },
+   {
+    "term": "\"לחים\" – לחים מחמת עצמם",
+    "explanation": "המשנה אוסרת תבן, זגים, מוכין ועשבים \"בזמן שהן לחים\" ומתירה כשהם יבשים. ברטנורא מפרש שהכוונה ללחים מחמת עצמם, ולא ללחים ממשקים שנפלו עליהם אחרי שיבשו.",
+    "mishnah": 1,
+    "anchors": [
+     "בזמן שהן לחים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 4:1:6",
+     "quote": "וְלַחִין שֶׁאָמְרוּ, לַחִין מֵחֲמַת עַצְמָן, לֹא לַחִין מֵחֲמַת מַשְׁקִין שֶׁנָּפְלוּ עֲלֵיהֶן לְאַחַר שֶׁיָּבְשׁוּ"
+    }
+   },
+   {
+    "term": "נסרת – נסורת של חרשים",
+    "explanation": "נסרת היא הפסולת הדקה שנופלת מן העץ כשהנגר מנסר או מגרר אותו. המשנה מונה אותה בין הדברים שמותר לטמון בהם, מפני שאינה מוסיפה הבל. איסורו של רבי יהודה נאמר על נעורת הפשתן שהוזכרה אחריה.",
+    "mishnah": 1,
+    "anchors": [
+     "ובנסרת של חרשים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 4:1:1",
+     "quote": "ונסורת של חרשים הוא הקש הדק הנופל מן העץ"
+    }
+   },
+   {
+    "term": "שלחין וגזי צמר – עורות וגיזות",
+    "explanation": "עורות מותר לטלטל גם אחרי שטמנו בהם, כי אפשר לשבת עליהם. גיזות צמר אסור לטלטל, כי הן מוקצות לטוויה ולאריגה, אלא אם ייחד אותן להטמנה.",
+    "mishnah": 2,
+    "anchors": [
+     "בשלחין",
+     "בגזי צמר"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 4:2:3",
+     "quote": "דְּמֻקְצוֹת הֵן לִטְווֹת וְלֶאֱרֹג"
+    }
+   },
+   {
+    "term": "כר וכסת",
+    "explanation": "המשנה מתירה לשים קיתון מים תחת הכר או תחת הכסת, שני סוגי כרים. לפי תוספות יום טוב, בעקבות ברטנורא והרמב\"ם, הכר הוא מה ששמים מתחת לראש, והכסת גדולה ממנו. יש מקומות שפירשו להפך.",
+    "mishnah": 2,
+    "anchors": [
+     "תחת הכר",
+     "תחת הכסת"
+    ],
+    "source": {
+     "name": "Tosafot Yom Tov",
+     "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:5",
+     "quote": "הכר. פירש הר\"ב שמשימו תחת מראשותיו והכסת גדול ממנו"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "גזירה לגזירה?",
+    "pasuk": {
+     "text": "אֵין טוֹמְנִין לֹא בַּגֶּפֶת וְלֹא בַּזֶּבֶל",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "הטעם לאיסור הטמנה בדבר המוסיף הבל הוא גזירה שמא יטמין ברמץ ויבוא לחתות בגחלים. זו גזירה לגזירה. האין הכלל שאין גוזרין גזירה לגזירה?",
+    "asked_by": [
+     {
+      "name": "Rambam",
+      "ref": "Rambam on Mishnah Shabbat 4:1:1",
+      "quote": "ואולי תקשה בעקר שהוא אצלנו אין גוזרין גזירה לגזירה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם משיב שהכלל נאמר כשבית דין גוזרים דבר, ולאחר זמן גוזרים גזירה נוספת כדי לחזקו. אבל כששתי הגזירות נגזרו בשעה אחת, הרשות בידם, וזה ענין \"כולה חדא גזירה היא\". תוספות יום טוב מביא את אותה תשובה בלשון הרמב\"ם.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:1:1",
+        "quote": "אבל אם יהיו שתי הגזירות בשעה אחת הרשות בידם והוא דבר נעשה תמיד והוא ענין אמרם כולהו חדא גזירה היא ר\"ל כי מי שגזר זאת הגזירה ראה שלא תתקיים זאת הגזירה אלא בגזירה אחרת תחזק אותה ותסמוך אותה ולפיכך גזר שתי הגזורות יחד"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:1:1",
+        "quote": "אבל אם יהיו שתי הגזירות בשעה אחת הרשות בידם והוא דבר נעשה תמיד והוא ענין אמרם כולה חדא גזירה היא ר\"ל כי מי שגזר זאת הגזירה ראה שלא תתקיים זאת הגזירה אלא בגזירה אחרת תחזק אותה ותסמוך אותה ולפיכך גזר שתי הגזירות יחד"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא מציג בעצמו את שרשרת הנימוק: הגזירה היא שמא יטמין ברמץ ויבוא לחתות בגחלים משתחשך.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+        "quote": "גְּזֵרָה שֶׁמָּא יַטְמִין בְּרֶמֶץ וְיָבֹא לַחְתּוֹת בַּגֶּחָלִים"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד הרמב\"ם מבין את גבולות גזירות חכמים.",
+    "mishnah": 1,
+    "anchors": [
+     "אֵין טוֹמְנִין לֹא בַּגֶּפֶת וְלֹא בַּזֶּבֶל"
+    ]
+   },
+   {
+    "title": "איזו גזירה כנגד איזה איסור?",
+    "pasuk": {
+     "text": "בַּמֶּה טוֹמְנִין, וּבַמָּה אֵין טוֹמְנִין",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "הגמרא נותנת שני טעמים: אחד לאיסור הטמנה בדבר המוסיף הבל מבעוד יום, ואחד לאיסור הטמנה בדבר שאינו מוסיף משחשכה. איזה טעם שייך לאיזה איסור? ברטנורא דוחה את דרך הרמב\"ם בחלוקה זו.",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+      "quote": "וְרַמְבַּ\"ם פֵּרֵשׁ בִּסְתָם קְדֵרוֹת בֵּין הַשְּׁמָשׁוֹת רוֹתְחוֹת הֵן, פֵּרוּשׁ שֶׁאֵין הַדַּעַת סוֹבַלְתּוֹ",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא אומר שדבר המוסיף הבל אסור מבעוד יום גזירה שמא יטמין ברמץ ויחתה בגחלים, ובדבר שאינו מוסיף אסור בשבת גזירה שמא ימצא קדירתו שנצטננה ויחזור להרתיחה באור בשבת.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+        "quote": "גְּזֵרָה שֶׁמָּא יִמְצָא קְדֵרָתוֹ שֶׁנִּצְטַנְּנָה וְיַרְתִּיחֶנָּה בָּאוּר בְּשַׁבָּת"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם מייחס את טעם הרמץ לאיסור בשבת עצמה, אפילו בדבר שאינו מוסיף.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:1:1",
+        "quote": "ולפיכך לא התירו ההטמנה בשבת ואפילו בדבר שאינו מוסיף משום גזירת רמץ"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מסביר שהחילוק תלוי בגרסאות הגמרא: הרמב\"ם הולך בשיטת גרסת רבו הרי\"ף, וברטנורא בחר בגרסת רש\"י, שעמה הסכימו הרא\"ש והר\"ן.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:9",
+        "quote": "הרמב\"ם ז\"ל אזיל בשיטת גרסת רבו רב אלפס ז\"ל"
+       },
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:9",
+        "quote": "והרא\"ש והר\"ן ז\"ל הסכימו ג\"כ לגירסת רש\"י ז\"ל"
+       }
+      ]
+     }
+    ],
+    "why": "הלכות הטמנה בבין השמשות תלויות באיזו גרסה בגמרא הולכים.",
+    "mishnah": 1,
+    "anchors": [
+     "בַּמֶּה טוֹמְנִין, וּבַמָּה אֵין טוֹמְנִין"
+    ]
+   },
+   {
+    "title": "איזו לחלוחית נאסרה במשנה?",
+    "pasuk": {
+     "text": "בִּזְמַן שֶׁהֵן לַחִים, אֲבָל טוֹמְנִין בָּהֶן כְּשֶׁהֵן יְבֵשִׁים",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "האם \"לחים\" הם לחים מחמת עצמם בלבד, או גם לחים ממשקה שנפל עליהם אחר כך? מלאכת שלמה מעיר שמדברי הרמב\"ם בחיבורו נראה להפך מפירושו למשנה. ורבי עקיבא איגר שואל מדוע לא נכתב \"ולא בעשבים כשהן לחים\" כלשון הסיפא.",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:3",
+      "quote": "אלא שמדברי הרמב\"ם ז\"ל שם בפ\"ד נראה שהוא ז\"ל מפר' דלחין מחמת דבר אחר מחממין טפי",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:2",
+      "quote": "והא דלא תני ולא בעשבים כשהן לחים כדקתני בסיפא כשהן יבשים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא והרמב\"ם בפירושו סוברים שרק לחלוחית טבעית נחשבת. הרמב\"ם מוסיף שאין הכוונה ששרויים במים אלא שיש בהם לחלוחית טבעית.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:6",
+        "quote": "וְלַחִין שֶׁאָמְרוּ, לַחִין מֵחֲמַת עַצְמָן"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:1:1",
+        "quote": "אבל רוצה שיהיה בהם לחלוחית טבעית"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר משיב שהלשון באה ללמד שהאיסור נאמר דווקא בלחים מעצמם.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:1:2",
+        "quote": "לאורויי דדוקא בזמן שהם לחים היינו שהם לחים מעצמם"
+       }
+      ]
+     },
+     {
+      "text": "הבועז אומר שהרמב\"ם חזר בו ממה שכתב בפירושו, ושההלכה כדעה המחמירה.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 4:1",
+        "quote": "וגם רמב\"ם חזר בו ממ\"ש בפירושו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם תבן או צמר לחים אסורים להטמנה.",
+    "mishnah": 1,
+    "anchors": [
+     "בִּזְמַן שֶׁהֵן לַחִים, אֲבָל טוֹמְנִין בָּהֶן כְּשֶׁהֵן יְבֵשִׁים"
+    ]
+   },
+   {
+    "title": "למה מתייחס \"דקה\" של רבי יהודה?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹסֵר בַּדַּקָּה וּמַתִּיר בַּגַּסָּה",
+     "ref": "Mishnah Shabbat 4:1",
+     "label": "Mishnah Shabbat 4:1"
+    },
+    "question": "האם \"דקה\" של רבי יהודה מתייחס לנסורת, לנעורת או לשתיהן? מלאכת שלמה מעיר שיש שאין להם בגרסה את המלה \"דקה\", ושאילו נאמרה על שתיהן המחלוקת היתה מן הקצה אל הקצה.",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:10",
+      "quote": "אית דל\"ג מלת דקה וכן ברב אלפס ובהרא\"ש ז\"ל ובשאר פוסקים ליתא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא אומר שהכוונה לנעורת של פשתן דקה, ובנסורת מודה רבי יהודה שמותר בין דקה בין גסה.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:1:9",
+        "quote": "בִּנְעֹרֶת שֶׁל פִּשְׁתָּן דַּקָּה, אֲבָל בִּנְסֹרֶת מוֹדֶה דְּשָׁרֵי בֵּין דַּקָּה בֵּין גַּסָּה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא את מסקנת הגמרא שהכוונה לנעורת של פשתן, שכך שנוי בהדיא בברייתא.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:1:11",
+        "quote": "פשטינן דאנעורת של פשתן קאי"
+       }
+      ]
+     },
+     {
+      "text": "חון עשיר מוסיף שנאמר \"ומתיר בגסה\" כדי ללמד שהמלה \"דקה\" דווקא.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 4:1:3",
+        "quote": "אצטריך לאשמועינן דדקה דקאמר דווקא הוא"
+       }
+      ]
+     }
+    ],
+    "why": "זה משנה מה מתירים חכמים ומה אוסר רבי יהודה.",
+    "mishnah": 1,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹסֵר בַּדַּקָּה וּמַתִּיר בַּגַּסָּה"
+    ]
+   },
+   {
+    "title": "במה חלוקים רבי אלעזר בן עזריה וחכמים?",
+    "pasuk": {
+     "text": "רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: קֻפָּה — מַטָּהּ עַל צִדָּהּ וְנוֹטֵל",
+     "ref": "Mishnah Shabbat 4:2",
+     "label": "Mishnah Shabbat 4:2"
+    },
+    "question": "ה\"נוטל\" של חכמים אינו דומה ל\"נוטל\" של רבי אלעזר בן עזריה, שמטה את הקופה תחילה. אם כן במה הם חלוקים?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:3",
+      "quote": "אלא דנוטל דרבנן לא הוי דומיא דנוטל דראב\"ע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הר\"ן, המובא באיקר תוספות יום טוב, אומר שתנא קמא לא התייחס למה שעושים אחר הסרת הכיסוי, ובזה חלוקים ראב\"ע וחכמים. ותוספות יום טוב מוסיף שחכמים חוזרים על לשון \"שמא יטול\" של ראב\"ע.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 4:2:4",
+        "quote": "וְתַנָּא קַמָּא לֹא מַיְרֵי אַחַר שֶׁנָּטַל הַכִּסּוּי מַה יַּעֲשֶׂה"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:3",
+        "quote": "ונ\"ל דחכמים מהדרין על לישנא דשמא יטול דאמר ראב\"ע"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא מסביר שראב\"ע חושש שהגיזות ייפלו אל הגומא כשיטול את הקדירה, וחכמים מתירים ליטול ולהחזיר, וחוששים רק שמא תתקלקל הגומא.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:2:6",
+        "quote": "שֶׁמָּא יִטֹּל אֶת הַקְּדֵרָה וְיִפְּלוּ הַגִּזִּין"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:2:7",
+        "quote": "גְּזֵרָה שֶׁמָּא תִּתְקַלְקֵל הַגֻּמָּא"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם אומר שחכמים מתירים ליטול בדרכו ולהחזיר, ואם נתקלקלה הגומא לא יחזיר.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:2:1",
+        "quote": "אבל אומרים יטול בדרכו ויחזיר ואם נתקלקל גומא לא יחזיר"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע איך מותר להוציא קדירה מגיזות בשבת.",
+    "mishnah": 2,
+    "anchors": [
+     "רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: קֻפָּה — מַטָּהּ עַל צִדָּהּ וְנוֹטֵל"
+    ]
+   },
+   {
+    "title": "האם החזרת הקדירה היא הטמנה חדשה?",
+    "pasuk": {
+     "text": "וַחֲכָמִים אוֹמְרִים: נוֹטֵל וּמַחֲזִיר",
+     "ref": "Mishnah Shabbat 4:2",
+     "label": "Mishnah Shabbat 4:2"
+    },
+    "question": "לדעת הרמב\"ם, אם נתקלקלה הגומא אסור להחזיר, שנמצא כמי שטומן בשבת. אבל הקדירה כבר הוטמנה מערב שבת, ומותר אפילו ליטול את כולה ולתת אחר במקומו. מדוע אסור להחזיר?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:2",
+      "quote": "תמוה לי הא כבר מוטמן מע\"ש והוי מהטמנה להטמנה דקי\"ל בסי' רנ\"ז ס\"ד דאפילו ליטלו כולו ולתת אחר במקומו שרי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם אומר שהקדירה צריכה לעשות לעצמה מקום כשמחזירים אותה, ונמצא כמי שטומן בשבת. ומלאכת שלמה מעיר שלפי זה אסור להחזיר גם בדברים המותרים בטלטול.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 4:2:1",
+        "quote": "ונמצא כמי שטומן בשבת"
+       },
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:2:2",
+        "quote": "ולפי זה אפי' בדברים המותרים לטלטל אסור להחזירה אם נתקלקלה הגומא"
+       }
+      ]
+     },
+     {
+      "text": "רש\"ש תמה על הקושיא: לא התירו להחליף אלא את הכיסוי בלבד, ולא את הדברים שהקדירה טמונה בהם.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 4:2:1",
+        "quote": "ואנכי תמה על קושיתו דע\"כ לא שרינן להחליף אלא הכסוי לבד"
+       }
+      ]
+     },
+     {
+      "text": "רש\"ש מציע טעם אחר לחשש שבגמרא: אם תתקלקל הגומא לא יוכל להטמין, ויתבטל עונג שבת של אכילת חמין.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 4:2:1",
+        "quote": "ולענד\"נ שהחשש הוא שאם תתקלקל לא יוכל להטמין ויתבטל מענג שבת"
+       }
+      ]
+     }
+    ],
+    "why": "מראה עד כמה מגיע איסור הטמנה בשבת.",
+    "mishnah": 2,
+    "anchors": [
+     "וַחֲכָמִים אוֹמְרִים: נוֹטֵל וּמַחֲזִיר"
+    ]
+   },
+   {
+    "title": "עורות המטלטלים מול עור בביצה",
+    "pasuk": {
+     "text": "טוֹמְנִין בַּשְּׁלָחִין וּמְטַלְטְלִין אוֹתָן",
+     "ref": "Mishnah Shabbat 4:2",
+     "label": "Mishnah Shabbat 4:2"
+    },
+    "question": "מדוע מותר לטלטל את העורות שבמשנה, כשהמשנה בביצה נראית כמוקצה בעור? תוספות יום טוב מביא שרבנו תם מפרש שמשנתנו עוסקת ביבשים, כדי שלא תקשה ממשנה בביצה, ורבי עקיבא איגר מוצא תמוהים את דברי התוספות עצמם.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 4:2:2",
+      "quote": "ור\"ת מפרש דהכא ביבשין. כי היכי דלא תקשה ממשנה ה' פ\"ק דביצה",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 4:2:1",
+      "quote": "לכאורה דבריהם תמוהין דמהיכן משמע דאסור לטלטלן",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא אומר שמטלטלים אותם משום שאפשר להישען עליהם.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 4:2:2",
+        "quote": "דְּחָזוּ לְמִזְגָּא עֲלַיְהוּ"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא את רש\"י, שמפרש שמשנתנו עוסקת בעור בהמה גסה, שראוי לישיבה, ואילו העור בביצה הוא עור בהמה דקה, שאינו ראוי.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:2:1",
+        "quote": "מיירי בעור בהמה דקה דלא חזי למיזגא עליה"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה מביא את רבנו תם, שמפרש שמשנתנו עוסקת ביבשים, שראויים להישען עליהם.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 4:2:1",
+        "quote": "ר\"ת ז\"ל מפרש דהכא מיירי ביבשים דחזי למזגא עלייהו"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד הראשונים מיישבים שתי משניות בענין עור מוקצה.",
+    "mishnah": 2,
+    "anchors": [
+     "טוֹמְנִין בַּשְּׁלָחִין וּמְטַלְטְלִין אוֹתָן"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Rambam",
+   "Tosafot Yom Tov",
+   "Bartenura",
+   "Melekhet Shelomoh",
+   "Tosafot Rabbi Akiva Eiger",
+   "Boaz",
+   "Hon Ashir",
+   "Ikar Tosafot Yom Tov",
+   "Rashash"
+  ]
+ }
 }
