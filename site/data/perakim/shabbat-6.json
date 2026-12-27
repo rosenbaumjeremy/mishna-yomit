@@ -1,47 +1,1080 @@
 {
+ "date": "2026-12-27",
+ "hebrew_date": {
+  "hebrew": "י״ז בְּטֵבֵת תשפ״ז",
+  "english": "17 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 6,
  "ref": "Mishnah Shabbat 6",
  "mishnayot": [
   {
-   "he": "בַּמֶּה אִשָּׁה יוֹצְאָה וּבַמָּה אֵינָהּ יוֹצְאָה. לֹא תֵצֵא אִשָּׁה לֹא בְחוּטֵי צֶמֶר וְלֹא בְחוּטֵי פִשְׁתָּן וְלֹא בִרְצוּעוֹת שֶׁבְּרֹאשָׁהּ. וְלֹא תִטְבֹּל בָּהֶן עַד שֶׁתְּרַפֵּם. וְלֹא בְטֹטֶפֶת וְלֹא בְסַנְבּוּטִין בִּזְמַן שֶׁאֵינָן תְּפוּרִין. וְלֹא בְכָבוּל לִרְשׁוּת הָרַבִּים. וְלֹא בְעִיר שֶׁל זָהָב, וְלֹא בְקַטְלָא, וְלֹא בִנְזָמִים, וְלֹא בְטַבַּעַת שֶׁאֵין עָלֶיהָ חוֹתָם, וְלֹא בְמַחַט שֶׁאֵינָהּ נְקוּבָה. וְאִם יָצָאת, אֵינָהּ חַיֶּבֶת חַטָּאת: \n",
+   "he": "בַּמָּה אִשָּׁה יוֹצְאָה וּבַמָּה אֵינָהּ יוֹצְאָה? לֹא תֵּצֵא אִשָּׁה לֹא בְּחוּטֵי צֶמֶר, וְלֹא בְּחוּטֵי פִשְׁתָּן, וְלֹא בִּרְצוּעוֹת שֶׁבְּרֹאשָׁהּ, וְלֹא תִּטְבֹּל בָּהֶן עַד שֶׁתְּרַפֵּם, וְלֹא בַּטּוֹטֶפֶת, וְלֹא בַּסַּנְבּוּטִין בִּזְמַן שֶׁאֵינָן תְּפוּרִין, וְלֹא בַּכָּבוּל לִרְשׁוּת הָרַבִּים, וְלֹא בְּעִיר שֶׁל זָהָב, וְלֹא בַּקַּטְלָא, וְלֹא בַּנְּזָמִים, וְלֹא בְּטַבַּעַת שֶׁאֵין עָלֶיהָ חוֹתָם, וְלֹא בְּמַחַט שֶׁאֵינָהּ נְקוּבָה. וְאִם יָצָאת — אֵינָהּ חַיֶּבֶת חַטָּאת.",
    "en": "The mishna lists items that a woman may or may not carry into, or wear in the public domain on Shabbat.  This depends the particular object is considered an ornament, which she may wear, or merely a burden for the woman, which she may not. Even if it is considered an ornament, there is still concern that she might remove it and carry it in her hand in the public domain, which is prohibited by Torah law.<br><br><b>With what</b> items may <b>a woman go out</b> into the public domain on Shabbat <b>and with what</b> items may <b>she not go out?</b> <b>A woman may neither go out with strings of wool, nor with strings of flax, nor with strips</b> of any other materials that a woman braids <b>in</b> the hair of <b>her head. And</b> a woman <b>may not immerse</b> in a ritual bath <b>with them</b> in her hair <b>until she loosens them.</b> When the strings or strips are tight, the water cannot reach her hair unobstructed, invalidating her immersion. <b>And,</b> likewise, a woman may <b>neither</b> go out <b>with</b> the ornament called <b><i>totefet</i>, nor with <i>sarvitin</i> that are not sewn</b> into her head covering, <b>nor with a <i>kavul</i> into the public domain.</b> <b>And,</b> likewise, a woman may <b>neither</b> go out <b>with a city of gold</b> ornament, <b>nor with a <i>katla</i></b> ornament, <b>nor with nose rings, nor with a ring that has no seal on it, nor with a needle that is not perforated,</b> which are merely for decorative purposes. <b>And if she</b> unwittingly <b>went out</b> wearing any of these, <b>she is not liable</b> to bring <b>a sin-offering.</b> According to Torah law, a woman is permitted to go out into the public domain wearing ornaments. However, the Sages decreed that a woman may not go out wearing certain ornaments, lest she remove them to show them to another and inadvertently carry them four cubits in the public domain."
   },
   {
-   "he": "לֹא יֵצֵא הָאִישׁ בְּסַנְדָּל הַמְסֻמָּר, וְלֹא בְיָחִיד בִּזְמַן שֶׁאֵין בְּרַגְלוֹ מַכָּה, וְלֹא בִתְפִלִּין, וְלֹא בְקָמֵעַ בִּזְמַן שֶׁאֵינוֹ מִן הַמֻּמְחֶה, וְלֹא בְשִׁרְיוֹן, וְלֹא בְקַסְדָּא, וְלֹא בְמַגָּפָיִם. וְאִם יָצָא, אֵינוֹ חַיָּב חַטָּאת: \n",
+   "he": "לֹא יֵצֵא הָאִישׁ בְּסַנְדָּל הַמְסֻמָּר, וְלֹא בְּיָחִיד בִּזְמַן שֶׁאֵין בְּרַגְלוֹ מַכָּה, וְלֹא בַּתְּפִלִּין, וְלֹא בַּקָּמֵיעַ בִּזְמַן שֶׁאֵינוֹ מִן הַמֻּמְחֶה, וְלֹא בַּשִּׁרְיוֹן, וְלֹא בַּקַּסְדָּא, וְלֹא בַּמַּגָּפַיִם. וְאִם יָצָא — אֵינוֹ חַיָּב חַטָּאת.",
    "en": "<b>A man may not go out</b> on Shabbat <b>with a spiked sandal,</b> as will be explained in the Gemara. <b>And</b> he may <b>not</b> go out <b>with a single</b> sandal <b>when there is no wound on his foot. And</b> he may <b>neither</b> go out <b>with phylacteries, nor with an amulet when it is not from an expert,</b> but rather it was written by someone who has not established a reputation as an expert in writing amulets that are effective for those who carry them. <b>And</b> he may <b>neither</b> go out <b>with <i>shiryon</i>, nor with a <i>kasda</i>, nor with <i>maggafayim</i>.</b> These terms will be explained in the Gemara. <b>And if he went out</b> into the public domain with any of these, <b>he is not liable to bring a sin-offering.</b>"
   },
   {
-   "he": "לֹא תֵצֵא אִשָּׁה בְמַחַט הַנְּקוּבָה, וְלֹא בְטַבַּעַת שֶׁיֵּשׁ עָלֶיהָ חוֹתָם, וְלֹא בְכוֹלְיָאר, וְלֹא בְכוֹבֶלֶת, וְלֹא בִצְלוֹחִית שֶׁל פַּלְיָטוֹן. וְאִם יָצְתָה, חַיֶּבֶת חַטָּאת, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים פּוֹטְרִין בְּכוֹבֶלֶת וּבִצְלוֹחִית שֶׁל פַּלְיָטוֹן: \n",
+   "he": "לֹא תֵּצֵא אִשָּׁה בְּמַחַט הַנְּקוּבָה, וְלֹא בְּטַבַּעַת שֶׁיֵּשׁ עָלֶיהָ חוֹתָם, וְלֹא בַּכֻּלְיָאר, וְלֹא בַּכּוֹבֶלֶת, וְלֹא בִּצְלוֹחִית שֶׁל פַּלְיָטוֹן. וְאִם יָצְתָה — חַיֶּבֶת חַטָּאת; דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים פּוֹטְרִין בַּכּוֹבֶלֶת וּבִצְלוֹחִית שֶׁל פַּלְיָטוֹן.",
    "en": "<b>A woman may neither go out</b> to the public domain <b>with a perforated needle,</b> i.e., a standard needle with an eye, <b>nor with a ring that has a seal on it, nor with a <i>kulyar</i>, nor with a <i>kovelet</i>,</b> the identity of which will be discussed in the Gemara, <b>nor with a flask of balsam oil.</b> <b>And if she did go out</b> into the public domain, <b>she is liable to bring a sin-offering;</b> this is <b>the statement of Rabbi Meir,</b> who holds that in doing so she violated the Torah prohibition of carrying a burden in the public domain on Shabbat. <b>And the Rabbis exempt</b> one who goes out on Shabbat <b>with a <i>kovelet</i> and with a flask of balsam oil.</b> In their opinion, these are ornaments, and therefore they do not fundamentally violate the Torah prohibition of carrying in the public domain on Shabbat."
   },
   {
-   "he": "לֹא יֵצֵא הָאִישׁ לֹא בְסַיִף, וְלֹא בְקֶשֶׁת, וְלֹא בִתְרִיס, וְלֹא בְאַלָּה, וְלֹא בְרֹמַח. וְאִם יָצָא, חַיָּב חַטָּאת. רַבִּי אֱלִיעֶזֶר אוֹמֵר, תַּכְשִׁיטִין הֵן לוֹ. וַחֲכָמִים אוֹמְרִים, אֵינָן אֶלָּא לִגְנַאי, שֶׁנֶּאֱמַר (ישעיה ב) וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים וַחֲנִיתוֹתֵיהֶם לְמַזְמֵרוֹת, לֹא יִשָּׂא גּוֹי אֶל גּוֹי חֶרֶב וְלֹא יִלְמְדוּ עוֹד מִלְחָמָה. בִּירִית, טְהוֹרָה, וְיוֹצְאִין בָּהּ בְּשַׁבָּת. כְּבָלִים, טְמֵאִין, וְאֵין יוֹצְאִין בָּהֶם בְּשַׁבָּת: \n",
+   "he": "לֹא יֵצֵא הָאִישׁ לֹא בַּסַּיִף, וְלֹא בַּקֶּשֶׁת, וְלֹא בַּתְּרִיס, וְלֹא בָּאַלָּה, וְלֹא בָּרֹמַח. וְאִם יָצָא — חַיָּב חַטָּאת. רַבִּי אֱלִיעֶזֶר אוֹמֵר: תַּכְשִׁיטִין הֵן לוֹ. וַחֲכָמִים אוֹמְרִים: אֵינָן אֶלָּא לִגְנַאי, שֶׁנֶּאֱמַר (ישעיה ב, ד): \"וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים וַחֲנִיתוֹתֵיהֶם לְמַזְמֵרוֹת, לֹא־יִשָּׂא גוֹי אֶל־גּוֹי חֶרֶב וְלֹא־יִלְמְדוּ עוֹד מִלְחָמָה\". בִּירִית טְהוֹרָה, וְיוֹצְאִין בָּהּ בַּשַּׁבָּת. כְּבָלִים טְמֵאִין, וְאֵין יוֹצְאִין בָּהֶם בַּשַּׁבָּת.",
    "en": "Just as it is prohibited for a woman to carry out certain items unique to a woman into the public domain, the Sages said that <b>a man may neither go out</b> on Shabbat <b>with a sword, nor with a bow, nor with a shield [<i>teris</i>], nor with an <i>alla</i>, nor with a spear. And if he</b> unwittingly <b>went out</b> with one of these weapons to the public domain <b>he is liable to bring a sin-offering.</b> <b>Rabbi Eliezer says: These</b> weapons <b>are ornaments for him;</b> just as a man is permitted to go out into the public domain with other ornaments, he is permitted to go out with weapons. <b>And the Rabbis say: They are nothing other than reprehensible</b> and in the future they will be eliminated, <b>as it is written: “And they shall beat their swords into plowshares and their spears into pruning hooks; nation will not raise sword against nation, neither will they learn war anymore”</b> (Isaiah 2:4). With regard to women’s ornaments, they added that <b>a garter</b> placed on her leg to hold up stockings <b>is pure</b> and cannot become ritually impure as a utensil, <b>and she may</b> even <b>go out with it on Shabbat.</b> However, <b>ankle chains,</b> which were also women’s ornaments, can become ritually <b>impure, and she may not go out with them on Shabbat.</b>"
   },
   {
-   "he": "יוֹצְאָה אִשָּׁה בְחוּטֵי שֵׂעָר, בֵּין מִשֶּׁלָּהּ בֵּין מִשֶּׁל חֲבֶרְתָּהּ בֵּין מִשֶּׁל בְּהֵמָה, וּבְטֹטֶפֶת וּבְסַנְבּוּטִין בִּזְמַן שֶׁהֵן תְּפוּרִין. בְּכָבוּל וּבְפֵאָה נָכְרִית לֶחָצֵר. בְּמוֹךְ שֶׁבְּאָזְנָהּ וּבְמוֹךְ שֶׁבְּסַנְדָּלָהּ וּבְמוֹךְ שֶׁהִתְקִינָה לְנִדָּתָהּ. בְּפִלְפֵּל וּבְגַרְגִּיר מֶלַח וּבְכָל דָּבָר שֶׁתִּתֵּן לְתוֹךְ פִּיהָ, וּבִלְבַד שֶׁלֹּא תִתֵּן לְכַתְּחִלָּה בְשַׁבָּת. וְאִם נָפַל, לֹא תַחֲזִיר. שֵׁן תּוֹתֶבֶת וְשֵׁן שֶׁל זָהָב, רַבִּי מַתִּיר, וַחֲכָמִים אוֹסְרִים: \n",
+   "he": "יוֹצְאָה אִשָּׁה בְּחוּטֵי שֵׂעָר, בֵּין מִשֶּׁלָּהּ בֵּין מִשֶּׁל חֲבֶרְתָּהּ בֵּין מִשֶּׁל בְּהֵמָה; וּבַטּוֹטֶפֶת, וּבַסַּנְבּוּטִין בִּזְמַן שֶׁהֵן תְּפוּרִין, בַּכָּבוּל וּבְפֵאָה נָכְרִית לֶחָצֵר, בְּמוֹךְ שֶׁבְּאָזְנָהּ, וּבְמוֹךְ שֶׁבְּסַנְדָּלָהּ, וּבְמוֹךְ שֶׁהִתְקִינָה לְנִדָּתָהּ, בְּפִלְפֵּל, וּבְגַרְגִּיר מֶלַח, וּבְכָל דָּבָר שֶׁתִּתֵּן לְתוֹךְ פִּיהָ, וּבִלְבַד שֶׁלֹּא תִּתֵּן לְכַתְּחִלָּה בַּשַּׁבָּת. וְאִם נָפַל, לֹא תַּחֲזִיר. שֵׁן תּוֹתֶבֶת וְשֵׁן שֶׁל זָהָב — רַבִּי מַתִּיר, וַחֲכָמִים אוֹסְרִים.",
    "en": "The mishna continues to discuss those items with which it is permitted to go out and those items with which it is prohibited to go out on Shabbat. <b>A woman may go out with strands of hair</b> that she put on her head, <b>whether</b> they are <b>from her own</b> hair that she made into a wig, <b>or whether</b> they are <b>from</b> the hair of <b>another, or whether they are from</b> the hair of <b>an animal.</b> <b>And</b> a woman may go out <b>with</b> an ornament called <b><i>totefet</i>, and with <i>sarvitin</i> when they are sewn</b> and will not fall. She may go out on Shabbat <b>with</b> a <b>woolen cap or with a wig to the courtyard,</b> although not to the public domain. <b>And</b> likewise she may go out <b>with a cloth that is in her ear, and with a cloth in her sandal, and with a cloth that she placed due to her menstrual</b> status. She may go out on Shabbat <b>with pepper, or with a grain of salt, or anything placed in her mouth</b> for healing or for preventing bad odor, <b>as long as she does not put</b> these objects in her mouth <b>for the first time on Shabbat. And if it fell out she may not replace it.</b> <b>A false tooth</b> as well as (Ramban) <b>a gold tooth, Rabbi</b> Yehuda HaNasi <b>permits</b> going out with it, <b>and the Rabbis prohibit</b> doing so."
   },
   {
-   "he": "יוֹצְאָה בְסֶלַע שֶׁעַל הַצִּינִית. הַבָּנוֹת קְטַנּוֹת יוֹצְאוֹת בְּחוּטִין וַאֲפִלּוּ בְקִסְמִין שֶׁבְּאָזְנֵיהֶם. עַרְבִיּוֹת יוֹצְאוֹת רְעוּלוֹת, וּמָדִיּוֹת פְּרוּפוֹת, וְכָל אָדָם, אֶלָּא שֶׁדִּבְּרוּ חֲכָמִים בַּהֹוֶה: \n",
+   "he": "יוֹצְאָה בְּסֶלַע שֶׁעַל הַצִּינִית, הַבָּנוֹת (קְטַנּוֹת) יוֹצְאוֹת בְּחוּטִין, וַאֲפִלּוּ בְּקִיסְמִין שֶׁבְּאָזְנֵיהֶן. עַרְבִיּוֹת יוֹצְאוֹת רְעוּלוֹת, וּמָדִיּוֹת פְּרוּפוֹת, וְכָל אָדָם, אֶלָּא שֶׁדִּבְּרוּ חֲכָמִים בַּהוֹוֶה.",
    "en": "A woman <b>may go out with a <i>sela</i></b> coin <b>that</b> she ties <b>on a wound on her foot. The young girls may go out with strings, and even with</b> wood <b>chips that are in</b> the holes in <b>their ears</b> so that the holes will not seal. Young girls would have their ears pierced, but earrings were not placed in their ears until they were older. Jewish <b>women</b> in <b>Arab</b> countries <b>may go out veiled,</b> with a scarf covering their face, <b>and</b> Jewish <b>women</b> in <b>Media</b> may go out <b>with cloaks fastened</b> with stones. <b>And, any person</b> in any place is permitted to go out on Shabbat clothed in that way; <b>however, the Sages spoke in the present,</b> addressing prevalent situations. "
   },
   {
-   "he": "פּוֹרֶפֶת עַל הָאֶבֶן וְעַל הָאֱגוֹז וְעַל הַמַּטְבֵּעַ, וּבִלְבַד שֶׁלֹּא תִפְרֹף לְכַתְּחִלָּה בְשַׁבָּת: \n",
+   "he": "פּוֹרֶפֶת עַל הָאֶבֶן וְעַל הָאֱגוֹז וְעַל הַמַּטְבֵּעַ, וּבִלְבַד שֶׁלֹּא תִּפְרֹף לְכַתְּחִלָּה בַּשַּׁבָּת.",
    "en": "A woman <b>may fasten</b> her cloak <b>on a stone</b> by inserting a small stone and wrapping her cloak around it, as she would with a button.   <b>And</b> likewise, she may do so <b>on a nut or on a coin, as long as she does not fasten</b> her cloak with them <b>on Shabbat <i>ab initio</i>.</b>"
   },
   {
-   "he": "הַקִּטֵּעַ יוֹצֵא בְקַב שֶׁלּוֹ, דִּבְרֵי רַבִּי מֵאִיר. וְרַבִּי יוֹסֵי אוֹסֵר. וְאִם יֶשׁ לוֹ בֵית קִבּוּל כְּתוּתִים, טָמֵא. סָמוֹכוֹת שֶׁלּוֹ, טְמֵאִין מִדְרָס, וְיוֹצְאִין בָּהֶן בְּשַׁבָּת, וְנִכְנָסִין בָּהֶן בָּעֲזָרָה. כִּסֵּא וְסָמוֹכוֹת שֶׁלּוֹ, טְמֵאִין מִדְרָס, וְאֵין יוֹצְאִין בָּהֶן בְּשַׁבָּת, וְאֵין נִכְנָסִין בָּהֶן בָּעֲזָרָה. אַנְקַטְמִין טְהוֹרִין, וְאֵין יוֹצְאִין בָּהֶן: \n",
+   "he": "הַקִּטֵּעַ יוֹצֵא בְּקַב שֶׁלּוֹ; דִּבְרֵי רַבִּי מֵאִיר. וְרַבִּי יוֹסֵי אוֹסֵר. וְאִם יֶשׁ לוֹ בֵּית קִבּוּל כְּתוּתִים — טָמֵא. סָמוֹכוֹת שֶׁלּוֹ טְמֵאִין מִדְרָס, וְיוֹצְאִין בָּהֶן בַּשַּׁבָּת, וְנִכְנָסִין בָּהֶן בָּעֲזָרָה. כִּסֵּא וְסָמוֹכוֹת שֶׁלּוֹ טְמֵאִין מִדְרָס, וְאֵין יוֹצְאִין בָּהֶם בַּשַּׁבָּת, וְאֵין נִכְנָסִין בָּהֶן בָּעֲזָרָה. אַנְקַטְמִין טְהוֹרִין, וְאֵין יוֹצְאִין בָּהֶן.",
    "en": " <b>One with an amputated leg may go out</b> on Shabbat <b>with his wooden leg,</b> as it has the legal status of a shoe; this is <b>the statement of Rabbi Meir.</b> <b>And Rabbi Yosei prohibits</b> going out into the public domain with the wooden leg, since he does not consider it to have the legal status of a shoe. <b>And if</b> the wooden leg <b>has a receptacle</b> for <b>pads,</b> a concave space at the top of the leg into which pads are placed to cushion the amputated leg, it assumes the status of a wooden vessel and can become <b>ritually impure.</b> And <b>his supports,</b> which are shoes that one who had both of his feet amputated places on his knees in order to walk on his knees, if a <i>zav</i> wears them, they are subject to <b>ritual impurity</b> imparted by <b>treading.</b> A <i>zav</i> is a primary source of ritual impurity. If he touches a vessel it assumes first-degree ritual impurity status. However, vessels on which he treads, sits, lies, or leans become primary sources of ritual impurity, provided they are designated for that purpose. These supports are vessels designated for treading. <b>And one may go out with them</b> into the public domain <b>on Shabbat</b> since they have the legal status of shoes. <b>And one may enter the Temple courtyard with them.</b> Although, generally, wearing shoes in the Temple courtyard is prohibited, in this regard, the supports do not have the legal status of shoes. However, if one who is crippled to the extent that he cannot walk at all sits on a chair that is attached to him, places supports on his hands, and propels himself along with his hands, <b>his chair and supports are</b> subject to <b>ritual impurity</b> imparted by <b>treading. And one may not go out with them on Shabbat, and one may not enter the Temple courtyard with them.</b> <b><i>Loketamin</i>,</b> which will be explained in the Gemara, <b>are ritually pure</b> in the sense that they cannot become ritually impure because they are not vessels, <b>and one may not go out with them</b> on Shabbat. "
   },
   {
-   "he": "הַבָּנִים יוֹצְאִין בִּקְשָׁרִים, וּבְנֵי מְלָכִים בְּזוֹגִין. וְכָל אָדָם, אֶלָּא שֶׁדִּבְּרוּ חֲכָמִים בַּהֹוֶה: \n",
+   "he": "הַבָּנִים יוֹצְאִין בַּקְּשָׁרִים, וּבְנֵי מְלָכִים בַּזּוּגִין; וְכָל אָדָם, אֶלָּא שֶׁדִּבְּרוּ חֲכָמִים בַּהוֹוֶה.",
    "en": "Young <b>boys may go out on Shabbat with knots</b> as a folk remedy <b>and princes with bells. And any person</b> is permitted to go out on Shabbat with those objects; <b>however, the Sages spoke in the present,</b> addressing situations that were prevalent."
   },
   {
-   "he": "יוֹצְאִין בְּבֵיצַת הַחַרְגּוֹל, וּבְשֵׁן שׁוּעָל, וּבְמַסְמֵר מִן הַצָּלוּב, מִשּׁוּם רְפוּאָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים, אַף בְּחֹל אָסוּר, מִשּׁוּם דַּרְכֵי הָאֱמוֹרִי: \n",
+   "he": "יוֹצְאִין בְּבֵיצַת הַחַרְגּוֹל, וּבְשֵׁן שֶׁל שׁוּעָל, וּבְמַסְמֵר הַצָּלוּב, מִשּׁוּם רְפוּאָה; דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: אַף בַּחֹל אָסוּר, מִשּׁוּם דַּרְכֵי הָאֱמוֹרִי.",
    "en": "<b>One may go out</b> on Shabbat <b>with a locust egg, and with a fox tooth, and with a nail from the crucified, for</b> the purpose of <b>healing;</b> this is <b>the statement of Rabbi Meir. The Rabbis prohibit</b> using these remedies <b>even during the week, due to the</b> prohibition of following the <b>ways of the Amorite.</b> These are superstitious beliefs and the customs of gentiles from which one must distance oneself."
   }
- ]
+ ],
+ "english": {
+  "topics": [
+   {
+    "term": "Totefet and sanbutin",
+    "explanation": "The totefet is a band tied across the forehead from ear to ear. The sanbutin hang from it down the temples. A woman could not wear them out on Shabbat unless they were sewn on to the band.",
+    "mishnah": 1,
+    "anchors": [
+     "בטוטפת"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 6:1:1",
+     "quote": "וטוטפת הוא ציץ יקשרו אותו על המצח מאוזן לאוזן"
+    }
+   },
+   {
+    "term": "\"She might take it off and show it\"",
+    "explanation": "The rabbis forbade some ornaments out of concern that a woman will take one off to show a friend, and then carry it four amot in the public domain. This is a rabbinic decree, so she is not liable for a sin-offering.",
+    "mishnah": 1,
+    "anchors": [
+     "ולא בסנבוטין"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 6:1:4",
+     "quote": "ומתוך שחשובין הן חיישינן דלמא שלפא ומחויא לחברתה"
+    }
+   },
+   {
+    "term": "An amulet from an expert",
+    "explanation": "An amulet counts as clothing for a sick person only if it came from someone proven. Proof means he has tried it and it worked three times.",
+    "mishnah": 2,
+    "anchors": [
+     "בזמן שאינו מן המומחה"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 6:2:1",
+     "quote": "ומומחה הוא שנבחן ונתנסה שלש פעמים"
+    }
+   },
+   {
+    "term": "Birit and kevalim",
+    "explanation": "A birit is an anklet worn on the leg to hold up a woman's stockings, and it is clothing rather than ornament. Because it is just clothing she may go out with it on Shabbat.",
+    "mishnah": 4,
+    "anchors": [
+     "בירית טהורה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 6:4:5",
+     "quote": "אצעדה על השוק להחזיק בתי שוקיים שלא יפלו ויראו שוקיה"
+    }
+   },
+   {
+    "term": "Peah nochrit",
+    "explanation": "A wig made of another woman's hair, put on by a woman who has little hair so that it looks as if it is her own. The mishnah permits it in a courtyard.",
+    "mishnah": 5,
+    "anchors": [
+     "ובפאה נכרית"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 6:5:5",
+     "quote": "אשה שאין לה רוב שיער לוקחת שער נשים אחרות ומשימה בראשה"
+    }
+   },
+   {
+    "term": "Tzinit",
+    "explanation": "A sore on the foot. A woman may go out with a coin tied over it, since it works as a remedy and is not for display.",
+    "mishnah": 6,
+    "anchors": [
+     "על הצינית"
+    ],
+    "source": {
+     "name": "Hon Ashir",
+     "ref": "Hon Ashir on Mishnah Shabbat 6:6:1",
+     "quote": "פודג\"רא ירושלמי"
+    }
+   },
+   {
+    "term": "Beit kibbul ketitin",
+    "explanation": "A hollow in the wooden leg that holds the end of the stump together with its padding. It makes the leg a vessel that can become impure.",
+    "mishnah": 8,
+    "anchors": [
+     "בית קבול כתותים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 6:8:1",
+     "quote": "בית קיבול כתיתין ענינו שיהיה באותו עץ שהוא קב הקטע גומא"
+    }
+   },
+   {
+    "term": "Darkhei haEmori",
+    "explanation": "Superstitious practices of the gentiles, which the Torah forbids following. The Rabbis forbid the remedies here on those grounds, but the halacha is that a real remedy is not forbidden.",
+    "mishnah": 10,
+    "anchors": [
+     "דרכי האמורי"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 6:10:4",
+     "quote": "דקיימא לן כל דבר שיש בו משום רפואה אין בו משום דרכי האמורי"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why forbid wool and flax strings?",
+    "pasuk": {
+     "text": "לא תצא אשה לא בחוטי צמר ולא בחוטי פשתן ולא ברצועות שבראשה",
+     "ref": "Mishnah Shabbat 6:1",
+     "label": "Mishnah Shabbat 6:1"
+    },
+    "question": "The mishnah bars a woman from going out with strings and strips in her hair because she may need to immerse. But Rashi reads these as braided into her hair, and the Tosafot object that undoing a braid is as forbidden on Shabbat as making one. So what danger is there that she will loosen them?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:1:3",
+      "quote": "והתוס' דחו זה הפירוש משום דכמו שיש איסור בקליעה ה\"נ איכא איסור בסתירה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura gives the reason: on a weekday a woman may not immerse until she loosens them, so on Shabbat she may not go out with them, in case an immersion for a mitzvah comes up.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 6:1:1",
+        "quote": "מפני שאמרו חכמים בחול לא תטבול בהם עד שתרפם לפיכך בשבת לא תצא בהם"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger, citing the Rosh: a woman who wants to immerse on Shabbat must already have undone the braids before Shabbat.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:1:1",
+        "quote": "דאשה שרצונה לטבול בשבת צריכה לסתור שערות קליעותיה מבע\"י"
+       }
+      ]
+     },
+     {
+      "text": "Ikar Tosafot Yom Tov reports the Tosafot's answer: the mishnah speaks of strings that are not braided.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 6:1:2",
+        "quote": "אלא הכא מירי שאינן קלועים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the same mishnah is read through two different reasons for the ban.",
+    "mishnah": 1,
+    "anchors": [
+     "לא תצא אשה לא בחוטי צמר ולא בחוטי פשתן ולא ברצועות שבראשה"
+    ]
+   },
+   {
+    "title": "The city of gold",
+    "pasuk": {
+     "text": "ולא בעיר של זהב",
+     "ref": "Mishnah Shabbat 6:1",
+     "label": "Mishnah Shabbat 6:1"
+    },
+    "question": "Why does the mishnah forbid the gold \"city\" ornament only on Shabbat? The mishnah in Sotah says that in the war of Titus they decreed against wearing it at all, even on weekdays.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:1:5",
+      "quote": "הקשו בתוס' דהא תנן בפרק בתרא דסוטה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Tam, as Ikar Tosafot Yom Tov brings him: the decree in Sotah was only for brides, not for other women.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 6:1:4",
+        "quote": "ואומר רבנו תם דדוקא לכלות גזרו"
+       }
+      ]
+     },
+     {
+      "text": "The Rashash, citing what he heard: the Gemara's question is why the city of gold is forbidden at all, and its reply is that the form of Jerusalem is permitted.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 6:1:1",
+        "quote": "ר\"ל דצורת ירושלים מותרת"
+       }
+      ]
+     }
+    ],
+    "why": "It reconciles two mishnayot that seem to point in opposite directions.",
+    "mishnah": 1,
+    "anchors": [
+     "ולא בעיר של זהב"
+    ]
+   },
+   {
+    "title": "Tefillin on Shabbat",
+    "pasuk": {
+     "text": "ולא בתפילין ולא בקמיע בזמן שאינו מן המומחה",
+     "ref": "Mishnah Shabbat 6:2",
+     "label": "Mishnah Shabbat 6:2"
+    },
+    "question": "Is the ban on going out with tefillin only for the view that Shabbat is not a time for tefillin, or does it hold even if Shabbat is a time for tefillin?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:2:3",
+      "quote": "אלא אפילו אליבא דמ\"ד שבת זמן תפילין",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ikar Tosafot Yom Tov: even for the view that Shabbat is a time for tefillin he may not go out, lest he take them off his head in the public domain if he needs to relieve himself and carry them four amot.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 6:2:2",
+        "quote": "לא יצא דלמא אתי לאתויי ברשות הרבים דשקיל להו מרישיה אם בא לפנות"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger: the same reason is needed even for the view that Shabbat is not a time for tefillin, as Rashi writes in Sanhedrin, that it is forbidden to put them on lest he go out with them.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:2:2",
+        "quote": "דקסבר שבת לאו זמן תפילין הוא ואסור להניחן בשבת שמא יצא בהם לרה\"ר"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the reason for the ban does not depend on the dispute whether Shabbat is a time for tefillin.",
+    "mishnah": 2,
+    "anchors": [
+     "ולא בתפילין ולא בקמיע בזמן שאינו מן המומחה"
+    ]
+   },
+   {
+    "title": "Rabbi Meir and the perfume flask",
+    "pasuk": {
+     "text": "וחכמים פוטרין בכובלת ובצלוחית של פליטון",
+     "ref": "Mishnah Shabbat 6:3",
+     "label": "Mishnah Shabbat 6:3"
+    },
+    "question": "Why does Rabbi Meir make a woman liable for the kovelet and the perfume flask, which are meant for one whose smell is bad? A proven amulet is treated like clothing for a sick person.",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 6:3:1",
+      "quote": "ק\"ל דהא המה עשוין למי שריחה רע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rashash answers that an amulet is carried by one who is ill, but a bad smell is not called an illness.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 6:3:1",
+        "quote": "אבל ריח רע אינו נקרא חולי"
+       }
+      ]
+     },
+     {
+      "text": "The Rabbis, in Bartenura, exempt her because they hold these are ornaments.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 6:3:5",
+        "quote": "דסברי תכשיטין נינהו"
+       }
+      ]
+     }
+    ],
+    "why": "It marks where the line falls between an ornament, a medical aid and a burden.",
+    "mishnah": 3,
+    "anchors": [
+     "וחכמים פוטרין בכובלת ובצלוחית של פליטון"
+    ]
+   },
+   {
+    "title": "The gold tooth",
+    "pasuk": {
+     "text": "שן תותבת ושן של זהב רבי מתיר וחכמים אוסרים",
+     "ref": "Mishnah Shabbat 6:5",
+     "label": "Mishnah Shabbat 6:5"
+    },
+    "question": "If the Rabbis forbid the gold tooth because people may laugh at her, why did Rabbi Yishmael make one for a woman? Are we dealing with fools who would make something that gets them laughed at?",
+    "asked_by": [
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Shabbat 6:58:1",
+      "quote": "א\"כ למה עשה ר' ישמעאל להאי איתתא שן זהב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura gives each side: Rabbi permits it, since she will not take it out and thereby reveal her blemish.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 6:5:13",
+        "quote": "דלא שלפה ומחויא שלא לגלות מומה"
+       }
+      ]
+     },
+     {
+      "text": "The Rabbis forbid it, since it differs from her other teeth and they may laugh at her.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 6:5:14",
+        "quote": "כיון שהוא משונה משאר שיניה דלמא מחייכי עלה"
+       }
+      ]
+     },
+     {
+      "text": "The Yachin rejects the question itself: are we dealing with fools?",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 6:58:1",
+        "quote": "אטו בשופטני עסקינן"
+       }
+      ]
+     }
+    ],
+    "why": "It brings out a real disagreement over why the dispute exists.",
+    "mishnah": 5,
+    "anchors": [
+     "שן תותבת ושן של זהב רבי מתיר וחכמים אוסרים"
+    ]
+   },
+   {
+    "title": "Why not to put it in first on Shabbat?",
+    "pasuk": {
+     "text": "ובלבד שלא תתן לכתחלה בשבת",
+     "ref": "Mishnah Shabbat 6:5",
+     "label": "Mishnah Shabbat 6:5"
+    },
+    "question": "Why does the mishnah add that she may not put these things in her mouth for the first time on Shabbat? Rabbi Akiva Eiger finds a difficulty with one reason given in the Tosafot.",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:5:1",
+      "quote": "וקשה לי הא איתא בתוספתא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, citing the Tosafot, says it is because it looks as if she is scheming to carry out.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:5:5",
+        "quote": "כתבו התוס' מפני שנראה כמערמת להוציא"
+       }
+      ]
+     }
+    ],
+    "why": "It separates two reasons for the same limit: grinding spices and the appearance of scheming.",
+    "mishnah": 5,
+    "anchors": [
+     "ובלבד שלא תתן לכתחלה בשבת"
+    ]
+   },
+   {
+    "title": "Coin versus stone",
+    "pasuk": {
+     "text": "פורפת על האבן ועל האגוז ועל המטבע",
+     "ref": "Mishnah Shabbat 6:7",
+     "label": "Mishnah Shabbat 6:7"
+    },
+    "question": "Bartenura says the ban on starting to fasten with a coin is because it may not be handled on Shabbat. But a stone is also not to be handled. Why only the coin? And the Tosafot Yom Tov also asks: does it not look as if she is scheming to carry out, as in mishnah 5?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Shabbat 6:7:1",
+      "quote": "וקשה דאי טעמא הוא משום איסור טלטול מ\"ש מטבע מאבן",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:7:1",
+      "quote": "ואם תאמר והא נראה כמערמת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura and the Rambam: the coin is the one which may not be handled on Shabbat.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 6:7:2",
+        "quote": "שלא תפרוף לכתחלה על המטבע מפני שאסור לטלטלו"
+       },
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 6:7:1",
+        "quote": "לפי שאסור טלטול המטבע בשבת"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir holds that the real reason is not handling, but that fastening with a coin is unusual and people will suspect she means to carry.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 6:7:1",
+        "quote": "אבל הכא הואיל והיא פרפה שלא כדרך כל הארץ במטבע בקל אתו למטעו"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov answers his own question: here it is clear to everyone why she needs it.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:7:1",
+        "quote": "וי\"ל דהכא ניכר הדבר והכל יודעין דלכך צריכה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows two different reasons behind one limit.",
+    "mishnah": 7,
+    "anchors": [
+     "פורפת על האבן ועל האגוז ועל המטבע"
+    ]
+   },
+   {
+    "title": "The wooden leg: which impurity?",
+    "pasuk": {
+     "text": "ואם יש לו בית קבול כתותים טמא",
+     "ref": "Mishnah Shabbat 6:8",
+     "label": "Mishnah Shabbat 6:8"
+    },
+    "question": "Bartenura and Tosafot Yom Tov explain that the wooden leg is impure with the impurity of touch only. The Rashash wonders: this is the view of Abaye, but Rava holds that it is also midras impurity, and the halacha follows Rava.",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 6:8:1",
+      "quote": "ותימה עליו ועל התוי\"ט דשתיק ליה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam explains that the word impure means it receives impurity, even midras impurity.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 6:8:1",
+        "quote": "טמא ענינו שהוא מקבל טומאה אפילו טומאת מדרס"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: it receives the impurity of touch.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 6:8:3",
+        "quote": "מקבל טומאת מגע"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov brings Abaye's view, that it is not impure with midras.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:8:2",
+        "quote": "ואביי אמר בגמ' שאינו מטמ' מדרס"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the Rambam following Rava where Bartenura follows Abaye.",
+    "mishnah": 8,
+    "anchors": [
+     "ואם יש לו בית קבול כתותים טמא"
+    ]
+   }
+  ],
+  "summary": "Mishnah 1 lists the items a woman may not wear into the public domain on Shabbat, such as strips in her hair, the totefet, a city of gold and nose rings. She is not liable for a sin-offering if she goes out. Mishnah 2 lists items a man may not wear out, such as a spiked sandal, tefillin and an amulet that is not from an expert. Mishnah 3 lists items for which Rabbi Meir makes a woman liable, and the Rabbis exempt the kovelet and the perfume flask. Mishnah 4 forbids weapons, with Rabbi Eliezer calling them ornaments and the Rabbis disgraceful. Mishnayot 5-7 list what is permitted, including hair strands, a cloth in her ear, pepper and salt in the mouth, a gold tooth that is disputed, and a coin or stone fastened to a cloak. Mishnayot 8-10 treat the wooden leg and a cripple's supports, the knots and bells of children, and remedies such as a locust egg and a fox tooth that Rabbi Meir permits and the Rabbis forbid as the ways of the Amorite.",
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Bartenura",
+   "Tosafot Rabbi Akiva Eiger",
+   "Ikar Tosafot Yom Tov",
+   "Rashash",
+   "Yachin",
+   "Hon Ashir",
+   "Rambam"
+  ]
+ },
+ "hebrew": {
+  "topics": [
+   {
+    "term": "טוטפת וסנבוטין",
+    "explanation": "הטוטפת היא ציץ הקשור על המצח מאוזן לאוזן. הסנבוטין תלויים בה על הצדעיים. אשה לא יכלה לצאת בהם בשבת אלא אם כן הם תפורים בטוטפת.",
+    "mishnah": 1,
+    "anchors": [
+     "בטוטפת"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 6:1:1",
+     "quote": "וטוטפת הוא ציץ יקשרו אותו על המצח מאוזן לאוזן"
+    }
+   },
+   {
+    "term": "שמא תשלוף ותראה",
+    "explanation": "חכמים אסרו תכשיטים מסוימים מחשש שאשה תסיר אותם כדי להראותם לחברתה ותעבירם ארבע אמות ברשות הרבים. זו גזירה דרבנן ולכן אינה חייבת חטאת.",
+    "mishnah": 1,
+    "anchors": [
+     "ולא בסנבוטין"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 6:1:4",
+     "quote": "ומתוך שחשובין הן חיישינן דלמא שלפא ומחויא לחברתה"
+    }
+   },
+   {
+    "term": "קמיע מן המומחה",
+    "explanation": "קמיע נחשב כמלבוש לחולה רק אם הוא ממומחה. מומחה הוא מי שנבחן ונתנסה שלוש פעמים.",
+    "mishnah": 2,
+    "anchors": [
+     "בזמן שאינו מן המומחה"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 6:2:1",
+     "quote": "ומומחה הוא שנבחן ונתנסה שלש פעמים"
+    }
+   },
+   {
+    "term": "בירית וכבלים",
+    "explanation": "בירית היא אצעדה על השוק שמחזיקה את בתי השוקיים. היא נחשבת מלבוש ולא תכשיט, ולכן מותר לצאת בה בשבת.",
+    "mishnah": 4,
+    "anchors": [
+     "בירית טהורה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 6:4:5",
+     "quote": "אצעדה על השוק להחזיק בתי שוקיים שלא יפלו ויראו שוקיה"
+    }
+   },
+   {
+    "term": "פאה נכרית",
+    "explanation": "פאה העשויה משיער נשים אחרות, שמשימה אשה שאין לה הרבה שיער, כדי שייראה כשערה שלה. המשנה מתירה אותה בחצר.",
+    "mishnah": 5,
+    "anchors": [
+     "ובפאה נכרית"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 6:5:5",
+     "quote": "אשה שאין לה רוב שיער לוקחת שער נשים אחרות ומשימה בראשה"
+    }
+   },
+   {
+    "term": "צינית",
+    "explanation": "מכה ברגל. אשה רשאית לצאת במטבע הקשור עליה, כי הוא רפואה ולא לנוי.",
+    "mishnah": 6,
+    "anchors": [
+     "על הצינית"
+    ],
+    "source": {
+     "name": "הון עשיר",
+     "ref": "Hon Ashir on Mishnah Shabbat 6:6:1",
+     "quote": "פודג\"רא ירושלמי"
+    }
+   },
+   {
+    "term": "בית קבול כתיתין",
+    "explanation": "חלל בקב שבו נכנסים קצות הבשר יחד עם ריפוד. הוא הופך את הקב לכלי שמקבל טומאה.",
+    "mishnah": 8,
+    "anchors": [
+     "בית קבול כתותים"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 6:8:1",
+     "quote": "בית קיבול כתיתין ענינו שיהיה באותו עץ שהוא קב הקטע גומא"
+    }
+   },
+   {
+    "term": "דרכי האמורי",
+    "explanation": "מנהגי אמונה תפלה של הגויים שהתורה אסרה ללכת בהם. חכמים אסרו את התרופות כאן מטעם זה, אך להלכה דבר שיש בו רפואה אינו אסור.",
+    "mishnah": 10,
+    "anchors": [
+     "דרכי האמורי"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 6:10:4",
+     "quote": "דקיימא לן כל דבר שיש בו משום רפואה אין בו משום דרכי האמורי"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מדוע נאסרו חוטי צמר ופשתן?",
+    "pasuk": {
+     "text": "לא תצא אשה לא בחוטי צמר ולא בחוטי פשתן ולא ברצועות שבראשה",
+     "ref": "Mishnah Shabbat 6:1",
+     "label": "משנה שבת ו, א"
+    },
+    "question": "המשנה אוסרת לצאת בחוטים וברצועות שבראשה משום טבילה. אך לפי רש\"י הם קלועים בשערה, והתוספות הקשו שהסתירה אסורה בשבת כמו הקליעה, אז מה החשש שתתירם?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:1:3",
+      "quote": "והתוס' דחו זה הפירוש משום דכמו שיש איסור בקליעה ה\"נ איכא איסור בסתירה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא נותן את הטעם: בחול לא תטבול בהם עד שתרפם, ולכן בשבת לא תצא בהם, שמא תזדמן לה טבילה של מצווה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 6:1:1",
+        "quote": "מפני שאמרו חכמים בחול לא תטבול בהם עד שתרפם לפיכך בשבת לא תצא בהם"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר בשם הרא\"ש: אשה שרוצה לטבול בשבת צריכה לסתור את הקליעות מערב שבת.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:1:1",
+        "quote": "דאשה שרצונה לטבול בשבת צריכה לסתור שערות קליעותיה מבע\"י"
+       }
+      ]
+     },
+     {
+      "text": "עיקר תוספות יום טוב מביא את תשובת התוספות: המשנה מדברת בחוטים שאינם קלועים.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 6:1:2",
+        "quote": "אלא הכא מירי שאינן קלועים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד אותה משנה נקראת דרך שני טעמים שונים לאיסור.",
+    "mishnah": 1,
+    "anchors": [
+     "לא תצא אשה לא בחוטי צמר ולא בחוטי פשתן ולא ברצועות שבראשה"
+    ]
+   },
+   {
+    "title": "עיר של זהב",
+    "pasuk": {
+     "text": "ולא בעיר של זהב",
+     "ref": "Mishnah Shabbat 6:1",
+     "label": "משנה שבת ו, א"
+    },
+    "question": "מדוע אוסרת המשנה את עיר של זהב רק בשבת? הרי במשנה בסוטה נאמר שבפולמוס של טיטוס גזרו שלא יתקשטו בה אף בחול.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:1:5",
+      "quote": "הקשו בתוס' דהא תנן בפרק בתרא דסוטה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבנו תם, כפי שמביא עיקר תוספות יום טוב: גזרו בסוטה דווקא על הכלות.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 6:1:4",
+        "quote": "ואומר רבנו תם דדוקא לכלות גזרו"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש בשם מה ששמע: שאלת הגמרא היא מדוע אסור עיר של זהב, והיא עונה שצורת ירושלים מותרת.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Shabbat 6:1:1",
+        "quote": "ר\"ל דצורת ירושלים מותרת"
+       }
+      ]
+     }
+    ],
+    "why": "זה מיישב שתי משניות שנראות סותרות.",
+    "mishnah": 1,
+    "anchors": [
+     "ולא בעיר של זהב"
+    ]
+   },
+   {
+    "title": "תפילין בשבת",
+    "pasuk": {
+     "text": "ולא בתפילין ולא בקמיע בזמן שאינו מן המומחה",
+     "ref": "Mishnah Shabbat 6:2",
+     "label": "משנה שבת ו, ב"
+    },
+    "question": "האם האיסור לצאת בתפילין הוא רק לשיטה שאין שבת זמן תפילין, או שהוא נאמר אף אם שבת זמן תפילין?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:2:3",
+      "quote": "אלא אפילו אליבא דמ\"ד שבת זמן תפילין",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "עיקר תוספות יום טוב: אפילו למאן דאמר שבת זמן תפילין לא יצא, שמא יסירם מראשו ברשות הרבים כדי לפנות ויעבירם ארבע אמות.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 6:2:2",
+        "quote": "לא יצא דלמא אתי לאתויי ברשות הרבים דשקיל להו מרישיה אם בא לפנות"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר: גם למאן דאמר שאין שבת זמן תפילין צריך אותו טעם, וכפי שכתב רש\"י בסנהדרין שאסור להניחן שמא יצא בהם לרשות הרבים.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:2:2",
+        "quote": "דקסבר שבת לאו זמן תפילין הוא ואסור להניחן בשבת שמא יצא בהם לרה\"ר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שטעם האיסור אינו תלוי במחלוקת אם שבת זמן תפילין.",
+    "mishnah": 2,
+    "anchors": [
+     "ולא בתפילין ולא בקמיע בזמן שאינו מן המומחה"
+    ]
+   },
+   {
+    "title": "רבי מאיר וצלוחית הפלייטון",
+    "pasuk": {
+     "text": "וחכמים פוטרין בכובלת ובצלוחית של פליטון",
+     "ref": "Mishnah Shabbat 6:3",
+     "label": "משנה שבת ו, ג"
+    },
+    "question": "מדוע מחייב רבי מאיר חטאת בכובלת ובצלוחית של פליטון, שהן עשויות למי שריחה רע? הרי קמיע מומחה נחשב כמלבוש לחולה.",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 6:3:1",
+      "quote": "ק\"ל דהא המה עשוין למי שריחה רע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרש\"ש משיב שקמיע נושא מי שחולה, אבל ריח רע אינו נקרא חולי.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Shabbat 6:3:1",
+        "quote": "אבל ריח רע אינו נקרא חולי"
+       }
+      ]
+     },
+     {
+      "text": "החכמים, לפי ברטנורא, פוטרים משום שסבורים שהם תכשיטים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 6:3:5",
+        "quote": "דסברי תכשיטין נינהו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסמן את הגבול בין תכשיט, תחבושת רפואית ומשא.",
+    "mishnah": 3,
+    "anchors": [
+     "וחכמים פוטרין בכובלת ובצלוחית של פליטון"
+    ]
+   },
+   {
+    "title": "שן של זהב",
+    "pasuk": {
+     "text": "שן תותבת ושן של זהב רבי מתיר וחכמים אוסרים",
+     "ref": "Mishnah Shabbat 6:5",
+     "label": "משנה שבת ו, ה"
+    },
+    "question": "אם חכמים אוסרים שן של זהב מפני שיצחקו עליה, מדוע עשה רבי ישמעאל לאשה שן זהב? וכי בשוטים עסקינן שיעשו דבר שיצחקו עליהם?",
+    "asked_by": [
+     {
+      "name": "תפארת ישראל (יכין)",
+      "ref": "Yachin on Mishnah Shabbat 6:58:1",
+      "quote": "א\"כ למה עשה ר' ישמעאל להאי איתתא שן זהב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא מביא כל צד: רבי מתיר, שלא תסיר ולא תגלה את מומה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 6:5:13",
+        "quote": "דלא שלפה ומחויא שלא לגלות מומה"
+       }
+      ]
+     },
+     {
+      "text": "חכמים אוסרים, כיוון שהיא שונה משאר שיניה ועלולים לצחוק עליה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 6:5:14",
+        "quote": "כיון שהוא משונה משאר שיניה דלמא מחייכי עלה"
+       }
+      ]
+     },
+     {
+      "text": "היכין דוחה את עצם השאלה: וכי בשוטים עסקינן?",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Shabbat 6:58:1",
+        "quote": "אטו בשופטני עסקינן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מדגיש חילוק אמיתי בטעם המחלוקת.",
+    "mishnah": 5,
+    "anchors": [
+     "שן תותבת ושן של זהב רבי מתיר וחכמים אוסרים"
+    ]
+   },
+   {
+    "title": "מדוע לא תתן לכתחילה?",
+    "pasuk": {
+     "text": "ובלבד שלא תתן לכתחלה בשבת",
+     "ref": "Mishnah Shabbat 6:5",
+     "label": "משנה שבת ו, ה"
+    },
+    "question": "מדוע מוסיפה המשנה שלא תתן לכתחילה בשבת? רבי עקיבא איגר מקשה על אחד הטעמים שבתוספות.",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 6:5:1",
+      "quote": "וקשה לי הא איתא בתוספתא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב בשם התוספות: משום שנראה כמערמת להוציא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:5:5",
+        "quote": "כתבו התוס' מפני שנראה כמערמת להוציא"
+       }
+      ]
+     }
+    ],
+    "why": "זה מבחין בין שני טעמים לאותה הגבלה: שחיקת סממנים ומראית העין של הערמה.",
+    "mishnah": 5,
+    "anchors": [
+     "ובלבד שלא תתן לכתחלה בשבת"
+    ]
+   },
+   {
+    "title": "מטבע לעומת אבן",
+    "pasuk": {
+     "text": "פורפת על האבן ועל האגוז ועל המטבע",
+     "ref": "Mishnah Shabbat 6:7",
+     "label": "משנה שבת ו, ז"
+    },
+    "question": "ברטנורא אומר שלא תפרוף במטבע משום שאסור לטלטלו, אך גם אבן אסורה בטלטול. מדוע דווקא המטבע? ותוספות יום טוב שואל גם כן: הרי נראה כמערמת, כמו במשנה ה.",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Shabbat 6:7:1",
+      "quote": "וקשה דאי טעמא הוא משום איסור טלטול מ\"ש מטבע מאבן",
+      "era": "acharon"
+     },
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:7:1",
+      "quote": "ואם תאמר והא נראה כמערמת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא והרמב\"ם: המטבע הוא שאסור לטלטלו בשבת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 6:7:2",
+        "quote": "שלא תפרוף לכתחלה על המטבע מפני שאסור לטלטלו"
+       },
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 6:7:1",
+        "quote": "לפי שאסור טלטול המטבע בשבת"
+       }
+      ]
+     },
+     {
+      "text": "הון עשיר סובר שהטעם אינו הטלטול אלא שפריפה במטבע אינה רגילה וחושדים שמא כוונתה להוציא.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 6:7:1",
+        "quote": "אבל הכא הואיל והיא פרפה שלא כדרך כל הארץ במטבע בקל אתו למטעו"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב עונה על שאלתו: כאן הדבר ניכר והכל יודעים למה היא צריכה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:7:1",
+        "quote": "וי\"ל דהכא ניכר הדבר והכל יודעין דלכך צריכה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שני טעמים שונים מאחורי הגבלה אחת.",
+    "mishnah": 7,
+    "anchors": [
+     "פורפת על האבן ועל האגוז ועל המטבע"
+    ]
+   },
+   {
+    "title": "הקב: איזו טומאה?",
+    "pasuk": {
+     "text": "ואם יש לו בית קבול כתותים טמא",
+     "ref": "Mishnah Shabbat 6:8",
+     "label": "משנה שבת ו, ח"
+    },
+    "question": "ברטנורא ותוספות יום טוב מפרשים שהקב טמא טומאת מגע בלבד. הרש\"ש תמה: זו דעת אביי, אך רבא סובר שהוא טמא אף מדרס, וההלכה כרבא.",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 6:8:1",
+      "quote": "ותימה עליו ועל התוי\"ט דשתיק ליה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם מפרש שטמא פירושו מקבל טומאה, אפילו טומאת מדרס.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 6:8:1",
+        "quote": "טמא ענינו שהוא מקבל טומאה אפילו טומאת מדרס"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: הוא מקבל טומאת מגע.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 6:8:3",
+        "quote": "מקבל טומאת מגע"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב מביא את דעת אביי, שאינו מטמא מדרס.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 6:8:2",
+        "quote": "ואביי אמר בגמ' שאינו מטמ' מדרס"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שהרמב\"ם פוסק כרבא ואילו ברטנורא כאביי.",
+    "mishnah": 8,
+    "anchors": [
+     "ואם יש לו בית קבול כתותים טמא"
+    ]
+   }
+  ],
+  "summary": "משנה א מונה דברים שאשה אינה יוצאת בהם לרשות הרבים בשבת, כגון רצועות שבראשה, הטוטפת, עיר של זהב ונזמים, ואם יצאה אינה חייבת חטאת. משנה ב מונה דברים שאיש אינו יוצא בהם, כגון סנדל מסומר, תפילין וקמיע שאינו מן המומחה. משנה ג מונה דברים שרבי מאיר מחייב בהם חטאת, וחכמים פוטרים בכובלת ובצלוחית של פלייטון. משנה ד אוסרת כלי נשק, ורבי אליעזר סובר שהם תכשיטים וחכמים אומרים שהם לגנאי. משניות ה-ז מונות מה שמותר, כגון חוטי שער, מוך שבאוזנה, פלפל וגרגיר מלח בפה, שן של זהב השנויה במחלוקת, ומטבע או אבן שפורפת בהם את מלבושה. משניות ח-י עוסקות בקב של הקטע וסמוכותיו, בקשרים ובזוגין של ילדים, וברפואות כגון ביצת החרגול ושן של שועל שרבי מאיר מתיר וחכמים אוסרים משום דרכי האמורי.",
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "ברטנורא",
+   "תוספות רבי עקיבא איגר",
+   "עיקר תוספות יום טוב",
+   "רש\"ש",
+   "תפארת ישראל (יכין)",
+   "הון עשיר",
+   "רמב\"ם"
+  ]
+ }
 }
