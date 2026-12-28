@@ -1,23 +1,734 @@
 {
+ "date": "2026-12-28",
+ "hebrew_date": {
+  "hebrew": "י״ח בְּטֵבֵת תשפ״ז",
+  "english": "18 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 7,
  "ref": "Mishnah Shabbat 7",
  "mishnayot": [
   {
-   "he": "כְּלָל גָּדוֹל אָמְרוּ בַשַּׁבָּת. כָּל הַשּׁוֹכֵחַ עִקַּר שַׁבָּת וְעָשָׂה מְלָאכוֹת הַרְבֵּה בְשַׁבָּתוֹת הַרְבֵּה, אֵינוֹ חַיָּב אֶלָּא חַטָּאת אֶחָת. הַיּוֹדֵעַ עִקַּר שַׁבָּת וְעָשָׂה מְלָאכוֹת הַרְבֵּה בְּשַׁבָּתוֹת הַרְבֵּה, חַיָּב עַל כָּל שַׁבָּת וְשַׁבָּת. הַיּוֹדֵעַ שֶׁהוּא שַׁבָּת וְעָשָׂה מְלָאכוֹת הַרְבֵּה בְּשַׁבָּתוֹת הַרְבֵּה, חַיָּב עַל כָּל אַב מְלָאכָה וּמְלָאכָה. הָעוֹשֶׂה מְלָאכוֹת הַרְבֵּה מֵעֵין מְלָאכָה אַחַת, אֵינוֹ חַיָּב אֶלָּא חַטָּאת אֶחָת: \n",
+   "he": "כְּלָל גָּדוֹל אָמְרוּ בַּשַּׁבָּת: כָּל הַשּׁוֹכֵחַ עִקַּר שַׁבָּת, וְעָשָׂה מְלָאכוֹת הַרְבֵּה בְּשַׁבָּתוֹת הַרְבֵּה — אֵינוֹ חַיָּב אֶלָּא חַטָּאת אַחַת; הַיּוֹדֵעַ עִקַּר שַׁבָּת, וְעָשָׂה מְלָאכוֹת הַרְבֵּה בְּשַׁבָּתוֹת הַרְבֵּה — חַיָּב עַל כָּל שַׁבָּת וְשַׁבָּת; הַיּוֹדֵעַ שֶׁהוּא שַׁבָּת, וְעָשָׂה מְלָאכוֹת הַרְבֵּה בְּשַׁבָּתוֹת הַרְבֵּה — חַיָּב עַל כָּל אַב מְלָאכָה וּמְלָאכָה; הָעוֹשֶׂה מְלָאכוֹת הַרְבֵּה מֵעֵין מְלָאכָה אַחַת — אֵינוֹ חַיָּב אֶלָּא חַטָּאת אַחַת.",
    "en": "The Sages <b>stated a significant principle with regard to</b> the <i>halakhot</i> of <b>Shabbat: One who forgets the essence of Shabbat,</b> i.e., one who is entirely ignorant of the mitzva of Shabbat according to Torah law, <b>and performed numerous prohibited labors on multiple <i>Shabbatot</i>, is liable</b> to bring <b>only one sin-offering</b> for all those labors when he becomes aware that those actions were prohibited. <b>One who knows the essence of Shabbat</b> but forgets which day is Shabbat, i.e., one who lost track of the days of the week, <b>and performs numerous prohibited labors on multiple <i>Shabbatot</i> is liable</b> to bring a sin-offering <b>for each Shabbat</b> when he becomes aware that he performed those actions on Shabbat. <b>One who is aware that</b> the day <b>is Shabbat</b> but temporarily forgot that certain labors were prohibited <b>and performed numerous prohibited labors on multiple <i>Shabbatot</i> is liable</b> to bring a sin-offering <b>for each</b> <b>and every primary category of labor</b> that he performed. <b>One who performs numerous prohibited labors</b> subsumed under a <b>single</b> category <b>of labor is liable</b> to bring <b>only one sin-offering.</b>"
   },
   {
-   "he": "אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אֶחָת. הַזּוֹרֵעַ. וְהַחוֹרֵשׁ. וְהַקּוֹצֵר. וְהַמְעַמֵּר. הַדָּשׁ. וְהַזּוֹרֶה. הַבּוֹרֵר. הַטּוֹחֵן. וְהַמְרַקֵּד. וְהַלָּשׁ. וְהָאוֹפֶה. הַגּוֹזֵז אֶת הַצֶּמֶר. הַמְלַבְּנוֹ. וְהַמְנַפְּצוֹ. וְהַצּוֹבְעוֹ. וְהַטּוֹוֶה. וְהַמֵּסֵךְ. וְהָעוֹשֶׂה שְׁנֵי בָתֵּי נִירִין. וְהָאוֹרֵג שְׁנֵי חוּטִין. וְהַפּוֹצֵעַ שְׁנֵי חוּטִין. הַקּוֹשֵׁר. וְהַמַּתִּיר. וְהַתּוֹפֵר שְׁתֵּי תְפִירוֹת. הַקּוֹרֵעַ עַל מְנָת לִתְפֹּר שְׁתֵּי תְפִירוֹת. הַצָּד צְבִי. הַשּׁוֹחֲטוֹ. וְהַמַּפְשִׁיטוֹ. הַמּוֹלְחוֹ, וְהַמְעַבֵּד אֶת עוֹרוֹ. וְהַמּוֹחֲקוֹ. וְהַמְחַתְּכוֹ. הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת. וְהַמּוֹחֵק עַל מְנָת לִכְתֹּב שְׁתֵּי אוֹתִיּוֹת. הַבּוֹנֶה. וְהַסּוֹתֵר. הַמְכַבֶּה. וְהַמַּבְעִיר. הַמַּכֶּה בַפַּטִּישׁ. הַמּוֹצִיא מֵרְשׁוּת לִרְשׁוּת. הֲרֵי אֵלּוּ אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אֶחָת: \n",
+   "he": "אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת: הַזּוֹרֵעַ, וְהַחוֹרֵשׁ, וְהַקּוֹצֵר, וְהַמְעַמֵּר; הַדָּשׁ וְהַזּוֹרֶה; הַבּוֹרֵר, הַטּוֹחֵן, וְהַמְרַקֵּד, וְהַלָּשׁ, וְהָאוֹפֶה; הַגּוֹזֵז אֶת הַצֶּמֶר, הַמְלַבְּנוֹ, וְהַמְנַפְּצוֹ, וְהַצּוֹבְעוֹ, וְהַטּוֹוֶה, וְהַמֵּסֵךְ, וְהָעוֹשֶׂה שְׁנֵי בָּתֵּי נִירִין, וְהָאוֹרֵג שְׁנֵי חוּטִין, וְהַפּוֹצֵעַ שְׁנֵי חוּטִין; הַקּוֹשֵׁר, וְהַמַּתִּיר, וְהַתּוֹפֵר שְׁתֵּי תְפִירוֹת, הַקּוֹרֵע עַל מְנָת לִתְפּוֹר שְׁתֵּי תְפִירוֹת; הַצָּד צְבִי, הַשּׁוֹחֲטוֹ, וְהַמַּפְשִׁיטוֹ, הַמּוֹלְחוֹ, וְהַמְעַבֵּד אֶת עוֹרוֹ, וְהַמּוֹחֲקוֹ, וְהַמְחַתְּכוֹ; הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת, וְהַמּוֹחֵק עַל מְנָת לִכְתּוֹב שְׁתֵּי אוֹתִיּוֹת; הַבּוֹנֶה, וְהַסּוֹתֵר; הַמְכַבֶּה, וְהַמַּבְעִיר; הַמַּכֶּה בַּפַּטִּישׁ; הַמּוֹצִיא מֵרְשׁוּת לִרְשׁוּת — הֲרֵי אֵלּוּ אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת.",
    "en": "This fundamental mishna enumerates those who perform the <b>primary categories of labor</b> prohibited on Shabbat, which number <b>forty-less-one.</b> They are grouped in accordance with their function: <b>One who sows, and one who plows, and one who reaps, and one who gathers</b> sheaves into a pile, <b>and one who threshes,</b> removing the kernel from the husk, <b>and one who winnows</b> threshed grain in the wind, and <b>one who selects</b> the inedible waste from the edible, and <b>one who grinds, and one who sifts</b> the flour in a sieve, <b>and one who kneads</b> dough, <b>and one who bakes.</b> Additional primary categories of prohibited labor are the following: <b>One who shears wool,</b> and <b>one who whitens it, and one who combs</b> the fleece and straightens <b>it, and one who dyes it, and one who spins</b> the wool, <b>and one who stretches</b> the threads of the warp in the loom, <b>and one who constructs two meshes,</b> tying the threads of the warp to the base of the loom, <b>and one who weaves two threads, and one who severs two threads</b> for constructive purposes, and <b>one who ties</b> a knot, <b>and one who unties</b> a knot, <b>and one who sews two stitches</b> with a needle, as well as <b>one who tears</b> a fabric <b>in order to sew two stitches.</b> <b>One who traps a deer,</b> or any living creature, and <b>one who slaughters it, and one who flays it,</b> and <b>one who salts its</b> hide, a step in the tanning process, <b>and one who tans its hide, and one who smooths it,</b> removing hairs and veins, <b>and one who cuts it</b> into measured parts. <b>One who writes two letters and one who erases in order to write two letters. One who builds</b> a structure, <b>and one who dismantles</b> it, <b>one who extinguishes</b> a fire, <b>and one who kindles</b> a fire. <b>One who strikes</b> a blow <b>with a hammer</b> to complete the production process of a vessel (Rabbeinu Ḥananel), and <b>one who carries out</b> an object <b>from domain to domain.</b> All <b>these are primary categories of labor,</b> and they number <b>forty-less-one.</b>"
   },
   {
-   "he": "וְעוֹד כְּלָל אַחֵר אָמְרוּ. כָּל הַכָּשֵׁר לְהַצְנִיעַ וּמַצְנִיעִין כָּמוֹהוּ וְהוֹצִיאוֹ בְשַׁבָּת, חַיָּב עָלָיו חַטָּאת, וְכָל שֶׁאֵינוֹ כָשֵׁר לְהַצְנִיעַ וְאֵין מַצְנִיעִין כָּמוֹהוּ וְהוֹצִיאוֹ בְשַׁבָּת, אֵינוֹ חַיָּב אֶלָּא הַמַּצְנִיעוֹ: \n",
+   "he": "וְעוֹד כְּלָל אַחֵר אָמְרוּ: כָּל הַכָּשֵׁר לְהַצְנִיעַ וּמַצְנִיעִין כָּמוֹהוּ וְהוֹצִיאוֹ בַּשַּׁבָּת — חַיָּב עָלָיו חַטָּאת; וְכָל שֶׁאֵינוֹ כָּשֵׁר לְהַצְנִיעַ וְאֵין מַצְנִיעִין כָּמוֹהוּ וְהוֹצִיאוֹ בַּשַּׁבָּת — אֵינוֹ חַיָּב אֶלָּא הַמַּצְנִיעוֹ.",
    "en": "<b>And they stated an additional principle</b> with regard to the <i>halakhot</i> of Shabbat. <b>Anything fit to store,</b> in the sense that it is large enough to make it worthwhile to store for future use, <b>and</b> people typically <b>store</b> items <b>like it, and one carried it out</b> into a prohibited domain <b>on Shabbat, he is liable to</b> bring <b>a sin-offering for</b> that action. <b>And anything not fit to store and</b> people typically do <b>not store</b> items <b>like it,</b> since it is too insignificant to warrant storage, <b>and one carried it out on Shabbat, only the one who stores it is liable.</b> By storing the item, one indicates that the item is significant to him, even though it is not significant for the typical person. Therefore, he alone is liable for carrying it out into a prohibited domain."
   },
   {
-   "he": "הַמּוֹצִיא תֶבֶן, כִּמְלֹא פִי פָרָה. עָצָה, כִּמְלֹא פִי גָמָל. עָמִיר, כִּמְלֹא פִי טָלֶה. עֲשָׂבִים, כִּמְלֹא פִי גְדִי. עֲלֵי שׁוּם וַעֲלֵי בְצָלִים, לַחִים, כִּגְרוֹגֶרֶת, יְבֵשִׁים, כִּמְלֹא פִי גְדִי. וְאֵין מִצְטָרְפִין זֶה עִם זֶה, מִפְּנֵי שֶׁלֹּא שָׁווּ בְשִׁעוּרֵיהֶן. הַמּוֹצִיא אֳכָלִים כִּגְרוֹגֶרֶת, חַיָּב, וּמִצְטָרְפִין זֶה עִם זֶה, מִפְּנֵי שֶׁשָּׁווּ בְשִׁעוּרֵיהֶן, חוּץ מִקְּלִפֵּיהֶן וְגַרְעִינֵיהֶן וְעֻקְצֵיהֶן וְסֻבָּן וּמֻרְסָנָן. רַבִּי יְהוּדָה אוֹמֵר, חוּץ מִקְּלִפֵּי עֲדָשִׁים שֶׁמִּתְבַּשְּׁלוֹת עִמָּהֶן: \n",
+   "he": "הַמּוֹצִיא תֶּבֶן — כִּמְלֹא פִּי פָרָה; עָצָה — כִּמְלֹא פִּי גָמָל; עָמִיר — כִּמְלֹא פִּי טָלֶה; עֲשָׂבִים — כִּמְלֹא פִּי גְדִי; עֲלֵי שׁוּם וַעֲלֵי בְצָלִים, לַחִים — כַּגְּרוֹגֶרֶת; יְבֵשִׁים — כִּמְלֹא פִּי גְדִי; וְאֵין מִצְטָרְפִין זֶה עִם זֶה, מִפְּנֵי שֶׁלֹּא שָׁווּ בְּשִׁעוּרֵיהֶן. הַמּוֹצִיא אֹכָלִים כַּגְּרוֹגֶרֶת — חַיָּב; וּמִצְטָרְפִין זֶה עִם זֶה, מִפְּנֵי שֶׁשָּׁווּ בְּשִׁעוּרֵיהֶן; חוּץ מִקְּלִפֵּיהֶן וְגַרְעִינֵיהֶן וְעֻקְצֵיהֶן וְסֻבָּן וּמֻרְסָנָן. רַבִּי יְהוּדָה אוֹמֵר: חוּץ מִקְּלִפֵּי עֲדָשִׁים שֶׁמִּתְבַּשְּׁלוֹת עִמָּהֶן.",
    "en": "The mishna lists the measures in which various substances are significant and generally stored. <b>One who carries out straw</b> in a measure <b>equivalent to a cow’s mouthful</b> is liable. The measure that determines liability for <b><i>etza</i></b> is <b>equivalent to a camel’s mouthful.</b> Because it is a coarser food, he must carry out a greater amount in order to be liable. The measure that determines liability for <b>ears of grain</b> is <b>equivalent to a lamb’s mouthful.</b> The measure that determines liability for <b>grass</b> is <b>equivalent to a goat’s mouthful,</b> which is smaller than that of a lamb. The measure that determines liability for <b>garlic leaves and onion leaves,</b> if they are <b>moist</b> and fit for human consumption, is <b>equivalent to a dried fig-bulk.</b> A dried fig-bulk is the standard measure for human food. If the garlic leaves and onion leaves are <b>dry,</b> the measure for liability is <b>equivalent to a goat’s mouthful. And none</b> of these substances <b>join</b> together <b>with one another</b> to constitute a measure for liability <b>because they are not equal in their measures.</b> <b>One who carries out</b> a measure of <b>foods</b> fit for human consumption <b>equivalent to</b> a <b>dried fig-bulk</b> into a domain where carrying is prohibited on Shabbat <b>is liable. And</b> all those foods <b>join together with one another</b> to constitute that amount <b>because they are equal in their measures.</b> This amount is calculated <b>without their shells, and their seeds, and their stems, and their bran,</b> the husk that comes off of the wheat kernel when pounded, <b>and their coarse bran</b> that remains in the flour. <b>Rabbi Yehuda says:</b> None of the shells are calculated, <b>except for the shells of lentils,</b> which join together with the lentils to comprise the measure for liability because <b>they are cooked</b> and eaten <b>with them.</b>"
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 gives the great principle of Shabbat: what a person forgot decides how many sin-offerings he owes, one for forgetting the essence of Shabbat, one per Shabbat for forgetting the day, one per primary labor for forgetting the prohibition, and one for many labors of one kind. Mishnah 2 lists the forty-less-one primary labors in groups: from sowing to baking, the labors of wool and cloth, trapping and hides, writing, building, fire, the hammer blow and carrying from domain to domain. Mishnah 3 adds a second principle: carrying out an item that is fit to store and is commonly stored brings a sin-offering, while for an item not commonly stored only the one who stored it is liable. Mishnah 4 gives the measures for carrying out: a mouthful of the animal that eats it for fodder, a dried fig for human food, with foods of equal measure joining together and shells, seeds, stems and bran left out, except lentil shells by Rabbi Yehuda.",
+  "topics": [
+   {
+    "term": "The four tiers of liability for one who forgets (shogeg)",
+    "explanation": "The first principle of the perek sorts a person who profaned Shabbat in error by what he forgot. One who forgot the very basis of Shabbat is liable for one sin-offering in all. One who forgot which day is Shabbat owes one for each Shabbat. One who knew it was Shabbat but forgot that certain labors are forbidden owes one for each primary category of labor. Many labors of a single type bring only one offering.",
+    "mishnah": 1,
+    "anchors": [
+     "הַשּׁוֹכֵחַ עִקַּר שַׁבָּת,"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 7:1:1",
+     "quote": "ולפיכך אינו חייב אלא קרבן אחד לפי שאין לו אלא שגגה אחת בעיקר התורה."
+    }
+   },
+   {
+    "term": "Av melakhah and toladah",
+    "explanation": "The forty-less-one are the primary categories of labor (avot). Other labors that share the same function are derived categories (toladot) and are counted under the av they resemble. Doing an av and its toladah in one lapse brings a single offering.",
+    "mishnah": 2,
+    "anchors": [
+     "אֲבוֹת מְלָאכוֹת"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 7:2:1",
+     "quote": "אבל התולדה שתקח ענין אותה המלאכה המנויה באבות בלבד ובאיזה מקום שתמצא אותו הענין הוא תולדה לאותו האב."
+    }
+   },
+   {
+    "term": "Makeh bepatish (the finishing blow)",
+    "explanation": "The hammer blow is the final step that completes an object, as a craftsman strikes the anvil at the finish. The Bartenura says liability applies only to a labor that completes the work.",
+    "mishnah": 2,
+    "anchors": [
+     "הַמַּכֶּה בַּפַּטִּישׁ;"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 7:2:23",
+     "quote": "הוּא גְּמַר מְלָאכָה, שֶׁכֵּן אֻמָּן מַכֶּה בַּסַּדָּן בִּגְמַר מְלָאכָה,"
+    }
+   },
+   {
+    "term": "Fit to be stored (kasher lehatznia)",
+    "explanation": "Carrying out is a labor with a penalty only when the item is worth keeping, and people in general keep such things. An item people do not normally keep is not an offense for others, but the one who stored it, because it matters to him, is liable.",
+    "mishnah": 3,
+    "anchors": [
+     "כָּל הַכָּשֵׁר לְהַצְנִיעַ"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 7:3:1",
+     "quote": "כשר להצניעו כלומר ראוי להצניעו ולשמרו ויש בו תועלת"
+    }
+   },
+   {
+    "term": "Measures of the mouths of animals and the dried fig",
+    "explanation": "Animal feed is measured by what the animal that eats it takes in a mouthful. A coarser feed needs a larger amount. For human food, the measure is a dried fig. Things of different measures do not join together, those of the same measure do.",
+    "mishnah": 4,
+    "anchors": [
+     "כִּמְלֹא פִּי פָרָה;",
+     "כַּגְּרוֹגֶרֶת;"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 7:4:4",
+     "quote": "פִּי טָלֶה. נָפִישׁ מִפִּי גְּדִי, הִלְכָּךְ עָמִיר דְּלֹא חָזֵי לִגְדִי לֹא מִחַיַּב כִּמְלֹא פִּי גְּדִי עַד דְּאִיכָּא מְלֹא פִּי טָלֶה, אֲבָל עֲשָׂבִים הוֹאִיל וְחָזֵי לִגְדִי וּלְטָלֶה מִחַיַּב אֲפִלּוּ כִּמְלֹא פִי גְּדִי:"
+    }
+   },
+   {
+    "term": "Sovan and morsan (bran)",
+    "explanation": "The mishnah excludes the waste parts from the fig-bulk. The Bartenura and the Rambam disagree about which of the two bran types is the finer and which the coarser.",
+    "mishnah": 4,
+    "anchors": [
+     "וְסֻבָּן וּמֻרְסָנָן."
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 7:4:11",
+     "quote": "וְרַמְבַּ\"ם פֵּרֵשׁ אִיפְּכָא, דְּמֻרְסָן הוּא עָבֶה וְגָרוּעַ מִסֻּבִּין:"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why \"forty less one\" and not thirty-nine?",
+    "pasuk": {
+     "text": "אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת:",
+     "ref": "Mishnah Shabbat 7:2",
+     "label": "Mishnah Shabbat 7:2"
+    },
+    "question": "Why does the mishnah say \"forty less one\" when the plain number is thirty-nine, which would take fewer words?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 7:2:1",
+      "era": "acharon",
+      "quote": "יש לדקדק וכי סני ליה לתנא דליתני המספר כמו שהוא שלשים ותשעה"
+     },
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Shabbat 7:25:1",
+      "era": "acharon",
+      "quote": "הא דנקט מ' חסר א'. ולא קאמר ל\"ט."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, in the name of his son: the mishnah says in passing that these labors correspond to the forty labors of the Torah, one of which is left out.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 7:2:1",
+        "quote": "הם כנגד ארבעים מלאכות שבתורה ואחת מהם חסר."
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: in the list itself there are only thirty-nine, but the forty includes techumin, which is counted but missing from the liability.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 7:2:1-6",
+        "quote": "דודאי אינן פחותין מארבעים בכללן. אע\"פ שבפרטן אינך מוצא אלא ט\"ל"
+       }
+      ]
+     },
+     {
+      "text": "Yachin: forty counts techumin for the view that they are from the Torah, and \"less one\" because one is exempt from them.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 7:25:1",
+        "quote": "מ' עם תחומין. למאן דס\"ל תחומין דאורייתא. וחסר א' דעכ\"פ פטור עלה."
+       }
+      ]
+     }
+    ],
+    "why": "It shows the count is a teaching, not just a list.",
+    "mishnah": 2,
+    "anchors": [
+     "אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת:"
+    ]
+   },
+   {
+    "title": "Why count the labors again after listing them?",
+    "pasuk": {
+     "text": "הֲרֵי אֵלּוּ אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת.",
+     "ref": "Mishnah Shabbat 7:2",
+     "label": "Mishnah Shabbat 7:2"
+    },
+    "question": "The mishnah opens with the number forty-less-one and then names each one. Why does it state the number again at the end?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 7:2:14",
+      "era": "acharon",
+      "quote": "ומנינא דסיפא קשיא טפי שהרי כבר מנאן אחת לאחת גם כללן במספר ארבעים ברישא וא\"כ תו מנינא תנינא למה לי."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: it teaches that even one who does every labor in one lapse can owe no more than that number, since all others are derived from these.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 7:2:23",
+        "quote": "דַּאֲפִלּוּ עָבֵיד אֱינַשׁ כָּל מְלָאכוֹת שֶׁבָּעוֹלָם בְּשַׁבָּת אַחַת, בְּהֶעְלֵם אַחַת, אִי אֶפְשָׁר שֶׁיִּתְחַיֵּב יוֹתֵר מֵאַרְבָּעִים חַטָּאוֹת,"
+       }
+      ]
+     },
+     {
+      "text": "Yachin: the first count includes the knot that comes with sewing, so sewing and tying are counted together, and still one is missing.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 7:25:1",
+        "quote": "ה\"ט מדאינו חייב על תופר אא\"כ קושר ג\"כ."
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies what the count is meant to teach.",
+    "mishnah": 2,
+    "anchors": [
+     "הֲרֵי אֵלּוּ אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת."
+    ]
+   },
+   {
+    "title": "What does \"not fit to store\" leave out?",
+    "pasuk": {
+     "text": "וְכָל שֶׁאֵינוֹ כָּשֵׁר לְהַצְנִיעַ",
+     "ref": "Mishnah Shabbat 7:3",
+     "label": "Mishnah Shabbat 7:3"
+    },
+    "question": "The Gemara says that \"fit to store\" leaves out menstrual blood or asherah wood, yet elsewhere the mishnah follows Rabbi Yehuda, who holds liable even one who carries out an idol's tools. Why are these items not liable here?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Shabbat 7:3:1-10",
+      "era": "acharon",
+      "quote": "ותמיה לי טובא דהא סתים לן תנא לקמן בפ\"י כר\"י"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:3:2",
+      "era": "acharon",
+      "quote": "וקשה לרשב\"א הא דקאמ' הכא מ\"ד דם נדה כ\"ש עצי אשרה מנא ליה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lechem Shamayim: our tanna agrees with Rabbi Yehuda on one point and differs on another.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 7:3:1-10",
+        "quote": "ונ\"ל דתנא דידן ס\"ל כר\"י בחדא ופליג עליה בחדא."
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Yerushalmi: one view reads \"not fit to store\" as about idolatry, another as about items forbidden to benefit from.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:3:2",
+        "quote": "ובירושלמי איכא מאן דמפרש דהאי שאינו כשר להצניע לע\"ז איתאמרת ור' יוחנן אמר לאיסורי הנאה אתאמרת"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies the boundary between items fit and unfit to store.",
+    "mishnah": 3,
+    "anchors": [
+     "וְכָל שֶׁאֵינוֹ כָּשֵׁר לְהַצְנִיעַ"
+    ]
+   },
+   {
+    "title": "Why is the order of the animals mixed?",
+    "pasuk": {
+     "text": "הַמּוֹצִיא תֶּבֶן — כִּמְלֹא פִּי פָרָה; עָצָה — כִּמְלֹא פִּי גָמָל;",
+     "ref": "Mishnah Shabbat 7:4",
+     "label": "Mishnah Shabbat 7:4"
+    },
+    "question": "Why does the mishnah list straw (cow), then etza (camel), then ears of grain (lamb), then grass (goat), instead of ordering the measures by size?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Shabbat 7:4:2",
+      "era": "acharon",
+      "quote": "וא\"כ קשה דה\"ל לשנות התנא בתחילה עצה כמלוא פי גמל"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:4:3",
+      "era": "acharon",
+      "quote": "ובדין הוא דהו\"ל לתנא להתחיל בפי גמל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Melekhet Shelomoh: straw is a general word that includes etza and ears of grain, so it comes first; or the tanna grouped the words beginning with ayin.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:4:3",
+        "quote": "משום דתבן מלה כוללת לעצה ולעמיר ולעשבים נקטה ברישא א\"נ שרצה לשנות כל השמות המתחילין בעי\"ן"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir: the order shows the tanna leans toward leniency, since the stricter measure comes first.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 7:4:2",
+        "quote": "ומשום הכי הקדים התנא ברישא שיעור הפרה החמור, והדר תני שיעור הגמל הקל,"
+       }
+      ]
+     },
+     {
+      "text": "Yachin: straw goes with the cow because it is thick and hard, and only suits a cow, while ears of grain are soft and suit a lamb too.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 7:33:1",
+        "quote": "מדהוא קשה ועב. וחזי רק לפרה. אבל עמיר שהוא הקש הדק העליון שהוא רך. חזי גם לטלה:"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the order of measures is itself a lesson.",
+    "mishnah": 4,
+    "anchors": [
+     "הַמּוֹצִיא תֶּבֶן — כִּמְלֹא פִּי פָרָה; עָצָה — כִּמְלֹא פִּי גָמָל;"
+    ]
+   },
+   {
+    "title": "Why not follow Rabbi Yehuda on lentil shells?",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר: חוּץ מִקְּלִפֵּי עֲדָשִׁים",
+     "ref": "Mishnah Shabbat 7:4",
+     "label": "Mishnah Shabbat 7:4"
+    },
+    "question": "The Gemara works hard to reconcile Rabbi Yehuda's statement. Why then do the Bartenura and the Rambam rule against him?",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Shabbat 7:4:4",
+      "era": "acharon",
+      "quote": "יש לתמוה למה פסקו הר\"ב והרמב\"ם דלא כותיה,"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir distinguishes cases where the Gemara argues in order to reconcile the statement from cases where it only explains it.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 7:4:4",
+        "quote": "אם לא שנחלוק בין כשנושא ונותן הש\"ס על דברי החולק לישבם עם הברייתות או מימרות שלא יקשו עליו, להיכא דאינו נושא ונותן אלא להבין דבריו"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: dry bean shells are not eaten with the bean, so they look like flies in a bowl, and the halakha is not like Rabbi Yehuda.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 7:4:13",
+        "quote": "שֶׁהֵן נִרְאִין כִּזְבוּבִין בַּקְּעָרָה. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how a ruling can stand despite the Gemara's effort.",
+    "mishnah": 4,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר: חוּץ מִקְּלִפֵּי עֲדָשִׁים"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Yachin",
+   "Lechem Shamayim",
+   "Bartenura",
+   "Melekhet Shelomoh",
+   "Hon Ashir",
+   "Rambam"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מביאה כלל גדול בשבת: מה ששכח האדם קובע כמה חטאות חייב. שכח עיקר שבת חייב אחת, שכח איזה יום הוא שבת חייב אחת על כל שבת, שכח שהמלאכה אסורה חייב על כל אב מלאכה, ומלאכות הרבה מעין אחת חייב אחת. משנה ב מונה את ארבעים חסר אחת אבות מלאכות בקבוצות: מזריעה ועד אפייה, מלאכות הצמר והבגד, צידה ועורות, כתיבה, בנין, אש, מכה בפטיש והוצאה מרשות לרשות. משנה ג מוסיפה כלל נוסף: המוציא דבר הראוי להצניע ומצניעים כמותו חייב חטאת, ודבר שאין מצניעים כמותו חייב רק המצניעו. משנה ד נותנת את שיעורי ההוצאה: מלוא פי הבהמה האוכלת במאכל בהמה, גרוגרת במאכל אדם, והאוכלים מצטרפים זה עם זה, חוץ מקליפיהן וגרעיניהן ועוקציהן וסובן ומורסנן, ולר' יהודה חוץ מקליפי עדשים.",
+  "topics": [
+   {
+    "term": "ארבע מדרגות החיוב בשוכח",
+    "explanation": "הכלל הראשון של הפרק מחלק את מי שחילל שבת בשגגה לפי מה ששכח. השוכח את עיקר השבת חייב חטאת אחת בלבד על הכול. מי ששכח איזה יום הוא שבת חייב אחת על כל שבת. מי שידע שהיום שבת אך שכח שמלאכות מסוימות אסורות חייב אחת על כל אב מלאכה. ומלאכות רבות מסוג אחד מחייבות חטאת אחת בלבד.",
+    "mishnah": 1,
+    "anchors": [
+     "הַשּׁוֹכֵחַ עִקַּר שַׁבָּת,"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 7:1:1",
+     "quote": "ולפיכך אינו חייב אלא קרבן אחד לפי שאין לו אלא שגגה אחת בעיקר התורה."
+    }
+   },
+   {
+    "term": "אב מלאכה ותולדה",
+    "explanation": "ל\"ט המלאכות הן האבות. מלאכות אחרות הדומות להן בתכליתן הן תולדות, ונמנות עם האב שהן דומות לו. מי שעשה אב ותולדה שלו בהעלם אחד חייב חטאת אחת.",
+    "mishnah": 2,
+    "anchors": [
+     "אֲבוֹת מְלָאכוֹת"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 7:2:1",
+     "quote": "אבל התולדה שתקח ענין אותה המלאכה המנויה באבות בלבד ובאיזה מקום שתמצא אותו הענין הוא תולדה לאותו האב."
+    }
+   },
+   {
+    "term": "מכה בפטיש",
+    "explanation": "הכאת הפטיש היא הפעולה האחרונה המשלימה את הכלי, כשם שהאומן מכה על הסדן בגמר המלאכה. הברטנורא כותב שהחיוב הוא רק על מלאכה של גמר.",
+    "mishnah": 2,
+    "anchors": [
+     "הַמַּכֶּה בַּפַּטִּישׁ;"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 7:2:23",
+     "quote": "הוּא גְּמַר מְלָאכָה, שֶׁכֵּן אֻמָּן מַכֶּה בַּסַּדָּן בִּגְמַר מְלָאכָה,"
+    }
+   },
+   {
+    "term": "כשר להצניע",
+    "explanation": "הוצאה חייבת רק כשהחפץ ראוי להצניעו ובני אדם מצניעים כמותו. דבר שאין מצניעים כמותו אינו חיוב לשאר בני אדם, אך מי שהצניעו, כיון שהוא חשוב אצלו, חייב.",
+    "mishnah": 3,
+    "anchors": [
+     "כָּל הַכָּשֵׁר לְהַצְנִיעַ"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 7:3:1",
+     "quote": "כשר להצניעו כלומר ראוי להצניעו ולשמרו ויש בו תועלת"
+    }
+   },
+   {
+    "term": "שיעורי פי פרה, פי גמל וגרוגרת",
+    "explanation": "מאכל בהמה נמדד לפי מלוא פי הבהמה האוכלת אותו, ומאכל גס צריך שיעור גדול יותר. מאכל אדם נמדד בגרוגרת. דברים בשיעורים שונים אינם מצטרפים, ושווי השיעור מצטרפים.",
+    "mishnah": 4,
+    "anchors": [
+     "כִּמְלֹא פִּי פָרָה;",
+     "כַּגְּרוֹגֶרֶת;"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 7:4:4",
+     "quote": "פִּי טָלֶה. נָפִישׁ מִפִּי גְּדִי, הִלְכָּךְ עָמִיר דְּלֹא חָזֵי לִגְדִי לֹא מִחַיַּב כִּמְלֹא פִּי גְּדִי עַד דְּאִיכָּא מְלֹא פִּי טָלֶה, אֲבָל עֲשָׂבִים הוֹאִיל וְחָזֵי לִגְדִי וּלְטָלֶה מִחַיַּב אֲפִלּוּ כִּמְלֹא פִי גְּדִי:"
+    }
+   },
+   {
+    "term": "סובן ומורסן",
+    "explanation": "המשנה מוציאה את הפסולת מחישוב שיעור הגרוגרת. הברטנורא והרמב\"ם חלוקים איזה משני מיני הסובין הדק ואיזה הגס.",
+    "mishnah": 4,
+    "anchors": [
+     "וְסֻבָּן וּמֻרְסָנָן."
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 7:4:11",
+     "quote": "וְרַמְבַּ\"ם פֵּרֵשׁ אִיפְּכָא, דְּמֻרְסָן הוּא עָבֶה וְגָרוּעַ מִסֻּבִּין:"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה \"ארבעים חסר אחת\" ולא \"שלשים ותשעה\"",
+    "pasuk": {
+     "text": "אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת:",
+     "ref": "Mishnah Shabbat 7:2",
+     "label": "משנה שבת ז, ב"
+    },
+    "question": "מדוע שנה התנא \"ארבעים חסר אחת\" ולא \"שלשים ותשעה\", שהוא קצר יותר?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 7:2:1",
+      "era": "acharon",
+      "quote": "יש לדקדק וכי סני ליה לתנא דליתני המספר כמו שהוא שלשים ותשעה"
+     },
+     {
+      "name": "יכין",
+      "ref": "Yachin on Mishnah Shabbat 7:25:1",
+      "era": "acharon",
+      "quote": "הא דנקט מ' חסר א'. ולא קאמר ל\"ט."
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב בשם בנו: התנא מלמד דרך אגב שהמלאכות הן כנגד ארבעים המלאכות שבתורה, ואחת מהן חסרה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 7:2:1",
+        "quote": "הם כנגד ארבעים מלאכות שבתורה ואחת מהם חסר."
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: בפרטן יש רק ל\"ט, אך בכללן ארבעים, כי אחת (תחומין) נמנית אך חסרה מן החיוב.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 7:2:1-6",
+        "quote": "דודאי אינן פחותין מארבעים בכללן. אע\"פ שבפרטן אינך מוצא אלא ט\"ל"
+       }
+      ]
+     },
+     {
+      "text": "יכין: ארבעים מונה גם תחומין למאן דסבר שהם דאורייתא, וחסר אחת כי פטור עליהם.",
+      "sources": [
+       {
+        "name": "יכין",
+        "ref": "Yachin on Mishnah Shabbat 7:25:1",
+        "quote": "מ' עם תחומין. למאן דס\"ל תחומין דאורייתא. וחסר א' דעכ\"פ פטור עלה."
+       }
+      ]
+     }
+    ],
+    "why": "המנין עצמו מלמד ולא רק מונה.",
+    "mishnah": 2,
+    "anchors": [
+     "אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת:"
+    ]
+   },
+   {
+    "title": "למה חוזר ומונה בסוף",
+    "pasuk": {
+     "text": "הֲרֵי אֵלּוּ אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת.",
+     "ref": "Mishnah Shabbat 7:2",
+     "label": "משנה שבת ז, ב"
+    },
+    "question": "המשנה פותחת במנין ארבעים חסר אחת, מונה כל אחת, ושוב חוזרת על המנין. למה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 7:2:14",
+      "era": "acharon",
+      "quote": "ומנינא דסיפא קשיא טפי שהרי כבר מנאן אחת לאחת גם כללן במספר ארבעים ברישא וא\"כ תו מנינא תנינא למה לי."
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: בא להשמיענו שאפילו עשה כל המלאכות בהעלם אחד לא יתחייב יותר מכך, כי כל השאר תולדות.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 7:2:23",
+        "quote": "דַּאֲפִלּוּ עָבֵיד אֱינַשׁ כָּל מְלָאכוֹת שֶׁבָּעוֹלָם בְּשַׁבָּת אַחַת, בְּהֶעְלֵם אַחַת, אִי אֶפְשָׁר שֶׁיִּתְחַיֵּב יוֹתֵר מֵאַרְבָּעִים חַטָּאוֹת,"
+       }
+      ]
+     },
+     {
+      "text": "יכין: במנין הראשון נכלל הקושר שעם התפירה, ועדיין חסרה אחת.",
+      "sources": [
+       {
+        "name": "יכין",
+        "ref": "Yachin on Mishnah Shabbat 7:25:1",
+        "quote": "ה\"ט מדאינו חייב על תופר אא\"כ קושר ג\"כ."
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר מה בא המנין ללמד.",
+    "mishnah": 2,
+    "anchors": [
+     "הֲרֵי אֵלּוּ אֲבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת."
+    ]
+   },
+   {
+    "title": "מה מוציא \"כשר להצניע\"",
+    "pasuk": {
+     "text": "וְכָל שֶׁאֵינוֹ כָּשֵׁר לְהַצְנִיעַ",
+     "ref": "Mishnah Shabbat 7:3",
+     "label": "משנה שבת ז, ג"
+    },
+    "question": "הגמרא אומרת ש\"הכשר להצניע\" מוציא דם נדה או עצי אשרה, אך המשנה סתמה במקום אחר כר' יהודה. מדוע אין חיוב כאן?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Shabbat 7:3:1-10",
+      "era": "acharon",
+      "quote": "ותמיה לי טובא דהא סתים לן תנא לקמן בפ\"י כר\"י"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:3:2",
+      "era": "acharon",
+      "quote": "וקשה לרשב\"א הא דקאמ' הכא מ\"ד דם נדה כ\"ש עצי אשרה מנא ליה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "לחם שמים: התנא שלנו סובר כר' יהודה בדבר אחד ופליג עליו בדבר אחד.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 7:3:1-10",
+        "quote": "ונ\"ל דתנא דידן ס\"ל כר\"י בחדא ופליג עליה בחדא."
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה בשם הירושלמי: יש מפרש שהכוונה לעבודה זרה ויש מפרש לאיסורי הנאה.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:3:2",
+        "quote": "ובירושלמי איכא מאן דמפרש דהאי שאינו כשר להצניע לע\"ז איתאמרת ור' יוחנן אמר לאיסורי הנאה אתאמרת"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר את הגבול בין ראוי להצניע ללא.",
+    "mishnah": 3,
+    "anchors": [
+     "וְכָל שֶׁאֵינוֹ כָּשֵׁר לְהַצְנִיעַ"
+    ]
+   },
+   {
+    "title": "מדוע סדר הבהמות אינו לפי גודל",
+    "pasuk": {
+     "text": "הַמּוֹצִיא תֶּבֶן — כִּמְלֹא פִּי פָרָה; עָצָה — כִּמְלֹא פִּי גָמָל;",
+     "ref": "Mishnah Shabbat 7:4",
+     "label": "משנה שבת ז, ד"
+    },
+    "question": "מדוע התנא שונה תבן (פרה), עצה (גמל), עמיר (טלה), עשבים (גדי) ולא לפי סדר הגודל?",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Shabbat 7:4:2",
+      "era": "acharon",
+      "quote": "וא\"כ קשה דה\"ל לשנות התנא בתחילה עצה כמלוא פי גמל"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:4:3",
+      "era": "acharon",
+      "quote": "ובדין הוא דהו\"ל לתנא להתחיל בפי גמל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלאכת שלמה: תבן מלה כוללת ולכן נקטה ברישא, או שרצה לשנות את השמות המתחילים בעי\"ן יחד.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 7:4:3",
+        "quote": "משום דתבן מלה כוללת לעצה ולעמיר ולעשבים נקטה ברישא א\"נ שרצה לשנות כל השמות המתחילין בעי\"ן"
+       }
+      ]
+     },
+     {
+      "text": "הון עשיר: הסדר מורה שהתנא נוקט לקולא, ולכן הקדים את שיעור הפרה החמור.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 7:4:2",
+        "quote": "ומשום הכי הקדים התנא ברישא שיעור הפרה החמור, והדר תני שיעור הגמל הקל,"
+       }
+      ]
+     },
+     {
+      "text": "יכין: תבן קשה ועב וראוי רק לפרה, ואילו עמיר רך וראוי גם לטלה.",
+      "sources": [
+       {
+        "name": "יכין",
+        "ref": "Yachin on Mishnah Shabbat 7:33:1",
+        "quote": "מדהוא קשה ועב. וחזי רק לפרה. אבל עמיר שהוא הקש הדק העליון שהוא רך. חזי גם לטלה:"
+       }
+      ]
+     }
+    ],
+    "why": "סדר השיעורים הוא עצמו הוראה.",
+    "mishnah": 4,
+    "anchors": [
+     "הַמּוֹצִיא תֶּבֶן — כִּמְלֹא פִּי פָרָה; עָצָה — כִּמְלֹא פִּי גָמָל;"
+    ]
+   },
+   {
+    "title": "למה לא הלכה כר' יהודה",
+    "pasuk": {
+     "text": "רַבִּי יְהוּדָה אוֹמֵר: חוּץ מִקְּלִפֵּי עֲדָשִׁים",
+     "ref": "Mishnah Shabbat 7:4",
+     "label": "משנה שבת ז, ד"
+    },
+    "question": "הגמרא טרחה ליישב את דברי ר' יהודה. מדוע אפוא פסקו הר\"ב והרמב\"ם שלא כמותו?",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Shabbat 7:4:4",
+      "era": "acharon",
+      "quote": "יש לתמוה למה פסקו הר\"ב והרמב\"ם דלא כותיה,"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר מחלק בין שהש\"ס נושא ונותן ליישב דברי החולק לבין שאינו אלא מבאר.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 7:4:4",
+        "quote": "אם לא שנחלוק בין כשנושא ונותן הש\"ס על דברי החולק לישבם עם הברייתות או מימרות שלא יקשו עליו, להיכא דאינו נושא ונותן אלא להבין דבריו"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: קליפות פולין יבשים אינן נאכלות, שנראות כזבובים בקערה, ואין הלכה כר' יהודה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 7:4:13",
+        "quote": "שֶׁהֵן נִרְאִין כִּזְבוּבִין בַּקְּעָרָה. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד נפסקת הלכה אף שהגמרא טרחה ליישב.",
+    "mishnah": 4,
+    "anchors": [
+     "רַבִּי יְהוּדָה אוֹמֵר: חוּץ מִקְּלִפֵּי עֲדָשִׁים"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "יכין",
+   "לחם שמים",
+   "ברטנורא",
+   "מלאכת שלמה",
+   "הון עשיר",
+   "רמב\"ם"
+  ]
+ }
 }
