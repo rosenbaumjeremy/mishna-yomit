@@ -1,35 +1,1030 @@
 {
+ "date": "2026-12-29",
+ "hebrew_date": {
+  "hebrew": "י״ט בְּטֵבֵת תשפ״ז",
+  "english": "19 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 8,
  "ref": "Mishnah Shabbat 8",
  "mishnayot": [
   {
-   "he": "הַמּוֹצִיא יַיִן, כְּדֵי מְזִיגַת הַכּוֹס. חָלָב, כְּדֵי גְמִיעָה. דְּבַשׁ, כְּדֵי לִתֵּן עַל הַכָּתִית. שֶׁמֶן, כְּדֵי לָסוּךְ אֵבֶר קָטָן. מַיִם, כְּדֵי לָשׁוּף בָּהֶם אֶת הַקִּילוֹר. וּשְׁאָר כָּל הַמַּשְׁקִין, בִּרְבִיעִית. וְכָל הַשּׁוֹפָכִין, בִּרְבִיעִית. רַבִּי שִׁמְעוֹן אוֹמֵר, כֻּלָּן בִּרְבִיעִית, וְלֹא אָמְרוּ כָל הַשִּׁעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן: \n",
+   "he": "הַמּוֹצִיא יַיִן — כְּדֵי מְזִיגַת הַכּוֹס; חָלָב — כְּדֵי גְמִיעָה; דְּבַשׁ — כְּדֵי לִתֵּן עַל הַכָּתִית; שֶׁמֶן — כְּדֵי לָסוּךְ אֵבֶר קָטָן; מַיִם — כְּדֵי לָשׁוּף בָּהֶם אֶת הַקִּילוֹר. וּשְׁאָר כָּל הַמַּשְׁקִין — בָּרְבִיעִית. וְכָל הַשֹּׁפָכִין — בָּרְבִיעִית. רַבִּי שִׁמְעוֹן אוֹמֵר: כֻּלָּן בָּרְבִיעִית, וְלֹא אָמְרוּ כָּל הַשִּׁעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן.",
    "en": "<b>One who carries out</b> undiluted <b>wine</b> from a private domain to a public domain or vice versa is liable only for a measure <b>equivalent to</b> the wine typically <b>diluted in a cup.</b> Pure wine was diluted with water. The measure that determines liability for carrying out wine is a measure suitable to be diluted for a significant cup of wine. The measure that determines liability for carrying out <b>milk</b> is <b>equivalent to</b> that which is <b>swallowed</b> in one gulp. The measure that determines liability for carrying out <b>honey</b> is <b>equivalent</b> to that which is used <b>to place on a sore</b> caused by chafing. The measure that determines liability for carrying out <b>oil</b> is <b>equivalent</b> to that which is used <b>to spread on a small limb.</b> The measure that determines liability for carrying out <b>water</b> is <b>equivalent</b> to that which is used <b>to rub</b> and spread on <b>an eye bandage. And</b> the measure that determines liability for carrying out <b>all other liquids</b> is <b>a quarter</b> of a <i>log</i>. <b>And</b> the measure that determines liability for carrying out <b>all waste water</b> is <b>a quarter</b> of a <i>log</i>. <b>Rabbi Shimon says:</b> The measure that determines liability for <b>all</b> liquids is <b>a quarter</b> of a <i>log</i>. He further stated: <b>And all these measures were only stated with regard to those who store them.</b> One indicates that he considers these liquids significant by storing them. One is only liable for carrying out an object that is significant to him. Others, for whom these measures are insignificant, are not liable for carrying them out."
   },
   {
-   "he": "הַמּוֹצִיא חֶבֶל, כְּדֵי לַעֲשׂוֹת אֹזֶן לְקֻפָּה. גֶּמִי, כְּדֵי לַעֲשׂוֹת תְּלַאי לְנָפָה וְלִכְבָרָה. רַבִּי יְהוּדָה אוֹמֵר, כְּדֵי לִטֹּל מִמֶּנּוּ מִדַּת מִנְעָל לְקָטָן. נְיָר, כְּדֵי לִכְתֹּב עָלָיו קֶשֶׁר מוֹכְסִין. וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין, חַיָּב. נְיָר מָחוּק, כְּדֵי לִכְרֹךְ עַל פִּי צְלוֹחִית קְטַנָּה שֶׁל פַּלְיָטוֹן: \n",
+   "he": "הַמּוֹצִיא חֶבֶל — כְּדֵי לַעֲשׂוֹת אֹזֶן לַקֻּפָּה; גֶּמִי — כְּדֵי לַעֲשׂוֹת תְּלַאי לַנָּפָה וְלַכְּבָרָה, רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לִטֹּל מִמֶּנּוּ מִדַּת מִנְעָל לַקָּטָן. נְיָר — כְּדֵי לִכְתֹּב עָלָיו קֶשֶׁר מוֹכְסִין. וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין — חַיָּב. נְיָר מָחוּק — כְּדֵי לִכְרוֹךְ עַל פִּי צְלוֹחִית קְטַנָּה שֶׁל פַּלְיָטוֹן.",
    "en": "<b>One who carries out a rope</b> is liable in a measure <b>equivalent</b> to that which is used <b>to form an ear-shaped handle for a basket.</b> The measure that determines liability for carrying out <b>reed grass</b> is <b>equivalent</b> to that which is used <b>to make a loop for hanging a sifter or a sieve. Rabbi Yehuda says:</b> The measure for liability is <b>equivalent</b> to that which is used <b>to take the measure of a shoe for a child,</b> as the reed is used to measure the size of the foot. The measure that determines liability for carrying out <b>paper</b> is <b>equivalent</b> to that which is used <b>to write a tax receipt. And one who carries out a tax receipt</b> itself on Shabbat <b>is liable.</b> The measure that determines liability for carrying out <b>paper</b> from which the writing has been <b>erased</b> and which can no longer be used for writing, is <b>equivalent</b> to that which is used <b>to wrap around a small jar of perfume.</b> "
   },
   {
-   "he": "עוֹר, כְּדֵי לַעֲשׂוֹת קָמֵעַ. קְלָף, כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא שְׁמַע יִשְׂרָאֵל. דְּיוֹ, כְּדֵי לִכְתֹּב שְׁתֵּי אוֹתִיּוֹת. כְּחֹל, כְּדֵי לִכְחֹל עַיִן אֶחָת: \n",
+   "he": "עוֹר — כְּדֵי לַעֲשׂוֹת קָמֵיעַ; קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל\"; דְּיוֹ — כְּדֵי לִכְתֹּב שְׁתֵּי אוֹתִיּוֹת; כְּחוֹל — כְּדֵי לִכְחוֹל עַיִן אַחַת.",
    "en": "The measure that determines liability for carrying out animal <b>hide</b> is <b>equivalent</b> to that which is used <b>to make an amulet.</b> The measure that determines liability for carrying out <b>parchment</b> is <b>equivalent</b> to that which is used <b>to write</b> the <b>shortest portion</b> in the <b>phylacteries, which is</b> the portion of <b><i>Shema Yisrael</i>.</b> The measure that determines liability for carrying out <b>ink</b> is <b>equivalent</b> to that which is used <b>to write two letters.</b> The measure that determines liability for carrying out <b>blue eye shadow</b> is <b>equivalent</b> to that which is used <b>to paint one eye blue.</b>"
   },
   {
-   "he": "דֶּבֶק, כְּדֵי לִתֵּן בְּרֹאשׁ הַשַּׁבְשֶׁבֶת. זֶפֶת וְגָפְרִית, כְּדֵי לַעֲשׂוֹת נֶקֶב. שַׁעֲוָה, כְּדֵי לִתֵּן עַל פִּי נֶקֶב קָטָן. חַרְסִית, כְּדֵי לַעֲשׂוֹת פִּי כוּר שֶׁל צוֹרְפֵי זָהָב. רַבִּי יְהוּדָה אוֹמֵר, כְּדֵי לַעֲשׂוֹת פִּטְפּוּט. סֻבִּין, כְּדֵי לִתֵּן עַל פִּי כוּר שֶׁל צוֹרְפֵי זָהָב. סִיד, כְּדֵי לָסוּד קְטַנָּה שֶׁבַּבָּנוֹת. רַבִּי יְהוּדָה אוֹמֵר, כְּדֵי לַעֲשׂוֹת כִּלְכּוּל. רַבִּי נְחֶמְיָה אוֹמֵר, כְּדֵי לַעֲשׂוֹת אַנְדִּיפֵי: \n",
+   "he": "דֶּבֶק — כְּדֵי לִתֵּן בְּרֹאשׁ הַשַּׁבְשֶׁבֶת; זֶפֶת וְגָפְרִית — כְּדֵי לַעֲשׂוֹת נֶקֶב; שַׁעֲוָה — כְּדֵי לִתֵּן עַל פִּי נֶקֶב קָטָן; חַרְסִית — כְּדֵי לַעֲשׂוֹת פִּי כוּר שֶׁל צוֹרְפֵי זָהָב. רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לַעֲשׂוֹת פִּטְפּוּט. סֻבִּין — כְּדֵי לִתֵּן עַל פִּי כוּר שֶׁל צוֹרְפֵי זָהָב; סִיד — כְּדֵי לָסוּד קְטַנָּה שֶׁבַּבָּנוֹת. רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לַעֲשׂוֹת כִּלְכּוּל. רַבִּי נְחֶמְיָה אוֹמֵר: כְּדֵי לַעֲשׂוֹת אַנְדִּיפִי.",
    "en": " The measure that determines liability for carrying out <b>glue</b> is <b>equivalent</b> to that which is used <b>to place on the top of a board</b> to catch birds. The measure that determines liability for carrying out <b>tar and sulfur</b> is <b>equivalent</b> to that which is used to seal a hole in a vessel and <b>to make a</b> small <b>hole</b> in that seal. The measure that determines liability for carrying out <b>wax</b> is <b>equivalent</b> to that which is used <b>to place on the opening of a small hole</b> to seal it. The measure that determines liability for carrying out <b>crushed earthenware</b> is <b>equivalent</b> to that which is used <b>to</b> knead and <b>make</b> from it <b>an opening for</b> the bellows to be placed in <b>a gold refiners’ crucible. Rabbi Yehuda says: Equivalent</b> to that which is used <b>to make a small tripod [<i>pitput</i>]</b> for the crucible. The measure that determines liability for carrying out <b>bran</b> is <b>equivalent</b> to that which is used <b>to place on the hole of a gold refiners’ crucible.</b> The measure that determines liability for carrying out <b>lime</b> is <b>equivalent</b> to that which is used <b>to spread</b> as a depilatory on <b>the smallest of girls. Rabbi Yehuda says: Equivalent</b> to that which is used <b>to spread on</b> the hair that grows over <b>the temple</b> so that it will lie flat. <b>Rabbi Neḥemya says: Equivalent</b> to that which is used <b>to spread on the temple</b> to remove fine hairs."
   },
   {
-   "he": "אֲדָמָה, כְּחוֹתַם הַמַּרְצוּפִים, דִּבְרֵי רַבִּי עֲקִיבָא. וַחֲכָמִים אוֹמְרִים, כְּחוֹתַם הָאִגְּרוֹת. זֶבֶל וְחֹל הַדַּק, כְּדֵי לְזַבֵּל קֶלַח שֶׁל כְּרוּב, דִּבְרֵי רַבִּי עֲקִיבָא. וַחֲכָמִים אוֹמְרִים, כְּדֵי לְזַבֵּל כְּרֵשָׁא. חֹל הַגַּס, כְּדֵי לִתֵּן עַל מְלֹא כַף סִיד. קָנֶה, כְּדֵי לַעֲשׂוֹת קֻלְמוֹס. וְאִם הָיָה עָב אוֹ מְרֻסָּס, כְּדֵי לְבַשֵּׁל בוֹ בֵיצָה קַלָּה שֶׁבַּבֵּיצִים, טְרוּפָה וּנְתוּנָה בָאִלְפָּס: \n",
+   "he": "אֲדָמָה — כְּחוֹתַם הַמַּרְצוּפִים; דִּבְרֵי רַבִּי עֲקִיבָא. וַחֲכָמִים אוֹמְרִים: כְּחוֹתַם הָאִגְּרוֹת. זֶבֶל וְחוֹל הַדַּק — כְּדֵי לְזַבֵּל קֶלַח שֶׁל כְּרוּב; דִּבְרֵי רַבִּי עֲקִיבָא. וַחֲכָמִים אוֹמְרִים: כְּדֵי לְזַבֵּל כְּרֵישָׁא. חוֹל הַגַּס — כְּדֵי לִתֵּן עַל מְלֹא כַּף סִיד. קָנֶה — כְּדֵי לַעֲשׂוֹת קֻלְמוֹס; וְאִם הָיָה עָבֶה אוֹ מְרֻסָּס — כְּדֵי לְבַשֵּׁל בּוֹ בֵּיצָה קַלָּה שֶׁבַּבֵּיצִים, טְרוּפָה וּנְתוּנָה בָּאִלְפָּס.",
    "en": "The measure that determines liability for carrying out <b>earth</b> on Shabbat is <b>equivalent to the seal of large sacks;</b> this is <b>the statement of Rabbi Akiva.</b> Earth was used to seal the openings of sacks so that any tampering would be evident. <b>And the Rabbis say:</b> The measure for liability is much smaller, <b>equivalent to the seal of letters.</b> The measure that determines liability for carrying out <b>manure and fine sand</b> is <b>equivalent</b> to that which is used <b>to fertilize</b> one <b>stalk of cabbage;</b> this is <b>the statement of Rabbi Akiva. And the Rabbis say:</b> The measure that determines liability for carrying it out is <b>equivalent</b> to that which is used <b>to fertilize a leek,</b> which is less than that used for cabbage. The measure that determines liability for carrying out <b>coarse sand</b> is <b>equivalent</b> to that which is used <b>to place on a full spoon of plaster.</b> The measure that determines liability for carrying out <b>a reed</b> is <b>equivalent</b> to that which is used <b>to make a quill. And if</b> the reed <b>was thick</b> and unfit for writing, <b>or</b> if it was <b>fragmented,</b> its measure for liability is <b>equivalent</b> to that which is used <b>to cook an egg most easily</b> cooked, one that is already <b>beaten and placed in a stew pot.</b>"
   },
   {
-   "he": "עֶצֶם, כְּדֵי לַעֲשׂוֹת תַּרְוָד. רַבִּי יְהוּדָה אוֹמֵר, כְּדֵי לַעֲשׂוֹת מִמֶּנּוּ חָף. זְכוּכִית, כְּדֵי לִגְרֹר בּוֹ רֹאשׁ הַכַּרְכָּר. צְרוֹר אוֹ אֶבֶן, כְּדֵי לִזְרֹק בְּעוֹף. רַבִּי אֱלִיעֶזֶר בַּר יַעֲקֹב אוֹמֵר, כְּדֵי לִזְרֹק בִּבְהֵמָה: \n",
+   "he": "עֶצֶם — כְּדֵי לַעֲשׂוֹת תַּרְוָד. רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לַעֲשׂוֹת מִמֶּנּוּ חָף. זְכוּכִית — כְּדֵי לִגְרוֹר בּוֹ רֹאשׁ הַכַּרְכַּר; צְרוֹר אוֹ אֶבֶן — כְּדֵי לִזְרוֹק בָּעוֹף. רַבִּי אֱלִיעֶזֶר בַּר יַעֲקֹב אוֹמֵר: כְּדֵי לִזְרוֹק בַּבְּהֵמָה.",
    "en": "The measure that determines liability for carrying out <b>a bone</b> is <b>equivalent</b> to that which is used <b>to make a spoon. Rabbi Yehuda says:</b> In a measure <b>equivalent</b> to that which is used <b>to make from it a key.</b> The measure that determines liability for carrying out <b>glass</b> is <b>equivalent</b> to that which is used <b>to scrape</b> and smooth <b>the top of a bobbin,</b> a sharpened stick used by weavers. The measure that determines liability for carrying out <b>a pebble or a stone</b> is <b>equivalent</b> to that which is used <b>to throw at a bird</b> to chase it away. <b>Rabbi Elazar bar Ya’akov says: Equivalent</b> to that which is used <b>to throw at an animal,</b> which is larger."
   },
   {
-   "he": "חֶרֶס, כְּדֵי לִתֵּן בֵּין פַּצִּים לַחֲבֵרוֹ, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר, כְּדֵי לַחְתּוֹת בּוֹ אֶת הָאוּר. רַבִּי יוֹסֵי אוֹמֵר, כְּדֵי לְקַבֵּל בּוֹ רְבִיעִית. אָמַר רַבִּי מֵאִיר, אַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר (ישעיה ל), וְלֹא יִמָּצֵא בִמְכִתָּתוֹ חֶרֶשׂ לַחְתּוֹת אֵשׁ מִיָּקוּד. אָמַר לוֹ רַבִּי יוֹסֵי, מִשָּׁם רְאָיָה, וְלַחְשֹׂף מַיִם מִגֶּבֶא (שם): \n",
+   "he": "חֶרֶס — כְּדֵי לִתֵּן בֵּין פַּצִּים לַחֲבֵרוֹ; דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: כְּדֵי לַחְתּוֹת בּוֹ אֶת הָאוּר. רַבִּי יוֹסֵי אוֹמֵר: כְּדֵי לְקַבֵּל בּוֹ רְבִיעִית. אָמַר רַבִּי מֵאִיר: אַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר (ישעיה ל, יד): \"וְלֹא־יִמָּצֵא בִמְכִתָּתוֹ חֶרֶשׂ לַחְתּוֹת אֵשׁ מִיָּקוּד\". אָמַר לוֹ רַבִּי יוֹסֵי: מִשָּׁם רְאָיָה?! \"וְלַחְשֹׂף מַיִם מִגֶּבֶא\".",
    "en": "One who carries out a shard of <b>earthenware</b> on Shabbat is liable if it is in a measure <b>equivalent</b> to that which is used <b>to place between one pillar and another</b> when piled on the ground to separate them; this is <b>the statement of Rabbi Yehuda. Rabbi Meir says:</b> In a measure <b>equivalent</b> to that which is used <b>to stoke a fire with it. Rabbi Yosei says:</b> In a measure <b>equivalent</b> to that which is used <b>to hold a quarter</b> of a <i>log</i> <b>in it. Rabbi Meir said: Although there is no proof for the matter,</b> there is a biblical <b>allusion to</b> my opinion, as it is stated: “And He shall break it as a potter’s vessel is broken, smashing it without sparing; <b>and there shall not be found among its pieces a shard to rake fire on the hearth”</b> (Isaiah 30:14). <b>Rabbi Yosei said to him:</b> Is there <b>proof from there?</b> The verse concludes: <b>“And to extract water from the cistern,”</b> indicating that earthenware is significant if it is large enough to hold water."
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 gives the minimum quantities of liquids that make one liable for carrying them out on Shabbat: wine by the diluted cup, milk by a gulp, honey by what is put on a sore, oil by what anoints a small limb, water by what rubs eye-salve; all other liquids and waste water by a quarter-log, and Rabbi Shimon says all are a quarter-log, the stated measures applying only to those who store them.\nMishnah 2 gives measures for rope, reed grass (with Rabbi Yehuda), paper (enough to write a customs receipt, and a customs receipt itself makes one liable) and erased paper.\nMishnah 3 gives measures for hide, parchment (the smallest passage of the tefillin, Shema Yisrael), ink and eye-paint.\nMishnah 4 gives measures for glue, tar and sulfur, wax, clay, bran and lime, with Rabbi Yehuda's and Rabbi Nechemya's different measures.\nMishnah 5 gives measures for earth, manure and sand, and a reed, with Rabbi Akiva and the Sages disagreeing.\nMishnayot 6–7 give measures for bone, glass, stones and potsherds, ending with the dispute of Rabbi Meir and Rabbi Yosei over the potsherd and over the proof from Isaiah 30:14.",
+  "topics": [
+   {
+    "term": "The diluted cup (mezigat hakos)",
+    "explanation": "The measure for wine is not a full quarter-log of wine. It is the amount of wine that, mixed with water, fills the cup of blessing. Bartenura says this is a quarter of a revi'it of undiluted wine, which is mixed with three parts water to become a revi'it.",
+    "mishnah": 1,
+    "anchors": [
+     "מזיגת הכוס"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 8:1:1",
+     "quote": "שֶׁל בִּרְכַּת הַמָּזוֹן, שֶׁהוּא רֹבַע רְבִיעִית יַיִן חַי",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "Revi'it (quarter-log)",
+    "explanation": "The revi'it is the default measure for all other liquids and for waste water. Rambam gives its size as a vessel of a set number of finger-widths in length, width and height, with all the measures taken by the thumb.",
+    "mishnah": 1,
+    "anchors": [
+     "ברביעית"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 8:1:1",
+     "quote": "אצבעים על אצבעים על רום אצבעים וחצי אצבע וחומש אצבע",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "Those who store them (matzniyhem)",
+    "explanation": "Rabbi Shimon holds that every liquid is measured by a revi'it. The smaller measures of the Mishnah apply only to a person who stores the item, since someone who stores a small amount shows that he values it. Bartenura gives this as the reason the measures are stated only for those who store them.",
+    "mishnah": 1,
+    "anchors": [
+     "למצניעיהן"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 8:1:9",
+     "quote": "דְּלֹא נֶאֶמְרוּ שִׁעוּרִין בַּמִּשְׁנָה אֶלָּא לְמַצְנִיעֵיהֶן",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "Customs receipt (kesher mokhsin)",
+    "explanation": "A person who paid customs at one point on a river receives a seal to show the customs official on the other side that he already paid. The mark on it is two large letters, larger than ordinary letters. This is why paper is measured by the amount needed for a customs receipt.",
+    "mishnah": 2,
+    "anchors": [
+     "קשר מוכסין"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 8:2:5",
+     "quote": "פְּעָמִים שֶׁאָדָם נוֹתֵן מֶכֶס בְּרֹאשׁ הַנָּהָר מִזֶּה, וְהוּא מוֹסֵר לוֹ חוֹתָם לְהַרְאוֹת לַמּוֹכֵס שֶׁבָּעֵבֶר הָאַחֵר מִן הַנָּהָר",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "Parchment (kelaf) and the tefillin passage",
+    "explanation": "Parchment is the material on which tefillin are written, and its measure is the smallest of the four tefillin passages, Shema Yisrael. Rambam notes that parchment is the known material for tefillin and that this is a halakha given to Moshe at Sinai.",
+    "mishnah": 3,
+    "anchors": [
+     "קלף"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 8:3:1",
+     "quote": "וקלף ידוע ועל הקלף יכתבו התפילין",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "Shabshevet (the bird-catching stick)",
+    "explanation": "The measure for glue is the amount placed at the top of the shabshevet. Bartenura explains that hunters set a small board at the top of a reed and put glue on it, so the bird that sits on it sticks to it.",
+    "mishnah": 4,
+    "anchors": [
+     "השבשבת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 8:4:1",
+     "quote": "הַצַּיָּדִין מוֹשִׁיבִין נֶסֶר קָטָן בְּרֹאשׁ הַקָּנֶה וְנוֹתְנִים עָלָיו דֶּבֶק",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "Lime as a depilatory (sid)",
+    "explanation": "Lime is measured by what is spread on the smallest of the girls. Bartenura explains that poor girls who reached the age of maturity without signs of it were coated with lime, which brings it on faster and also removes hair.",
+    "mishnah": 4,
+    "anchors": [
+     "סיד"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 8:4:7",
+     "quote": "בְּנוֹת עֲנִיִּים טוֹפְלוֹת אוֹתָן בְּסִיד",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "The quill (kulmos)",
+    "explanation": "A reed is measured by the amount needed to make a quill. Bartenura says this means a quill reaching the joints in the middle of the fingers, a point Rabbi Akiva Eiger raises as a question against Rambam's wording.",
+    "mishnah": 5,
+    "anchors": [
+     "קלמוס"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 8:5:5",
+     "quote": "הַמַּגִּיעַ לַקְּשָׁרִין שֶׁל אֶמְצַע אֶצְבְּעוֹתָיו",
+     "era": "rishon"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why wine, milk and honey, and not oil or water?",
+    "pasuk": {
+     "text": "וְלֹא אָמְרוּ כָּל הַשִּׁעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן",
+     "ref": "Mishnah Shabbat 8:1",
+     "label": "Mishnah Shabbat 8:1"
+    },
+    "question": "Rabbi Shimon says all liquids are a quarter-log. Boaz reports that he was asked why Rashi and Bartenura name only wine, milk and honey as the liquids on which Rabbi Shimon disagrees, and not oil and water.",
+    "asked_by": [
+     {
+      "name": "Boaz",
+      "ref": "Boaz on Mishnah Shabbat 8:1",
+      "quote": "ושאלני י\"נ מהו' אברהם ראטענשטיין שליט\"א למה לא הזכירו ג\"כ שמן ומים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Boaz says Rabbi Shimon does not dispute the rule that where something is common and something is not, we follow the common one, even for leniency. He disputes only wine, milk and honey, where eating is held to be more common than other uses. For oil and water, used for anointing and eye-salve, he agrees that those uses are common.",
+      "sources": [
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 8:1",
+        "quote": "להכי רק ביין וחלב פליג וס\"ל דבבציר מרביעית לא חשיב לאכילה"
+       },
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 8:1",
+        "quote": "מדלא חזי בעינא אפי' לא שכיח לא מקרי"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir, on the order of the list, says oil is not placed next to wine because its measure is set by anointing, not drinking.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 8:1:2",
+        "quote": "לא סמך שמן ליין, משום דלא דמי לה ששיעורו בסיכה ולא בשתיה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what reasoning lies behind each measure and where Rabbi Shimon departs from the Tanna Kamma.",
+    "mishnah": 1,
+    "anchors": [
+     "וְלֹא אָמְרוּ כָּל הַשִּׁעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן"
+    ]
+   },
+   {
+    "title": "Why does the Mishnah repeat that carrying out a customs receipt makes one liable?",
+    "pasuk": {
+     "text": "וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין — חַיָּב",
+     "ref": "Mishnah Shabbat 8:2",
+     "label": "Mishnah Shabbat 8:2"
+    },
+    "question": "Since paper is already measured by the amount needed for a customs receipt, why does the Mishnah add that one who carries out the receipt itself is liable? Hon Ashir and Rabbi Akiva Eiger both ask this.",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Shabbat 8:2:2",
+      "quote": "וא\"כ הכא למה לא אזלו רבנן בנייר בתר דשכיחא",
+      "era": "acharon"
+     },
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:2:1",
+      "quote": "למאי צריך עוד למתני דהמוציא ק\"מ חייב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot, quoted by Tosafot Yom Tov, say it teaches that this holds even if the receipt is written on parchment, though parchment has a different measure.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:2:3",
+        "quote": "איצטריך לאשמעינן אפי' כתוב על הקלף"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim says it is not needed for that. It teaches that one is liable even after showing the receipt to the customs official, against Rabbi Yehuda's view in the baraita, because he keeps it to show a second official.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 8:2:1-2",
+        "quote": "משום דמצניע אותו להראותו למוכס שני"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir says one is liable even after showing it to the official, because he still needs it. This is why paper is measured by a customs receipt and not by two letters.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 8:2:2",
+        "quote": "משום דהמוציא קשר מוכסין אע\"פ שהראהו למוכס חייב משום דעדיין צריך לו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether a receipt already shown still counts as something one stores, and it fixes the measure for paper.",
+    "mishnah": 2,
+    "anchors": [
+     "וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין — חַיָּב"
+    ]
+   },
+   {
+    "title": "Why not the Sotah passage?",
+    "pasuk": {
+     "text": "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל",
+     "ref": "Mishnah Shabbat 8:3",
+     "label": "Mishnah Shabbat 8:3"
+    },
+    "question": "Parchment is measured by the smallest passage of tefillin. Why does the Mishnah not use the Sotah passage, which is shorter?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:3",
+      "quote": "תימה אמאי לא קתני פרשת סוטה דשיעור זוטא טפי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot, quoted in Tosafot Yom Tov, say the Sotah passage is not common like the tefillin passage, and where something is common and something is not, the Sages follow the common one, leniently.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:3",
+        "quote": "ואור\"י דפרשת סוטה לא שכיח כפ' תפילין"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the measures follow what people actually keep.",
+    "mishnah": 3,
+    "anchors": [
+     "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל"
+    ]
+   },
+   {
+    "title": "Why does the Mishnah say that the small passage is Shema Yisrael?",
+    "pasuk": {
+     "text": "שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל",
+     "ref": "Mishnah Shabbat 8:3",
+     "label": "Mishnah Shabbat 8:3"
+    },
+    "question": "Anyone can read the tefillin passages and find the smallest. Why does the Mishnah need to say that it is Shema Yisrael? Tosafot Yom Tov and Hon Ashir ask this.",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:4",
+      "quote": "תמיהא לי למאי איצטריך לפרש דזיל קרי הפרשיות שבתפילין",
+      "era": "acharon"
+     },
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Shabbat 8:3:2",
+      "quote": "התי\"ט תמה למאי אצטריך לפרש",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov says that since the four passages of tefillin depend on each other, no measure would apply unless it covered all four. By naming Shema, which is also read alone, the Mishnah allows measuring it by itself.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:4",
+        "quote": "מכיון דתנן בספ\"ג דמנחות שארבע פרשיות שבתפילין מעכבות זו את זו"
+       }
+      ]
+     },
+     {
+      "text": "Hon Ashir says the Mishnah hints that Shema and tefillin belong together, since one may not read Shema without tefillin.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 8:3:2",
+        "quote": "דרמז לנו דק\"ש ותפילין הם שני דברים השייכים זה לזה"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim says that without it we might have taken \"small\" to mean the last passage.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 8:3:1-7",
+        "quote": "דאצטריך לפרושי דאל\"ה הוה אמינא מאי קטנה אחרונה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how much weight the mefarshim place on each word of the Mishnah.",
+    "mishnah": 3,
+    "anchors": [
+     "שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל"
+    ]
+   },
+   {
+    "title": "Why is small parchment exempt?",
+    "pasuk": {
+     "text": "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל",
+     "ref": "Mishnah Shabbat 8:3",
+     "label": "Mishnah Shabbat 8:3"
+    },
+    "question": "If a piece of parchment is too small for the tefillin passage, one could still use it for something else, such as a customs receipt. Why is one exempt?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 8:3:1",
+      "quote": "וק\"ל דמ\"מ כי אין בו כדי לכתוב פ\"ק שבתפלין אמאי פטור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura says that because parchment is expensive, people do not make customs receipts of it, only tefillin and mezuzot, so the smaller measure does not apply.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 8:3:2",
+        "quote": "דְּאַיְדֵי דְּדָמָיו יְקָרִין לֹא עֲבַד מִנֵּיהּ קֶשֶׁר מֹכְסִין"
+       }
+      ]
+     },
+     {
+      "text": "Rashash says the Mishnah speaks of parchment prepared for the sake of tefillin, and it is forbidden to make a customs receipt of it because that lowers its holiness.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 8:3:1",
+        "quote": "הטעם דא\"ח בכדי קשר מוכסין הוא מפני דע\"כ מיירי דעיבדו לשם תפילין וא\"כ אסור לעשותו לקשר מוכסין משום הורדה מקדושה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides what a person is considered to keep for use.",
+    "mishnah": 3,
+    "anchors": [
+     "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל"
+    ]
+   },
+   {
+    "title": "Oil, wine and the small hole",
+    "pasuk": {
+     "text": "שַׁעֲוָה — כְּדֵי לִתֵּן עַל פִּי נֶקֶב קָטָן",
+     "ref": "Mishnah Shabbat 8:4",
+     "label": "Mishnah Shabbat 8:4"
+    },
+    "question": "Wax is measured by what seals a small hole. Rashi says the Gemara means wax for wine, since wine flows through a small hole more than oil or honey. Tosafot Yom Tov and Ikar Tosafot Yom Tov say this needs study, because a Mishnah in Kelim explains that oil is thinner than wine. How can both stand?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:4:1",
+      "quote": "וצ\"ע במשנה ב' פ\"ג דמסכת כלים",
+      "era": "acharon"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 8:4:1",
+      "quote": "וְצָרִיךְ עִיּוּן בְּמִשְׁנָה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, quoted by Tosafot Yom Tov, says wine runs through a small hole more than oil and honey. Tosafot Yom Tov leaves the contradiction with Kelim for further study.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:4:1",
+        "quote": "שהיין זב דרך נקב קטן יותר משמן ודבש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows an unresolved difficulty between two Mishnayot.",
+    "mishnah": 4,
+    "anchors": [
+     "שַׁעֲוָה — כְּדֵי לִתֵּן עַל פִּי נֶקֶב קָטָן"
+    ]
+   },
+   {
+    "title": "The quill and the joints of the fingers",
+    "pasuk": {
+     "text": "קָנֶה — כְּדֵי לַעֲשׂוֹת קֻלְמוֹס",
+     "ref": "Mishnah Shabbat 8:5",
+     "label": "Mishnah Shabbat 8:5"
+    },
+    "question": "Bartenura says the quill reaches the joints in the middle of the fingers. Rabbi Akiva Eiger asks about this, because the Gemara left unresolved whether it is the upper or lower joint.",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:5:1",
+      "quote": "אבל הרע\"ב שכתב באמצע אצבעותיו והיינו קשר תחתון צ\"ע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura says the quill is one reaching the joints in the middle of his fingers.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 8:5:5",
+        "quote": "הַמַּגִּיעַ לַקְּשָׁרִין שֶׁל אֶמְצַע אֶצְבְּעוֹתָיו"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Akiva Eiger says that because the Gemara question was unresolved, one is not liable for a sin-offering unless it is the measure reaching the upper joint, as Rambam rules.",
+      "sources": [
+       {
+        "name": "Tosafot Rabbi Akiva Eiger",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:5:1",
+        "quote": "וכיון דהוא איבעיא דלא אפשיטא ממילא מספק אינו חייב חטאת אא\"כ הוציאו כשיעור המגיע לקשר עליון"
+       }
+      ]
+     }
+    ],
+    "why": "It decides when a sin-offering is owed.",
+    "mishnah": 5,
+    "anchors": [
+     "קָנֶה — כְּדֵי לַעֲשׂוֹת קֻלְמוֹס"
+    ]
+   },
+   {
+    "title": "Proof or remembrance?",
+    "pasuk": {
+     "text": "אָמַר לוֹ רַבִּי יוֹסֵי: מִשָּׁם רְאָיָה?! \"וְלַחְשֹׂף מַיִם מִגֶּבֶא",
+     "ref": "Mishnah Shabbat 8:7",
+     "label": "Mishnah Shabbat 8:7"
+    },
+    "question": "Rabbi Meir said that his verse is not a proof but a remembrance. Rabbi Yosei answers \"Is there proof from there?\" Tosafot Yom Tov asks why Rabbi Yosei did not use the word \"remembrance\" that Rabbi Meir used. What then is Rabbi Meir's reading of the verse?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:7:3",
+      "quote": "ק\"ק שהו\"ל משם זכר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov, quoting the Gemara, says Rabbi Meir reads the verse as saying that even something people do not value, such as a potsherd to draw water from a pit, will not be found.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:7:2",
+        "quote": "דאפילו מידי דלא חשיב לאינשי כמו לחשוף מים מגבא לא לשתכח ליה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the verse is used in the dispute over the potsherd.",
+    "mishnah": 7,
+    "anchors": [
+     "אָמַר לוֹ רַבִּי יוֹסֵי: מִשָּׁם רְאָיָה?! \"וְלַחְשֹׂף מַיִם מִגֶּבֶא"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Boaz",
+   "Hon Ashir",
+   "Tosafot Rabbi Akiva Eiger",
+   "Tosafot Yom Tov",
+   "Lechem Shamayim",
+   "Rashash",
+   "Bartenura",
+   "Ikar Tosafot Yom Tov",
+   "Rambam"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מונה את שיעורי המשקין להוצאה בשבת: יין כדי מזיגת הכוס, חלב כדי גמיעה, דבש כדי לתת על הכתית, שמן כדי לסוך אבר קטן ומים כדי לשוף את הקילור. שאר המשקין והשופכין ברביעית, ורבי שמעון אומר שכולן ברביעית והשיעורים נאמרו רק למצניעיהן.\nמשנה ב מונה שיעורים לחבל, לגמי (ורבי יהודה חולק), לנייר כדי לכתוב קשר מוכסין (והמוציא קשר מוכסין עצמו חייב) ולנייר מחוק.\nמשנה ג מונה שיעורים לעור, לקלף כדי לכתוב פרשה קטנה שבתפילין שהיא שמע ישראל, לדיו ולכחול.\nמשנה ד מונה שיעורים לדבק, לזפת וגפרית, לשעוה, לחרסית, לסובין ולסיד, ורבי יהודה ורבי נחמיה חולקים בשיעורים.\nמשנה ה מונה שיעורים לאדמה, לזבל ולחול ולקנה, ורבי עקיבא וחכמים חולקים.\nמשניות ו-ז מונות שיעורים לעצם, לזכוכית, לצרור ואבן ולחרס, וחותמות במחלוקת רבי מאיר ורבי יוסי על החרס ועל הראיה מישעיה ל, יד.",
+  "topics": [
+   {
+    "term": "מזיגת הכוס",
+    "explanation": "שיעור היין להוצאה אינו רביעית שלמה של יין. זה הכמות שכשמערבים אותה במים היא ממלאת את כוס הברכה. לדברי ברטנורא זה רובע רביעית של יין חי, שמוזגים אותו בשלושה חלקי מים והוא עומד על רביעית.",
+    "mishnah": 1,
+    "anchors": [
+     "מזיגת הכוס"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 8:1:1",
+     "quote": "שֶׁל בִּרְכַּת הַמָּזוֹן, שֶׁהוּא רֹבַע רְבִיעִית יַיִן חַי",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "רביעית",
+    "explanation": "הרביעית היא שיעור ברירת המחדל לשאר המשקין ולשופכין. הרמב\"ם נותן את גודלה לפי מידות אצבעות באורך, ברוחב ובגובה, וכל המידות בגודל, שהוא הבוהן.",
+    "mishnah": 1,
+    "anchors": [
+     "ברביעית"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 8:1:1",
+     "quote": "אצבעים על אצבעים על רום אצבעים וחצי אצבע וחומש אצבע",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "מצניעיהן",
+    "explanation": "לרבי שמעון כל המשקין ברביעית. השיעורים הקטנים במשנה נאמרו רק למי שמצניע את הדבר, שהרי המצניע כמות קטנה מראה שהוא חשוב לו. ברטנורא נותן זאת כטעם לכך שהשיעורים נאמרו רק למצניעיהן.",
+    "mishnah": 1,
+    "anchors": [
+     "למצניעיהן"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 8:1:9",
+     "quote": "דְּלֹא נֶאֶמְרוּ שִׁעוּרִין בַּמִּשְׁנָה אֶלָּא לְמַצְנִיעֵיהֶן",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "קשר מוכסין",
+    "explanation": "מי ששילם מכס בצד אחד של הנהר מקבל חותם להראות למוכס שבעבר השני שכבר שילם. הסימן עליו שתי אותיות גדולות, גדולות מאותיותינו. לכן שיעור הנייר הוא כדי כתיבת קשר מוכסין.",
+    "mishnah": 2,
+    "anchors": [
+     "קשר מוכסין"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 8:2:5",
+     "quote": "פְּעָמִים שֶׁאָדָם נוֹתֵן מֶכֶס בְּרֹאשׁ הַנָּהָר מִזֶּה, וְהוּא מוֹסֵר לוֹ חוֹתָם לְהַרְאוֹת לַמּוֹכֵס שֶׁבָּעֵבֶר הָאַחֵר מִן הַנָּהָר",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "קלף ופרשה קטנה שבתפילין",
+    "explanation": "הקלף הוא החומר שעליו כותבים תפילין, ושיעורו כדי לכתוב את הפרשה הקטנה שבארבע פרשיות התפילין, שמע ישראל. הרמב\"ם מציין שהקלף ידוע ושעליו כותבים תפילין, והלכה למשה מסיני.",
+    "mishnah": 3,
+    "anchors": [
+     "קלף"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 8:3:1",
+     "quote": "וקלף ידוע ועל הקלף יכתבו התפילין",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "שבשבת",
+    "explanation": "שיעור הדבק הוא כדי לתת בראש השבשבת. ברטנורא מסביר שהציידים מושיבים נסר קטן בראש הקנה ונותנים עליו דבק, והעוף היושב עליו נדבק בו.",
+    "mishnah": 4,
+    "anchors": [
+     "השבשבת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 8:4:1",
+     "quote": "הַצַּיָּדִין מוֹשִׁיבִין נֶסֶר קָטָן בְּרֹאשׁ הַקָּנֶה וְנוֹתְנִים עָלָיו דֶּבֶק",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "סיד לסוד",
+    "explanation": "שיעור הסיד הוא כדי לסוד קטנה שבבנות. ברטנורא מסביר שבנות עניים שהגיעו לפרקן ולא בא להן הארח טופלות אותן בסיד, והארח ממהר לבוא ומשיר גם את השער.",
+    "mishnah": 4,
+    "anchors": [
+     "סיד"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 8:4:7",
+     "quote": "בְּנוֹת עֲנִיִּים טוֹפְלוֹת אוֹתָן בְּסִיד",
+     "era": "rishon"
+    }
+   },
+   {
+    "term": "קולמוס",
+    "explanation": "שיעור הקנה הוא כדי לעשות קולמוס. ברטנורא אומר שהכוונה לקולמוס המגיע לקשרים של אמצע אצבעותיו, ותוספות רבי עקיבא איגר מקשה על כך לפי דברי הרמב\"ם.",
+    "mishnah": 5,
+    "anchors": [
+     "קלמוס"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 8:5:5",
+     "quote": "הַמַּגִּיעַ לַקְּשָׁרִין שֶׁל אֶמְצַע אֶצְבְּעוֹתָיו",
+     "era": "rishon"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה יין, חלב ודבש ולא שמן ומים?",
+    "pasuk": {
+     "text": "וְלֹא אָמְרוּ כָּל הַשִּׁעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן",
+     "ref": "Mishnah Shabbat 8:1",
+     "label": "משנה שבת ח, א"
+    },
+    "question": "רבי שמעון אומר שכל המשקין ברביעית. בעל בועז מספר ששאלוהו למה רש\"י והרע\"ב כתבו רק יין, חלב ודבש כמשקין שבהם רבי שמעון חולק, ולא הזכירו שמן ומים.",
+    "asked_by": [
+     {
+      "name": "בועז",
+      "ref": "Boaz on Mishnah Shabbat 8:1",
+      "quote": "ושאלני י\"נ מהו' אברהם ראטענשטיין שליט\"א למה לא הזכירו ג\"כ שמן ומים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בועז אומר שרבי שמעון אינו חולק על הכלל שכשיש דבר שכיח ודבר שאינו שכיח הולכים אחרי השכיח, אפילו לקולא. הוא חולק רק ביין, חלב ודבש, שבהם אכילה נחשבת שכיחה יותר משימושים אחרים. בשמן ובמים, שמשתמשים בהם לסיכה ולקילור, הוא מודה ששימושים אלה שכיחים.",
+      "sources": [
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Shabbat 8:1",
+        "quote": "להכי רק ביין וחלב פליג וס\"ל דבבציר מרביעית לא חשיב לאכילה"
+       },
+       {
+        "name": "בועז",
+        "ref": "Boaz on Mishnah Shabbat 8:1",
+        "quote": "מדלא חזי בעינא אפי' לא שכיח לא מקרי"
+       }
+      ]
+     },
+     {
+      "text": "חון עשיר, על סדר הרשימה, אומר שהשמן לא הוקדם ליין משום ששיעורו בסיכה ולא בשתיה.",
+      "sources": [
+       {
+        "name": "חון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 8:1:2",
+        "quote": "לא סמך שמן ליין, משום דלא דמי לה ששיעורו בסיכה ולא בשתיה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מה הנימוק שבכל שיעור ובמה רבי שמעון חולק על תנא קמא.",
+    "mishnah": 1,
+    "anchors": [
+     "וְלֹא אָמְרוּ כָּל הַשִּׁעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן"
+    ]
+   },
+   {
+    "title": "למה צריך לשנות שהמוציא קשר מוכסין חייב?",
+    "pasuk": {
+     "text": "וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין — חַיָּב",
+     "ref": "Mishnah Shabbat 8:2",
+     "label": "משנה שבת ח, ב"
+    },
+    "question": "הואיל ושיעור הנייר הוא כדי לכתוב קשר מוכסין, למה המשנה מוסיפה שהמוציא את הקשר עצמו חייב? חון עשיר ותוספות רבי עקיבא איגר שואלים זאת.",
+    "asked_by": [
+     {
+      "name": "חון עשיר",
+      "ref": "Hon Ashir on Mishnah Shabbat 8:2:2",
+      "quote": "וא\"כ הכא למה לא אזלו רבנן בנייר בתר דשכיחא",
+      "era": "acharon"
+     },
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:2:1",
+      "quote": "למאי צריך עוד למתני דהמוציא ק\"מ חייב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות, בדברי תוספות יום טוב, אומרים שהמשנה באה ללמד שזה כך גם אם הקשר כתוב על קלף, אף שלקלף שיעור אחר.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:2:3",
+        "quote": "איצטריך לאשמעינן אפי' כתוב על הקלף"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים אומר שאין צורך בכך. המשנה מלמדת שחייב גם אחרי שהראהו למוכס, נגד דעת רבי יהודה בברייתא, משום שהוא מצניע אותו להראותו למוכס שני.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 8:2:1-2",
+        "quote": "משום דמצניע אותו להראותו למוכס שני"
+       }
+      ]
+     },
+     {
+      "text": "חון עשיר אומר שחייב גם אחרי שהראהו למוכס משום שעדיין צריך לו. לכן שיעור הנייר הוא קשר מוכסין ולא שתי אותיות.",
+      "sources": [
+       {
+        "name": "חון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 8:2:2",
+        "quote": "משום דהמוציא קשר מוכסין אע\"פ שהראהו למוכס חייב משום דעדיין צריך לו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם קשר שכבר הראהו עדיין נחשב דבר שמצניעים אותו, וקובע את שיעור הנייר.",
+    "mishnah": 2,
+    "anchors": [
+     "וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין — חַיָּב"
+    ]
+   },
+   {
+    "title": "למה לא פרשת סוטה?",
+    "pasuk": {
+     "text": "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל",
+     "ref": "Mishnah Shabbat 8:3",
+     "label": "משנה שבת ח, ג"
+    },
+    "question": "שיעור הקלף הוא הפרשה הקטנה שבתפילין. למה המשנה לא תנתה את פרשת סוטה שהיא קצרה יותר?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:3",
+      "quote": "תימה אמאי לא קתני פרשת סוטה דשיעור זוטא טפי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות, בדברי תוספות יום טוב, אומרים שפרשת סוטה אינה שכיחה כפרשת תפילין, ובדבר שיש שכיח ולא שכיח הולכים אחרי השכיח, ולקולא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:3",
+        "quote": "ואור\"י דפרשת סוטה לא שכיח כפ' תפילין"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שהשיעורים הולכים אחרי מה שאנשים שומרים בפועל.",
+    "mishnah": 3,
+    "anchors": [
+     "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל"
+    ]
+   },
+   {
+    "title": "למה לפרש שהפרשה הקטנה היא שמע ישראל?",
+    "pasuk": {
+     "text": "שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל",
+     "ref": "Mishnah Shabbat 8:3",
+     "label": "משנה שבת ח, ג"
+    },
+    "question": "כל אחד יכול לקרוא את פרשיות התפילין ולמצוא את הקטנה. למה המשנה צריכה לומר שהיא שמע ישראל? תוספות יום טוב וחון עשיר שואלים זאת.",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:4",
+      "quote": "תמיהא לי למאי איצטריך לפרש דזיל קרי הפרשיות שבתפילין",
+      "era": "acharon"
+     },
+     {
+      "name": "חון עשיר",
+      "ref": "Hon Ashir on Mishnah Shabbat 8:3:2",
+      "quote": "התי\"ט תמה למאי אצטריך לפרש",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב אומר שמכיוון שארבע הפרשיות מעכבות זו את זו, לא היה שיעור אלא כדי כל הארבע. הואיל ושמע ישראל נקראת גם לבדה, אפשר לשער בה לבד.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:3:4",
+        "quote": "מכיון דתנן בספ\"ג דמנחות שארבע פרשיות שבתפילין מעכבות זו את זו"
+       }
+      ]
+     },
+     {
+      "text": "חון עשיר אומר שהמשנה רומזת שקריאת שמע ותפילין שייכות זו לזו, שהרי אסור לקרוא קריאת שמע בלא תפילין.",
+      "sources": [
+       {
+        "name": "חון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 8:3:2",
+        "quote": "דרמז לנו דק\"ש ותפילין הם שני דברים השייכים זה לזה"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים אומר שבלי זה היינו יכולים לחשוב ש\"קטנה\" פירושה אחרונה.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 8:3:1-7",
+        "quote": "דאצטריך לפרושי דאל\"ה הוה אמינא מאי קטנה אחרונה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כמה משקל נותנים המפרשים לכל מילה במשנה.",
+    "mishnah": 3,
+    "anchors": [
+     "שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל"
+    ]
+   },
+   {
+    "title": "למה קלף קטן פטור?",
+    "pasuk": {
+     "text": "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל",
+     "ref": "Mishnah Shabbat 8:3",
+     "label": "משנה שבת ח, ג"
+    },
+    "question": "אם קלף קטן מכדי פרשה שבתפילין, עדיין אפשר להשתמש בו לדבר אחר, כגון קשר מוכסין. למה פטור?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 8:3:1",
+      "quote": "וק\"ל דמ\"מ כי אין בו כדי לכתוב פ\"ק שבתפלין אמאי פטור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא אומר שמפני שדמי הקלף יקרים לא עושים ממנו קשר מוכסין אלא תפילין ומזוזות, ולכן אין שיעור קטן יותר.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 8:3:2",
+        "quote": "דְּאַיְדֵי דְּדָמָיו יְקָרִין לֹא עֲבַד מִנֵּיהּ קֶשֶׁר מֹכְסִין"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש אומר שהמשנה מדברת בקלף שעובד לשם תפילין, ואסור לעשותו קשר מוכסין משום הורדה מקדושה.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Shabbat 8:3:1",
+        "quote": "הטעם דא\"ח בכדי קשר מוכסין הוא מפני דע\"כ מיירי דעיבדו לשם תפילין וא\"כ אסור לעשותו לקשר מוכסין משום הורדה מקדושה"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מה נחשב שאדם שומר לשימוש.",
+    "mishnah": 3,
+    "anchors": [
+     "קְלַף — כְּדֵי לִכְתֹּב עָלָיו פָּרָשָׁה קְטַנָּה שֶׁבַּתְּפִלִּין, שֶׁהִיא \"שְׁמַע יִשְׂרָאֵל"
+    ]
+   },
+   {
+    "title": "שמן, יין והנקב הקטן",
+    "pasuk": {
+     "text": "שַׁעֲוָה — כְּדֵי לִתֵּן עַל פִּי נֶקֶב קָטָן",
+     "ref": "Mishnah Shabbat 8:4",
+     "label": "משנה שבת ח, ד"
+    },
+    "question": "השעוה היא כדי לתת על פי נקב קטן. רש\"י אומר שהכוונה לשעוה של יין, שהיין זב דרך נקב קטן יותר משמן ודבש. תוספות יום טוב ועיקר תוספות יום טוב אומרים שצריך עיון, שהרי במשנה בכלים מפרש הר\"ב שהשמן דק מהיין. איך אפשר ששניהם יתקיימו?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:4:1",
+      "quote": "וצ\"ע במשנה ב' פ\"ג דמסכת כלים",
+      "era": "acharon"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 8:4:1",
+      "quote": "וְצָרִיךְ עִיּוּן בְּמִשְׁנָה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, בדברי תוספות יום טוב, אומר שהיין זב דרך נקב קטן יותר משמן ודבש. תוספות יום טוב משאיר את הסתירה עם כלים לעיון.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:4:1",
+        "quote": "שהיין זב דרך נקב קטן יותר משמן ודבש"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה קושי שנשאר פתוח בין שתי משניות.",
+    "mishnah": 4,
+    "anchors": [
+     "שַׁעֲוָה — כְּדֵי לִתֵּן עַל פִּי נֶקֶב קָטָן"
+    ]
+   },
+   {
+    "title": "עד איפה הקולמוס מגיע באצבעות?",
+    "pasuk": {
+     "text": "קָנֶה — כְּדֵי לַעֲשׂוֹת קֻלְמוֹס",
+     "ref": "Mishnah Shabbat 8:5",
+     "label": "משנה שבת ח, ה"
+    },
+    "question": "ברטנורא אומר שהקולמוס מגיע לקשרים של אמצע אצבעותיו. רבי עקיבא איגר מקשה על כך, שהרי בגמרא נשאר בתיקו אם זה הקשר העליון או התחתון.",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:5:1",
+      "quote": "אבל הרע\"ב שכתב באמצע אצבעותיו והיינו קשר תחתון צ\"ע",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא אומר שהקולמוס הוא המגיע לקשרים של אמצע אצבעותיו.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 8:5:5",
+        "quote": "הַמַּגִּיעַ לַקְּשָׁרִין שֶׁל אֶמְצַע אֶצְבְּעוֹתָיו"
+       }
+      ]
+     },
+     {
+      "text": "רבי עקיבא איגר אומר שמכיון שהאיבעיא לא נפשטה, אין חייב חטאת אלא אם הוציא כשיעור המגיע לקשר העליון, וכך פסק הרמב\"ם.",
+      "sources": [
+       {
+        "name": "תוספות רבי עקיבא איגר",
+        "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 8:5:1",
+        "quote": "וכיון דהוא איבעיא דלא אפשיטא ממילא מספק אינו חייב חטאת אא\"כ הוציאו כשיעור המגיע לקשר עליון"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מתי חייבים חטאת.",
+    "mishnah": 5,
+    "anchors": [
+     "קָנֶה — כְּדֵי לַעֲשׂוֹת קֻלְמוֹס"
+    ]
+   },
+   {
+    "title": "ראיה או זכר?",
+    "pasuk": {
+     "text": "אָמַר לוֹ רַבִּי יוֹסֵי: מִשָּׁם רְאָיָה?! \"וְלַחְשֹׂף מַיִם מִגֶּבֶא",
+     "ref": "Mishnah Shabbat 8:7",
+     "label": "משנה שבת ח, ז"
+    },
+    "question": "רבי מאיר אמר שהפסוק אינו ראיה אלא זכר. רבי יוסי משיב \"משם ראיה?\" תוספות יום טוב מקשה למה רבי יוסי לא אמר \"משם זכר\". ומהי קריאתו של רבי מאיר בפסוק?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:7:3",
+      "quote": "ק\"ק שהו\"ל משם זכר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב, בדברי הגמרא, אומר שרבי מאיר קורא בפסוק שאפילו דבר שאינו חשוב לבני אדם, כמו לחשוף מים מגבא, לא ימצא.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 8:7:2",
+        "quote": "דאפילו מידי דלא חשיב לאינשי כמו לחשוף מים מגבא לא לשתכח ליה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך משתמשים בפסוק במחלוקת על החרס.",
+    "mishnah": 7,
+    "anchors": [
+     "אָמַר לוֹ רַבִּי יוֹסֵי: מִשָּׁם רְאָיָה?! \"וְלַחְשֹׂף מַיִם מִגֶּבֶא"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "בועז",
+   "חון עשיר",
+   "תוספות רבי עקיבא איגר",
+   "תוספות יום טוב",
+   "לחם שמים",
+   "רש\"ש",
+   "ברטנורא",
+   "עיקר תוספות יום טוב",
+   "רמב\"ם"
+  ]
+ }
 }
