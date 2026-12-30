@@ -1,35 +1,1136 @@
 {
+ "date": "2026-12-30",
+ "hebrew_date": {
+  "hebrew": "כ׳ בטבת תשפ״ז",
+  "english": "20 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 9,
  "ref": "Mishnah Shabbat 9",
  "mishnayot": [
   {
-   "he": "אָמַר רַבִּי עֲקִיבָא, מִנַּיִן לַעֲבוֹדָה זָרָה שֶׁהִיא מְּטַמְּאָה בְמַשָּׂא כַּנִּדָּה, שֶׁנֶּאֱמַר (ישעיה ל) תִּזְרֵם כְּמוֹ דָוָה, צֵא תֹּאמַר לוֹ, מַה נִּדָּה מְטַמְּאָה בְמַשָּׂא, אַף עֲבוֹדָה זָרָה מְטַמְּאָה בְמַשָּׂא:  ",
+   "he": "אָמַר רַבִּי עֲקִיבָא: מִנַּיִן לַעֲבוֹדָה זָרָה שֶׁמְּטַמְּאָה בְּמַשָּׂא כַּנִּדָּה? שֶׁנֶּאֱמַר (ישעיה ל, כב): \"תִּזְרֵם כְּמוֹ דָוָה, צֵא תֹּאמַר לוֹ\" — מַה נִּדָּה מְטַמְּאָה בְּמַשָּׂא, אַף עֲבוֹדָה זָרָה מְטַמְּאָה בְּמַשָּׂא.",
    "en": "<b>Rabbi Akiva said: From where</b> is it derived <b>that idolatry, e.g.,</b> a statue of a deity<b>, transmits impurity</b> imparted <b>by carrying</b> even when the person who carries it does not come into contact with it<b>, just as</b> a <b>menstruating woman</b> does? <b>As it is stated: “</b>And you will defile the silver overlays of your statues<b>,</b> and the golden plating of your idols<b>, you will cast them away as you would a menstruating woman [<i>dava</i>], you will tell it, get out”</b> (Isaiah 30:22). <b>Just as a menstruating woman transmits impurity</b> imparted <b>by carrying, so too, idolatry transmits impurity</b> imparted <b>by carrying.</b>"
   },
   {
-   "he": "מִנַּיִן לִסְפִינָה שֶׁהִיא טְהוֹרָה, שֶׁנֶּאֱמַר (משלי ל) דֶּרֶךְ אֳנִיָּה בְלֶב יָם. מִנַּיִן לַעֲרוּגָה שֶׁהִיא שִׁשָּׁה עַל שִׁשָּׁה טְפָחִים שֶׁזּוֹרְעִין בְּתוֹכָהּ חֲמִשָּׁה זֵרְעוֹנִין, אַרְבָּעָה בְאַרְבַּע רוּחוֹת הָעֲרוּגָה וְאֶחָד בָּאֶמְצַע, שֶׁנֶּאֱמַר (ישעיה סא) כִּי כָאָרֶץ תּוֹצִיא צִמְחָהּ וּכְגַנָּה זֵרוּעֶיהָ תַצְמִיחַ, זַרְעָהּ לֹא נֶאֱמַר, אֶלָּא זֵרוּעֶיהָ:  ",
+   "he": "מִנַּיִן לַסְּפִינָה שֶׁהִיא טְהוֹרָה? שֶׁנֶּאֱמַר (משלי ל, יט): \"דֶּרֶךְ־אֳנִיָּה בְלֶב־יָם\". מִנַּיִן לַעֲרוּגָה שֶׁהִיא שִׁשָּׁה עַל שִׁשָּׁה טְפָחִים, שֶׁזּוֹרְעִין בְּתוֹכָהּ חֲמִשָּׁה זֵרְעוֹנִין, אַרְבָּעָה בְּאַרְבַּע רוּחוֹת הָעֲרוּגָה וְאֶחָד בָּאֶמְצַע? שֶׁנֶּאֱמַר (ישעיה סא, יא): \"כִּי כָאָרֶץ תּוֹצִיא צִמְחָהּ וּכְגַנָּה זֵרוּעֶיהָ תַצְמִיחַ\" — \"זַרְעָהּ\" לֹא נֶאֱמַר, אֶלָּא \"זֵרוּעֶיהָ\".",
    "en": "This is another mishna that digresses from the central topic of this tractate. It, too, is based on an allusion from the Bible. <b>From where</b> is it derived <b>that the ship is ritually pure,</b> in the sense that it cannot become impure? <b>As it is stated: “The way of a ship in the midst of the sea”</b> (Proverbs 30:19). The mishna continues to discuss an additional <i>halakha</i> based on a biblical allusion. <b>From where</b> is it derived <b>that</b> in <b>a garden bed that is six by six handbreadths, that one may plant five</b> different types of <b>seeds in it?</b> He may do so without violating the prohibition of sowing a mixture of diverse kinds of seeds in the following manner. One sows <b>four</b> types of plants <b>on</b> each of <b>the four sides of the garden bed and one in the middle.</b> There is an allusion to this in the text, <b>as it is stated: “For as the earth brings forth its growth, and as a garden causes its seeds to grow,</b> so will the Lord God cause justice and praise to spring forth before all the nations” (Isaiah 61:11). <b>Its seed,</b> in the singular, <b>is not stated; rather, its seeds,</b> written in the plural. Apparently, it is possible that several seeds may be planted in a small garden."
   },
   {
-   "he": "מִנַּיִן לְפוֹלֶטֶת שִׁכְבַת זֶרַע בַּיּוֹם הַשְּׁלִישִׁי שֶׁהִיא טְמֵאָה, שֶׁנֶּאֱמַר (שמות יט) הֱיוּ נְכוֹנִים לִשְׁלשֶׁת יָמִים. מִנַּיִן שֶׁמַּרְחִיצִין אֶת הַמִּילָה בַיּוֹם הַשְּׁלִישִׁי שֶׁחָל לִהְיוֹת בְּשַׁבָּת, שֶׁנֶּאֱמַר (בראשית לד) וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיוֹתָם כֹּאֲבִים. מִנַּיִן שֶׁקּוֹשְׁרִין לָשׁוֹן שֶׁל זְהוֹרִית בְּרֹאשׁ שָׂעִיר הַמִּשְׁתַּלֵּחַ, שֶׁנֶּאֱמַר (ישעיה א) אִם יִהְיוּ חֲטָאֵיכֶם כַּשָּׁנִים כַּשֶּׁלֶג יַלְבִּינוּ:  ",
+   "he": "מִנַּיִן לְפוֹלֶטֶת שִׁכְבַת זֶרַע בַּיּוֹם הַשְּׁלִישִׁי שֶׁהִיא טְמֵאָה? שֶׁנֶּאֱמַר (שמות יט, טו): \"הֱיוּ נְכֹנִים לִשְׁלֹשֶׁת יָמִים\". מִנַּיִן שֶׁמַּרְחִיצִין אֶת הַמִּילָה, בַּיּוֹם הַשְּׁלִישִׁי שֶׁחָל לִהְיוֹת בַּשַּׁבָּת? שֶׁנֶּאֱמַר (בראשית לד, כה): \"וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיוֹתָם כֹּאֲבִים\". מִנַּיִן שֶׁקּוֹשְׁרִין לָשׁוֹן שֶׁל זְהוֹרִית בְּרֹאשׁ שָׂעִיר הַמִּשְׁתַּלֵּחַ? שֶׁנֶּאֱמַר (ישעיה א, יח): \"אִם־יִהְיוּ חֲטָאֵיכֶם כַּשָּׁנִים כַּשֶּׁלֶג יַלְבִּינוּ\".",
    "en": "The mishna continues to cite a series of unrelated <i>halakhot</i> based upon biblical allusions. <b>From where</b> is it derived <b>that</b> a woman who <b>discharges semen</b> even <b>on the third day</b> after relations <b>is ritually impure,</b> just like one who touches semen (see Leviticus 15:17)? Because the semen remains fit for insemination, it can transmit impurity, <b>as it is stated</b> prior to the revelation at Sinai: “And he said to the people, <b>prepare yourselves for three days,</b> do not approach a woman” (Exodus 19:15). This three-day separation period ensured that even a woman who discharged semen would be pure. The mishna cites another <i>halakha</i> based on a biblical allusion: <b>From where</b> is it derived <b>that one may wash the circumcision on the third day,</b> meaning the third day after the circumcision, even if <b>it occurs on Shabbat? As it is stated: “And it came to pass on the third day when they were in pain”</b> (Genesis 34:25). The pain of circumcision lasts at least three days, and as long as the child is in pain he is considered to be in danger. The mishna cites another <i>halakha</i> with an allusion in the Bible: <b>From where</b> is it derived <b>that one ties a scarlet strip</b> of wool <b>to the head of</b> the <b>scapegoat</b> that is dispatched to Azazel? <b>As it is stated: “If your sins be like scarlet, they will become white like snow”</b> (Isaiah 1:18). Since the goat is offered to atone for sins, red wool is tied to its horns. "
   },
   {
-   "he": "מִנַּיִן לְסִיכָה שֶׁהִיא כַשְּׁתִיָּה בְיוֹם הַכִּפּוּרִים, אַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר (תהלים קט) וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ וְכַשֶּׁמֶן בְּעַצְמוֹתָיו:  ",
+   "he": "מִנַּיִן לְסִיכָה שֶׁהִיא כַּשְּׁתִיָּה בְּיוֹם הַכִּפּוּרִים? אַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר (תהלים קט, יח): \"וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ וְכַשֶּׁמֶן בְּעַצְמוֹתָיו\".",
    "en": "The mishna cites another allusion. <b>From where</b> is it derived <b>that smearing</b> oil on one’s body <b>is like drinking</b> and is similarly prohibited <b>on Yom Kippur? Although there is no proof for this, there is an allusion to it, as it is stated: “And it comes into his inward parts like water and like oil into his bones”</b> (Psalms 109:18). The verse appears to equate smearing oil on one’s body with drinking water."
   },
   {
-   "he": "הַמּוֹצִיא עֵצִים, כְּדֵי לְבַשֵּׁל בֵּיצָה קַלָּה. תְּבָלִין, כְּדֵי לְתַבֵּל בֵּיצָה קַלָּה, וּמִצְטָרְפִין זֶה עִם זֶה. קְלִפֵּי אֱגוֹזִים, קְלִפֵּי רִמּוֹנִים, אִסְטִיס וּפוּאָה, כְּדֵי לִצְבֹּעַ בָּהֶן בֶּגֶד קָטָן בַּסְּבָכָה. מֵי רַגְלַיִם, נֶתֶר וּבֹרִית, קִמּוֹנְיָא וְאַשְׁלָג, כְּדֵי לְכַבֵּס בָּהֶן בֶּגֶד קָטָן בַּסְּבָכָה. רַבִּי יְהוּדָה אוֹמֵר, כְּדֵי לְהַעֲבִיר עַל הַכָּתֶם:  ",
+   "he": "הַמּוֹצִיא עֵצִים — כְּדֵי לְבַשֵּׁל בֵּיצָה קַלָּה; תַּבְלִין — כְּדֵי לְתַבֵּל בֵּיצָה קַלָּה; וּמִצְטָרְפִין זֶה עִם זֶה. קְלִפֵּי אֱגוֹזִים, קְלִפֵּי רִמּוֹנִים, אִסְטִיס וּפוּאָה — כְּדֵי לִצְבּוֹעַ בָּהֶן בֶּגֶד קָטָן בִּסְבָכָה. מֵי רַגְלַיִם, נֶתֶר וּבוֹרִית, קְמוּנְיָא וְאֶשְׁלָג — כְּדֵי לְכַבֵּס בָּהֶן בֶּגֶד קָטָן בִּסְבָכָה. רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לְהַעֲבִיר עַל הַכֶּתֶם.",
    "en": "After an extended digression for a discussion of matters unrelated to the <i>halakhot</i> of Shabbat, this mishna resumes treatment of the <i>halakhot</i> of carrying from domain to domain on Shabbat. <b>One who carries out wood</b> on Shabbat is liable for a measure <b>equivalent</b> to the amount of wood necessary <b>to cook an easily</b> cooked <b>egg.</b> The measure that determines liability for carrying out <b>spices</b> is <b>equivalent</b> to that which is used <b>to season an easily</b> cooked <b>egg. And</b> all types of spices <b>join together with one another</b> to constitute the measure for liability. The measure that determines liability for carrying out <b>nutshells, pomegranate peels, safflower, and madder,</b> which are used to produce dyes, is <b>equivalent</b> to the amount that is used <b>to dye a small garment</b> placed <b>atop a</b> woman’s <b>hairnet.</b> The measure that determines liability for carrying out <b>urine, natron, and <i>borit</i>, cimolian earth [<i>Kimoleya</i>], and potash,</b> all of which are abrasive materials used for laundry, is <b>equivalent</b> to the amount that is used <b>to launder a small garment</b> placed <b>atop a</b> woman’s <b>hairnet. And Rabbi Yehuda says:</b> The measure that determines liability for these materials is <b>equivalent</b> to that which is used <b>to remove a stain.</b>"
   },
   {
-   "he": "פִּלְפֶּלֶת, כָּל שֶׁהוּא. וְעִטְרָן, כָּל שֶׁהוּא. מִינֵי בְשָׂמִים וּמִינֵי מַתָּכוֹת, כָּל שֶׁהֵן. מֵאַבְנֵי הַמִּזְבֵּחַ וּמֵעֲפַר הַמִּזְבֵּחַ, מֶקֶק סְפָרִים וּמֶקֶק מִטְפְּחוֹתֵיהֶם, כָּל שֶׁהוּא, שֶׁמַּצְנִיעִין אוֹתָן לְגָנְזָן. רַבִּי יְהוּדָה אוֹמֵר, אַף הַמּוֹצִיא מִמְּשַׁמְּשֵׁי עֲבוֹדַת כּוֹכָבִים, כָּל שֶׁהוּא, שֶׁנֶּאֱמַר (דברים יג) וְלֹא יִדְבַּק בְּיָדְךָ מְאוּמָה מִן הַחֵרֶם:  ",
+   "he": "פִּלְפֶּלֶת — כָּל שֶׁהִיא, וְעִטְרָן — כָּל שֶׁהוּא. מִינֵי בְשָׂמִים וּמִינֵי מַתְּכוֹת — כָּל שֶׁהֵן. מֵאַבְנֵי הַמִּזְבֵּחַ וּמֵעֲפַר הַמִּזְבֵּחַ, מֶקֶק סְפָרִים וּמֶקֶק מִטְפְּחוֹתֵיהֶם — כָּל שֶׁהֵן, שֶׁמַּצְנִיעִין אוֹתָן לְגָנְזָן. רַבִּי יְהוּדָה אוֹמֵר: אַף הַמּוֹצִיא מִמְּשַׁמְּשֵׁי עֲבוֹדָה זָרָה — כָּל שֶׁהוּא, שֶׁנֶּאֱמַר (דברים יג, יח): \"וְלֹא־יִדְבַּק בְּיָדְךָ מְאוּמָה מִן־הַחֵרֶם\".",
    "en": "The measure that determines liability for carrying out <b>pepper</b> on Shabbat is <b>any amount.</b> Similarly, the measure that determines liability for carrying out <b>tar</b> is <b>any amount.</b> The measure that determines liability for carrying out various <b>kinds of perfumes and</b> various <b>kinds of metals</b> is <b>any amount.</b> The measure that determines liability for carrying out <b>stones of the altar or earth of the altar,</b> sacred scrolls or their coverings that became tattered due to an insect called <b><i>mekek</i></b> that destroys <b>scrolls, and <i>mekek</i></b> that destroys <b>their coverings,</b> is <b>any amount. That</b> is because people <b>store them</b> in order <b>to bury them,</b> due to their sanctity, and accord significance to even a small measure of those items. <b>Rabbi Yehuda says: Even one who carries out accessories of idolatry</b> on Shabbat is liable for carrying out <b>any amount, as it is stated: “And there shall cleave nothing of the proscribed items to your hand”</b> (Deuteronomy 13:18). Since even the smallest amount is prohibited and must be burned, any amount is significant."
   },
   {
-   "he": "הַמּוֹצִיא קֻפַּת הָרוֹכְלִין, אַף עַל פִּי שֶׁיֶּשׁ בָּהּ מִינִין הַרְבֵּה, אֵינוֹ חַיָּב אֶלָּא חַטָּאת אֶחָת. זֵרְעוֹנֵי גִנָּה, פָּחוֹת מִכַּגְּרוֹגֶרֶת. רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר, חֲמִשָּׁה. זֶרַע קִשּׁוּאִין, שְׁנַיִם. זֶרַע דְּלוּעִין, שְׁנַיִם. זֶרַע פּוֹל הַמִּצְרִי, שְׁנַיִם. חָגָב חַי טָהוֹר, כָּל שֶׁהוּא. מֵת, כַּגְּרוֹגֶרֶת. צִפֹּרֶת כְּרָמִים, בֵּין חַיָּה בֵּין מֵתָה, כָּל שֶׁהוּא, שֶׁמַּצְנִיעִין אוֹתָהּ לִרְפוּאָה. רַבִּי יְהוּדָה אוֹמֵר, אַף הַמּוֹצִיא חָגָב חַי טָמֵא, כָּל שֶׁהוּא, שֶׁמַּצְנִיעִין אוֹתוֹ לְקָטָן לִשְׂחֹק בּוֹ:  ",
+   "he": "הַמּוֹצִיא קֻפַּת הָרוֹכְלִין, אַף עַל פִּי שֶׁיֶּשׁ בָּהּ מִינִין הַרְבֵּה — אֵינוֹ חַיָּב אֶלָּא חַטָּאת אַחַת. זֵרְעוֹנֵי גִנָּה — פָּחוֹת מִכַּגְּרוֹגֶרֶת. רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: חֲמִשָּׁה. זֶרַע קִשּׁוּאִין — שְׁנַיִם, זֶרַע דְּלוּעִין — שְׁנַיִם, זֶרַע פּוֹל הַמִּצְרִי — שְׁנַיִם. חָגָב חַי טָהוֹר — כָּל שֶׁהוּא. מֵת — כַּגְּרוֹגֶרֶת. צִפֹּרֶת כְּרָמִים, בֵּין חַיָּה בֵּין מֵתָה — כָּל שֶׁהִיא, שֶׁמַּצְנִיעִין אוֹתָהּ לִרְפוּאָה. רַבִּי יְהוּדָה אוֹמֵר: אַף הַמּוֹצִיא חָגָב חַי טָמֵא — כָּל שֶׁהוּא, שֶׁמַּצְנִיעִין אוֹתוֹ לַקָּטָן לְשַׂחֵק בּוֹ.",
    "en": "<b>One who carries out a merchant’s basket, even if there are many types</b> of spices and jewelry <b>in it, is obligated</b> to bring <b>only one sin-offering,</b> because he performed only one act of carrying out. The measure that determines liability for carrying out <b>garden seeds</b> on Shabbat is <b>less than a fig-bulk. Rabbi Yehuda ben Beteira says:</b> The measure for liability is <b>five</b> seeds. The measure that determines liability for carrying out <b>cucumber seeds</b> is <b>two</b> seeds because they are large and conspicuous. The measure that determines liability for carrying out <b>squash seeds</b> is <b>two</b> seeds. The measure that determines liability for carrying out <b>seeds of Egyptian beans</b> is <b>two.</b> The measure that determines liability for carrying out <b>a live kosher locust</b> is <b>any amount.</b> For carrying out a <b>dead</b> kosher locust, which is edible, it is the same as any other food, <b>a fig-bulk.</b> The measure that determines liability for carrying out the locust called <b><i>tzipporet keramim</i>, whether dead or alive,</b> is <b>any amount;</b> this is because <b>one stores them for medicinal purposes</b> or as a talisman, which renders even a small quantity significant. <b>Rabbi Yehuda says: Even one who carries out a live non-kosher locust</b> is liable for carrying out <b>any amount,</b> because <b>people store</b> locusts <b>for a child</b> who wants <b>to play with it.</b>"
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 Rabbi Akiva derives from Isaiah that idolatry transmits impurity by carrying, as a niddah does. Mishnah 2 The ship is pure, from Proverbs, and a six-by-six garden bed may hold five kinds of seeds, from Isaiah. Mishnah 3 A woman who discharges on the third day, washing a circumcision on Shabbat, and the scarlet strip on the scapegoat each get a verse. Mishnah 4 Anointing on Yom Kippur is like drinking, though only as a hint. Mishnayot 5–7 The mishnah returns to carrying out on Shabbat: the measures for wood, spices, dyes and cleaning materials, any amount for pepper, perfumes, metals and worn scrolls, one sin-offering for a peddler's basket, and the measures for seeds and locusts.",
+  "topics": [
+   {
+    "term": "Tum'at massa – impurity by carrying",
+    "explanation": "An item with this impurity makes a person impure just by being carried, even without touching it, as in the case of a niddah. Rabbi Akiva holds an idol does this too, and the Sages disagree.",
+    "mishnah": 1,
+    "anchors": [
+     "מטמאה במשא"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:1:2",
+     "quote": "הנושא אותה יכבס בגדיו ואפלו לא נגע בה"
+    }
+   },
+   {
+    "term": "Kilayim and the garden bed of six by six handbreadths",
+    "explanation": "The mishnah says five kinds of seeds may be planted in a bed of six by six handbreadths, four along the sides and one in the middle, without breaking the prohibition of mixed seeds, because each seed draws nourishment from a limited distance.",
+    "mishnah": 2,
+    "anchors": [
+     "ששה על ששה טפחים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:2:4",
+     "quote": "דשעור יניקת כל זרע טפח ומחצה"
+    }
+   },
+   {
+    "term": "A woman who discharges semen on the third day",
+    "explanation": "The mishnah deals with the impurity of a woman who discharges semen after relations, depending on how many days have passed. Bartenura explains why the third day matters: the seed is not yet spoiled and can still produce a child.",
+    "mishnah": 3,
+    "anchors": [
+     "לפולטת שכבת זרע"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:3:1",
+     "quote": "דיום השלישי אכתי לא מסרחא שכבת זרע, וראויה לקלט ולהיות ולד נוצר ממנה"
+    }
+   },
+   {
+    "term": "The scarlet strip on the scapegoat",
+    "explanation": "A strip of red wool was tied to the head of the goat sent off on Yom Kippur. When it turned white, people knew their sins were forgiven.",
+    "mishnah": 3,
+    "anchors": [
+     "לשון של זהורית"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:3:4",
+     "quote": "כשהיה דוחה השעיר למטה היה הלשון ההוא מלבין ויודעין שנתכפרו עונותיהם"
+    }
+   },
+   {
+    "term": "Asmachta – a hint, not a proof",
+    "explanation": "The mishnah brings verses for halakhot that are only hinted at in the text. For anointing on Yom Kippur it says openly that there is no proof, only a hint.",
+    "mishnah": 4,
+    "anchors": [
+     "אין ראיה לדבר",
+     "זכר לדבר"
+    ],
+    "source": {
+     "name": "Hon Ashir",
+     "ref": "Hon Ashir on Mishnah Shabbat 9:4:1",
+     "quote": "המשנה הזאת היא האחרונה שנשנת אגב"
+    }
+   },
+   {
+    "term": "Ke-dei bishul beitzah kalah – the measure for carrying out wood",
+    "explanation": "For wood and spices the measure of liability is the amount needed to cook (or season) an easily cooked egg, and the spices join to make the measure.",
+    "mishnah": 5,
+    "anchors": [
+     "ביצה קלה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:5:1",
+     "quote": "ביצת תרנגלת שהיא קלה לבשל יותר מכל שאר ביצים"
+    }
+   },
+   {
+    "term": "Mekek sefarim – decayed scrolls",
+    "explanation": "Decay from worn scrolls and their wrappings is liable for carrying out in any amount, because sacred things are stored for burial.",
+    "mishnah": 6,
+    "anchors": [
+     "מקק ספרים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:6:6",
+     "quote": "שכל דבר קדוש טעון גניזה"
+    }
+   },
+   {
+    "term": "Kuppat harochlin – one sin-offering for many items",
+    "explanation": "Someone who carries out a peddler's basket with many kinds of items is liable for only one sin-offering, since it is one act of carrying out.",
+    "mishnah": 7,
+    "anchors": [
+     "אינו חייב אלא חטאת אחת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 9:7:2",
+     "quote": "דכלן חדא הוצאה היא"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why does Rabbi Akiva's derivation of idolatry's impurity appear here?",
+    "pasuk": {
+     "text": "מנין לעבודה זרה שמטמאה במשא כנדה",
+     "ref": "Mishnah Shabbat 9:1",
+     "label": "Mishnah Shabbat 9:1"
+    },
+    "question": "The perek on carrying out on Shabbat opens with Rabbi Akiva's source for the impurity of idolatry. What does this have to do with Shabbat?",
+    "asked_by": [
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Shabbat 9:1:1-3",
+      "era": "acharon",
+      "quote": "מאי שיאטיה הכא. ומ\"ש הוא ז\"ל דחוק מאד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Because the previous perek cited a proof-text for earthenware, it goes on to cite these further proof-texts.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:1:1",
+        "quote": "אידי דאירי לעיל באסמכתא גבי חרס, נקט נמי להני קראי דאסמכתא"
+       }
+      ]
+     },
+     {
+      "text": "It does belong to the surrounding perek, which deals with carrying out and its measures.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 9:1:1-3",
+        "quote": "שהוא ממש מענין הפרק שלפניו ואחריו דבהוצאה ושיעוריה עסקינן"
+       }
+      ]
+     },
+     {
+      "text": "The mishnah is a run of questions of 'from where do we know', grouped together by subject matter (impurity and purity, the third day, Yom Kippur).",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 9:1:4",
+        "quote": "ונלע\"ד דמעיקרא תנא מנין לע\"ז מן הטעם שפי' רש\"י ז\"ל או מן הטעם שפי' תוס' ז\"ל"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the mefarshim read the mishnah's structure.",
+    "mishnah": 1,
+    "anchors": [
+     "מנין לעבודה זרה שמטמאה במשא כנדה"
+    ]
+   },
+   {
+    "title": "Why does the mishnah bring 'You shall be ready for three days' for the third day?",
+    "pasuk": {
+     "text": "היו נכונים לשלשת ימים",
+     "ref": "Mishnah Shabbat 9:3",
+     "label": "Mishnah Shabbat 9:3"
+    },
+    "question": "Why does the mishnah derive the impurity of a woman who discharges on the third day from 'Be ready for three days' and not from 'You shall sanctify them today and tomorrow'?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+      "era": "acharon",
+      "quote": "וא\"ת דטפי ה\"ל למנקט קרא דוקדשתם היום ומחר"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+      "era": "acharon",
+      "quote": "ואם תאמר אם כן טפי הוה ליה למנקט קרא דוקדשתם היום ומחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Yitzchak: this verse is preferred because it shows the Torah was careful about discharge of semen, as it says 'Do not approach a woman'.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+        "quote": "ואור\"י דניחא ליה לאתויי היו נכונים לשלשת ימים משום דמוכח דמשום פליטת זרע הקפיד"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the text was strict at Sinai about those impure through a seminal emission, which is why it separated them for three days.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:3:2",
+        "quote": "דהקפיד הכתוב על טמאי קרי במתן תורה, לכך הפרישן שלשה ימים"
+       }
+      ]
+     }
+    ],
+    "why": "It clarifies what the verse proves about the third day.",
+    "mishnah": 3,
+    "anchors": [
+     "היו נכונים לשלשת ימים"
+    ]
+   },
+   {
+    "title": "The mishnah says she is impure, yet the halakhah is that she is pure",
+    "pasuk": {
+     "text": "מנין לפולטת שכבת זרע ביום השלישי שהיא טמאה",
+     "ref": "Mishnah Shabbat 9:3",
+     "label": "Mishnah Shabbat 9:3"
+    },
+    "question": "The mishnah rules that a woman who discharges semen on the third day is impure, but the halakhah is that she is pure. How do the mefarshim deal with this?",
+    "asked_by": [
+     {
+      "name": "Bartenura",
+      "ref": "Bartenura on Mishnah Shabbat 9:3:2",
+      "era": "rishon",
+      "quote": "ופסק ההלכה שהפולטת ביום השלישי טהורה, ומתניתין משבשתא היא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: the mishnah is garbled and should read 'that she is pure'.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:3:2",
+        "quote": "ומתניתין משבשתא היא, ותני מנין לפולטת שכבת זרע ביום השלישי שהיא טהורה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: the mishnah is not garbled; it follows the Rabbanan against Rabbi Eliezer ben Azaryah (cf. Mikvaot 8).",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+        "quote": "ומה שהגהתי בדברי הר\"ב אלא רבנן דראב\"ע היא כו'. משנה שלמה היא פ\"ח דמקואות"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh agrees: the mishnah is the view of Rabbanan, who hold she is impure, and the halakhah does not follow them.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 9:3:2",
+        "quote": "מתני' רבנן היא דס\"ל הפולטת ביום השלישי טמאה ולית הלכתא כותייהו"
+       }
+      ]
+     }
+    ],
+    "why": "It affects whether the mishnah's own wording reflects the halakhah.",
+    "mishnah": 3,
+    "anchors": [
+     "מנין לפולטת שכבת זרע ביום השלישי שהיא טמאה"
+    ]
+   },
+   {
+    "title": "Is the third day really the most dangerous for a circumcised baby?",
+    "pasuk": {
+     "text": "שמרחיצין את המילה ביום השלישי שחל להיות בשבת",
+     "ref": "Mishnah Shabbat 9:3",
+     "label": "Mishnah Shabbat 9:3"
+    },
+    "question": "The mishnah proves danger on the third day from 'on the third day, when they were in pain'. Doesn't that imply the third day is more dangerous than the second?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:3",
+      "era": "acharon",
+      "quote": "וא\"ת והא כתיב (בראשית ל\"ד) ביום השלישי בהיותם כואבים אלמא טפי מסתכן בג' מבשני"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:3:2",
+      "era": "acharon",
+      "quote": "ואם תאמר והא כתיב ביום השלישי בהיותם כאבים, אלמא טפי מסתכן בשלישי מבשני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Ran: the second day may be more dangerous, but on the third they were weakest and could not flee or fight.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:3:2",
+        "quote": "אף על פי שסכנת יום שני גדולה משלישי, אפלו הכי ביום השלישי היו חלושים ביותר"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: even on the third day he is in danger, all the more so on the first and second.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:3:3",
+        "quote": "דאף ביום שלישי מסכן הוא, וכל שכן ראשון ושני"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: the third day is hard for the child because fluids flow and form a wound, and the pain increases.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 9:3:1",
+        "quote": "כי היום השלישי קשה למהול כי הלחות ניגרות ויורדות ומתהוה מהם חבורה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides how the proof from Shechem is read.",
+    "mishnah": 3,
+    "anchors": [
+     "שמרחיצין את המילה ביום השלישי שחל להיות בשבת"
+    ]
+   },
+   {
+    "title": "Is 'like drinking' a real proof, and what does it make Yom Kippur oil?",
+    "pasuk": {
+     "text": "אף על פי שאין ראיה לדבר זכר לדבר",
+     "ref": "Mishnah Shabbat 9:4",
+     "label": "Mishnah Shabbat 9:4"
+    },
+    "question": "The mishnah itself says 'there is no proof, only a hint'. Are the other derivations in this mishnah full proofs, and does anointing carry the same liability as drinking?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 9:1:4",
+      "era": "acharon",
+      "quote": "וצ\"ע אי כולהו הוי ראיה גמורה מדלא תני אע\"פ שאין ראיה לדבר רק בהני תרתי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir: the mishnah states it expressly here to reveal that all the earlier derivations are only hints.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 9:4:1",
+        "quote": "לגלות אכולהו דלעיל שנשנו אגב שאין הראיות שבהם ראיה גמורה אלא זכר"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: 'like drinking' does not mean karet, only that it is forbidden.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:4:1",
+        "quote": "לא כשתיה ממש לחיובי עלה כרת, אלא שהיא אסורה"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: it carries lashes, not karet.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 9:4:1",
+        "quote": "ויתחייב עליה מלקות"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how much weight the mefarshim give to the mishnah's biblical hints.",
+    "mishnah": 4,
+    "anchors": [
+     "אף על פי שאין ראיה לדבר זכר לדבר"
+    ]
+   },
+   {
+    "title": "Does 'spices' include garlic and onion?",
+    "pasuk": {
+     "text": "תבלין כדי לתבל ביצה קלה ומצטרפין זה עם זה",
+     "ref": "Mishnah Shabbat 9:5",
+     "label": "Mishnah Shabbat 9:5"
+    },
+    "question": "Rambam restricts 'tavlin' to fragrant spices such as pepper and ginger. Yet elsewhere (Orlah) it includes even garlic. Which is it here?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:5:2",
+      "era": "acharon",
+      "quote": "ותמיהני דבפ\"ב דערלה משנה ט\"ו מפרש תבלין כל דבר שמתבלין בו ואפילו שום"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:5:2",
+      "era": "acharon",
+      "quote": "מפרש תבלין כל דבר שמתבלין בו ואפלו שום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rambam: spices means pepper, ginger and the like, which join together because their action is the same.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 9:5:1",
+        "quote": "תבלין בשמים כמו הפלפלין והזנגביל ובלנגאן וקדה ודומיהן וכולן מצטרפין זה עם זה לפי שפעולתן אחת"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot (Shabbat 141) as cited by Tosafot Yom Tov: spices are vegetables like cumin; garlic and onions are not included.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:5:2",
+        "quote": "שכתבו דאין נראה שיהא בכלל תבלין אלא ירקות כעין כמון אבל שומין ובצלים אינם בכלל תבלין"
+       }
+      ]
+     }
+    ],
+    "why": "It defines which spices join to make the measure.",
+    "mishnah": 5,
+    "anchors": [
+     "תבלין כדי לתבל ביצה קלה ומצטרפין זה עם זה"
+    ]
+   },
+   {
+    "title": "Why does pilpelet have a smaller measure than the pepper of the previous mishnah?",
+    "pasuk": {
+     "text": "פלפלת כל שהיא",
+     "ref": "Mishnah Shabbat 9:6",
+     "label": "Mishnah Shabbat 9:6"
+    },
+    "question": "If pepper is among the spices of the previous mishnah (the measure being enough to season an egg), why does this mishnah give pilpelet the measure of 'any amount'?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:1",
+      "era": "acharon",
+      "quote": "דא\"כ תקשה רישא דפלפל שלנו בכלל תבלין דרישא והיאך נתן התנא שיעור אחר לפלפל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: pilpelet is used for the smell of the mouth and is not our ordinary pepper.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:6:1",
+        "quote": "דחזיא לריח הפה, ואין זה פלפל המצוי בינינו"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: even if it is ordinary pepper, where its medicinal use is common the smaller measure is taken, as Bartenura explained about honey.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:1",
+        "quote": "פירש הר\"ב במשנה א' בדבש דרפואתו שכיחא והוא משהו אזלינן בתר שיעורא זוטרא לחומרא"
+       }
+      ]
+     }
+    ],
+    "why": "It defines which measure applies to a spice with several uses.",
+    "mishnah": 6,
+    "anchors": [
+     "פלפלת כל שהיא"
+    ]
+   },
+   {
+    "title": "Why does Rabbi Yehuda obligate carrying out idolatrous accessories, and the first Tanna does not?",
+    "pasuk": {
+     "text": "אף המוציא ממשמשי עבודה זרה כל שהוא",
+     "ref": "Mishnah Shabbat 9:6",
+     "label": "Mishnah Shabbat 9:6"
+    },
+    "question": "Rabbi Yehuda says even a minute amount of idolatrous accessories is liable. What is the basis of the dispute?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:3",
+      "era": "acharon",
+      "quote": "ולכאורה היה נראה לומר דת\"ק טעמיה משום דהוה מלאכה שאינה צריכה לגופה"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 9:6:2",
+      "era": "acharon",
+      "quote": "ולכאורה היה נ\"ל דת\"ק טעמיה משום דהוה מלאכה שאצל\"ג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov: rather, the first Tanna holds it is not fit for storing, since no person needs it.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:3",
+        "quote": "אלא טעמא דתנא קמא שסובר דאין כשר להצניע שאין צורך לאדם בו"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura on Rabbi Yehuda: the verse made it significant by forbidding it, and removing idolatry from one's house is a great repair.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 9:6:7",
+        "quote": "אלמא אחשביה קרא לאסוריה. ותקון גדול הוא עושה כשמוציא עבודה זרה מביתו"
+       }
+      ]
+     },
+     {
+      "text": "Rambam: since even a little of it is a concern and should be removed, it is significant, though the halakhah does not follow Rabbi Yehuda.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 9:6:1",
+        "quote": "מאחר שהמעט ממשמשי ע\"ז חוששין לו וראוי להסירו הרי הוא חייב כשהוציא מהם כל שהוא לפי שהוא חשוב"
+       }
+      ]
+     }
+    ],
+    "why": "It shows when carrying out for removal counts as a significant act.",
+    "mishnah": 6,
+    "anchors": [
+     "אף המוציא ממשמשי עבודה זרה כל שהוא"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Lechem Shamayim",
+   "Bartenura",
+   "Melekhet Shelomoh",
+   "Tosafot Yom Tov",
+   "Ikar Tosafot Yom Tov",
+   "Rambam",
+   "Hon Ashir",
+   "Rashash"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א רבי עקיבא לומד מישעיה שעבודה זרה מטמאה במשא כנדה. משנה ב הספינה טהורה, מן המשלי, ובערוגה של ששה על ששה זורעים חמישה זרעונים, מישעיה. משנה ג הפולטת ביום השלישי, רחיצת המילה בשבת, ולשון של זהורית בשעיר המשתלח נלמדים מפסוקים. משנה ד סיכה ביום הכיפורים כשתיה, אך רק כזכר לדבר. משניות ה-ז המשנה חוזרת להוצאה בשבת: שיעורי עצים, תבלין, צבעים וחומרי כביסה, כל שהוא בפלפלת, בשמים, מתכות ומקק ספרים, חטאת אחת בקופת הרוכלין, ושיעורי זרעים וחגבים.",
+  "topics": [
+   {
+    "term": "טומאת משא",
+    "explanation": "טומאת משא: דבר שמטמא את הנושא אותו אף בלי מגע, כנדה. ר' עקיבא סובר שכך גם עבודה זרה, וחכמים חולקים.",
+    "mishnah": 1,
+    "anchors": [
+     "מטמאה במשא"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:1:2",
+     "quote": "הנושא אותה יכבס בגדיו ואפלו לא נגע בה"
+    }
+   },
+   {
+    "term": "כלאים וערוגה של ששה על ששה טפחים",
+    "explanation": "המשנה אומרת שאפשר לזרוע חמישה זרעונים בערוגה של ששה על ששה טפחים, ארבעה בצדדים ואחד באמצע, בלי איסור כלאים, כי כל זרע יונק ממרחק מוגבל.",
+    "mishnah": 2,
+    "anchors": [
+     "ששה על ששה טפחים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:2:4",
+     "quote": "דשעור יניקת כל זרע טפח ומחצה"
+    }
+   },
+   {
+    "term": "פולטת שכבת זרע ביום השלישי",
+    "explanation": "המשנה עוסקת בטומאת אשה הפולטת שכבת זרע לאחר תשמיש, לפי מספר הימים שעברו. הר\"ב מסביר שביום השלישי השכבת זרע עדיין לא הסריחה וראויה להוליד.",
+    "mishnah": 3,
+    "anchors": [
+     "לפולטת שכבת זרע"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:3:1",
+     "quote": "דיום השלישי אכתי לא מסרחא שכבת זרע, וראויה לקלט ולהיות ולד נוצר ממנה"
+    }
+   },
+   {
+    "term": "לשון של זהורית",
+    "explanation": "פס צמר אדום נקשר בראש השעיר המשתלח ביום הכיפורים. כשהלבין, ידעו שנתכפרו העוונות.",
+    "mishnah": 3,
+    "anchors": [
+     "לשון של זהורית"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:3:4",
+     "quote": "כשהיה דוחה השעיר למטה היה הלשון ההוא מלבין ויודעין שנתכפרו עונותיהם"
+    }
+   },
+   {
+    "term": "אסמכתא וזכר לדבר",
+    "explanation": "המשנה מביאה פסוקים להלכות שרמוזות בתורה בלבד. לגבי סיכה ביום הכיפורים היא אומרת במפורש שאין ראיה אלא זכר.",
+    "mishnah": 4,
+    "anchors": [
+     "אין ראיה לדבר",
+     "זכר לדבר"
+    ],
+    "source": {
+     "name": "הון עשיר",
+     "ref": "Hon Ashir on Mishnah Shabbat 9:4:1",
+     "quote": "המשנה הזאת היא האחרונה שנשנת אגב"
+    }
+   },
+   {
+    "term": "כדי לבשל ביצה קלה",
+    "explanation": "שיעור החיוב בעצים ובתבלין הוא כדי לבשל או לתבל ביצה קלה, והתבלין מצטרפים.",
+    "mishnah": 5,
+    "anchors": [
+     "ביצה קלה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:5:1",
+     "quote": "ביצת תרנגלת שהיא קלה לבשל יותר מכל שאר ביצים"
+    }
+   },
+   {
+    "term": "מקק ספרים",
+    "explanation": "רקב מספרים ומטפחות בלויים חייבים בהוצאה בכל שהוא, כי דבר קדוש נגנז.",
+    "mishnah": 6,
+    "anchors": [
+     "מקק ספרים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:6:6",
+     "quote": "שכל דבר קדוש טעון גניזה"
+    }
+   },
+   {
+    "term": "קופת הרוכלין",
+    "explanation": "המוציא קופת רוכלין עם מינים הרבה חייב חטאת אחת בלבד, כי זו הוצאה אחת.",
+    "mishnah": 7,
+    "anchors": [
+     "אינו חייב אלא חטאת אחת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 9:7:2",
+     "quote": "דכלן חדא הוצאה היא"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "מה עניין טומאת עבודה זרה לפרק של הוצאה בשבת?",
+    "pasuk": {
+     "text": "מנין לעבודה זרה שמטמאה במשא כנדה",
+     "ref": "Mishnah Shabbat 9:1",
+     "label": "משנה שבת ט, א"
+    },
+    "question": "הפרק העוסק בהוצאה בשבת נפתח במקור של רבי עקיבא לטומאת עבודה זרה. מה עניין זה לשבת?",
+    "asked_by": [
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Shabbat 9:1:1-3",
+      "era": "acharon",
+      "quote": "מאי שיאטיה הכא. ומ\"ש הוא ז\"ל דחוק מאד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מפני שהפרק הקודם הזכיר אסמכתא בענין חרס, הוא ממשיך ומביא עוד פסוקים מסוג זה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:1:1",
+        "quote": "אידי דאירי לעיל באסמכתא גבי חרס, נקט נמי להני קראי דאסמכתא"
+       }
+      ]
+     },
+     {
+      "text": "הדבר שייך ממש לענין הפרק שלפניו ושלאחריו, שעוסקים בהוצאה ובשיעוריה.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 9:1:1-3",
+        "quote": "שהוא ממש מענין הפרק שלפניו ואחריו דבהוצאה ושיעוריה עסקינן"
+       }
+      ]
+     },
+     {
+      "text": "המשנה היא רצף של 'מנין', המקובצים לפי הנושא (טומאה וטהרה, היום השלישי, יום הכיפורים).",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 9:1:4",
+        "quote": "ונלע\"ד דמעיקרא תנא מנין לע\"ז מן הטעם שפי' רש\"י ז\"ל או מן הטעם שפי' תוס' ז\"ל"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד המפרשים מבינים את מבנה המשנה.",
+    "mishnah": 1,
+    "anchors": [
+     "מנין לעבודה זרה שמטמאה במשא כנדה"
+    ]
+   },
+   {
+    "title": "מדוע הובא הפסוק 'היו נכונים לשלשת ימים' ולא 'וקדשתם היום ומחר'?",
+    "pasuk": {
+     "text": "היו נכונים לשלשת ימים",
+     "ref": "Mishnah Shabbat 9:3",
+     "label": "משנה שבת ט, ג"
+    },
+    "question": "מדוע המשנה לומדת טומאת פולטת ביום השלישי מ'היו נכונים לשלשת ימים' ולא מ'וקדשתם היום ומחר'?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+      "era": "acharon",
+      "quote": "וא\"ת דטפי ה\"ל למנקט קרא דוקדשתם היום ומחר"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+      "era": "acharon",
+      "quote": "ואם תאמר אם כן טפי הוה ליה למנקט קרא דוקדשתם היום ומחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ר\"י: נוח לו להביא פסוק זה משום שמוכח ממנו שהקפיד על פליטת זרע, שהרי נאמר בו 'אל תגשו אל אשה'.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+        "quote": "ואור\"י דניחא ליה לאתויי היו נכונים לשלשת ימים משום דמוכח דמשום פליטת זרע הקפיד"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: הכתוב הקפיד במתן תורה על טמאי קרי, ולכן הפרישם שלשה ימים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:3:2",
+        "quote": "דהקפיד הכתוב על טמאי קרי במתן תורה, לכך הפרישן שלשה ימים"
+       }
+      ]
+     }
+    ],
+    "why": "מבהיר מה הפסוק מוכיח לגבי היום השלישי.",
+    "mishnah": 3,
+    "anchors": [
+     "היו נכונים לשלשת ימים"
+    ]
+   },
+   {
+    "title": "המשנה אומרת שהפולטת טמאה, אך ההלכה שהיא טהורה",
+    "pasuk": {
+     "text": "מנין לפולטת שכבת זרע ביום השלישי שהיא טמאה",
+     "ref": "Mishnah Shabbat 9:3",
+     "label": "משנה שבת ט, ג"
+    },
+    "question": "המשנה פוסקת שהפולטת שכבת זרע ביום השלישי טמאה, אך ההלכה שהיא טהורה. כיצד המפרשים מתמודדים עם כך?",
+    "asked_by": [
+     {
+      "name": "ברטנורא",
+      "ref": "Bartenura on Mishnah Shabbat 9:3:2",
+      "era": "rishon",
+      "quote": "ופסק ההלכה שהפולטת ביום השלישי טהורה, ומתניתין משבשתא היא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: המשנה משובשת וצריך לגרוס 'שהיא טהורה'.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:3:2",
+        "quote": "ומתניתין משבשתא היא, ותני מנין לפולטת שכבת זרע ביום השלישי שהיא טהורה"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב: אין המשנה משובשת, אלא היא כדעת רבנן החולקים על ר' אלעזר בן עזריה (ראו מקואות פרק ח).",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:1",
+        "quote": "ומה שהגהתי בדברי הר\"ב אלא רבנן דראב\"ע היא כו'. משנה שלמה היא פ\"ח דמקואות"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: אף הוא מתקן כך – המשנה כדעת רבנן שסוברים שהפולטת טמאה, ואין הלכה כמותם.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 9:3:2",
+        "quote": "מתני' רבנן היא דס\"ל הפולטת ביום השלישי טמאה ולית הלכתא כותייהו"
+       }
+      ]
+     }
+    ],
+    "why": "נוגע לשאלה אם לשון המשנה משקפת את ההלכה.",
+    "mishnah": 3,
+    "anchors": [
+     "מנין לפולטת שכבת זרע ביום השלישי שהיא טמאה"
+    ]
+   },
+   {
+    "title": "האם היום השלישי הוא באמת המסוכן ביותר למהול?",
+    "pasuk": {
+     "text": "שמרחיצין את המילה ביום השלישי שחל להיות בשבת",
+     "ref": "Mishnah Shabbat 9:3",
+     "label": "משנה שבת ט, ג"
+    },
+    "question": "המשנה לומדת סכנה ביום השלישי מהפסוק 'ביום השלישי בהיותם כואבים'. האם משמע שהיום השלישי מסוכן יותר מהשני?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:3:3",
+      "era": "acharon",
+      "quote": "וא\"ת והא כתיב (בראשית ל\"ד) ביום השלישי בהיותם כואבים אלמא טפי מסתכן בג' מבשני"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:3:2",
+      "era": "acharon",
+      "quote": "ואם תאמר והא כתיב ביום השלישי בהיותם כאבים, אלמא טפי מסתכן בשלישי מבשני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הר\"ן: אף שסכנת יום שני גדולה, ביום השלישי היו חלושים ביותר ולא יכלו לברוח ולהילחם.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:3:2",
+        "quote": "אף על פי שסכנת יום שני גדולה משלישי, אפלו הכי ביום השלישי היו חלושים ביותר"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: אפילו ביום השלישי מסוכן, וכל שכן ביום הראשון והשני.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:3:3",
+        "quote": "דאף ביום שלישי מסכן הוא, וכל שכן ראשון ושני"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ם: היום השלישי קשה למהול, כי הלחות יורדות ונעשית מהן חבורה והמכאובים מתרבים.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 9:3:1",
+        "quote": "כי היום השלישי קשה למהול כי הלחות ניגרות ויורדות ומתהוה מהם חבורה"
+       }
+      ]
+     }
+    ],
+    "why": "קובע כיצד לקרוא את הראיה מפרשת שכם.",
+    "mishnah": 3,
+    "anchors": [
+     "שמרחיצין את המילה ביום השלישי שחל להיות בשבת"
+    ]
+   },
+   {
+    "title": "האם 'זכר לדבר' הוא ראיה, ומה דין סיכה ביום הכיפורים?",
+    "pasuk": {
+     "text": "אף על פי שאין ראיה לדבר זכר לדבר",
+     "ref": "Mishnah Shabbat 9:4",
+     "label": "משנה שבת ט, ד"
+    },
+    "question": "המשנה אומרת בעצמה 'אין ראיה לדבר, זכר לדבר'. האם שאר הלימודים במשנה הם ראיות גמורות, והאם סיכה חייבת כמו שתיה?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 9:1:4",
+      "era": "acharon",
+      "quote": "וצ\"ע אי כולהו הוי ראיה גמורה מדלא תני אע\"פ שאין ראיה לדבר רק בהני תרתי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר: המשנה אומרת זאת במפורש כאן כדי לגלות שכל הלימודים הקודמים אינם ראיה גמורה אלא זכר.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 9:4:1",
+        "quote": "לגלות אכולהו דלעיל שנשנו אגב שאין הראיות שבהם ראיה גמורה אלא זכר"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא: 'כשתיה' אינו כשתיה ממש לחיוב כרת, אלא שהיא אסורה.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:4:1",
+        "quote": "לא כשתיה ממש לחיובי עלה כרת, אלא שהיא אסורה"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ם: חייב עליה מלקות, לא כרת.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 9:4:1",
+        "quote": "ויתחייב עליה מלקות"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כמה משקל נותנים המפרשים לרמזים המקראיים שבמשנה.",
+    "mishnah": 4,
+    "anchors": [
+     "אף על פי שאין ראיה לדבר זכר לדבר"
+    ]
+   },
+   {
+    "title": "האם 'תבלין' כולל שום ובצל?",
+    "pasuk": {
+     "text": "תבלין כדי לתבל ביצה קלה ומצטרפין זה עם זה",
+     "ref": "Mishnah Shabbat 9:5",
+     "label": "משנה שבת ט, ה"
+    },
+    "question": "הרמב\"ם מגביל 'תבלין' לבשמים כפלפל וזנגביל, ואילו במסכת ערלה נכלל אפילו שום. מה הדין כאן?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:5:2",
+      "era": "acharon",
+      "quote": "ותמיהני דבפ\"ב דערלה משנה ט\"ו מפרש תבלין כל דבר שמתבלין בו ואפילו שום"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 9:5:2",
+      "era": "acharon",
+      "quote": "מפרש תבלין כל דבר שמתבלין בו ואפלו שום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ם: תבלין הם פלפלין, זנגביל וכדומה, והם מצטרפים כי פעולתם אחת.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 9:5:1",
+        "quote": "תבלין בשמים כמו הפלפלין והזנגביל ובלנגאן וקדה ודומיהן וכולן מצטרפין זה עם זה לפי שפעולתן אחת"
+       }
+      ]
+     },
+     {
+      "text": "התוספות (שבת קמא) כפי שהובאו בתוספות יום טוב: תבלין הם ירקות כעין כמון, אך שומים ובצלים אינם בכלל.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:5:2",
+        "quote": "שכתבו דאין נראה שיהא בכלל תבלין אלא ירקות כעין כמון אבל שומין ובצלים אינם בכלל תבלין"
+       }
+      ]
+     }
+    ],
+    "why": "מגדיר אילו תבלינים מצטרפים לשיעור.",
+    "mishnah": 5,
+    "anchors": [
+     "תבלין כדי לתבל ביצה קלה ומצטרפין זה עם זה"
+    ]
+   },
+   {
+    "title": "מדוע שיעור פלפלת 'כל שהוא' ואילו התבלין שבמשנה הקודמת בכדי לתבל ביצה?",
+    "pasuk": {
+     "text": "פלפלת כל שהיא",
+     "ref": "Mishnah Shabbat 9:6",
+     "label": "משנה שבת ט, ו"
+    },
+    "question": "אם פלפל הוא בכלל התבלין שבמשנה הקודמת (שיעורם כדי לתבל ביצה), מדוע כאן שיעור פלפלת 'כל שהוא'?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:1",
+      "era": "acharon",
+      "quote": "דא\"כ תקשה רישא דפלפל שלנו בכלל תבלין דרישא והיאך נתן התנא שיעור אחר לפלפל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא: פלפלת משמשת לריח הפה, ואינה פלפל המצוי בינינו.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:6:1",
+        "quote": "דחזיא לריח הפה, ואין זה פלפל המצוי בינינו"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב: אף אם זהו פלפל רגיל, כשיש לו שימוש רפואי שכיח הולכים אחר השיעור הקטן, כפי שפירש הר\"ב בדבש.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:1",
+        "quote": "פירש הר\"ב במשנה א' בדבש דרפואתו שכיחא והוא משהו אזלינן בתר שיעורא זוטרא לחומרא"
+       }
+      ]
+     }
+    ],
+    "why": "מגדיר איזה שיעור חל על תבלין שיש לו כמה שימושים.",
+    "mishnah": 6,
+    "anchors": [
+     "פלפלת כל שהיא"
+    ]
+   },
+   {
+    "title": "מדוע רבי יהודה מחייב במשמשי עבודה זרה, ות\"ק אינו מחייב?",
+    "pasuk": {
+     "text": "אף המוציא ממשמשי עבודה זרה כל שהוא",
+     "ref": "Mishnah Shabbat 9:6",
+     "label": "משנה שבת ט, ו"
+    },
+    "question": "ר' יהודה אומר שהמוציא ממשמשי עבודה זרה כל שהוא חייב. מה יסוד המחלוקת?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:3",
+      "era": "acharon",
+      "quote": "ולכאורה היה נראה לומר דת\"ק טעמיה משום דהוה מלאכה שאינה צריכה לגופה"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 9:6:2",
+      "era": "acharon",
+      "quote": "ולכאורה היה נ\"ל דת\"ק טעמיה משום דהוה מלאכה שאצל\"ג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב: אלא שהתנא קמא סובר שאין זה ראוי להצניע, שאין בו צורך לאדם.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 9:6:3",
+        "quote": "אלא טעמא דתנא קמא שסובר דאין כשר להצניע שאין צורך לאדם בו"
+       }
+      ]
+     },
+     {
+      "text": "ברטנורא בדעת ר' יהודה: הפסוק חשב את איסורו, ותיקון גדול הוא עושה כשמוציא עבודה זרה מביתו.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 9:6:7",
+        "quote": "אלמא אחשביה קרא לאסוריה. ותקון גדול הוא עושה כשמוציא עבודה זרה מביתו"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ם: מאחר שחוששים אף למעט ממנו וראוי להסירו, הוא חשוב; ואין הלכה כר' יהודה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 9:6:1",
+        "quote": "מאחר שהמעט ממשמשי ע\"ז חוששין לו וראוי להסירו הרי הוא חייב כשהוציא מהם כל שהוא לפי שהוא חשוב"
+       }
+      ]
+     }
+    ],
+    "why": "מראה מתי הוצאה לשם הסרה נחשבת מלאכה חשובה.",
+    "mishnah": 6,
+    "anchors": [
+     "אף המוציא ממשמשי עבודה זרה כל שהוא"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "לחם שמים",
+   "ברטנורא",
+   "מלאכת שלמה",
+   "תוספות יום טוב",
+   "עיקר תוספות יום טוב",
+   "רמב\"ם",
+   "הון עשיר",
+   "רש\"ש"
+  ]
+ }
 }
