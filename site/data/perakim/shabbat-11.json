@@ -1,31 +1,1138 @@
 {
+ "date": "2027-01-01",
+ "hebrew_date": {
+  "hebrew": "כ״ב בְּטֵבֵת תשפ״ז",
+  "english": "22 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 11,
  "ref": "Mishnah Shabbat 11",
  "mishnayot": [
   {
-   "he": "הַזּוֹרֵק מֵרְשׁוּת הַיָּחִיד לִרְשׁוּת הָרַבִּים, מֵרְשׁוּת הָרַבִּים לִרְשׁוּת הַיָּחִיד, חַיָּב. מֵרְשׁוּת הַיָּחִיד לִרְשׁוּת הַיָּחִיד וּרְשׁוּת הָרַבִּים בָּאֶמְצַע, רַבִּי עֲקִיבָא מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין: \n",
+   "he": "הַזּוֹרֵק מֵרְשׁוּת הַיָּחִיד לִרְשׁוּת הָרַבִּים, מֵרְשׁוּת הָרַבִּים לִרְשׁוּת הַיָּחִיד — חַיָּב. מֵרְשׁוּת הַיָּחִיד לִרְשׁוּת הַיָּחִיד וּרְשׁוּת הָרַבִּים בָּאֶמְצַע — רַבִּי עֲקִיבָא מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין.",
    "en": "<b>One who throws</b> an object on Shabbat <b>from the private domain to the public domain</b> or <b>from the public domain to the private domain is liable.</b> However, one who throws an object <b>from the private domain to the</b> other <b>private domain, and</b> the object passes through <b>the public domain between</b> the two, <b>Rabbi Akiva deems him liable</b> for carrying into the public domain, <b>and the Rabbis deem</b> him <b>exempt.</b>"
   },
   {
-   "he": "כֵּיצַד. שְׁתֵּי גְזֻזְטְרָאוֹת זוֹ כְנֶגֶד זוֹ בִרְשׁוּת הָרַבִּים, הַמּוֹשִׁיט וְהַזּוֹרֵק מִזּוֹ לָזוֹ, פָּטוּר. הָיוּ שְׁתֵּיהֶן בִּדְיוֹטָא אַחַת, הַמּוֹשִׁיט חַיָּב, וְהַזּוֹרֵק פָּטוּר, שֶׁכָּךְ הָיְתָה עֲבוֹדַת הַלְוִיִּם, שְׁתֵּי עֲגָלוֹת זוֹ אַחַר זוֹ בִּרְשׁוּת הָרַבִּים, מוֹשִׁיטִין הַקְּרָשִׁים מִזּוֹ לָזוֹ, אֲבָל לֹא זוֹרְקִין. חֻלְיַת הַבּוֹר וְהַסֶּלַע שֶׁהֵן גְּבוֹהִין עֲשָׂרָה וְרָחְבָּן אַרְבָּעָה, הַנּוֹטֵל מֵהֶן וְהַנּוֹתֵן עַל גַּבָּן, חַיָּב, פָּחוֹת מִכֵּן, פָּטוּר: \n",
+   "he": "כֵּיצַד? שְׁתֵּי גְזֻזְטְרָאוֹת זוֹ כְּנֶגֶד זוֹ בִּרְשׁוּת הָרַבִּים, הַמּוֹשִׁיט וְהַזּוֹרֵק מִזּוֹ לָזוֹ — פָּטוּר. הָיוּ שְׁתֵּיהֶן בִּדְיוּטָא אַחַת, הַמּוֹשִׁיט — חַיָּב, וְהַזּוֹרֵק — פָּטוּר, שֶׁכָּךְ הָיְתָה עֲבוֹדַת הַלְוִיִּם: שְׁתֵּי עֲגָלוֹת זוֹ אַחַר זוֹ בִּרְשׁוּת הָרַבִּים, מוֹשִׁיטִין הַקְּרָשִׁים מִזּוֹ לָזוֹ, אֲבָל לֹא זוֹרְקִין. חֻלְיַת הַבּוֹר וְהַסֶּלַע שֶׁהֵן גְּבוֹהִין עֲשָׂרָה וְרָחְבָּן אַרְבָּעָה, הַנּוֹטֵל מֵהֶן וְהַנּוֹתֵן עַל גַּבָּן — חַיָּב. פָּחוֹת מִכֵּן — פָּטוּר.",
    "en": "<b>How so?</b> If there are <b>two balconies</b> [<b><i>gezuztra’ot</i></b>] that are private domains <b>opposite each other on</b> either side of <b>the public domain, one who passes or throws</b> an object <b>from</b> the one on <b>this</b> side <b>to the</b> one on <b>that</b> side <b>is exempt.</b> However, if the balconies <b>were on the same level</b> on the same side of the public thoroughfare, and the public domain separated the two, <b>one who passes</b> from one to the other <b>is liable, and one who throws is exempt, as that</b> method, passing, <b>was the service of the Levites</b> who carried the beams of the Tabernacle. In the Tabernacle, <b>two wagons</b> along the same level stood <b>behind one another in the public domain,</b> and the Levites <b>passed the beams from one</b> wagon <b>to the other</b> through the public domain on the same side of a thoroughfare. <b>But they did not throw</b> from one wagon to another because the beams were heavy. Passing, which was performed in the Tabernacle, is prohibited. Throwing, which was not performed in the Tabernacle, is not prohibited. With regard to <b>the bank</b> surrounding <b>a pit and the boulder that are ten</b> handbreadths <b>high and four</b> handbreadths <b>wide, one who takes</b> an object from <b>them</b> to the public domain <b>and</b> similarly <b>one who places</b> an object from the public domain <b>atop them is liable</b> for carrying from one domain to another. If the height or width of the pit or the boulder is <b>less than that</b> height, ten handbreadths, <b>one is exempt</b> because the legal status of those protrusions is not distinct from that of the surrounding public domain."
   },
   {
-   "he": "הַזּוֹרֵק אַרְבַּע אַמּוֹת בַּכֹּתֶל, לְמַעְלָה מֵעֲשָׂרָה טְפָחִים, כְּזוֹרֵק בָּאֲוִיר, לְמַטָּה מֵעֲשָׂרָה טְפָחִים, כְּזוֹרֵק בָּאָרֶץ. הַזּוֹרֵק בָּאָרֶץ אַרְבַּע אַמּוֹת, חַיָּב. זָרַק לְתוֹךְ אַרְבַּע אַמּוֹת וְנִתְגַּלְגֵּל חוּץ לְאַרְבַּע אַמּוֹת, פָּטוּר. חוּץ לְאַרְבַּע אַמּוֹת, וְנִתְגַּלְגֵּל לְתוֹךְ אַרְבַּע אַמּוֹת, חַיָּב: \n",
+   "he": "הַזּוֹרֵק אַרְבַּע אַמּוֹת בַּכֹּתֶל, לְמַעְלָה מֵעֲשָׂרָה טְפָחִים — כְּזוֹרֵק בָּאֲוִיר, לְמַטָּה מֵעֲשָׂרָה טְפָחִים — כְּזוֹרֵק בָּאָרֶץ. הַזּוֹרֵק בָּאָרֶץ אַרְבַּע אַמּוֹת — חַיָּב. זָרַק לְתוֹךְ אַרְבַּע אַמּוֹת וְנִתְגַּלְגַּל חוּץ לְאַרְבַּע אַמּוֹת — פָּטוּר; חוּץ לְאַרְבַּע אַמּוֹת וְנִתְגַּלְגַּל לְתוֹךְ אַרְבַּע אַמּוֹת — חַיָּב.",
    "en": "With regard to <b>one who throws</b> an object <b>four cubits</b> in the public domain, if the object hits <b>the wall above ten handbreadths</b> from the ground, which is an exempt domain, it is <b>as if one threw it in the air,</b> and he is exempt. If it hits the wall <b>below ten handbreadths</b> from the ground, it is <b>as if he threw it</b> and it landed <b>on the ground, and one who throws</b> an object <b>four cubits</b> and it lands <b>on the ground is liable.</b> If <b>one threw</b> an object in the public domain, intending for it to land <b>within four cubits,</b> meaning that he had no intention of violating the Torah prohibition of carrying, <b>and</b> the object <b>rolled</b> and went <b>beyond four cubits, he is exempt.</b> However, if one threw an object with the intention of it landing <b>beyond four cubits, and</b> the object <b>rolled</b> back <b>within four cubits, he is liable</b> from when he originally threw the object."
   },
   {
-   "he": "הַזּוֹרֵק בַּיָּם אַרְבַּע אַמּוֹת, פָּטוּר. אִם הָיָה רְקָק מַיִם וּרְשׁוּת הָרַבִּים מְהַלֶּכֶת בּוֹ, הַזּוֹרֵק לְתוֹכוֹ אַרְבַּע אַמּוֹת, חַיָּב. וְכַמָּה הוּא רְקָק מַיִם, פָּחוֹת מֵעֲשָׂרָה טְפָחִים. רְקָק מַיִם וּרְשׁוּת הָרַבִּים מְהַלֶּכֶת בּוֹ, הַזּוֹרֵק בְּתוֹכוֹ אַרְבַּע אַמּוֹת, חַיָּב: \n",
+   "he": "הַזּוֹרֵק בַּיָּם אַרְבַּע אַמּוֹת — פָּטוּר. אִם הָיָה רְקַק מַיִם וּרְשׁוּת הָרַבִּים מְהַלֶּכֶת בּוֹ, הַזּוֹרֵק לְתוֹכוֹ אַרְבַּע אַמּוֹת — חַיָּב. וְכַמָּה הוּא רְקַק מַיִם? פָּחוֹת מֵעֲשָׂרָה טְפָחִים. רְקַק מַיִם וּרְשׁוּת הָרַבִּים מְהַלֶּכֶת בּוֹ, הַזּוֹרֵק בְּתוֹכוֹ אַרְבַּע אַמּוֹת — חַיָּב.",
    "en": "<b>One who throws</b> an object <b>four cubits into the sea is exempt. If there was a swamp and the public domain passes through it, one who throws</b> an object <b>four cubits into it is liable</b> like one who carried four cubits in the public domain. <b>And how</b> deep <b>is</b> this <b>swamp?</b> It is <b>less than ten handbreadths</b> deep. In the case of <b>a swamp that the public domain passes through, one who throws</b> an object <b>four cubits into</b> the swamp <b>is liable.</b>"
   },
   {
-   "he": "הַזּוֹרֵק מִן הַיָּם לַיַּבָּשָׁה וּמִן הַיַּבָּשָׁה לַיָּם, וּמִן הַיָּם לַסְּפִינָה וּמִן הַסְּפִינָה לַיָּם, וּמִן הַסְּפִינָה לַחֲבֶרְתָּהּ, פָּטוּר. סְפִינוֹת קְשׁוּרוֹת זוֹ בָזוֹ, מְטַלְטְלִין מִזּוֹ לָזוֹ. אִם אֵינָן קְשׁוּרוֹת, אַף עַל פִּי שֶׁמֻּקָּפוֹת, אֵין מְטַלְטְלִין מִזּוֹ לָזוֹ: \n",
+   "he": "הַזּוֹרֵק מִן הַיָּם לַיַּבָּשָׁה וּמִן הַיַּבָּשָׁה לַיָּם, וּמִן הַיָּם לַסְּפִינָה וּמִן הַסְּפִינָה לַיָּם, וּמִן הַסְּפִינָה לַחֲבֶרְתָּהּ — פָּטוּר. סְפִינוֹת קְשׁוּרוֹת זוֹ בָּזוֹ — מְטַלְטְלִין מִזּוֹ לָזוֹ. אִם אֵינָן קְשׁוּרוֹת, אַף עַל פִּי שֶׁמֻּקָּפוֹת — אֵין מְטַלְטְלִין מִזּוֹ לָזוֹ.",
    "en": "<b>One who throws</b> an object <b>from the sea to dry land, or from dry land to the sea, or from the sea onto a boat, or from a boat into the sea, or from one boat to another is exempt</b> because the sea has the legal status of a <i>karmelit</i>. If <b>boats</b> are <b>tied together, one may carry</b> an object <b>from one to the other</b> on Shabbat. However, <b>if they are not tied, even though they are adjacent, one may not carry from one to the other.</b>"
   },
   {
-   "he": "הַזּוֹרֵק וְנִזְכַּר לְאַחַר שֶׁיָּצְתָה מִיָּדוֹ, קְלָטָהּ אַחֵר, קְלָטָהּ כֶּלֶב, אוֹ שֶׁנִּשְׂרְפָה, פָּטוּר. זָרַק לַעֲשׂוֹת חַבּוּרָה, בֵּין בְּאָדָם בֵּין בִּבְהֵמָה, וְנִזְכַּר עַד שֶׁלֹּא נַעֲשָׂה חַבּוּרָה, פָּטוּר. זֶה הַכְּלָל, כָּל חַיָּבֵי חַטָּאוֹת אֵינָן חַיָּבִין עַד שֶׁתְּהֵא תְחִלָּתָן וְסוֹפָן שְׁגָגָה. תְּחִלָּתָן שְׁגָגָה וְסוֹפָן זָדוֹן, תְּחִלָּתָן זָדוֹן וְסוֹפָן שְׁגָגָה, פְּטוּרִין, עַד שֶׁתְּהֵא תְחִלָּתָן וְסוֹפָן שְׁגָגָה: \n",
+   "he": "הַזּוֹרֵק וְנִזְכַּר לְאַחַר שֶׁיָּצְתָה מִיָּדוֹ, קְלָטָהּ אַחֵר, קְלָטָהּ כֶּלֶב, אוֹ שֶׁנִּשְׂרְפָה — פָּטוּר. זָרַק לַעֲשׂוֹת חַבּוּרָה, בֵּין בָּאָדָם וּבֵין בַּבְּהֵמָה, וְנִזְכַּר עַד שֶׁלֹּא נַעֲשֵׂית חַבּוּרָה — פָּטוּר. זֶה הַכְּלָל: כָּל חַיָּבֵי חַטָּאוֹת אֵינָן חַיָּבִין עַד שֶׁתְּהֵא תְּחִלָּתָן וְסוֹפָן שְׁגָגָה. תְּחִלָּתָן שְׁגָגָה וְסוֹפָן זָדוֹן, תְּחִלָּתָן זָדוֹן וְסוֹפָן שְׁגָגָה — פְּטוּרִין, עַד שֶׁתְּהֵא תְּחִלָּתָן וְסוֹפָן שְׁגָגָה.",
    "en": "<b>One who</b> unwittingly <b>throws</b> an object from one domain to another or one who throws an object four cubits within the public domain, <b>and after</b> the object <b>left his hand he remembered</b> that he is in violation of a prohibition, if <b>another caught it,</b> or if <b>a dog caught it, or if it was burned, he is exempt.</b> Similarly, if <b>one threw</b> a rock on Shabbat <b>to inflict a wound on a person or on an animal,</b> for which one is liable to bring a sin-offering, <b>and he remembered</b> that he was in violation of a prohibition <b>before</b> the <b>wound was inflicted, he is exempt. This is the principle: All</b> who are <b>liable</b> to bring <b>sin-offerings are only liable if the beginning</b> of their action <b>and the conclusion</b> of their action <b>are unwitting.</b> However, if <b>the beginning</b> of one’s action was <b>unwitting and the conclusion</b> was <b>intentional,</b> as he became aware that he was in violation of a prohibition, or if <b>the beginning</b> of one’s action was <b>intentional and the conclusion</b> was <b>unwitting,</b> the individuals in both of these cases <b>are exempt until</b> both <b>the beginning and the conclusion are unwitting.</b>"
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 teaches that throwing between a private and a public domain is liable, but throwing from one private domain to another across a public one is disputed: Rabbi Akiva obligates and the Chachamim exempt. \nMishnah 2 gives the case of two balconies, where passing is liable and throwing exempt, as in the service of the Levites, and says that the rim of a pit or a rock of ten high and four wide counts as a domain.\nMishnah 3 deals with throwing four cubits at a wall, above or below ten tefachim, and with an object that rolls into or out of four cubits.\nMishnah 4 exempts throwing into the sea but obligates throwing into a shallow pool the public walks through.\nMishnah 5 exempts throwing between the sea, land and boats, and permits carrying between tied boats.\nMishnah 6 exempts one who threw and remembered, and closes with the rule that a chatat requires the beginning and end to be unwitting.",
+  "topics": [
+   {
+    "term": "Reshut hayachid and reshut harabim",
+    "explanation": "The Mishnah's very first case depends on two domains. Bartenura defines reshut harabim as markets, streets and the open roads that lead through to them, and reshut hayachid as an enclosed place of the proper size. Carrying from one to the other is the basic liability the perek builds on.",
+    "mishnah": 1,
+    "anchors": [
+     "מרשות היחיד לרשות הרבים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 11:1:1",
+     "quote": "ורשות הרבים הוא כגון השווקים והרחובות"
+    }
+   },
+   {
+    "term": "Karmelit and the sea",
+    "explanation": "A karmelit is a domain that is neither a reshut hayachid nor a reshut harabim. Bartenura explains the name by comparison to an almanah, who is neither a betulah nor married. The Mishnah treats the sea this way: throwing four cubits into it is exempt.",
+    "mishnah": 4,
+    "anchors": [
+     "הזורק בים ארבע אמות"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 11:1:1",
+     "quote": "ופירוש כרמלית כארמלית כלומר כמו אלמנה שאינה בתולה ולא נשואה לבעל"
+    }
+   },
+   {
+    "term": "Airspace above ten tefachim, and 'caught in the air'",
+    "explanation": "The dispute of Rabbi Akiva and the Chachamim turns on the space above a public domain. The Rambam explains that the public domain reaches up to ten tefachim and above ten is a place of exemption. Rabbi Akiva holds that an object passing through the airspace within ten tefachim counts as if it rested there, while the Chachamim do not.",
+    "mishnah": 1,
+    "anchors": [
+     "רבי עקיבא מחייב"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 11:1:1",
+     "quote": "דע כי רשות הרבים מגיע עד עשרה טפחים ולמעלה מעשרה טפחים ברשות הרבים הוא מקום פטור"
+    }
+   },
+   {
+    "term": "Gezuztra (a projecting balcony)",
+    "explanation": "A gezuztra is a wooden structure that juts out of the wall of an upper room over the public domain, and which the Rambam treats as a full private domain. Two of them opposite each other across a street are the Mishnah's example of a private domain on each side of a public one.",
+    "mishnah": 2,
+    "anchors": [
+     "שתי גזוזטראות זו כנגד זו"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 11:2:1",
+     "quote": "גזוזטראות כצוצריות והוא בנין מעצים יוצא מן הכותל ולחוץ בעליות על רשות הרבים"
+    }
+   },
+   {
+    "term": "Chulyat habor (the rim of earth around a pit)",
+    "explanation": "Earth dug out of a pit was customarily piled around its mouth like a wall. Bartenura says the Mishnah teaches that the pit and its rim combine to make up the ten tefachim, which decides whether the rim counts as a private domain.",
+    "mishnah": 2,
+    "anchors": [
+     "חלית הבור"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 11:2:7",
+     "quote": "עפר שמוציאין מחפירת הבור רגילין ליתן סביבות פי הבור כמין חומה להקף"
+    }
+   },
+   {
+    "term": "Rekak mayim (shallow water in a public way)",
+    "explanation": "A rekak is a shallow, muddy pool. When the public walks through it, it remains part of the public domain for throwing, as long as it is less than ten tefachim deep. The Mishnah states this twice, and the mefarshim ask why.",
+    "mishnah": 4,
+    "anchors": [
+     "רקק מים"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 11:4:2",
+     "quote": "שאינם גבוהים מן הארץ ויש בהם רפש וטיט נקראים רקק"
+    }
+   },
+   {
+    "term": "Boats tied together",
+    "explanation": "The Mishnah lets one carry from one boat to another when they are tied. Bartenura says that if they belong to two people they carry by means of an eruv, since the boats are like two courtyards.",
+    "mishnah": 5,
+    "anchors": [
+     "ספינות קשורות זו בזו"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 11:5:3",
+     "quote": "אם הן של שני בני אדם מטלטלים על ידי ערוב דהוו להו כשתי חצרות"
+    }
+   },
+   {
+    "term": "'Beginning and end by mistake'",
+    "explanation": "The closing rule of the perek: a chatat is owed only if the act began and ended unwittingly. Bartenura adds that the rule also comes to include carrying an object from place to place: if the person realized it was Shabbat before setting the object down, he is exempt.",
+    "mishnah": 6,
+    "anchors": [
+     "תחלתן וסופן שגגה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 11:6:2",
+     "quote": "לאתויי נמי מעביר חפץ ממקום למקום"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Where do Rabbi Akiva and the Chachamim disagree?",
+    "pasuk": {
+     "text": "רבי עקיבא מחייב וחכמים פוטרין",
+     "ref": "Mishnah Shabbat 11:1",
+     "label": "Mishnah Shabbat 11:1"
+    },
+    "question": "Rabbi Akiva holds a thrower liable when the object passes through the public domain on its way between two private ones, and the Chachamim exempt. At what height, and why, is the dispute?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:1:5",
+      "era": "acharon",
+      "quote": "בגמ' איכא פלוגתא על האי פלוגתא דר' עקיבא ורבנן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam: the public domain reaches up to ten tefachim, and Rabbi Akiva holds that an object passing through that airspace counts as resting. Above ten, even Rabbi Akiva exempts.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 11:1:1",
+        "quote": "אם עבר אותו החפץ שזרק על אויר רשות הרבים בתוך עשרה שהוא כאילו נח"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: Rabbi Akiva holds that passing through the airspace within ten tefachim is as if it rested, while the Chachamim do not treat a caught object as having been set down.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:1:2",
+        "quote": "דסבירא ליה מכי עבר החפץ באויר רשות הרבים בתוך עשרה הרי הוא כאלו נח"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh: there are two views in the Gemara on where they argue, below ten (caught in the air counts as rested), or above ten (whether throwing is learned from passing).",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:1:5",
+        "quote": "איכא מאן דסבר דבלמעלה מעשרה פליגי ובהא פליגי דמ\"ס ילפינן זורק ממושיט ומ\"ס לא ילפינן זורק ממושיט"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes where a public domain ends and whether an object in flight counts as having landed.",
+    "mishnah": 1,
+    "anchors": [
+     "רבי עקיבא מחייב וחכמים פוטרין"
+    ]
+   },
+   {
+    "title": "Why does the Mishnah say 'How so?' about the balconies?",
+    "pasuk": {
+     "text": "שתי גזוזטראות זו כנגד זו ברשות הרבים",
+     "ref": "Mishnah Shabbat 11:2",
+     "label": "Mishnah Shabbat 11:2"
+    },
+    "question": "If Mishnah 1 is about an object passing above ten tefachim, where everyone agrees it is exempt, what does 'How so?' explain, and why does Bartenura have the Chachamim say it?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:2:1",
+      "era": "acharon",
+      "quote": "וקשיא להר\"ב שפי' במתני' דלעיל דבלמעלה מי' ד\"ה דפטור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura reads 'How so?' as the Chachamim speaking.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:2:1",
+        "quote": "רבנן קאמרי ליה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov records, from the Yerushalmi, that the Amora who places the dispute above ten says 'How so?' and the one who places it below ten does not.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:2:1",
+        "quote": "ההוא אמורא דמוקי פלוגתא למעלה מי' תני כיצד וההוא דמוקי לה למטה מי' לא תני כיצד"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the mefarshim read the structure of Mishnah 1 and 2 together.",
+    "mishnah": 2,
+    "anchors": [
+     "שתי גזוזטראות זו כנגד זו ברשות הרבים"
+    ]
+   },
+   {
+    "title": "Why is passing liable but throwing exempt?",
+    "pasuk": {
+     "text": "שכך היתה עבודת הלוים",
+     "ref": "Mishnah Shabbat 11:2",
+     "label": "Mishnah Shabbat 11:2"
+    },
+    "question": "Since the same two balconies are at issue, why does the Mishnah make the one who passes liable and the one who throws exempt, and why did the Levites not throw the beams?",
+    "asked_by": [
+     {
+      "name": "Rambam",
+      "ref": "Rambam on Mishnah Shabbat 11:2:1",
+      "era": "rishon",
+      "quote": "והדין היה כמו כן במושיט לולי שהיא עבודה נשתמשו בה במשכן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: there was no throwing from one private domain to another across a public domain in the Mishkan, and passing is liable even above ten since a parallel was found there.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:2:4",
+        "quote": "ולא מצינו זריקה מרשות היחיד לרשות היחיד דרך רשות הרבים במשכן"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the beams were not thrown because of their weight.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:2:6",
+        "quote": "שאין הקרשים נזרקין מפני כבדן"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Yerushalmi: Bar Kappara says so that the holy beams would not be treated with disrespect.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:2:4",
+        "quote": "תני בר קפרא שלא לנהוג בקדשים בזיון"
+       }
+      ]
+     },
+     {
+      "text": "Ikar Tosafot Yom Tov: carrying out is a lesser melachah, so a passing that was done in the Mishkan had to be found.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 11:2:2",
+        "quote": "והוצאה מלאכה גרועה היא … ולפיכך הוצרך למצוא הושטה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the melachot of Shabbat are learned from the Mishkan, not from logic alone.",
+    "mishnah": 2,
+    "anchors": [
+     "שכך היתה עבודת הלוים"
+    ]
+   },
+   {
+    "title": "Why is he exempt if it rolled beyond four cubits?",
+    "pasuk": {
+     "text": "זרק לתוך ארבע אמות ונתגלגל חוץ לארבע אמות",
+     "ref": "Mishnah Shabbat 11:3",
+     "label": "Mishnah Shabbat 11:3"
+    },
+    "question": "Why is one who throws within four cubits, and the object rolls beyond, exempt, while the reverse case is liable? Is the reason his intent, or that it first rested within the four cubits?",
+    "asked_by": [
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 11:3:2",
+      "era": "acharon",
+      "quote": "ועוד דמשמע דאיירי דומיא דסיפא בנח ע\"ג משהו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam: it is clear, since he did not intend a forbidden throw.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 11:3:1",
+        "quote": "מבואר ביותר לפי שהוא לא נתכוון לזריקה של איסור"
+       }
+      ]
+     },
+     {
+      "text": "Bartenura: the same, he did not intend a liable throw.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:3:3",
+        "quote": "שהרי לא נתכוין לזריקה של חיוב"
+       }
+      ]
+     },
+     {
+      "text": "The Rashash, citing Tosafot: the reason for the exemption is that it rested within the four cubits at first, and he adds how this fits the Gemara's cases.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 11:3:2",
+        "quote": "מדברי התוס' בד\"ה והא וד\"ה אחזתו בסופו מוכח דטעמא דפטורא היא משום דנח מעיקרא בתוך הד\"א"
+       }
+      ]
+     }
+    ],
+    "why": "The reason decides how the Mishnah is read against the Gemara's cases.",
+    "mishnah": 3,
+    "anchors": [
+     "זרק לתוך ארבע אמות ונתגלגל חוץ לארבע אמות"
+    ]
+   },
+   {
+    "title": "Why is a charitz a karmelit, but a shallow pool a public domain?",
+    "pasuk": {
+     "text": "פחות מעשרה טפחים",
+     "ref": "Mishnah Shabbat 11:4",
+     "label": "Mishnah Shabbat 11:4"
+    },
+    "question": "Bartenura wrote in Mishnah 1 that a ditch of four by four and under ten tefachim is a karmelit, yet here a muddy pool of under ten tefachim is a public domain. Why the difference?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:4:3",
+      "era": "acharon",
+      "quote": "וצריך לי עיון דבמשנה א' כתב הר\"ב דחריץ שיש בו ארבע על ארבע פחות מי' שהוא כרמלית"
+     },
+     {
+      "name": "Lechem Shamayim",
+      "ref": "Lechem Shamayim on Mishnah Shabbat 11:4:1-6",
+      "era": "acharon",
+      "quote": "ולא הבנתי מ\"ש הת\"יט כאן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov suggests a rekak usually slopes on every side and is easy to walk in, unlike a charitz.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:4:3",
+        "quote": "רקק מים מן הסתם יש בו במדרונו מכל צד שיפוע ונוח להלך בתוכו"
+       }
+      ]
+     },
+     {
+      "text": "Lechem Shamayim: a charitz is not made for walking at all, unlike a pool that the public walks through.",
+      "sources": [
+       {
+        "name": "Lechem Shamayim",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 11:4:1-6",
+        "quote": "ואין דומה לגומא חריץ דלא עבידי להילוך כלל"
+       }
+      ]
+     }
+    ],
+    "why": "Two rulings of the same mefaresh seem to clash.",
+    "mishnah": 4,
+    "anchors": [
+     "פחות מעשרה טפחים"
+    ]
+   },
+   {
+    "title": "Why does the Mishnah repeat 'a shallow pool the public walks through'?",
+    "pasuk": {
+     "text": "רקק מים ורשות הרבים מהלכת בו",
+     "ref": "Mishnah Shabbat 11:4",
+     "label": "Mishnah Shabbat 11:4"
+    },
+    "question": "The Mishnah says a rekak mayim in which the public walks twice. What does each mention add?",
+    "asked_by": [
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:4:2",
+      "era": "acharon",
+      "quote": "האי דכפליה תנא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: even a pool four wide counts as public if it is under ten, and walking with difficulty still counts as walking.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:4:5",
+        "quote": "דאפילו רקק רחב ארבעה הואיל והוא פחות מעשרה נדון כרשות הרבים"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam: it teaches that even if it is four cubits wide, it is a public domain when under ten tefachim, and the repeated walking teaches that even difficult walking counts.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 11:4:1",
+        "quote": "ומה שכפל רקק מים ב' פעמים ללמדך אפי' היה רחבו ד' אמות"
+       }
+      ]
+     },
+     {
+      "text": "Melekhet Shelomoh, citing the Gemara: one mention is for summer and one for winter.",
+      "sources": [
+       {
+        "name": "Melekhet Shelomoh",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:4:2",
+        "quote": "חד בימות החמה וחד בימות הגשמים"
+       }
+      ]
+     }
+    ],
+    "why": "Each repetition teaches a separate limit on what counts as a public domain.",
+    "mishnah": 4,
+    "anchors": [
+     "רקק מים ורשות הרבים מהלכת בו"
+    ]
+   },
+   {
+    "title": "Does the Mishnah say that one who remembered is liable if the object rests?",
+    "pasuk": {
+     "text": "הזורק ונזכר לאחר שיצתה מידו",
+     "ref": "Mishnah Shabbat 11:6",
+     "label": "Mishnah Shabbat 11:6"
+    },
+    "question": "From 'he remembered... another caught it... he is exempt' it seems that if nobody caught it and it landed he is liable. That contradicts the closing rule that both beginning and end must be unwitting. How is the Mishnah read?",
+    "asked_by": [
+     {
+      "name": "Rambam",
+      "ref": "Rambam on Mishnah Shabbat 11:6:1",
+      "era": "rishon",
+      "quote": "כשתדקדק לשון זאת המשנה תמצא בה קושיא"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+      "era": "acharon",
+      "quote": "שהרי קשה במשנה דמדתנן ונזכר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura: if it landed he is liable for a chatat, but that is said where he forgot again; if he did not forget again, he is exempt.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 11:6:1",
+        "quote": "הא נחה חייב חטאת במה דברים אמורים כשחזר ושכח"
+       }
+      ]
+     },
+     {
+      "text": "Ikar Tosafot Yom Tov: Rava reads it as 'or it was caught', and Rav Ashi reads it as where he forgot again.",
+      "sources": [
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+        "quote": "דרבא מתרץ דאו קלטה קתני ורב אשי מתרץ לה בבמה דברים אמורים שחזר ושכח"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov: these words are puzzling, and he says they were shortened and meant two separate explanations.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+        "quote": "ואין ספק שיש קיצור בדבריהם ונתכוונו לכתוב שני פירושים חלוקים"
+       }
+      ]
+     }
+    ],
+    "why": "It is the central difficulty of the last Mishnah, and the mefarshim differ on how to solve it.",
+    "mishnah": 6,
+    "anchors": [
+     "הזורק ונזכר לאחר שיצתה מידו"
+    ]
+   },
+   {
+    "title": "Why does the Mishnah mention throwing to make a wound?",
+    "pasuk": {
+     "text": "זרק לעשות חבורה",
+     "ref": "Mishnah Shabbat 11:6",
+     "label": "Mishnah Shabbat 11:6"
+    },
+    "question": "The Mishnah exempts one who threw to make a wound and remembered before the wound was made. The Tosafot, Tosafot Yom Tov and Hon Ashir say they do not know what this adds, and Melekhet Shelomoh asks why the last clause repeats the rule.",
+    "asked_by": [
+     {
+      "name": "Hon Ashir",
+      "ref": "Hon Ashir on Mishnah Shabbat 11:6:1",
+      "era": "acharon",
+      "quote": "כתבו דלא ידעו למאי אצטריכא בבא זו דחבורה"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:6:5",
+      "era": "acharon",
+      "quote": "וק\"ק דאמאי איצטריך לתנא למיתני תחלתן שגגה וסופן זדון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hon Ashir: the Tanna was not satisfied to teach the exemption only for carrying out, a lesser melachah, so he chose the end of another melachah.",
+      "sources": [
+       {
+        "name": "Hon Ashir",
+        "ref": "Hon Ashir on Mishnah Shabbat 11:6:1",
+        "quote": "דלא נחה דעת התנא בהשמיענו פיטור זה בהוצאה לבד שהיא מלאכה גרועה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov, on the doubled wording: it teaches that if the end was by mistake he is liable even if he knew in between.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+        "quote": "לומר שאם בסוף שגג אע\"פ שידע בינתיים חייב"
+       }
+      ]
+     }
+    ],
+    "why": "It asks what the last part of the Mishnah teaches beyond the first.",
+    "mishnah": 6,
+    "anchors": [
+     "זרק לעשות חבורה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Melekhet Shelomoh",
+   "Rambam",
+   "Bartenura",
+   "Tosafot Yom Tov",
+   "Ikar Tosafot Yom Tov",
+   "Rashash",
+   "Lechem Shamayim",
+   "Hon Ashir"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א מלמדת שהזורק בין רשות היחיד לרשות הרבים חייב, והזורק מרשות היחיד לרשות היחיד דרך רשות הרבים במחלוקת: רבי עקיבא מחייב וחכמים פוטרים.\nמשנה ב נותנת את דוגמת שתי הגזוזטראות, שבהן המושיט חייב והזורק פטור כעבודת הלויים, וקובעת שחוליית הבור והסלע שגבוהים עשרה ורחבם ארבעה הם רשות.\nמשנה ג עוסקת בזורק ארבע אמות בכותל למעלה או למטה מעשרה, ובחפץ שנתגלגל לתוך ארבע אמות או חוץ להן.\nמשנה ד פוטרת את הזורק בים ומחייבת את הזורק לתוך רקק מים שרשות הרבים מהלכת בו.\nמשנה ה פוטרת זריקה בין הים ליבשה ולספינה, ומתירה טלטול בין ספינות קשורות.\nמשנה ו פוטרת את הזורק שנזכר, ומסיימת בכלל שחיוב חטאת מחייב שתחילתן וסופן שגגה.",
+  "topics": [
+   {
+    "term": "רשות היחיד ורשות הרבים",
+    "explanation": "המקרה הראשון במשנה תלוי בשתי רשויות. הברטנורא מגדיר רשות הרבים כשווקים ורחובות והדרכים המפולשים להם, ורשות היחיד כמקום מוקף בשיעור הראוי. הוצאה מזו לזו היא החיוב היסודי שהפרק בנוי עליו.",
+    "mishnah": 1,
+    "anchors": [
+     "מרשות היחיד לרשות הרבים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 11:1:1",
+     "quote": "ורשות הרבים הוא כגון השווקים והרחובות"
+    }
+   },
+   {
+    "term": "כרמלית והים",
+    "explanation": "כרמלית היא רשות שאינה רשות היחיד ואינה רשות הרבים. הברטנורא מסביר את השם בדוגמת אלמנה שאינה בתולה ואינה נשואה. המשנה דנה כך את הים: הזורק לתוכו ארבע אמות פטור.",
+    "mishnah": 4,
+    "anchors": [
+     "הזורק בים ארבע אמות"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 11:1:1",
+     "quote": "ופירוש כרמלית כארמלית כלומר כמו אלמנה שאינה בתולה ולא נשואה לבעל"
+    }
+   },
+   {
+    "term": "אויר למעלה מעשרה טפחים, וקלוטה כמי שהונחה",
+    "explanation": "מחלוקת רבי עקיבא וחכמים תלויה באויר שמעל רשות הרבים. הרמב\"ם מבאר שרשות הרבים מגיעה עד עשרה טפחים, ולמעלה מעשרה הוא מקום פטור. לרבי עקיבא חפץ העובר באויר בתוך עשרה כאילו נח, וחכמים אינם אומרים כן.",
+    "mishnah": 1,
+    "anchors": [
+     "רבי עקיבא מחייב"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 11:1:1",
+     "quote": "דע כי רשות הרבים מגיע עד עשרה טפחים ולמעלה מעשרה טפחים ברשות הרבים הוא מקום פטור"
+    }
+   },
+   {
+    "term": "גזוזטרא",
+    "explanation": "גזוזטרא היא בנין עץ היוצא מכותל העליה על רשות הרבים, והרמב\"ם דן אותה כרשות היחיד גמורה. שתי גזוזטראות זו כנגד זו משני צדי רשות הרבים הן דוגמת המשנה לרשות היחיד מכאן ומכאן ורשות הרבים באמצע.",
+    "mishnah": 2,
+    "anchors": [
+     "שתי גזוזטראות זו כנגד זו"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 11:2:1",
+     "quote": "גזוזטראות כצוצריות והוא בנין מעצים יוצא מן הכותל ולחוץ בעליות על רשות הרבים"
+    }
+   },
+   {
+    "term": "חוליית הבור",
+    "explanation": "העפר שמוציאים מחפירת הבור היו רגילים לתת סביב פיו כמין חומה. הברטנורא מבאר שהמשנה משמיעה שהבור וחוליתו מצטרפים לעשרה טפחים, וזה קובע אם החוליה נחשבת רשות היחיד.",
+    "mishnah": 2,
+    "anchors": [
+     "חלית הבור"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 11:2:7",
+     "quote": "עפר שמוציאין מחפירת הבור רגילין ליתן סביבות פי הבור כמין חומה להקף"
+    }
+   },
+   {
+    "term": "רקק מים",
+    "explanation": "רקק הוא בריכה רדודה ובוצית. כשרבים מהלכים בו הוא נשאר רשות הרבים לעניין זריקה, כל עוד הוא פחות מעשרה טפחים. המשנה אומרת זאת פעמיים, ומפרשים שואלים למה.",
+    "mishnah": 4,
+    "anchors": [
+     "רקק מים"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 11:4:2",
+     "quote": "שאינם גבוהים מן הארץ ויש בהם רפש וטיט נקראים רקק"
+    }
+   },
+   {
+    "term": "ספינות קשורות",
+    "explanation": "המשנה מתירה לטלטל מספינה לספינה כשהן קשורות. הברטנורא מבאר שאם הן של שני בני אדם מטלטלים על ידי עירוב, כי הן כשתי חצרות.",
+    "mishnah": 5,
+    "anchors": [
+     "ספינות קשורות זו בזו"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 11:5:3",
+     "quote": "אם הן של שני בני אדם מטלטלים על ידי ערוב דהוו להו כשתי חצרות"
+    }
+   },
+   {
+    "term": "תחלתן וסופן שגגה",
+    "explanation": "הכלל החותם את הפרק: אין חיוב חטאת אלא אם תחילת המעשה וסופו בשגגה. הברטנורא מוסיף שהכלל בא לרבות גם מעביר חפץ ממקום למקום: אם נזכר שהוא שבת קודם שהניח, פטור.",
+    "mishnah": 6,
+    "anchors": [
+     "תחלתן וסופן שגגה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 11:6:2",
+     "quote": "לאתויי נמי מעביר חפץ ממקום למקום"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "במה נחלקים רבי עקיבא וחכמים?",
+    "pasuk": {
+     "text": "רבי עקיבא מחייב וחכמים פוטרין",
+     "ref": "Mishnah Shabbat 11:1",
+     "label": "משנה שבת יא, א"
+    },
+    "question": "רבי עקיבא מחייב את הזורק מרשות היחיד לרשות היחיד כשהחפץ עובר ברשות הרבים, וחכמים פוטרים. באיזה גובה ומה הטעם לחלוקה?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:1:5",
+      "era": "acharon",
+      "quote": "בגמ' איכא פלוגתא על האי פלוגתא דר' עקיבא ורבנן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: רשות הרבים מגיעה עד עשרה טפחים, ולרבי עקיבא חפץ שעבר באויר זה כאילו נח. למעלה מעשרה אפילו רבי עקיבא פוטר.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 11:1:1",
+        "quote": "אם עבר אותו החפץ שזרק על אויר רשות הרבים בתוך עשרה שהוא כאילו נח"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: רבי עקיבא סובר שעבר באויר בתוך עשרה כאילו נח, וחכמים אינם רואים קלוטה כמונחת.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:1:2",
+        "quote": "דסבירא ליה מכי עבר החפץ באויר רשות הרבים בתוך עשרה הרי הוא כאלו נח"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה: בגמרא שתי שיטות היכן נחלקים, למטה מעשרה (קלוטה כמי שהונחה) או למעלה מעשרה (האם לומדים זורק ממושיט).",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:1:5",
+        "quote": "איכא מאן דסבר דבלמעלה מעשרה פליגי ובהא פליגי דמ\"ס ילפינן זורק ממושיט ומ\"ס לא ילפינן זורק ממושיט"
+       }
+      ]
+     }
+    ],
+    "why": "היא קובעת היכן נגמרת רשות הרבים והאם חפץ באויר נחשב כמונח.",
+    "mishnah": 1,
+    "anchors": [
+     "רבי עקיבא מחייב וחכמים פוטרין"
+    ]
+   },
+   {
+    "title": "למה המשנה אומרת 'כיצד' בגזוזטראות?",
+    "pasuk": {
+     "text": "שתי גזוזטראות זו כנגד זו ברשות הרבים",
+     "ref": "Mishnah Shabbat 11:2",
+     "label": "משנה שבת יא, ב"
+    },
+    "question": "אם משנה א עוסקת בחפץ העובר למעלה מעשרה, שהכל מודים שפטור, מה מבאר 'כיצד', ולמה הברטנורא מעמיד את דברי חכמים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:2:1",
+      "era": "acharon",
+      "quote": "וקשיא להר\"ב שפי' במתני' דלעיל דבלמעלה מי' ד\"ה דפטור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא מפרש 'כיצד' כדברי חכמים.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:2:1",
+        "quote": "רבנן קאמרי ליה"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב מביא מהירושלמי שהאמורא שמעמיד את המחלוקת למעלה מעשרה שונה 'כיצד', ומי שמעמידה למטה מעשרה לא שונה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:2:1",
+        "quote": "ההוא אמורא דמוקי פלוגתא למעלה מי' תני כיצד וההוא דמוקי לה למטה מי' לא תני כיצד"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה איך המפרשים קוראים את משנה א ומשנה ב יחד.",
+    "mishnah": 2,
+    "anchors": [
+     "שתי גזוזטראות זו כנגד זו ברשות הרבים"
+    ]
+   },
+   {
+    "title": "למה מושיט חייב והזורק פטור?",
+    "pasuk": {
+     "text": "שכך היתה עבודת הלוים",
+     "ref": "Mishnah Shabbat 11:2",
+     "label": "משנה שבת יא, ב"
+    },
+    "question": "בשתי אותן גזוזטראות, למה המשנה מחייבת את המושיט ופוטרת את הזורק, ולמה הלויים לא זרקו את הקרשים?",
+    "asked_by": [
+     {
+      "name": "רמב\"ם",
+      "ref": "Rambam on Mishnah Shabbat 11:2:1",
+      "era": "rishon",
+      "quote": "והדין היה כמו כן במושיט לולי שהיא עבודה נשתמשו בה במשכן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: לא מצינו במשכן זריקה מרשות היחיד לרשות היחיד דרך רשות הרבים, ומושיט חייב אף למעלה מעשרה כי מצאנו דוגמתו שם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:2:4",
+        "quote": "ולא מצינו זריקה מרשות היחיד לרשות היחיד דרך רשות הרבים במשכן"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: הקרשים לא נזרקו מפני כבדם.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:2:6",
+        "quote": "שאין הקרשים נזרקין מפני כבדן"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, מהירושלמי: בר קפרא אומר שלא לנהוג בקדשים בזיון.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:2:4",
+        "quote": "תני בר קפרא שלא לנהוג בקדשים בזיון"
+       }
+      ]
+     },
+     {
+      "text": "עיקר תוספות יום טוב: הוצאה מלאכה גרועה, ולכן היה צריך למצוא הושטה שהיתה במשכן.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 11:2:2",
+        "quote": "והוצאה מלאכה גרועה היא … ולפיכך הוצרך למצוא הושטה"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שמלאכות שבת נלמדות מהמשכן ולא מסברה בלבד.",
+    "mishnah": 2,
+    "anchors": [
+     "שכך היתה עבודת הלוים"
+    ]
+   },
+   {
+    "title": "למה פטור כשנתגלגל חוץ לארבע אמות?",
+    "pasuk": {
+     "text": "זרק לתוך ארבע אמות ונתגלגל חוץ לארבע אמות",
+     "ref": "Mishnah Shabbat 11:3",
+     "label": "משנה שבת יא, ג"
+    },
+    "question": "למה הזורק לתוך ארבע אמות ונתגלגל חוץ להן פטור, ובהפך חייב? האם הטעם כוונתו, או שנח מתחילה בתוך ארבע אמות?",
+    "asked_by": [
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 11:3:2",
+      "era": "acharon",
+      "quote": "ועוד דמשמע דאיירי דומיא דסיפא בנח ע\"ג משהו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם: מבואר, שהרי לא נתכוון לזריקה של איסור.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 11:3:1",
+        "quote": "מבואר ביותר לפי שהוא לא נתכוון לזריקה של איסור"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא: כך, לא נתכוין לזריקה של חיוב.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:3:3",
+        "quote": "שהרי לא נתכוין לזריקה של חיוב"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש, בשם התוספות: הטעם לפטור הוא שנח מעיקרא בתוך ארבע האמות, והוא מוסיף איך זה מתיישב עם מקרי הגמרא.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Shabbat 11:3:2",
+        "quote": "מדברי התוס' בד\"ה והא וד\"ה אחזתו בסופו מוכח דטעמא דפטורא היא משום דנח מעיקרא בתוך הד\"א"
+       }
+      ]
+     }
+    ],
+    "why": "הטעם קובע איך קוראים את המשנה מול מקרי הגמרא.",
+    "mishnah": 3,
+    "anchors": [
+     "זרק לתוך ארבע אמות ונתגלגל חוץ לארבע אמות"
+    ]
+   },
+   {
+    "title": "למה חריץ כרמלית ורקק מים רשות הרבים?",
+    "pasuk": {
+     "text": "פחות מעשרה טפחים",
+     "ref": "Mishnah Shabbat 11:4",
+     "label": "משנה שבת יא, ד"
+    },
+    "question": "הברטנורא כתב במשנה א שחריץ של ארבעה על ארבעה פחות מעשרה הוא כרמלית, וכאן רקק מים בפחות מעשרה הוא רשות הרבים. מה ההבדל?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:4:3",
+      "era": "acharon",
+      "quote": "וצריך לי עיון דבמשנה א' כתב הר\"ב דחריץ שיש בו ארבע על ארבע פחות מי' שהוא כרמלית"
+     },
+     {
+      "name": "לחם שמים",
+      "ref": "Lechem Shamayim on Mishnah Shabbat 11:4:1-6",
+      "era": "acharon",
+      "quote": "ולא הבנתי מ\"ש הת\"יט כאן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "התוספות יום טוב: רקק מן הסתם משופע מכל צד ונוח ללכת בו, שלא כחריץ.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:4:3",
+        "quote": "רקק מים מן הסתם יש בו במדרונו מכל צד שיפוע ונוח להלך בתוכו"
+       }
+      ]
+     },
+     {
+      "text": "לחם שמים: חריץ לא נעשה להילוך כלל, שלא כבריכה שרבים הולכים בה.",
+      "sources": [
+       {
+        "name": "לחם שמים",
+        "ref": "Lechem Shamayim on Mishnah Shabbat 11:4:1-6",
+        "quote": "ואין דומה לגומא חריץ דלא עבידי להילוך כלל"
+       }
+      ]
+     }
+    ],
+    "why": "שני פסקים של אותו מפרש נראים כסותרים.",
+    "mishnah": 4,
+    "anchors": [
+     "פחות מעשרה טפחים"
+    ]
+   },
+   {
+    "title": "למה המשנה כופלת 'רקק מים ורשות הרבים מהלכת בו'?",
+    "pasuk": {
+     "text": "רקק מים ורשות הרבים מהלכת בו",
+     "ref": "Mishnah Shabbat 11:4",
+     "label": "משנה שבת יא, ד"
+    },
+    "question": "המשנה אומרת 'רקק מים' ו'רשות הרבים מהלכת בו' פעמיים. מה מוסיפה כל אחת?",
+    "asked_by": [
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:4:2",
+      "era": "acharon",
+      "quote": "האי דכפליה תנא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: אפילו רקק רחב ארבעה נדון כרשות הרבים אם הוא פחות מעשרה, והילוך על ידי הדחק שמו הילוך.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:4:5",
+        "quote": "דאפילו רקק רחב ארבעה הואיל והוא פחות מעשרה נדון כרשות הרבים"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם: בא ללמד שאפילו רחבו ארבע אמות הוא רשות הרבים כשהוא פחות מעשרה, והכפלת ההילוך מלמדת שגם הילוך בדוחק נחשב.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 11:4:1",
+        "quote": "ומה שכפל רקק מים ב' פעמים ללמדך אפי' היה רחבו ד' אמות"
+       }
+      ]
+     },
+     {
+      "text": "מלאכת שלמה, מהגמרא: אחד לימות החמה ואחד לימות הגשמים.",
+      "sources": [
+       {
+        "name": "מלאכת שלמה",
+        "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:4:2",
+        "quote": "חד בימות החמה וחד בימות הגשמים"
+       }
+      ]
+     }
+    ],
+    "why": "כל כפילות מלמדת גבול נפרד למה שנחשב רשות הרבים.",
+    "mishnah": 4,
+    "anchors": [
+     "רקק מים ורשות הרבים מהלכת בו"
+    ]
+   },
+   {
+    "title": "האם הזורק שנזכר חייב אם החפץ נח?",
+    "pasuk": {
+     "text": "הזורק ונזכר לאחר שיצתה מידו",
+     "ref": "Mishnah Shabbat 11:6",
+     "label": "משנה שבת יא, ו"
+    },
+    "question": "ממה שנאמר 'נזכר... קלטה אחר... פטור' משמע שאם לא קלטה אחר ונחה חייב, וזה סותר את הכלל שצריך שתחילתן וסופן שגגה. איך קוראים את המשנה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ם",
+      "ref": "Rambam on Mishnah Shabbat 11:6:1",
+      "era": "rishon",
+      "quote": "כשתדקדק לשון זאת המשנה תמצא בה קושיא"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+      "era": "acharon",
+      "quote": "שהרי קשה במשנה דמדתנן ונזכר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא: אם נחה חייב חטאת, אך זה כשחזר ושכח, ואם לא חזר ושכח פטור.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 11:6:1",
+        "quote": "הא נחה חייב חטאת במה דברים אמורים כשחזר ושכח"
+       }
+      ]
+     },
+     {
+      "text": "עיקר תוספות יום טוב: רבא מפרש 'או קלטה', ורב אשי מפרש בשחזר ושכח.",
+      "sources": [
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+        "quote": "דרבא מתרץ דאו קלטה קתני ורב אשי מתרץ לה בבמה דברים אמורים שחזר ושכח"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב: דבריהם תמוהים, ואומר שקיצרו וכיוונו לשני פירושים נפרדים.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+        "quote": "ואין ספק שיש קיצור בדבריהם ונתכוונו לכתוב שני פירושים חלוקים"
+       }
+      ]
+     }
+    ],
+    "why": "זו הקושיה המרכזית במשנה האחרונה, והמפרשים חלוקים בפתרונה.",
+    "mishnah": 6,
+    "anchors": [
+     "הזורק ונזכר לאחר שיצתה מידו"
+    ]
+   },
+   {
+    "title": "למה המשנה מזכירה זריקה לעשות חבורה?",
+    "pasuk": {
+     "text": "זרק לעשות חבורה",
+     "ref": "Mishnah Shabbat 11:6",
+     "label": "משנה שבת יא, ו"
+    },
+    "question": "המשנה פוטרת את מי שזרק לעשות חבורה ונזכר קודם שנעשתה. התוספות, התוספות יום טוב והון עשיר אומרים שאינם יודעים מה זה מוסיף, והמלאכת שלמה שואל למה הסיפא חוזרת על הכלל.",
+    "asked_by": [
+     {
+      "name": "הון עשיר",
+      "ref": "Hon Ashir on Mishnah Shabbat 11:6:1",
+      "era": "acharon",
+      "quote": "כתבו דלא ידעו למאי אצטריכא בבא זו דחבורה"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 11:6:5",
+      "era": "acharon",
+      "quote": "וק\"ק דאמאי איצטריך לתנא למיתני תחלתן שגגה וסופן זדון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הון עשיר: התנא לא נחה דעתו להשמיענו פטור בהוצאה לבד, שהיא מלאכה גרועה, ולכן נקט סוף מלאכה אחרת.",
+      "sources": [
+       {
+        "name": "הון עשיר",
+        "ref": "Hon Ashir on Mishnah Shabbat 11:6:1",
+        "quote": "דלא נחה דעת התנא בהשמיענו פיטור זה בהוצאה לבד שהיא מלאכה גרועה"
+       }
+      ]
+     },
+     {
+      "text": "התוספות יום טוב, על כפל הלשון: בא ללמד שאם בסוף שגג, אף שידע בינתיים, חייב.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 11:6:3",
+        "quote": "לומר שאם בסוף שגג אע\"פ שידע בינתיים חייב"
+       }
+      ]
+     }
+    ],
+    "why": "היא שואלת מה מלמד החלק האחרון של המשנה מעבר לראשון.",
+    "mishnah": 6,
+    "anchors": [
+     "זרק לעשות חבורה"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "מלאכת שלמה",
+   "רמב\"ם",
+   "ברטנורא",
+   "תוספות יום טוב",
+   "עיקר תוספות יום טוב",
+   "רש\"ש",
+   "לחם שמים",
+   "הון עשיר"
+  ]
+ }
 }
