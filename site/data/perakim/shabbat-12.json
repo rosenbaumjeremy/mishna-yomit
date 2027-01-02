@@ -1,31 +1,918 @@
 {
+ "date": "2027-01-02",
+ "hebrew_date": {
+  "hebrew": "כ״ג בְּטֵבֵת תשפ״ז",
+  "english": "23 Tevet 5787"
+ },
  "masechet": "shabbat",
  "perek": 12,
  "ref": "Mishnah Shabbat 12",
  "mishnayot": [
   {
-   "he": "הַבּוֹנֶה, כַּמָּה יִבְנֶה וִיהֵא חַיָּב, הַבּוֹנֶה כָּל שֶׁהוּא, וְהַמְסַתֵּת, וְהַמַּכֶּה בַפַּטִּישׁ וּבְמַעֲצָד, הַקּוֹדֵחַ כָּל שֶׁהוּא, חַיָּב. זֶה הַכְּלָל, כָּל הָעוֹשֶׂה מְלָאכָה וּמְלַאכְתּוֹ מִתְקַיֶּמֶת בְּשַׁבָּת, חַיָּב. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר, אַף הַמַּכֶּה בְקֻרְנָס עַל הַסַּדָּן בִּשְׁעַת מְלָאכָה, חַיָּב, מִפְּנֵי שֶׁהוּא כִמְתַקֵּן מְלָאכָה: \n",
+   "he": "הַבּוֹנֶה כַּמָּה יִבְנֶה וִיהֵא חַיָּב? הַבּוֹנֶה כָּל שֶׁהוּא, וְהַמְסַתֵּת, וְהַמַּכֶּה בַּפַּטִּישׁ וּבַמַּעֲצָד, הַקּוֹדֵחַ כָּל שֶׁהוּא — חַיָּב. זֶה הַכְּלָל: כָּל הָעוֹשֶׂה מְלָאכָה וּמְלַאכְתּוֹ מִתְקַיֶּמֶת בַּשַּׁבָּת — חַיָּב. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: אַף הַמַּכֶּה בַּקֻּרְנָס עַל הַסַּדָּן בְּשָׁעַת מְלָאכָה — חַיָּב, מִפְּנֵי שֶׁהוּא כִּמְתַקֵּן מְלָאכָה.",
    "en": "With regard to <b>one who builds</b> on Shabbat, thereby violating a prohibition in a primary category of prohibited labor, <b>how much</b> must <b>he build</b> to <b>be liable</b> to bring a sin-offering? The Sages said: <b>One who builds</b> is liable for building <b>any amount. And one who chisels, or strikes with a hammer or with an adze,</b> or <b>one who drills</b> a hole <b>of any size</b> on Shabbat, <b>is liable. This is the principle: Anyone who performs a</b> prohibited <b>labor and his labor endures on Shabbat is liable. And so too, Rabban Shimon ben Gamliel says: Even one who strikes an anvil with a sledgehammer during his labor</b> has performed a constructive act and <b>is liable, because he is as one who improves the labor</b> that he is performing."
   },
   {
-   "he": "הַחוֹרֵשׁ כָּל שֶׁהוּא, הַמְנַכֵּשׁ וְהַמְקַרְסֵם וְהַמְזָרֵד כָּל שֶׁהוּא, חַיָּב. הַמְלַקֵּט עֵצִים, אִם לְתַקֵּן, כָּל שֶׁהֵן, אִם לְהֶסֵּק, כְּדֵי לְבַשֵּׁל בֵּיצָה קַלָּה. הַמְלַקֵּט עֲשָׂבִים, אִם לְתַקֵּן, כָּל שֶׁהוּא, אִם לִבְהֵמָה, כִּמְלֹא פִי הַגְּדִי: \n",
+   "he": "הַחוֹרֵשׁ כָּל שֶׁהוּא, הַמְנַכֵּשׁ וְהַמְקַרְסֵם וְהַמְזָרֵד כָּל שֶׁהוּא — חַיָּב. הַמְלַקֵּט עֵצִים, אִם לְתַקֵּן — כָּל שֶׁהֵן, אִם לְהֶסֵּק — כְּדֵי לְבַשֵּׁל בֵּיצָה קַלָּה. הַמְלַקֵּט עֲשָׂבִים, אִם לְתַקֵּן — כָּל שֶׁהֵן, אִם לַבְּהֵמָה — כִּמְלֹא פִּי הַגְּדִי.",
    "en": "<b>One who plows</b> is liable for plowing <b>any amount</b> of land on Shabbat. <b>One who weeds</b> and removes grass on Shabbat, <b>and one who removes dry branches and who prunes any amount is liable.</b> With regard to <b>one who gathers wood, if</b> he did so <b>to enhance</b> the tree or the land, he is liable for <b>any amount; if</b> he did so <b>for fuel,</b> he is liable for collecting a measure <b>equivalent</b> to that which is used <b>to cook an easily</b> cooked <b>egg.</b> With regard to <b>one who gathers grass, if</b> he did so <b>to enhance</b> the plants or the land, he is liable for <b>any amount; if</b> he did so to feed <b>an animal,</b> he is liable for collecting a measure <b>equivalent to a goat’s mouthful.</b>"
   },
   {
-   "he": "הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת, בֵּין בִּימִינוֹ בֵּין בִּשְׂמֹאלוֹ, בֵּין מִשֵּׁם אֶחָד בֵּין מִשְּׁנֵי שֵׁמוֹת, בֵּין מִשְּׁנֵי סַמְמָנִיּוֹת, בְּכָל לָשׁוֹן, חַיָּב. אָמַר רַבִּי יוֹסֵי, לֹא חִיְּבוּ שְׁתֵּי אוֹתִיּוֹת אֶלָּא מִשּׁוּם רֹשֶׁם, שֶׁכָּךְ הָיוּ כוֹתְבִין עַל קַרְשֵׁי הַמִּשְׁכָּן, לֵידַע אֵיזוֹ בֶן זוּגוֹ. אָמַר רַבִּי, מָצִינוּ שֵׁם קָטָן מִשֵּׁם גָּדוֹל, שֵׁם מִשִּׁמְעוֹן וּשְׁמוּאֵל, נֹחַ מִנָּחוֹר, דָּן מִדָּנִיֵּאל, גָּד מִגַּדִּיאֵל: \n",
+   "he": "הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת, בֵּין בִּימִינוֹ בֵּין בִּשְׂמֹאלוֹ, בֵּין מִשֵּׁם אֶחָד, בֵּין מִשְּׁנֵי שֵׁמוֹת, בֵּין מִשְּׁנֵי סַמְמָנִיּוֹת, בְּכָל לָשׁוֹן — חַיָּב. אָמַר רַבִּי יוֹסֵי: לֹא חִיְּבוּ שְׁתֵּי אוֹתִיּוֹת אֶלָּא מִשּׁוּם רֹשֶׁם, שֶׁכָּךְ הָיוּ כּוֹתְבִין עַל קַרְשֵׁי הַמִּשְׁכָּן, לֵידַע אֵיזֶהוּ בֶּן זוּגוֹ. אָמַר רַבִּי: מָצִינוּ שֵׁם קָטָן מִשֵּׁם גָּדוֹל, שֵׁם מִשִּׁמְעוֹן וּשְׁמוּאֵל, נֹחַ מִנָּחוֹר, דָּן מִדָּנִיֵּאל, גָּד מִגַּדִּיאֵל.",
    "en": "<b>One who writes two letters</b> on Shabbat, <b>whether</b> he did so <b>with his right</b> hand <b>or his left, whether</b> they were <b>the same letter or two</b> different <b>letters, whether</b> he did so <b>using two</b> different types of <b>ink, in any language, he is liable. Rabbi Yosei said: One is deemed liable</b> for writing <b>two letters only due to marking, as they</b> would <b>write</b> symbols <b>on</b> adjacent <b>beams of the Tabernacle to know which</b> beam was another beam’s <b>counterpart. Rabbi Yehuda said: We found</b> that one is liable for writing even if he did not complete what he was writing, so that he wrote <b>a small name</b> that constituted part <b>of a longer name,</b> e.g., <b>Shem [<i>shin mem</i>] from</b> the name <b>Shimon</b> or <b>from Shmuel; Noaḥ [<i>nun ḥet</i>] from Naḥor; Dan [<i>dalet nun</i>] from Daniel; Gad [<i>gimmel dalet</i>] from Gaddiel.</b> In all of these cases, the first two letters of the longer name constitute the shorter name."
   },
   {
-   "he": "הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת בְּהֶעְלֵם אֶחָד, חַיָּב. כָּתַב בִּדְיוֹ, בְּסַם, בְּסִקְרָא, בְּקוֹמוֹס וּבְקַנְקַנְתּוֹם, וּבְכָל דָּבָר שֶׁהוּא רוֹשֵׁם, עַל שְׁנֵי כָתְלֵי זָוִיּוֹת וְעַל שְׁנֵי לוּחֵי פִנְקָס, וְהֵן נֶהְגִּין זֶה עִם זֶה, חַיָּב. הַכּוֹתֵב עַל בְּשָׂרוֹ, חַיָּב. הַמְסָרֵט עַל בְּשָׂרוֹ, רַבִּי אֱלִיעֶזֶר מְחַיֵּב חַטָּאת, וְרַבִּי יְהוֹשֻׁעַ פּוֹטֵר: \n",
+   "he": "הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת בְּהֶעְלֵם אֶחָד — חַיָּב. כָּתַב בִּדְיוֹ, בְּסַם, בְּסִקְרָא, בְּקוֹמוֹס וּבְקַנְקַנְתּוֹם, וּבְכָל דָּבָר שֶׁהוּא רוֹשֵׁם, עַל שְׁנֵי כָּתְלֵי זָוִיּוֹת, וְעַל שְׁנֵי לוּחֵי פִנְקֵס, וְהֵן נֶהְגִּין זֶה עִם זֶה — חַיָּב. הַכּוֹתֵב עַל בְּשָׂרוֹ — חַיָּב. הַמְסָרֵט עַל בְּשָׂרוֹ — רַבִּי אֱלִיעֶזֶר מְחַיֵּב חַטָּאת, וְרַבִּי יְהוֹשֻׁעַ פּוֹטֵר.",
    "en": "<b>One who writes two letters</b> on Shabbat <b>during one lapse of awareness is liable.</b> The following substances used as ink are explained in the Gemara. One is liable if <b>he wrote with <i>deyo</i>, with <i>sam</i>, with <i>sikra</i>, with gum [<i>komos</i>], or with copper sulfate [<i>kankantom</i>] or with any substance that makes a mark.</b> If one wrote <b>on two walls</b> of a house that form <b>a corner, or on two parts of a writing tablet, and</b> the two items <b>are read together, he is liable. One who writes on his flesh</b> on Shabbat <b>is liable.</b> If <b>one</b> unwittingly <b>scratches</b> letters <b>on his flesh</b> on Shabbat,<b>Rabbi Eliezer deems</b> him <b>liable</b> to bring <b>a sin-offering and Rabbi Yehoshua deems</b> him <b>exempt.</b>"
   },
   {
-   "he": "כָּתַב בְּמַשְׁקִין, בְּמֵי פֵרוֹת, בַּאֲבַק דְּרָכִים, בַּאֲבַק הַסּוֹפְרִים, וּבְכָל דָּבָר שֶׁאֵינוֹ מִתְקַיֵּם, פָּטוּר. לְאַחַר יָדוֹ, בְּרַגְלוֹ, בְּפִיו וּבְמַרְפְּקוֹ, כָּתַב אוֹת אַחַת סָמוּךְ לִכְתָב, וּכְתָב עַל גַּבֵּי כְתָב, נִתְכַּוֵּן לִכְתֹּב חֵי\"ת וְכָתַב שְׁנֵי זַיְ\"נִין, אֶחָד בָּאָרֶץ וְאֶחָד בַּקּוֹרָה, כָּתַב עַל שְׁנֵי כָתְלֵי הַבַּיִת, עַל שְׁנֵי דַפֵּי פִנְקָס וְאֵין נֶהְגִּין זֶה עִם זֶה, פָּטוּר. כָּתַב אוֹת אַחַת נוֹטָרִיקוֹן, רַבִּי יְהוֹשֻׁעַ בֶּן בְּתֵירָא מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין: \n",
+   "he": "כָּתַב בְּמַשְׁקִין, בְּמֵי פֵרוֹת, בַּאֲבַק דְּרָכִים, בַּאֲבַק הַסּוֹפְרִים, וּבְכָל דָּבָר שֶׁאֵינוֹ מִתְקַיֵּם — פָּטוּר; לְאַחַר יָדוֹ, בְּרַגְלוֹ, בְּפִיו וּבְמַרְפְּקוֹ; כָּתַב אוֹת אַחַת סָמוּךְ לַכְּתָב; כָּתַב עַל גַּבֵּי כְּתָב; נִתְכַּוַּן לִכְתּוֹב חֵי\"ת וְכָתַב שְׁנֵי זֵינִ\"ין; אֶחָד בָּאָרֶץ וְאֶחָד בַּקּוֹרָה; כָּתַב עַל שְׁנֵי כָּתְלֵי הַבַּיִת, עַל שְׁנֵי דַּפֵּי פִנְקֵס וְאֵין נֶהְגִּין זֶה עִם זֶה — פָּטוּר. כָּתַב אוֹת אַחַת נוֹטָרִיקוֹן — רַבִּי יְהוֹשֻׁעַ בֶּן בְּתֵירָא מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין.",
    "en": "If <b>one wrote with liquids</b> or <b>with fruit juice,</b> or if one drew letters <b>with road dust, with scribes’ dust</b> that they use to dry the ink, <b>or with any substance</b> with <b>which</b> the writing <b>does not endure, he is exempt.</b> Similarly, if one wrote by holding the pen on <b>the back of his hand, with his foot, with his mouth,</b> or <b>with his elbow;</b> if <b>one wrote</b> only <b>a single letter,</b> even if it was <b>adjacent to</b> other preexisting <b>writing;</b> or if <b>one wrote over</b> other <b>writing;</b> if <b>one meant to write</b> the letter <b><i>ḥet</i></b> and instead <b>wrote</b> the two halves of the <i>ḥet</i> as <b>two</b> instances of the letter <b><i>zayin</i>;</b> if one wrote <b>one</b> letter <b>on the ground and one on a rafter;</b> if <b>one wrote</b> one letter <b>on two walls of a house,</b> or <b>on two parts of a writing tablet that are not read together, he is exempt.</b> If <b>one wrote one letter</b> as <b>an abbreviation</b> representing an entire word, <b>Rabbi Yehoshua ben Beteira deems</b> him <b>liable</b> to bring a sin-offering, <b>and the Rabbis deem</b> him <b>exempt.</b>"
   },
   {
-   "he": "הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת בִּשְׁנֵי הֶעְלֵמוֹת, אַחַת שַׁחֲרִית וְאַחַת בֵּין הָעַרְבַּיִם, רַבָּן גַּמְלִיאֵל מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין: \n",
+   "he": "הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת בִּשְׁנֵי הֶעְלֵמוֹת, אַחַת שַׁחֲרִית וְאַחַת בֵּין הָעַרְבַּיִם — רַבָּן גַּמְלִיאֵל מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין.",
    "en": "With regard to <b>one who writes two letters</b> on Shabbat <b>in two</b> separate <b>lapses of awareness</b> separated by a period of awareness that the day was Shabbat, writing <b>one</b> letter in <b>the morning and one</b> letter <b>in the afternoon, Rabban Gamliel deems</b> him <b>liable</b> to bring a sin-offering like someone who has unintentionally performed a full-fledged prohibited labor, <b>and the Rabbis deem</b> him <b>exempt.</b>"
   }
- ]
+ ],
+ "english": {
+  "summary": "Mishnah 1 asks how much one must build to be liable and answers: any amount, and the same for the stone-dresser, the hammerer and the driller; the rule is that a labor that endures makes one liable, and Rabban Shimon ben Gamliel adds one who strikes the anvil while working. Mishnah 2 sets the measures of plowing, weeding and pruning, and of gathering wood and grass. Mishnayot 3–4 teach that one who writes two letters is liable, in any language or ink, and Rabbi Yosei and Rabbi Yehuda discuss why, with the dispute of Rabbi Eliezer and Rabbi Yehoshua about scratching on the flesh. Mishnah 5 lists writing that is exempt, such as liquids, the back of the hand, a single letter, or letters that are not read together. Mishnah 6 records Rabban Gamliel's view, against the Sages, of two letters written in two lapses of awareness.",
+  "topics": [
+   {
+    "term": "A labor that endures",
+    "explanation": "The principle of Mishnah 1: one is liable when the labor endures and needs nothing added to it. The Bartenura explains that it does not need to be added to.",
+    "mishnah": 1,
+    "anchors": [
+     "ומלאכתו מתקיימת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 12:1:8",
+     "quote": "שֶׁאֵין צָרִיךְ לְהוֹסִיף עָלֶיהָ"
+    }
+   },
+   {
+    "term": "Mesatet, the stone-dresser",
+    "explanation": "One who squares or smooths a stone and prepares it. The Bartenura counts it as a derivative of striking with a hammer.",
+    "mishnah": 1,
+    "anchors": [
+     "והמסתת"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 12:1:3",
+     "quote": "מְרַבֵּעַ אֶת הָאֶבֶן אוֹ מַחְלִיקָהּ וּמְתַקְּנָהּ"
+    }
+   },
+   {
+    "term": "Striking the anvil as 'improving the labor'",
+    "explanation": "Rabban Shimon ben Gamliel holds that one who strikes the anvil while working is liable, since it prepares the labor, as the Tabernacle's plate-beaters did. The halakha is not like him.",
+    "mishnah": 1,
+    "anchors": [
+     "כמתקן מלאכה"
+    ],
+    "source": {
+     "name": "Bartenura",
+     "ref": "Bartenura on Mishnah Shabbat 12:1:11",
+     "quote": "מְתַקֵּן הוּא, שֶׁכֵּן מְרַדְּדֵי טַסֵּי מִשְׁכָּן הָיוּ עוֹשִׂין"
+    }
+   },
+   {
+    "term": "Gathering wood for fuel",
+    "explanation": "The Rambam distinguishes gathering wood by what the gatherer meant: to improve the land or the tree, or to burn it.",
+    "mishnah": 2,
+    "anchors": [
+     "המלקט עצים"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 12:2:1",
+     "quote": "ואם היתה כוונתו בלקיטת העצים לשורפן"
+    }
+   },
+   {
+    "term": "Menakesh, mekarsem, mezared",
+    "explanation": "Labors of tending plants. The Rambam explains that the menakesh digs around the roots of vines and plants.",
+    "mishnah": 2,
+    "anchors": [
+     "המנכש והמקרסם והמזרד"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 12:2:1",
+     "quote": "מנכש הוא החופר סביב בעקרי הגפנים והצמחים"
+    }
+   },
+   {
+    "term": "Rosham, marking (Rabbi Yosei)",
+    "explanation": "Rabbi Yosei holds that one is liable for two letters only as marking, like the marks on the Tabernacle's boards. The Rambam describes how the boards were marked.",
+    "mishnah": 3,
+    "anchors": [
+     "משום רשם"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 12:3:1",
+     "quote": "כי קרשי המשכן היו כ' מצד צפון"
+    }
+   },
+   {
+    "term": "Notarikon, a one-letter abbreviation",
+    "explanation": "One letter written as a sign for a whole word. The Rambam explains it as one letter from the start of a word.",
+    "mishnah": 5,
+    "anchors": [
+     "נוטריקון"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 12:5:1",
+     "quote": "ונוטריקון הוא שיכתוב אות אחת מראש המלה"
+    }
+   },
+   {
+    "term": "Two lapses of awareness",
+    "explanation": "One who writes a letter, then knows, then writes again. Rabban Gamliel says knowing after half a measure does not divide, the Sages say it does.",
+    "mishnah": 6,
+    "anchors": [
+     "בשני העלמות"
+    ],
+    "source": {
+     "name": "Rambam",
+     "ref": "Rambam on Mishnah Shabbat 12:6:1",
+     "quote": "אין ידיעה לחצי שיעור"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "Why does the Mishnah teach building right after carrying out?",
+    "pasuk": {
+     "text": "הַבּוֹנֶה כַּמָּה יִבְנֶה וִיהֵא חַיָּב",
+     "ref": "Mishnah Shabbat 12:1",
+     "label": "Mishnah Shabbat 12:1"
+    },
+    "question": "Why does the Mishnah list the builder here, after throwing and carrying out, when the order of the primary labors would place something else next?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:1",
+      "era": "acharon",
+      "quote": "כתבו התוספות צריך ליתן טעם אמאי תני הבונה אחר זריקה והוצאה"
+     },
+     {
+      "name": "Melekhet Shelomoh",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 12:1:1",
+      "era": "acharon",
+      "quote": "וכתבו תוס' ז\"ל צריך ליתן טעם אמאי תנא בונה אחר זריקה והוצאה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tosafot Yom Tov answers that building is the commoner labor, and that striking with a hammer is akin to it, so the Mishnah teaches what is common first.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:1",
+        "quote": "ולפי שמכה בפטיש מעין מלאכת בנין הוא ומלאכת בנין שכיח טפי טובא הלכך נקט הבונה קודם מכה בפטיש"
+       },
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 12:1:1",
+        "quote": "מיהו משום דעיקר מכה בפטיש בבנין הוא. ומלאכת בנין שכיח טפי ממכה בפטיש"
+       }
+      ]
+     }
+    ],
+    "why": "The commentators ask why the builder comes after throwing and carrying out, and answer that the Mishnah goes on to what is most common.",
+    "mishnah": 1,
+    "anchors": [
+     "הַבּוֹנֶה כַּמָּה יִבְנֶה וִיהֵא חַיָּב"
+    ]
+   },
+   {
+    "title": "Is 'striking with a hammer' a labor of the Tabernacle?",
+    "pasuk": {
+     "text": "וְהַמַּכֶּה בַּפַּטִּישׁ וּבַמַּעֲצָד",
+     "ref": "Mishnah Shabbat 12:1",
+     "label": "Mishnah Shabbat 12:1"
+    },
+    "question": "Striking with a hammer is said to be the finishing of stone-cutting, but stone building was not in the Tabernacle. Why does the Mishnah not list a finishing labor that was?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:4",
+      "era": "acharon",
+      "quote": "והקשו בתוס' דבנין של אבנים לא הוי במשכן ולא שביק תנא גמר מלאכה דכלים דהוה במשכן"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 12:1:4",
+      "era": "acharon",
+      "quote": "וְהִקְשׁוּ בַּתּוֹסָפוֹת דְּבִנְיָן שֶׁל אֲבָנִים לֹא הָוֵי בַּמִּשְׁכָּן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bartenura and Tiferet Yisrael explain that it is the final act that completes a piece of work, such as the stonecutter's blow that separates the stone.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 12:1:4",
+        "quote": "הִיא גְּמַר מְלָאכָה שֶׁל חוֹצְבֵי אֶבֶן"
+       },
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 12:4:1",
+        "quote": "והמכה בפטיש הוא שם לכל גמר מלאכה"
+       }
+      ]
+     },
+     {
+      "text": "Tosafot Yom Tov records the answer of Rabbenu Yitzchak, quoted from the Tosafot: it means the last blow struck on a vessel as the work is finished.",
+      "sources": [
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:4",
+        "quote": "נראה לר\"י דהאי מכה בפטיש היינו מכוש אחרון שמכה על הכלי בשעת גמר מלאכה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what the Mishnah means by 'striking with a hammer', a finishing labor, and whether it rests on the Tabernacle.",
+    "mishnah": 1,
+    "anchors": [
+     "וְהַמַּכֶּה בַּפַּטִּישׁ וּבַמַּעֲצָד"
+    ]
+   },
+   {
+    "title": "Why does the first Tanna not hold with Rabban Shimon ben Gamliel?",
+    "pasuk": {
+     "text": "אַף הַמַּכֶּה בַּקֻּרְנָס עַל הַסַּדָּן בְּשָׁעַת מְלָאכָה — חַיָּב",
+     "ref": "Mishnah Shabbat 12:1",
+     "label": "Mishnah Shabbat 12:1"
+    },
+    "question": "The smiths do strike the anvil, as Rabban Shimon ben Gamliel says. Why does the first Tanna not count it as a labor?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:8",
+      "era": "acharon",
+      "quote": "לא חשיב ליה לת\"ק שתהא מלאכה בפני עצמה שיתחייב עליה העושה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam and Bartenura explain Rabban Shimon ben Gamliel's reasoning: the smiths did it, and it is a way of preparing the work, as the hammerers of the Tabernacle's plates did.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 12:1:1",
+        "quote": "לפי שכך עושין הנפחין והם חרשי הברזל"
+       },
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 12:1:11",
+        "quote": "מתקן הוא, שכן מרדדי טסי משכן היו עושין"
+       }
+      ]
+     },
+     {
+      "text": "Tiferet Yisrael (Yachin) adds that the blow on the anvil keeps the hammer smooth so that it will not split the thin plate.",
+      "sources": [
+       {
+        "name": "Yachin",
+        "ref": "Yachin on Mishnah Shabbat 12:12:1",
+        "quote": "שעי\"ז מחליק הקורנס שלא יבקע הטס הדק"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether the dispute is about the facts or about what counts as a labor.",
+    "mishnah": 1,
+    "anchors": [
+     "אַף הַמַּכֶּה בַּקֻּרְנָס עַל הַסַּדָּן בְּשָׁעַת מְלָאכָה — חַיָּב"
+    ]
+   },
+   {
+    "title": "What is 'one name' in 'whether of one name or two names'?",
+    "pasuk": {
+     "text": "בֵּין מִשֵּׁם אֶחָד",
+     "ref": "Mishnah Shabbat 12:3",
+     "label": "Mishnah Shabbat 12:3"
+    },
+    "question": "Rashi and the Bartenura say that 'one name' means two alephs. But no one is found who makes one liable for two letters that are not a word at all. What then is meant?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 12:3:1",
+      "era": "acharon",
+      "quote": "ותמהני מנ\"ל לרש\"י והרע\"ב לפרש כן"
+     },
+     {
+      "name": "Rashash",
+      "ref": "Rashash on Mishnah Shabbat 12:3:1",
+      "era": "acharon",
+      "quote": "לכאורה לא מצינו למ\"ד שמחויב על ב' אותיות שאינן שם בשום מקום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bartenura reads it as two alephs, and the Boaz notes that Rashi, the Ran and the Bartenura all read it so.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 12:3:2",
+        "quote": "בֵּין מִשֵּׁם אֶחָד. שְׁתֵּיהֶן אַלְפִין"
+       },
+       {
+        "name": "Boaz",
+        "ref": "Boaz on Mishnah Shabbat 12:1",
+        "quote": "רש\"י ור\"ן ור\"ב כל הנביאים פה א' פי' דשם א' דמתני' ר\"ל ב' אלפין"
+       }
+      ]
+     },
+     {
+      "text": "The Rashash suggests that Rashi said this according to Rabbi Yosei, who makes one liable for marking, and for marking two alephs are enough.",
+      "sources": [
+       {
+        "name": "Rashash",
+        "ref": "Rashash on Mishnah Shabbat 12:3:1",
+        "quote": "ואולי י\"ל דרש\"י פי' כן אליבא דר' יוסי דחייב משום רושם"
+       }
+      ]
+     }
+    ],
+    "why": "It tests how far the Bartenura's reading of 'one name' can stand.",
+    "mishnah": 3,
+    "anchors": [
+     "בֵּין מִשֵּׁם אֶחָד"
+    ]
+   },
+   {
+    "title": "Can a closed mem stand for an open mem?",
+    "pasuk": {
+     "text": "שֵׁם מִשִּׁמְעוֹן וּשְׁמוּאֵל",
+     "ref": "Mishnah Shabbat 12:3",
+     "label": "Mishnah Shabbat 12:3"
+    },
+    "question": "If someone meant to write Shimon and wrote only 'Shem', the closed mem does not stand in the place of the open mem. How can the small name be 'kept' in another place?",
+    "asked_by": [
+     {
+      "name": "Tosafot Rabbi Akiva Eiger",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 12:3:2",
+      "era": "acharon",
+      "quote": "קשה לי הא אין מתקיימת במקום אחר דבכותב שם במ' פתוחה א\"א לקיימו"
+     },
+     {
+      "name": "Yachin",
+      "ref": "Yachin on Mishnah Shabbat 12:29:1",
+      "era": "acharon",
+      "quote": "ואילה\"ק למה לא קאמר הש\"ס מדאשכחן דכוותי' בקרא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Rambam answers that we go only by the letters, not by the writer's intention, for we look at the intention only at the finish of the labor. Tosafot Yom Tov repeats his words.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 12:3:1",
+        "quote": "ואף על פי שמ\"ם שם סתומה וזאת פתוחה לא נחוש אלא הלשון"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:3:2",
+        "quote": "לפי שלא נחוש לכונתו אלא בגמר מלאכה"
+       }
+      ]
+     },
+     {
+      "text": "The Bartenura explains that the part is itself a word and can be kept in another place, so one is liable.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 12:3:7",
+        "quote": "הוֹאִיל וְאוֹתוֹ מִקְצָת הַוְיָא תֵּבָה וּמִתְקַיֶּמֶת בְּמָקוֹם אַחֵר חַיָּב"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the Mishnah goes by the finished labor and not by the writer's intention.",
+    "mishnah": 3,
+    "anchors": [
+     "שֵׁם מִשִּׁמְעוֹן וּשְׁמוּאֵל"
+    ]
+   },
+   {
+    "title": "Why does the morning and afternoon count as two lapses of awareness?",
+    "pasuk": {
+     "text": "אַחַת שַׁחֲרִית וְאַחַת בֵּין הָעַרְבַּיִם — רַבָּן גַּמְלִיאֵל מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין",
+     "ref": "Mishnah Shabbat 12:6",
+     "label": "Mishnah Shabbat 12:6"
+    },
+    "question": "Tosafot Yom Tov asks: if one knew of Shabbat in between, how can the time of morning to afternoon count as an awareness that divides, when Rashi requires days in between?",
+    "asked_by": [
+     {
+      "name": "Tosafot Yom Tov",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:6:1",
+      "era": "acharon",
+      "quote": "וקשיא לי ממ\"נ אי איירינן בזדון שבת ושגגות מלאכות"
+     },
+     {
+      "name": "Ikar Tosafot Yom Tov",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 12:6:1",
+      "era": "acharon",
+      "quote": "וְקַשְׁיָא לִי מִמַּה נַּפְשָׁךְ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bartenura says the time between them was long enough to know, so it counts as two lapses. Tosafot Yom Tov quotes the Tosafot that the Mishnah speaks of one who knew in between, and the morning and afternoon were chosen to show that even a long pause does not divide for Rabban Gamliel.",
+      "sources": [
+       {
+        "name": "Bartenura",
+        "ref": "Bartenura on Mishnah Shabbat 12:6:2",
+        "quote": "כֵּיוָן דַּהֲוֵי לֵיהּ שְׁהוּת בֵּינְתַיִם כְּדֵי לֵידַע"
+       },
+       {
+        "name": "Tosafot Yom Tov",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:6:1",
+        "quote": "נראה דמיירי שידע בינתיים ואחת שחרית ואחת ערבית נקט לרבותא"
+       }
+      ]
+     },
+     {
+      "text": "The Rambam explains the dispute: Rabban Gamliel says there is no awareness for half a measure, so the awareness does not divide, while the Sages say there is. The Ikar Tosafot Yom Tov quotes the reason of Tosafot, that only awareness of a sin-offering counts as awareness.",
+      "sources": [
+       {
+        "name": "Rambam",
+        "ref": "Rambam on Mishnah Shabbat 12:6:1",
+        "quote": "ר\"ג אומר אין ידיעה לחצי שיעור"
+       },
+       {
+        "name": "Ikar Tosafot Yom Tov",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 12:6:2",
+        "quote": "יְדִיעַת חַטָּאת הִיא דִּשְׁמָהּ יְדִיעָה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the machlokes of Rabban Gamliel and the Sages on whether knowing after half the measure divides the labor.",
+    "mishnah": 6,
+    "anchors": [
+     "אַחַת שַׁחֲרִית וְאַחַת בֵּין הָעַרְבַּיִם — רַבָּן גַּמְלִיאֵל מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "Tosafot Yom Tov",
+   "Melekhet Shelomoh",
+   "Yachin",
+   "Ikar Tosafot Yom Tov",
+   "Bartenura",
+   "Rambam",
+   "Tosafot Rabbi Akiva Eiger",
+   "Rashash",
+   "Boaz"
+  ]
+ },
+ "hebrew": {
+  "summary": "משנה א שואלת כמה יבנה ויהא חייב ועונה: כל שהוא, וכן המסתת והמכה בפטיש והקודח; והכלל שמלאכה המתקיימת מחייבת, ורבן שמעון בן גמליאל מוסיף את המכה על הסדן בשעת מלאכה. משנה ב קובעת שיעורים בחורש, במנכש ובמקרסם, ובמלקט עצים ועשבים. משניות ג-ד מלמדות שהכותב שתי אותיות חייב, בכל לשון ובכל דיו, ורבי יוסי ורבי יהודה דנים בטעם, ורבי אליעזר ורבי יהושע חלוקים במסרט על בשרו. משנה ה מונה כתיבה הפטורה, כמו משקין, אחר היד, אות אחת, או שני דפים שאינם נהגין זה עם זה. משנה ו מביאה את דעת רבן גמליאל, נגד חכמים, בכותב שתי אותיות בשני העלמות.",
+  "topics": [
+   {
+    "term": "מלאכה מתקיימת",
+    "explanation": "הכלל של משנה א: חייב כשהמלאכה מתקיימת ואינה צריכה תוספת. ברטנורא מסביר שאין צריך להוסיף עליה.",
+    "mishnah": 1,
+    "anchors": [
+     "ומלאכתו מתקיימת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 12:1:8",
+     "quote": "שֶׁאֵין צָרִיךְ לְהוֹסִיף עָלֶיהָ"
+    }
+   },
+   {
+    "term": "המסתת",
+    "explanation": "מי שמרבע או מחליק אבן ומתקנה. ברטנורא מונה זאת כתולדה של מכה בפטיש.",
+    "mishnah": 1,
+    "anchors": [
+     "והמסתת"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 12:1:3",
+     "quote": "מְרַבֵּעַ אֶת הָאֶבֶן אוֹ מַחְלִיקָהּ וּמְתַקְּנָהּ"
+    }
+   },
+   {
+    "term": "מכה על הסדן כמתקן מלאכה",
+    "explanation": "רבן שמעון בן גמליאל מחייב את המכה על הסדן בשעת מלאכה, כי הוא מתקן את המלאכה, כמרדדי טסי המשכן. אין הלכה כמותו.",
+    "mishnah": 1,
+    "anchors": [
+     "כמתקן מלאכה"
+    ],
+    "source": {
+     "name": "ברטנורא",
+     "ref": "Bartenura on Mishnah Shabbat 12:1:11",
+     "quote": "מְתַקֵּן הוּא, שֶׁכֵּן מְרַדְּדֵי טַסֵּי מִשְׁכָּן הָיוּ עוֹשִׂין"
+    }
+   },
+   {
+    "term": "לקיטת עצים להסקה",
+    "explanation": "הרמב\"ם מבדיל בלקיטת עצים לפי כוונת המלקט: לתקן את הארץ או האילן, או לשרוף.",
+    "mishnah": 2,
+    "anchors": [
+     "המלקט עצים"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 12:2:1",
+     "quote": "ואם היתה כוונתו בלקיטת העצים לשורפן"
+    }
+   },
+   {
+    "term": "מנכש, מקרסם, מזרד",
+    "explanation": "מלאכות של טיפול בצמחים. הרמב\"ם מסביר שהמנכש חופר סביב עיקרי הגפנים והצמחים.",
+    "mishnah": 2,
+    "anchors": [
+     "המנכש והמקרסם והמזרד"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 12:2:1",
+     "quote": "מנכש הוא החופר סביב בעקרי הגפנים והצמחים"
+    }
+   },
+   {
+    "term": "רושם",
+    "explanation": "רבי יוסי מחייב על שתי אותיות רק משום רושם, כסימני קרשי המשכן. הרמב\"ם מתאר איך סימנו את הקרשים.",
+    "mishnah": 3,
+    "anchors": [
+     "משום רשם"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 12:3:1",
+     "quote": "כי קרשי המשכן היו כ' מצד צפון"
+    }
+   },
+   {
+    "term": "נוטריקון",
+    "explanation": "אות אחת הכתובה כסימן למלה שלמה. הרמב\"ם מבאר שהיא אות אחת מראש המלה.",
+    "mishnah": 5,
+    "anchors": [
+     "נוטריקון"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 12:5:1",
+     "quote": "ונוטריקון הוא שיכתוב אות אחת מראש המלה"
+    }
+   },
+   {
+    "term": "שני העלמות",
+    "explanation": "מי שכתב אות, נודע לו, וכתב שוב. רבן גמליאל אומר שידיעה אחר חצי שיעור אינה מחלקת, וחכמים אומרים שהיא מחלקת.",
+    "mishnah": 6,
+    "anchors": [
+     "בשני העלמות"
+    ],
+    "source": {
+     "name": "רמב\"ם",
+     "ref": "Rambam on Mishnah Shabbat 12:6:1",
+     "quote": "אין ידיעה לחצי שיעור"
+    }
+   }
+  ],
+  "questions": [
+   {
+    "title": "למה הבונה נשנה אחרי הוצאה וזריקה?",
+    "pasuk": {
+     "text": "הַבּוֹנֶה כַּמָּה יִבְנֶה וִיהֵא חַיָּב",
+     "ref": "Mishnah Shabbat 12:1",
+     "label": "משנה שבת יב, א"
+    },
+    "question": "למה המשנה מביאה את הבונה כאן, אחר זריקה והוצאה, ולא מלאכה אחרת?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:1",
+      "era": "acharon",
+      "quote": "כתבו התוספות צריך ליתן טעם אמאי תני הבונה אחר זריקה והוצאה"
+     },
+     {
+      "name": "מלאכת שלמה",
+      "ref": "Melekhet Shelomoh on Mishnah Shabbat 12:1:1",
+      "era": "acharon",
+      "quote": "וכתבו תוס' ז\"ל צריך ליתן טעם אמאי תנא בונה אחר זריקה והוצאה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תוספות יום טוב משיב שבניין שכיח יותר, ושמכה בפטיש דומה לו, ולכן המשנה שונה קודם את השכיח.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:1",
+        "quote": "ולפי שמכה בפטיש מעין מלאכת בנין הוא ומלאכת בנין שכיח טפי טובא הלכך נקט הבונה קודם מכה בפטיש"
+       },
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Shabbat 12:1:1",
+        "quote": "מיהו משום דעיקר מכה בפטיש בבנין הוא. ומלאכת בנין שכיח טפי ממכה בפטיש"
+       }
+      ]
+     }
+    ],
+    "why": "המפרשים שואלים למה הבונה בא אחר זריקה והוצאה, ומשיבים שהמשנה ממשיכה במלאכה השכיחה.",
+    "mishnah": 1,
+    "anchors": [
+     "הַבּוֹנֶה כַּמָּה יִבְנֶה וִיהֵא חַיָּב"
+    ]
+   },
+   {
+    "title": "האם 'מכה בפטיש' מלאכה שהיתה במשכן?",
+    "pasuk": {
+     "text": "וְהַמַּכֶּה בַּפַּטִּישׁ וּבַמַּעֲצָד",
+     "ref": "Mishnah Shabbat 12:1",
+     "label": "משנה שבת יב, א"
+    },
+    "question": "מכה בפטיש נאמר שהוא גמר מלאכה של חוצבי אבן, אבל בניין אבנים לא היה במשכן. למה המשנה אינה מביאה גמר מלאכה שהיה במשכן?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:4",
+      "era": "acharon",
+      "quote": "והקשו בתוס' דבנין של אבנים לא הוי במשכן ולא שביק תנא גמר מלאכה דכלים דהוה במשכן"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 12:1:4",
+      "era": "acharon",
+      "quote": "וְהִקְשׁוּ בַּתּוֹסָפוֹת דְּבִנְיָן שֶׁל אֲבָנִים לֹא הָוֵי בַּמִּשְׁכָּן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ברטנורא ותפארת ישראל (יכין) מסבירים שזו המכה האחרונה שגומרת את המלאכה, כמו מכת החוצב שמפרקת את האבן.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 12:1:4",
+        "quote": "הִיא גְּמַר מְלָאכָה שֶׁל חוֹצְבֵי אֶבֶן"
+       },
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Shabbat 12:4:1",
+        "quote": "והמכה בפטיש הוא שם לכל גמר מלאכה"
+       }
+      ]
+     },
+     {
+      "text": "תוספות יום טוב מביא את תירוצו של רבנו יצחק בשם התוספות: הכוונה למכה האחרונה על הכלי בשעת גמר מלאכה.",
+      "sources": [
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:4",
+        "quote": "נראה לר\"י דהאי מכה בפטיש היינו מכוש אחרון שמכה על הכלי בשעת גמר מלאכה"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר מראה מה פירוש 'מכה בפטיש' במשנה, גמר מלאכה, והאם הוא נסמך על המשכן.",
+    "mishnah": 1,
+    "anchors": [
+     "וְהַמַּכֶּה בַּפַּטִּישׁ וּבַמַּעֲצָד"
+    ]
+   },
+   {
+    "title": "למה אין ת\"ק סובר כרבן שמעון בן גמליאל?",
+    "pasuk": {
+     "text": "אַף הַמַּכֶּה בַּקֻּרְנָס עַל הַסַּדָּן בְּשָׁעַת מְלָאכָה — חַיָּב",
+     "ref": "Mishnah Shabbat 12:1",
+     "label": "משנה שבת יב, א"
+    },
+    "question": "הנפחים אכן מכים על הסדן, כדברי רבן שמעון בן גמליאל. למה ת\"ק אינו מחשיב זאת למלאכה?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:1:8",
+      "era": "acharon",
+      "quote": "לא חשיב ליה לת\"ק שתהא מלאכה בפני עצמה שיתחייב עליה העושה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם והברטנורא מבארים את טעמו של רבן שמעון בן גמליאל: הנפחים עושים כן, וזו דרך לתקן את המלאכה, כמו מרדדי טסי המשכן.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 12:1:1",
+        "quote": "לפי שכך עושין הנפחין והם חרשי הברזל"
+       },
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 12:1:11",
+        "quote": "מתקן הוא, שכן מרדדי טסי משכן היו עושין"
+       }
+      ]
+     },
+     {
+      "text": "תפארת ישראל (יכין) מוסיף שהמכה על הסדן מחליקה את הקורנס שלא יבקע את הטס הדק.",
+      "sources": [
+       {
+        "name": "תפארת ישראל (יכין)",
+        "ref": "Yachin on Mishnah Shabbat 12:12:1",
+        "quote": "שעי\"ז מחליק הקורנס שלא יבקע הטס הדק"
+       }
+      ]
+     }
+    ],
+    "why": "השאלה מראה אם המחלוקת היא במציאות או במה שנחשב מלאכה.",
+    "mishnah": 1,
+    "anchors": [
+     "אַף הַמַּכֶּה בַּקֻּרְנָס עַל הַסַּדָּן בְּשָׁעַת מְלָאכָה — חַיָּב"
+    ]
+   },
+   {
+    "title": "מהו 'שם אחד' במשנה?",
+    "pasuk": {
+     "text": "בֵּין מִשֵּׁם אֶחָד",
+     "ref": "Mishnah Shabbat 12:3",
+     "label": "משנה שבת יב, ג"
+    },
+    "question": "רש\"י והברטנורא מפרשים 'משם אחד' ששתי אלפין. אבל לא מצאנו מי שמחייב על שתי אותיות שאינן תיבה כלל. מה הכוונה?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 12:3:1",
+      "era": "acharon",
+      "quote": "ותמהני מנ\"ל לרש\"י והרע\"ב לפרש כן"
+     },
+     {
+      "name": "רש\"ש",
+      "ref": "Rashash on Mishnah Shabbat 12:3:1",
+      "era": "acharon",
+      "quote": "לכאורה לא מצינו למ\"ד שמחויב על ב' אותיות שאינן שם בשום מקום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא מפרש ששתיהן אלפין, והבועז מעיר שרש\"י, הר\"ן והרע\"ב כולם פירשו כך.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 12:3:2",
+        "quote": "בֵּין מִשֵּׁם אֶחָד. שְׁתֵּיהֶן אַלְפִין"
+       },
+       {
+        "name": "תפארת ישראל (בועז)",
+        "ref": "Boaz on Mishnah Shabbat 12:1",
+        "quote": "רש\"י ור\"ן ור\"ב כל הנביאים פה א' פי' דשם א' דמתני' ר\"ל ב' אלפין"
+       }
+      ]
+     },
+     {
+      "text": "הרש\"ש מציע שרש\"י פירש כן לפי רבי יוסי, המחייב משום רושם, ולרושם די בשתי אלפין.",
+      "sources": [
+       {
+        "name": "רש\"ש",
+        "ref": "Rashash on Mishnah Shabbat 12:3:1",
+        "quote": "ואולי י\"ל דרש\"י פי' כן אליבא דר' יוסי דחייב משום רושם"
+       }
+      ]
+     }
+    ],
+    "why": "השאלה בודקת עד היכן עומד פירוש הברטנורא ל'שם אחד'.",
+    "mishnah": 3,
+    "anchors": [
+     "בֵּין מִשֵּׁם אֶחָד"
+    ]
+   },
+   {
+    "title": "האם מ\"ם סתומה במקום מ\"ם פתוחה?",
+    "pasuk": {
+     "text": "שֵׁם מִשִּׁמְעוֹן וּשְׁמוּאֵל",
+     "ref": "Mishnah Shabbat 12:3",
+     "label": "משנה שבת יב, ג"
+    },
+    "question": "אם נתכוון לכתוב שמעון וכתב רק 'שם', המ\"ם הסתומה אינה במקום המ\"ם הפתוחה. איך 'מתקיים' השם הקטן במקום אחר?",
+    "asked_by": [
+     {
+      "name": "תוספות רבי עקיבא איגר",
+      "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Shabbat 12:3:2",
+      "era": "acharon",
+      "quote": "קשה לי הא אין מתקיימת במקום אחר דבכותב שם במ' פתוחה א\"א לקיימו"
+     },
+     {
+      "name": "תפארת ישראל (יכין)",
+      "ref": "Yachin on Mishnah Shabbat 12:29:1",
+      "era": "acharon",
+      "quote": "ואילה\"ק למה לא קאמר הש\"ס מדאשכחן דכוותי' בקרא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ם משיב שאין אנו חוששים אלא ללשון, כי אין אנו חוששים לכוונה אלא בגמר מלאכה. ותוספות יום טוב חוזר על דבריו.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 12:3:1",
+        "quote": "ואף על פי שמ\"ם שם סתומה וזאת פתוחה לא נחוש אלא הלשון"
+       },
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:3:2",
+        "quote": "לפי שלא נחוש לכונתו אלא בגמר מלאכה"
+       }
+      ]
+     },
+     {
+      "text": "הברטנורא מסביר שאותו מקצת הוא תיבה ומתקיים במקום אחר, ולכן חייב.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 12:3:7",
+        "quote": "הוֹאִיל וְאוֹתוֹ מִקְצָת הַוְיָא תֵּבָה וּמִתְקַיֶּמֶת בְּמָקוֹם אַחֵר חַיָּב"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר מראה שהמשנה הולכת אחר גמר המלאכה ולא אחר כוונת הכותב.",
+    "mishnah": 3,
+    "anchors": [
+     "שֵׁם מִשִּׁמְעוֹן וּשְׁמוּאֵל"
+    ]
+   },
+   {
+    "title": "למה שחרית ובין הערבים נחשבים שני העלמות?",
+    "pasuk": {
+     "text": "אַחַת שַׁחֲרִית וְאַחַת בֵּין הָעַרְבַּיִם — רַבָּן גַּמְלִיאֵל מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין",
+     "ref": "Mishnah Shabbat 12:6",
+     "label": "משנה שבת יב, ו"
+    },
+    "question": "תוספות יום טוב שואל: אם ידע על השבת בינתיים, איך זמן משחרית לערבית נחשב ידיעה המחלקת, והרי רש\"י דורש ימים בינתיים?",
+    "asked_by": [
+     {
+      "name": "תוספות יום טוב",
+      "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:6:1",
+      "era": "acharon",
+      "quote": "וקשיא לי ממ\"נ אי איירינן בזדון שבת ושגגות מלאכות"
+     },
+     {
+      "name": "עיקר תוספות יום טוב",
+      "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 12:6:1",
+      "era": "acharon",
+      "quote": "וְקַשְׁיָא לִי מִמַּה נַּפְשָׁךְ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הברטנורא אומר שהיתה שהות בינתיים כדי לדעת, ולכן היא כשתי העלמות. תוספות יום טוב מביא מהתוספות שהמשנה מדברת במי שידע בינתיים, ושחרית וערבית נאמרו לרבותא.",
+      "sources": [
+       {
+        "name": "ברטנורא",
+        "ref": "Bartenura on Mishnah Shabbat 12:6:2",
+        "quote": "כֵּיוָן דַּהֲוֵי לֵיהּ שְׁהוּת בֵּינְתַיִם כְּדֵי לֵידַע"
+       },
+       {
+        "name": "תוספות יום טוב",
+        "ref": "Tosafot Yom Tov on Mishnah Shabbat 12:6:1",
+        "quote": "נראה דמיירי שידע בינתיים ואחת שחרית ואחת ערבית נקט לרבותא"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ם מסביר את המחלוקת: רבן גמליאל אומר אין ידיעה לחצי שיעור, ולכן אינה מחלקת, וחכמים אומרים יש. עיקר תוספות יום טוב מביא את טעם התוספות שרק ידיעת חטאת נקראת ידיעה.",
+      "sources": [
+       {
+        "name": "רמב\"ם",
+        "ref": "Rambam on Mishnah Shabbat 12:6:1",
+        "quote": "ר\"ג אומר אין ידיעה לחצי שיעור"
+       },
+       {
+        "name": "עיקר תוספות יום טוב",
+        "ref": "Ikar Tosafot Yom Tov on Mishnah Shabbat 12:6:2",
+        "quote": "יְדִיעַת חַטָּאת הִיא דִּשְׁמָהּ יְדִיעָה"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר מראה את מחלוקת רבן גמליאל וחכמים אם ידיעה אחר חצי שיעור מחלקת את המלאכה.",
+    "mishnah": 6,
+    "anchors": [
+     "אַחַת שַׁחֲרִית וְאַחַת בֵּין הָעַרְבַּיִם — רַבָּן גַּמְלִיאֵל מְחַיֵּב, וַחֲכָמִים פּוֹטְרִין"
+    ]
+   }
+  ],
+  "sources_consulted": [
+   "תוספות יום טוב",
+   "מלאכת שלמה",
+   "תפארת ישראל (יכין)",
+   "עיקר תוספות יום טוב",
+   "ברטנורא",
+   "רמב\"ם",
+   "תוספות רבי עקיבא איגר",
+   "רש\"ש",
+   "תפארת ישראל (בועז)"
+  ]
+ }
 }
